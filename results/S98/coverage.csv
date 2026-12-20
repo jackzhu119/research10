@@ -1,0 +1,6 @@
+axis,subset,people,events,short,valid,witness_min,median,q95,max_ticks
+2D,all,62,1992,57,1992,3,6.0,11.0,25
+2D,first,62,1196,37,1196,3,6.0,11.0,25
+2D,horizontal,62,1196,32,1196,3,6.0,11.0,25
+2D,vertical,62,796,25,796,3,6.0,11.0,25
+UD,all,62,1196,38,1196,3,7.0,11.0,20
