@@ -1,0 +1,4 @@
+dataset,axis,people,blocks,ambiguous,warmup,calibration,early,history_short,test,too_short,aborted,unresolved,attained,mistakes
+Wang,LR,8,48,0,2432,1824,1155,51,1824,24,607,0,1217,469
+Wang,UD,8,16,0,512,384,317,0,384,1,57,0,327,101
+Wang,2D,8,44,0,2815,2112,1914,9,2112,6,223,42,1847,1136
