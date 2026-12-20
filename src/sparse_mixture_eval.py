@@ -19,7 +19,7 @@ def raw(base):
 
 def scramble(b,r):
     index=r.permutation(len(LABELS))
-    return replace(b,steps=[x[:,index] for x in b.steps],pre=b.pre[:,index])
+    return replace(b,steps=[x[:,index] for x in b.steps],pre=b.pre[:,:,index,:])
 
 def order(parts,odd,seed,null):
     keep=[x for x in parts if x[1].person%2==int(odd)]

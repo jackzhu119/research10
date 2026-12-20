@@ -27,3 +27,16 @@ class AnonymousSearch(TestCase):
         r=np.random.default_rng(11).permutation(w.shape[1])
         other=z.transform(np.eye(len(r))[:,r])
         np.testing.assert_allclose(many_costs(z,[w]),many_costs(other,[w[:,r]]),atol=1e-12)
+    def test_permutation_applied_to_spatial_axis(self):
+        from sparse_mixture_eval import scramble
+        from wide_data import Block
+        x=np.arange(62)
+        a=[x[None,:] for _ in range(75)]
+        p=np.broadcast_to(x[None,None,:,None],(75,3,62,3))
+        y=np.resize([1,2,3,4],75)
+        b=Block(1,1,1,np.repeat([1,2,3],25),np.ones(75,int),y,y,p,a)
+        q=scramble(b,np.random.default_rng(17))
+        self.assertEqual(q.pre.shape,p.shape)
+        np.testing.assert_array_equal(q.pre[0,0,:,0],q.steps[-1][0])
+        np.testing.assert_array_equal(np.sort(q.steps[0][0]),x)
+        np.testing.assert_array_equal(b.pre[0,0,:,0],x)
