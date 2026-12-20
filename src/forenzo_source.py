@@ -65,6 +65,21 @@ class RangeFile(io.RawIOBase):
         self.client.close()
         super().close()
 
+class RecoverableRangeFile(RangeFile):
+    """Retry a remote interruption in place, never an integrity failure."""
+    def retrieve(self,start,end):
+        for attempt in range(7):
+            try:
+                return super().retrieve(start,end)
+            except (ValueError,requests.RequestException) as exc:
+                if isinstance(exc,ValueError) and str(exc) not in ('HTTP 502','HTTP 503','HTTP 504','rate limited'):raise
+                if attempt==6:raise
+                self.client.close()
+                self.client=requests.Session()
+                delay=min(120,30*2**attempt)
+                print('temporary network error',self.meta['name'],type(exc).__name__,'retry after',delay,flush=True)
+                time.sleep(delay)
+
 def sha(b):return hashlib.sha256(b).hexdigest()
 def string(x):return ''.join(chr(int(q)) for q in np.asarray(x).ravel()).strip()
 def ints(x):

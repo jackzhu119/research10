@@ -1,33 +1,17 @@
 """S27 publisher replay cache. No endpoint agreement calculated during extraction.
 Original waveforms remain local. Verify every source against the S12/S20 passes.
 """
-import argparse, csv, io, json, re, traceback, zipfile, time
-import requests
+import argparse, csv, io, json, re, traceback, zipfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import h5py
 import numpy as np
 import pandas as pd
-from forenzo_source import RangeFile, PADS, ints, sha, string
+from forenzo_source import RecoverableRangeFile, PADS, ints, sha, string
 from rekernel import burg, independent, verify
 from reconstruct import FIRST
 
 ROOT=Path(__file__).resolve().parents[1]
-class RecoverableRangeFile(RangeFile):
-    """Retry a remote interruption in place, never an integrity failure."""
-    def retrieve(self,start,end):
-        for attempt in range(7):
-            try:
-                return super().retrieve(start,end)
-            except (ValueError,requests.RequestException) as exc:
-                if isinstance(exc,ValueError) and str(exc) not in ('HTTP 502','HTTP 503','HTTP 504','rate limited'):raise
-                if attempt==6:raise
-                self.client.close()
-                self.client=requests.Session()
-                delay=min(120,30*2**attempt)
-                print('temporary network error',self.meta['name'],type(exc).__name__,'retry after',delay,flush=True)
-                time.sleep(delay)
-
 def manifest():
     rows={}
     for path,k,n,crc in [('S12/source.csv','source','n','crc'),('S20/forenzo/source.csv','name','trials','crc32')]:

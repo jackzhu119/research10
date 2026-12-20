@@ -1,7 +1,7 @@
 """Pinned publisher inputs. CC BY 4.0 Stieger et al. doi:10.6084/m9.figshare.13123148.v1."""
 import sys,json,os,csv,hashlib,re
 from pathlib import Path
-from forenzo_source import RangeFile
+from forenzo_source import RecoverableRangeFile
 ROOT=Path(__file__).resolve().parents[1]
 
 def rows():
@@ -21,7 +21,7 @@ def download(folder,m):
     name=folder/m['name']
     partial=name.with_suffix('.part')
     if not name.exists():
-        with RangeFile(m) as source,partial.open('wb') as f:
+        with RecoverableRangeFile(m) as source,partial.open('wb') as f:
             for i in range(0,m['size'],64*1024**2):
                 f.write(source.retrieve(i,min(i+64*1024**2,m['size'])))
         assert partial.stat().st_size==m['size']

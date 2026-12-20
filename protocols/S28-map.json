@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S28-map",
+ "status":"Secondary challenge logged before Stieger V1–4 source retrieval after seeing late S28 and six-channel Forenzo outcomes. Current data are other visits of exposed participants. All required posterior electrode names are present in V5.",
+ "question":"Can an identical assignment-blind selector identify opposite normalization patterns anywhere besides the original Forenzo tasks?",
+ "method":"Apply the same 42-way menu as Forenzo S28 (six fixed sensor contrasts by seven references) to the Stieger V1–4 2D blocks. Keep both the ordered-path and terminal-only losses, supervised control, frozen sensor H, own, F, P and hidden menu average on equal data. No changes to the locked seven-way S28 and S29 families.",
+ "data":"Use S27 Laplacians at P3 P4 PZ POZ and S21 C3 C4, fixed Burg estimator, strictly chronological S28. Run 1 exposure, run 2 selector, run 3 scoring. No posterior sensor substitution. Count every ineligible recording, block, trial and reason. Report hidden selection mass for exact mapping, reference and joint choices alongside unhidden results. Report goals, errors and prefixes. No control software configuration, novelty or causal performance claim."
+}
