@@ -39,13 +39,16 @@ def run_calc(y,u,x,axis):
         vals.append(100*(np.array([x[i]*x[i+1],x[i]*w[i+1]])-ref))
     return vals
 
-def main(root,cache):
+def main(root,cache,late=False):
+    visits=range(8,12) if late else [5,6,7]
+    people=(sorted(int(f.name.split('_')[0][1:]) for f in Path('output/S10Source').glob('S*_Session_8-Clock-and-Cursor.zip')) if late else list(range(1,63)))
+    assert len(people)==(41 if late else 62)
     with ProcessPoolExecutor(max_workers=3) as pool:
-        d=pd.DataFrame([r for a in pool.map(read,product([5,6,7],range(1,63))) for r in a],
+        d=pd.DataFrame([r for a in pool.map(read,product(visits,people)) for r in a],
             columns=['session','person','native_index','run','Y','U','x','y'])
     saved=pd.read_csv(cache,float_precision='round_trip')[d.columns].sort_values(['session','person','native_index'])
     np.testing.assert_allclose(d,saved,atol=0,rtol=0,equal_nan=True)
-    assert len(d)==27900
+    assert len(d)==len(people)*len(visits)*150
     obs=pd.read_csv(root/'estimates.csv')
     obs=obs[obs.primary]
     audit=dict(native=len(d),source_max_error=0,edge_counts={},missing=d[['x','y']].isna().sum().to_dict())
@@ -56,12 +59,12 @@ def main(root,cache):
             groups[i].extend(run_calc(s.Y.values,s.U.values,s[axis].values,axis))
         audit['edge_counts'][axis]=sum(map(len,groups.values()))
         for col in [0,1]:
-            values.append(np.array([np.mean(groups[i],axis=0)[col] for i in range(1,63)]))
+            values.append(np.array([np.mean(groups[i],axis=0)[col] for i in people]))
     stat=np.array([x.mean() for x in values])
     p=np.array([2*student.sf(abs(x.mean())/x.std(ddof=1)*np.sqrt(len(x)),len(x)-1) for x in values])
     emax=max(abs(stat-obs.estimate).max(),abs(p-obs.p).max(),abs(np.array(adjust(p.tolist()))-obs.holm).max())
     assert emax<1e-10
-    audit.update(estimate_and_test_max_error=emax,scope='all S11 native 1 s values, primary means and Holm tests')
+    audit.update(estimate_and_test_max_error=emax,scope='all late 1 s values, primary means and Holm tests' if late else 'all S11 native 1 s values, primary means and Holm tests')
     (root/'independent.json').write_text(json.dumps(audit,indent=2)+'\n')
     print(audit)
-if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]))
+if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),late=(sys.argv[3:]==['late']))

@@ -1,0 +1,14 @@
+{
+  "native": 24600,
+  "source_max_error": 0,
+  "edge_counts": {
+    "x": 4350,
+    "y": 4339
+  },
+  "missing": {
+    "x": 23,
+    "y": 98
+  },
+  "estimate_and_test_max_error": 3.3306690738754696e-16,
+  "scope": "all late 1 s values, primary means and Holm tests"
+}

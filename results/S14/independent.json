@@ -1,0 +1,35 @@
+{
+  "recalculated": {
+    "Stieger_early": {
+      "people": 62,
+      "runs": 1488,
+      "trials": 37200,
+      "pairs": 13269
+    },
+    "Stieger_later": {
+      "people": 62,
+      "runs": 2100,
+      "trials": 52500,
+      "pairs": 18672
+    },
+    "Forenzo": {
+      "people": 25,
+      "runs": 1125,
+      "trials": 28124,
+      "pairs": 10214
+    }
+  },
+  "Forenzo": {
+    "native_verified": 17,
+    "receipt_verified": 1125,
+    "max_relative_power_difference": 1.6118275980663615e-14
+  },
+  "comparisons": {
+    "current": 13175,
+    "prior": 1161,
+    "following": 1169
+  },
+  "scalars_compared": 104,
+  "max_difference": 3.552713678800501e-15,
+  "scope": "Stieger native fields and Forenzo derived files. Enumerated donor pairs, primary point estimates, person intervals and t probabilities including role, exposure and concordance contrasts. Did not independently reproduce Monte Carlo shuffle draws. HDF5 time-domain projection is a subset check."
+}
