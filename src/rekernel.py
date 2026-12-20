@@ -7,13 +7,13 @@ import pandas as pd
 from null_projection import split
 from stats_common import describe,holm
 
-@lru_cache(maxsize=1)
-def compiled():
+@lru_cache(maxsize=2)
+def compiled(triad=False):
     with tempfile.TemporaryDirectory() as temp:
         target=Path(temp)/'burg.so'
         subprocess.run(['g++','-O3','-std=c++17','-fPIC','-fopenmp','-shared',str(Path(__file__).with_name('burg.cpp')),'-o',str(target)],check=True)
         lib=ctypes.CDLL(str(target))
-    fn=lib.evaluate_burg
+    fn=lib.evaluate_triad if triad else lib.evaluate_burg
     ptr=lambda k:np.ctypeslib.ndpointer(dtype=k,flags='C_CONTIGUOUS')
     fn.argtypes=[ptr('float32'),ptr('int64'),ctypes.c_int,ctypes.c_int,ptr('float64')]
     fn.restype=None
@@ -25,7 +25,7 @@ def burg(data,idx,mode):
     compiled()(np.ascontiguousarray(data,dtype='float32'),idx,idx.size,mode,out)
     return out
 
-def independent(signal,mode):
+def independent(signal,mode,center=12.):
     # Shrinking arrays, independent update and complex frequency evaluation.
     x=np.array(signal,float)
     t=np.linspace(-1,1,160)
@@ -39,7 +39,7 @@ def independent(signal,mode):
         f,b=u+k*v,v+k*u
         coefficients=np.r_[coefficients,0]+k*np.r_[0,coefficients[::-1]]
         energy*=1-k*k
-    freqs=np.linspace(10.6,13.4,15)
+    freqs=np.linspace(center-1.4,center+1.4,15)
     h=np.abs(np.polynomial.polynomial.polyval(np.exp(-2j*np.pi*freqs/1000),coefficients))**2
     return (energy/h).mean()*6/1000
 

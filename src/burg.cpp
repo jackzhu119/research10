@@ -9,15 +9,26 @@ namespace {
 constexpr int N=160,P=16,B=15;
 struct Basis {
     double re[B][P+1], im[B][P+1];
-    Basis(){
+    explicit Basis(double hz){
         for(int i=0;i<B;i++)for(int j=0;j<=P;j++){
-            double a=-2*std::acos(-1.)*(10.5+(i+.5)*3/B)*j/1000.;
+            double a=-2*std::acos(-1.)*(hz-1.5+(i+.5)*3/B)*j/1000.;
             re[i][j]=std::cos(a); im[i][j]=std::sin(a);
         }
     }
 };
-const Basis basis;
-double estimate(const float *x,int mode){
+const Basis basis(12.), low(6.), high(24.);
+inline double integrate(const Basis& band, const double *a,double power){
+    double res=0;
+    for(int h=0;h<B;h++){
+        double x=0,y=0;
+        for(int j=0;j<=P;j++){
+            x+=band.re[h][j]*a[j];y+=band.im[h][j]*a[j];
+        }
+        res+=power/(x*x+y*y);
+    }
+    return res*(3./B)*(2./1000.);
+}
+double estimate(const float *x,int mode,double *others=nullptr){
     double f[N],b[N],a[P+1]={1.0},copy[P+1];
     double mu=0, beta=0, power=0;
     if(mode){
@@ -49,19 +60,24 @@ double estimate(const float *x,int mode){
         a[m]=k;
         power*=1-k*k;
     }
-    double res=0;
-    for(int h=0;h<B;h++){
-        double x=0,y=0;
-        for(int j=0;j<=P;j++){
-            x+=basis.re[h][j]*a[j];y+=basis.im[h][j]*a[j];
-        }
-        res+=power/(x*x+y*y);
+    if(others){
+        others[0]=integrate(low,a,power);
+        others[2]=integrate(high,a,power);
     }
-    return res*(3./B)*(2./1000.);
+    return integrate(basis,a,power);
 }
 }
 extern "C" void evaluate_burg(const float *data,const int64_t *pos,
                               int count,int mode,double *out){
     #pragma omp parallel for schedule(static)
     for(int k=0;k<count;k++)out[k]=estimate(data+pos[k],mode);
+}
+
+extern "C" void evaluate_triad(const float *data,const int64_t *pos,
+                              int count,int mode,double *out){
+    #pragma omp parallel for schedule(static)
+    for(int k=0;k<count;k++){
+        out[3*k]=out[3*k+2]=std::numeric_limits<double>::quiet_NaN();
+        out[3*k+1]=estimate(data+pos[k],mode,out+3*k);
+    }
 }
