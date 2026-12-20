@@ -50,7 +50,7 @@ def stg(base,people,visits):
                 tags=dict(person=p,visit=v,block=b,task='MI',dataset='Stieger')
                 yield tags,x[ix],k[:,4],k[:,5],k[:,6]//40,25,'H'
 
-def fer(base):
+def fer(base,remap=None):
     src,meta=ledger(ROOT/'results/S27/source.csv')
     usable=meta[(meta.axis=='2D')&(meta.status=='usable')]
     for e in usable.itertuples():
@@ -64,7 +64,9 @@ def fer(base):
             with np.load(path) as a:
                 assert a['first']==FIRST and a['task']==e.task
                 amp=np.sqrt(a['power'])
-                x=amp@np.array(MAPS['sum' if e.task=='MIOSA' else e.task]).T
+                sensor='sum' if e.task=='MIOSA' else e.task
+                if remap:sensor=remap.get(e.task,sensor)
+                x=amp@np.array(MAPS[sensor]).T
                 parts.append(np.pad(x,((0,0),(0,152-FIRST-x.shape[1]),(0,0)),constant_values=np.nan))
                 cmd.append(a['command']);edges.append(a['edge']);steps.append(a['duration']//40)
         assert len(parts[1])==len(parts[2])==25
@@ -110,9 +112,9 @@ class Sequence:
             self.previous=(y,u,len(x),(x.mean(0)-m)/s)
         self.replay.observe(y,x)
 
-def one_block(item):
+def one_block(item,sequence=Sequence):
     tags,raw,cmd,edges,n,start,mode=item
-    tracker=Sequence(mode);results=[]
+    tracker=sequence(mode);results=[]
     for j,y in enumerate(cmd):
         warm=j<start
         if not warm:
@@ -142,14 +144,14 @@ def outcomes(lp,w):
                 accuracy=m['accuracy'],sign_accuracy=np.where(y,50+50*np.sign(w*(lp[:,2]-lp[:,0])),np.nan),
                 sign_loss=np.where(y,1000*direct,np.nan))
 
-def predict(train,test,dest):
+def predict(train,test,dest,sets=SETS):
     diagnostic=[];fit=[]
     for axis,g in train.groupby('axis'):
         x=g.copy()
         ids=test.index[test.axis==axis]
         sample=test.loc[ids]
         weight=1/x.groupby('person').person.transform('size').values
-        for name,fields in SETS.items():
+        for name,fields in sets.items():
             model=Logistic().fit(x[fields].values,x.W.values+1,weights=weight)
             assert np.array_equal(model.classes,np.arange(3))
             lp=model.logprob(sample[fields].values)
@@ -162,7 +164,7 @@ def predict(train,test,dest):
     q=pd.concat(fit,axis=1)
     # Axis-specific fits have disjoint rows. Fold the identical model column names.
     q=q.T.groupby(level=0).sum(min_count=1).T.sort_index()
-    assert q.index.equals(test.index) and q[[k+'_loss' for k in SETS]].notna().all().all()
+    assert q.index.equals(test.index) and q[[k+'_loss' for k in sets]].notna().all().all()
     return pd.concat([test[['dataset','person','task','axis','visit','W']],q],axis=1)
 
 def analyze(d,out):
