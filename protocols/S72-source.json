@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S72-source",
+ "date_utc":"2026-12-20",
+ "status":"S71 revealed a contact- and task-specific representation error in signed LR fits. Build the same feature set everywhere before S72 inference. Keep all historical S21–71 results and their original conventions.",
+ "source":"All 598 Stieger sessions, 2025 Forenzo and He files, 71 Kim active files and 332 Wang variable-length controls including run zero. Apply the same outcome-independent exclusions at evaluation only. Read original EEG for early Stieger, Kim and Forenzo. Check prior SHA256 and release MD5 or archive entry CRC. Use the verified full-resolution central Laplacians in later Stieger and Wang. Map the six S27 Laplacians in Forenzo and C3/C4 elsewhere. No eye channels, raw data uploads or retiming.",
+ "features":"For each available update, order-16, 160-sample, 15-midpoint 12 Hz Burg power under none, mean, or linear removal. Keep full support, past periods at 18 points B C D where recorded for an audit of S38. Verify the mean condition against previous arrays for every available estimate, and spot-check each transform against an independent routine in each file. A complete 160 ms window is mandatory in Wang, first step 4. Use explicit native horizons. Forenzo 1D has 226 or 151 steps as S38. Store compressed local float32 transforms, input receipts and checks only on GitHub. No outcomes scored at this stage."
+}
