@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S80-coverage",
+ "time_utc":"2026-12-20 22:03",
+ "reason":"The first full parser call failed on a recorded high Feedback bit at end-of-file. A state-only audit shows 109 complete records x24 trials and S07 NT24 with 12 closed trials plus 34 active blocks on a thirteenth. No pooled held measurement scores were produced. Primary BW and CV sets unaffected.",
+ "resolution":"Preserve the 34 updates as right-censored, use available positions through the penultimate step, code the outcome as unknown. Include the 12 closed trials. No invented duration or exit. Accept only this specific deviation from the source layout. Public counts refer to files within their own factors, never the sum over overlapping conditions."
+}

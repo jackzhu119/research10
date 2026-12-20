@@ -57,11 +57,12 @@ def parse(raw):
     fb=state('Feedback');x=state('CursorPosX');y=state('TargetCode');u=state('ResultCode')
     transition=np.diff(np.r_[0,fb,0])
     a=np.flatnonzero(transition==1);b=np.flatnonzero(transition==-1)
-    if not (len(b)==len(a) and len(a) and (b>a).all() and max(b)<len(y)):raise ValueError('Unclosed feedback')
+    if not (len(b)==len(a) and len(a) and (b>a).all() and max(b)<=len(y)):raise ValueError('Unclosed feedback')
     assert all((y[s:t]==y[s]).all() for s,t in zip(a,b,strict=True))
-    assert np.isin(y[a],[1,2]).all() and np.isin(u[b],[0,1,2]).all()
+    outcomes=np.r_[u,-1][b]
+    assert np.isin(y[a],[1,2]).all() and np.isin(outcomes[b<len(y)],[0,1,2]).all()
     assert (u[fb==1]==0).all()
-    return Record(params,data['EEG'],a,b,y[a],u[b],[x[s+1:t+1] for s,t in zip(a,b,strict=True)])
+    return Record(params,data['EEG'],a,b,y[a],outcomes,[x[s+1:t+1] for s,t in zip(a,b,strict=True)])
 
 def source(folder):
     meta=json.loads((ROOT/'catalog/shin_v1.json').read_text())

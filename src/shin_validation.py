@@ -27,7 +27,7 @@ def setup(d):
     for i,j,w in np.array(p['SpatialFilter'][2:32],float).reshape(-1,3):
         filt[int(i)-1,[7,9].index(j)]=w
     np.testing.assert_array_equal(filt,montage())
-    assert len(d.command)==24 and (d.end-d.begin<=47).all()
+    assert (d.end-d.begin<=47).all()
 
 def settings(d):
     def seconds(k):
@@ -62,13 +62,16 @@ def unit(job):
     if hashlib.sha256(raw).hexdigest()!=h:raise ValueError('Wrong file')
     d=parse(raw)
     setup(d)
+    if p==7 and key=='NT24':
+        assert len(d.edge)==13 and d.edge[-1]==-1 and d.end[-1]-d.begin[-1]==34
+    else:assert len(d.edge)==24 and (d.edge>=0).all()
     bw,fb=settings(d)
     speed=2047.5*.128/fb
     x=packets(d.signal,d.begin,d.end)
     m=int(bw/.128)
     t=assess(d,x,m,speed)
     cfg=dict(person=p,phase='pilot' if p<=2 else 'held',factor=key[:2],setting=int(key[2:]),
-             bw=bw,feedback_seconds=fb,m=m,velocity_unit=speed,events=len(x),updates=sum(map(len,x)),
+             bw=bw,feedback_seconds=fb,m=m,velocity_unit=speed,events=len(x),open_trials=sum(d.edge<0),updates=sum(map(len,x)),
              zero_signal=sum((a==0).sum() for a in x))
     return t.assign(person=p,factor=key[:2],phase=cfg['phase'],setting=int(key[2:])),cfg
 
@@ -109,7 +112,7 @@ def scores(t,cfg):
         assert e.primary.sum()==4
         e.loc[e.primary,'holm']=holm(e.loc[e.primary,'exact'])
     config=cfg.groupby(['phase','factor','setting','bw','feedback_seconds','m','velocity_unit']).agg(
-                   files=('person','size'),events=('events','sum'),updates=('updates','sum'),zero_signal=('zero_signal','sum')).reset_index()
+                   files=('person','size'),open_trials=('open_trials','sum'),events=('events','sum'),updates=('updates','sum'),zero_signal=('zero_signal','sum')).reset_index()
     return dict(setup=config,accuracy=pd.DataFrame(summary),changes=e)
 def run(folder,dest,threads,phase='all'):
     path,_=source(folder)

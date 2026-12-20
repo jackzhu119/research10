@@ -45,9 +45,11 @@ def packets(signal,begin,end,scheme='sequential',window=125):
 
 def supported(x,p):
     # Omit the last point, possibly saturated on the reported screen, and unknown initial rounding.
-    q=x[1:-1];y=np.diff(p)[:-1]
+    assert len(x)-len(p) in (0,1)
+    p=p[:len(x)-1]
+    q=x[1:-1];y=np.diff(p)
     assert len(q)==len(y)
-    usable=(p[:-2]>0)&(p[:-2]<4095)&(p[1:-1]>0)&(p[1:-1]<4095)
+    usable=(p[:-1]>0)&(p[:-1]<4095)&(p[1:]>0)&(p[1:]<4095)
     return q[usable],y[usable]
 
 def line(q,y):

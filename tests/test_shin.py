@@ -57,3 +57,12 @@ class Test(unittest.TestCase):
         np.testing.assert_allclose(z(a,4,1.)[:4],z(a+2,4,3.)[:4])
         self.assertNotAlmostEqual(z(a,5,1.)[1],z(a+2,5,3.)[1])
         np.testing.assert_allclose(z(a,5,1.)[1],z(7*a,5,7.)[1])
+    def test_censoring(self):
+        from shin_signal import supported
+        for n in range(1,6):
+            x=np.arange(n)*2+1.
+            p=np.cumsum(x)+2047.5
+            for pose in [p,p[:-1]]:
+                a,b=supported(x,pose)
+                np.testing.assert_array_equal(a,b)
+                self.assertEqual(len(a),max(n-2,0))
