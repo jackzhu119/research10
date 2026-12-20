@@ -1,0 +1,96 @@
+{
+  "doi": "10.1184/R1/28452131.v1",
+  "id": 28452131,
+  "version": 1,
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "files": [
+    {
+      "name": "README.pdf",
+      "id": 54202931,
+      "size": 71300,
+      "computed_md5": "4fba9ff964d6b675c79f333dd5938b73",
+      "download_url": "https://ndownloader.figshare.com/files/54202931"
+    },
+    {
+      "name": "README.txt",
+      "id": 54382421,
+      "size": 8738,
+      "computed_md5": "f6553b5c662f14bd7bd429cab2faa9f8",
+      "download_url": "https://ndownloader.figshare.com/files/54382421"
+    },
+    {
+      "name": "S01.zip",
+      "id": 52503659,
+      "size": 4433423771,
+      "computed_md5": "9e9fd8010accb4db7d416e0b0c211157",
+      "download_url": "https://ndownloader.figshare.com/files/52503659"
+    },
+    {
+      "name": "S02.zip",
+      "id": 52503671,
+      "size": 4573265020,
+      "computed_md5": "b59f9d4109a89745db66bce2295081e0",
+      "download_url": "https://ndownloader.figshare.com/files/52503671"
+    },
+    {
+      "name": "S03.zip",
+      "id": 52503665,
+      "size": 4452782621,
+      "computed_md5": "ca24158471aafe5da1c9a2cc5b2139e1",
+      "download_url": "https://ndownloader.figshare.com/files/52503665"
+    },
+    {
+      "name": "S04.zip",
+      "id": 52503668,
+      "size": 4518527847,
+      "computed_md5": "8e78cfc57363b24f8881f653ecff633f",
+      "download_url": "https://ndownloader.figshare.com/files/52503668"
+    },
+    {
+      "name": "S05.zip",
+      "id": 52503653,
+      "size": 4370191880,
+      "computed_md5": "a2fa5035ce3b546ff09f855be9596a34",
+      "download_url": "https://ndownloader.figshare.com/files/52503653"
+    },
+    {
+      "name": "S06.zip",
+      "id": 52503650,
+      "size": 4363763208,
+      "computed_md5": "0c8513b99911cdeb6a21d2882273c19a",
+      "download_url": "https://ndownloader.figshare.com/files/52503650"
+    },
+    {
+      "name": "S07.zip",
+      "id": 52503647,
+      "size": 4243301247,
+      "computed_md5": "8b3773c12582b773a018ef910ee21565",
+      "download_url": "https://ndownloader.figshare.com/files/52503647"
+    },
+    {
+      "name": "S08.zip",
+      "id": 52503674,
+      "size": 4889800650,
+      "computed_md5": "ea27a1deb19c33330706410d15186a44",
+      "download_url": "https://ndownloader.figshare.com/files/52503674"
+    },
+    {
+      "name": "S09.zip",
+      "id": 52503662,
+      "size": 4463722391,
+      "computed_md5": "bfc9a356b5b9dfb8bfbf062928387bed",
+      "download_url": "https://ndownloader.figshare.com/files/52503662"
+    },
+    {
+      "name": "S10.zip",
+      "id": 52503656,
+      "size": 4387941860,
+      "computed_md5": "48988790b0bb5f1d49687831ce5311ed",
+      "download_url": "https://ndownloader.figshare.com/files/52503656"
+    }
+  ]
+}
