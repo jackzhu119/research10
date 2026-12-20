@@ -24,13 +24,6 @@ def draw(index):
     assert np.count_nonzero(w[0]*w[1])==overlap and np.linalg.matrix_rank(w)==2
     return dict(problem=index,support=size,shared=sharing,ref=mode),w
 
-def archived(index):
-    key,w=planted_case(index)
-    old=pd.read_csv(ROOT/'results/S49/placements.csv')
-    # Only use the unoriented span. No matching between the estimated rows and known rows is required.
-    staged=old[(old.problem==index)&(old.model=='estimated')].sort_values('axis')[LABELS].values
-    return key,w,staged.astype(int)
-
 def true_names(w,true):
     c=np.array([((t.T@unit(w))*unit(true)).sum() for t in ORIENTATIONS])
     return ORIENTATIONS[c==c.max()]
@@ -43,13 +36,12 @@ def stats(cal,test,target,w,true):
           held_cost=score(test.design,w),aligned=100*agree(z,target,align)[use].mean(),prompt=100*agree(z,target,votes)[use].mean())
 
 def trial(tr,te,index,jobs,recheck):
-    if recheck:key,true,start=archived(index)
+    if recheck:key,true=planted_case(index)
     else:key,true=draw(index)
     cal,_=simulate(tr,2,true,key['ref'])
-    if not recheck:
-        search=Joint(cal.design,jobs)
-        start,trace=search.solve_joint()
-        del search
+    search=Joint(cal.design,jobs)
+    start,trace=search.solve_joint()
+    del search
     result,meta=basis(cal.design,start)
     assert contains(result,true)==contains(start,true)
     test,y=simulate(te,3,true,key['ref'])
@@ -58,8 +50,10 @@ def trial(tr,te,index,jobs,recheck):
     if recheck:
         prior=pd.read_csv(ROOT/'results/S49/planted.csv').set_index('problem').loc[index]
         assert np.isclose(prior.cosine,before['cosine'])
-        # S49 archived estimated rows are aligned to planted labels for scoring. When
-        # own-axis references differ a swap changes objective. Only the span is invariant.
+        assert np.isclose(prior.cost,meta['prior']) and np.isclose(prior.prompt,before['prompt'])
+        archive=pd.read_csv(ROOT/'results/S49/placements.csv')
+        stored=archive[(archive.problem==index)&(archive.model=='estimated')].sort_values('axis')[LABELS].values
+        assert any(np.array_equal(t.T@start,stored) for t in ORIENTATIONS)
     metrics=dict(**key,**meta,calibration=int(cal.design.early.sum()),test=int(test.design.early.sum()),
                 true_cost=score(cal.design,true),plane=contains(start,true),**{'before_'+k:v for k,v in before.items()},**after)
     vectors=[dict(**key,name=name,axis='xy'[j],**dict(zip(LABELS,vec))) for name,a in
