@@ -1,0 +1,68 @@
+{
+  "Forenzo_2D": [
+    "mean_amplitude",
+    "carry",
+    "HV",
+    750
+  ],
+  "Forenzo_LR": [
+    "linear_amplitude",
+    "carry",
+    "H",
+    751
+  ],
+  "Forenzo_UD": [
+    "mean_amplitude",
+    "carry",
+    "H",
+    750
+  ],
+  "Kim_LR": [
+    "linear_amplitude",
+    "carry",
+    "H",
+    750
+  ],
+  "Kim_UD": [
+    "mean_amplitude",
+    "carry",
+    "H",
+    750
+  ],
+  "Stieger_2D": [
+    "mean_amplitude",
+    "carry",
+    "HH",
+    750
+  ],
+  "Stieger_LR": [
+    "linear_amplitude",
+    "carry",
+    "H",
+    750
+  ],
+  "Stieger_UD": [
+    "mean_amplitude",
+    "carry",
+    "H",
+    750
+  ],
+  "Wang_2D": [
+    "mean_amplitude",
+    "fresh",
+    "HV",
+    250
+  ],
+  "Wang_LR": [
+    "linear_power",
+    "fresh",
+    "H",
+    739
+  ],
+  "Wang_UD": [
+    "mean_amplitude",
+    "fresh",
+    "H",
+    773
+  ]
+}
