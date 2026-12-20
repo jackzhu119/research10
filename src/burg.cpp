@@ -31,7 +31,7 @@ inline double integrate(const Basis& band, const double *a,double power){
 double estimate(const float *x,int mode,double *others=nullptr){
     double f[N],b[N],a[P+1]={1.0},copy[P+1];
     double mu=0, beta=0, power=0;
-    if(mode){
+    if(mode==1 || mode==2){
         for(int j=0;j<N;j++){mu+=x[j]; beta+=x[j]*(j-79.5);}
         mu/=N;
         beta=(mode==2)?beta/(N*(N*N-1.)/12.):0;
@@ -43,6 +43,27 @@ double estimate(const float *x,int mode,double *others=nullptr){
     power/=N;
     if(!(power>0))return std::numeric_limits<double>::quiet_NaN();
     for(int m=1;m<=P;m++){
+        // Mode 3 is the same raw estimator as 0, evaluated without forming
+        // 1-k*k from nearly equal numbers on records with a large DC offset.
+        if(mode==3){
+            double plus=0,minus=0;
+            for(int j=m;j<N;j++){
+                const double u=f[j]+b[j-1],v=f[j]-b[j-1];
+                plus+=u*u;minus+=v*v;
+            }
+            if(!(plus>0 && minus>0))return std::numeric_limits<double>::quiet_NaN();
+            const double c=minus/(plus+minus),d=plus/(plus+minus);
+            const double k=c-d;
+            for(int j=N-1;j>=m;j--){
+                const double u=c*(f[j]+b[j-1]),v=d*(f[j]-b[j-1]);
+                f[j]=u+v;b[j]=u-v;
+            }
+            std::copy(a,a+m,copy);
+            for(int j=1;j<m;j++)a[j]=copy[j]+k*copy[m-j];
+            a[m]=k;
+            power*=4*c*d;
+            continue;
+        }
         double cross=0,total=0;
         for(int j=m;j<N;j++){
             const double u=f[j],v=b[j-1];

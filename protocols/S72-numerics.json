@@ -1,0 +1,6 @@
+{
+ "stage":"Pilot before full extraction. Version 1 has been superseded for all pilot caches.",
+ "finding":"Kim S01 Session1. One 160 ms raw window had mean −9983.89 and SD 1.035. Evaluating 1−k² directly after the nearly unit first Burg reflection produced a relative discrepancy 1.18e−6 between two raw estimates.",
+ "fix":"Use Eplus=sum(u+v)^2, Eminus=sum(u−v)^2, c=Eminus/(Eplus+Eminus), d=Eplus/(Eplus+Eminus). Then k=c−d, energy factor=4cd, forward=c(u+v)+d(u−v) and backward=c(u+v)−d(u−v). The raw option is independently checked by direct equations in extended precision. Keep the original formulation available and mean/linear computations unchanged. Verify ordinary and high-DC synthetic cases.",
+ "pilot_v2":"18 files across the four releases. All 617960 reference powers matched exactly. Independent checks <4.6e−11. Corrected prior derivative lookups to use MAT basenames for nested ZIP paths. The raw option has not been used to replace any historical result."
+}

@@ -19,7 +19,7 @@ def compiled(triad=False):
     fn.restype=None
     return fn
 def burg(data,idx,mode):
-    assert mode in (0,1,2) and idx.min()>=0 and idx.max()+160<=data.size
+    assert mode in (0,1,2,3) and idx.min()>=0 and idx.max()+160<=data.size
     idx=np.ascontiguousarray(idx,dtype=np.int64)
     out=np.empty(idx.shape)
     compiled()(np.ascontiguousarray(data,dtype='float32'),idx,idx.size,mode,out)
