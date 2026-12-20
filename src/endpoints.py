@@ -130,6 +130,7 @@ def report(e,out):
         add(cohort,d,cohort in ['Stieger_later','Forenzo'])
         for k in ['axis','repeat','session','task']:
             for v,g in d.groupby(k):
+                if k=='task' and v=='unresolved':continue
                 add(f'{cohort}/{k}={v}',g)
     if 'Forenzo' in e.cohort.unique():
         f=e[e.cohort=='Forenzo']
