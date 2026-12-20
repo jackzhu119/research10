@@ -34,7 +34,7 @@ def components(signals,labels,dur,offset):
         w[i,[labels.index(k) for k in others.split()]]=-.25
     assert np.all((w!=0).sum(axis=1)==5)
     first=4-offset//40
-    n=len(dur);q=np.full((n,152-first,6),np.nan)
+    n=len(dur);q=np.full((n,max(151,int(dur.max()//40))+1-first,6),np.nan)
     control=0.;bad=0
     for j,x in enumerate(signals):
         assert x.shape[0]==len(labels) and x.shape[1]>=offset+dur[j]
@@ -154,7 +154,9 @@ def wang(raw,name):
         on=ints(values['trial_start_sample']);end=ints(values['trial_end_sample']);slots=ints(values['trial_index'])
         assert len(command)==len(on)==len(end)==n and np.all(np.diff(slots)>0)
         assert (command>=1).all() and (command<=(4 if axis=='2D' else 2)).all()
-        assert (duration>0).all() and (duration<=6040).all() and np.all(duration%40==0)
+        assert (duration>0).all() and np.all(duration%40==0)
+        if np.any(duration>6040):
+            assert (p,v,r)==(2,4,1) and duration[0]==6600 and on[0]==1 and np.all(duration[1:]<=6040)
         np.testing.assert_array_equal(end-on+1,duration)
         np.testing.assert_allclose((on-1)/1000,values['trial_start_time_sec'],rtol=0,atol=1e-8)
         gap=on[1:]-end[:-1]-1
@@ -185,7 +187,7 @@ def wang(raw,name):
         if axis=='2D':
             edge=np.where(abort>0,0,-1)
             edge[np.flatnonzero(credible)]=chosen[credible]
-        coord=np.full((n,151,len(pos)),np.nan)
+        coord=np.full((n,max(151,int(duration.max()//40)),len(pos)),np.nan)
         for j,z in enumerate(positions):
             z=z[40::40]
             coord[j,:len(z)]=z-2047.5
@@ -245,7 +247,8 @@ def audit_wang(base,dest):
                 print('failed',m.filename,type(e).__name__,trace.lineno,str(e)[:110],flush=True)
                 if len(failed)==4:raise
             if len(results)%25==0:print('wang',len(results),flush=True)
-    assert not failed and md.hexdigest()==entry['md5']
+    assert md.hexdigest()==entry['md5'],('ZIP MD5 conflict',md.hexdigest())
+    assert not failed,failed
     x=pd.DataFrame(results).drop(columns='derived')
     assert x.sha256.nunique()==len(x)==392
     dest.mkdir(exist_ok=True,parents=True)

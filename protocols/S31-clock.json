@@ -1,0 +1,4 @@
+{
+ "status":"Source-only amendment before any Kim/Wang replay scores. Wang all but one variable-length file passed the initial strict duration check. The first opportunity in S002 sess04 run01 (R19) has start sample 1 and 6600 active samples, a uniform nonzero target code, 4000 samples to the next start after its end and a long noncentral constant initial position. No onset realignment from the observed trajectory.",
+ "rule":"Retain the original packet in source audit and all access counts. Omit this single anomalous packet from run 1 initialization. It is not a calibration or evaluation sample. Additionally repeat primary comparisons excluding that entire triple. Assert any other over-cap sample as a new source discrepancy. Native early invalid Kim outcomes remain in history and censoring diagnostics, not attained-edge denominators."
+}
