@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S71",
+ "date_utc":"2026-12-20",
+ "status":"S21 pooled single and two-dimensional tasks. S70 found broadly symmetric lag residuals in the former. Test the six original S21 representation conventions separately by task at the fixed clock. Cross-verify outside Wang using the Stieger V5–11 native Laplacian archive. No delay, model order or frequency search.",
+ "measurement":"For each native trial use finite signed increments 4..n−1, on both releases, and require at least five. Compare nonnegative-affine velocity fits from the 160 sample, order-16, 12 Hz Burg estimate under mean, linear, and no detrending, either amplitude or power. Report per-person median residual RMS and centered within-trial correlation. Constant predicted or measured series gets zero correlation, nonpositive slope uses an intercept only. Fit dates and diagnostic results are never used as input to forecasts.",
+ "checks":"Mean-removed amplitude fixed as the S21 baseline. Test physically motivated alternative linear detrending with amplitude, per task. Primary tests in Wang for LR, UD and each 2D axis compare median RMS (baseline minus linear detrend) on run 3 with exact paired sign flips and Holm. Display all six conventions by task and release, presession run 0 screening, run 2 and run 3 separately. For Stieger present all available visits by task and visit group. Count all exclusions. If conventions cannot account for LR error, study the raw temporal kernel without repetitive switching."
+}
