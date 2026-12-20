@@ -1,0 +1,5 @@
+{
+ "stage":"Prior to fitting any real S66 memory profile. Synthetic failure retained in test_memory_law.py.",
+ "defect":"In a planted 537-step fresh model 1004 lengths (497..1500) have identical zero median absolute error. Over half the histories have not yet filled their buffer. The original median would identify 497 by enumeration, even though the remaining observations uniquely identify 537.",
+ "action":"Use mean absolute residual within each axis and person for actual estimation, retain the median profile and report both minima and multiplicity. The additive contribution of arbitrarily bad zero measurements to differences in absolute losses is bounded by the disagreement of the predicted means. Equal people and equal axes, other calculations unchanged. Preserve any non-uniqueness, and no interpretation of calibrated length as an exact setting."
+}
