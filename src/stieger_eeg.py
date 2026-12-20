@@ -13,9 +13,9 @@ SENSORS={'C3':'C1 C5 FC3 CP3','C4':'C2 C6 FC4 CP4','P3':'P5 P1 CP3 PO3','P4':'P2
 INTERVALS=((11,13),(8,30),(18,26))
 def digest(path):
     with path.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
-def assemble(data,info,archives=None):
+def assemble(data,info,archives=None,*,loaded=None):
     """Only phase-local spectral summaries plus the two central Laplacians."""
-    b=loadmat(data,squeeze_me=True,struct_as_record=False,variable_names=['BCI'])['BCI']
+    b=loaded if loaded is not None else loadmat(data,squeeze_me=True,struct_as_record=False,variable_names=['BCI'])['BCI']
     labels=[str(s).upper() for s in b.chaninfo.label]
     assert len(labels)==len(set(labels)) and b.SRATE==1000
     noise=np.atleast_1d(b.chaninfo.noisechan).ravel()
