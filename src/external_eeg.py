@@ -132,8 +132,11 @@ def wang(raw,name):
         assert string(m['subject_id'])==pid and string(m['group'])==('BCI2000Control' if 'trialTargetCode' in g else 'BCI2000Control_Run37plus')
         assert int(m['sampling_rate_hz'][()].item())==1000
         a=[f[q] for q in f['#subsystem#/MCOS'][()].ravel()]
-        assert readstring(a[12])==[label]
-        typ=readstring(a[13])[0];labels=[q.upper() for q in readstring(a[15])]
+        # Native MCOS layouts with optional outcome/force_label string arrays.
+        # Resolve metadata from the actual reference and check the layout.
+        idx=int(m['run'][()].ravel()[4])+7
+        assert idx==len(a)-7 and readstring(a[idx])==[label]
+        typ=readstring(a[idx+1])[0];labels=[q.upper() for q in readstring(a[idx+3])]
         rec=dict(source=name,person=p,visit=v,run=r,task_type=typ,n=n)
         if 'trialTargetCode' not in g:
             assert g['trialSignal'].ndim==3 and g['trialSignal'].shape[:2]==(n,len(labels))
@@ -141,8 +144,8 @@ def wang(raw,name):
         axis={'BCI2000_Run0_LR':'LR','BCI2000_LR':'LR','BCI2000_UD':'UD','2D':'2D'}[typ]
         assert (axis=='UD')==label.endswith('UD')
         get=lambda q:f[q][()].reshape(-1)
-        fields=[string(f[z]) for z in a[10][()].ravel()]
-        values={field:get(q) for field,q in zip(fields,a[5][()].ravel(),strict=True)}
+        fields=[string(f[z]) for z in a[idx-2][()].ravel()]
+        values={field:get(q) for field,q in zip(fields,a[idx-7][()].ravel(),strict=True)}
         assert len(set(fields))==len(fields)
         assert set(readstring(a[2]))=={pid} and set(readstring(a[3]))=={label}
         original=readstring(a[4])
