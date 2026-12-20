@@ -106,16 +106,17 @@ def retirement_scores(ev):
     r=pd.DataFrame(rows)
     a=r.pivot(index='person',columns='route')
     return r,a
-def analyze(base,out):
+def analyze(base,out,temporal=False):
     constants();performance=[];support=[];order=[];simulation=[]
-    for group,people,visits in [('V5-7',range(1,63),[5,6,7]),('V8-9',split()[1],[8,9])]:
+    groups=[('V10-11',split()[1],[10,11])] if temporal else [('V5-7',range(1,63),[5,6,7]),('V8-9',split()[1],[8,9])]
+    for group,people,visits in groups:
         raw,events=scan(base,people,visits)
         for (axis,window),d in raw.groupby(['axis','window']):
             tags=dict(cohort=group,axis=axis,window=window)
             fit,rank=coefficients(d)
             ev=events[(events.axis==axis)&(events.window==window)]
             rec,q=retirement_scores(ev)
-            primary=group=='V8-9' and window=='prefix'
+            primary=group in ('V8-9','V10-11') and window=='prefix'
             count=rec.groupby('route')['count'].sum()
             support.append(dict(**tags,trials=len(d),people=d.person.nunique(),full_rank=len(fit),H_edges=count['H'],V_edges=count['V'],
                        both=int(q['real_cosine'].notna().all(axis=1).sum()),max_condition=fit.condition.max()))
@@ -146,4 +147,4 @@ def analyze(base,out):
     print(a[a.primary][['axis','metric','n','estimate','lo','hi','positive','holm']].round(6).to_string(index=False))
     print(a[(a.window=='prefix')&a.metric.isin(['coef_R','coef_L','coef_U','coef_D','retired_cosine_H','retired_cosine_V'])].pivot(index=['cohort','axis'],columns='metric',values='estimate').round(4).to_string())
 
-if __name__=='__main__':analyze(Path(sys.argv[1]),Path(sys.argv[2]))
+if __name__=='__main__':analyze(Path(sys.argv[1]),Path(sys.argv[2]),'--temporal' in sys.argv[3:])

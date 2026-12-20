@@ -1,0 +1,6 @@
+{
+ "date_utc":"2026-12-20",
+ "status":"Supplement locked after initial S26 replay of visits 6–9 but before materialization of visit 10–11 EEG. Retain S26 primary family unchanged. The 41 people also contributed to earlier visits. Endpoint metadata, earlier visits and kinematics are exposed.",
+ "test":"In visits 10 and 11 only, repeat S25 diagnostic family unchanged on the 25-step window (first 25 available steps, clipped at the recorded end), plus whole-trial sensitivity. Two-sided Holm over the six temporal tests. If selective scheduled expiration does not repeat, do not identify an exact mechanism based solely on prediction fit. Report all six equal-capacity pairs. Do not fit to terminal decisions.",
+ "audit":"Collect original-file identities, boundary sample equality and coverage separately from model results. Verify an independent implementation of endpoint arithmetic without using the replay class."
+}

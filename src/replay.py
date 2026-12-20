@@ -115,14 +115,14 @@ def summarize(scores,totals,out,temporal=False):
             for name,b in [('all',g)]+[(f'v{v}',z) for v,z in g.groupby('visit')]:
                 hit=b[b.edge==b.command]
                 error=b[b.edge.ne(0)&b.edge.ne(b.command)]
-                macro=b[b.edge>0].groupby(['person','model','edge']).observed.mean()
+                macro=b[b.edge>0].groupby(['person','model','edge'])['observed'].mean()
                 all_cells=macro.groupby(['person','model']).size()
                 macro=macro.groupby(['person','model']).mean()[all_cells==(4 if axis=='2D' else 2)]
-                for metric,val in [('reached',b.groupby(['person','model']).observed.mean()),
+                for metric,val in [('reached',b.groupby(['person','model'])['observed'].mean()),
                                   ('goal',b.groupby(['person','model']).goal.mean()),
-                                  ('on_errors',error.groupby(['person','model']).observed.mean()),
+                                  ('on_errors',error.groupby(['person','model'])['observed'].mean()),
                                   ('goal_on_errors',error.groupby(['person','model']).goal.mean()),
-                                  ('on_hits',hit.groupby(['person','model']).observed.mean()),('macro',macro)]:
+                                  ('on_hits',hit.groupby(['person','model'])['observed'].mean()),('macro',macro)]:
                     q=val.unstack()
                     if 'H' not in q or len(q)<2:continue
                     for mod in q:
