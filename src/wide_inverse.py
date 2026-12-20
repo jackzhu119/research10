@@ -44,7 +44,7 @@ def localize(w,T,template):
         for j,vec in enumerate(t.T@w):
             target=unit(template)[j]
             pos=np.where(target!=0)[0]
-            strongest=np.argsort(-abs(vec),kind='stable')[:len(pos)]
+            strongest=np.argsort(-abs(vec),kind='stable')[:min(len(pos),int((vec!=0).sum()))]
             shared=len(set(pos)&set(strongest))
             literal=target.copy()
             if j==0 and len(pos)==4:literal[SMALL[2:4]]*=-1
