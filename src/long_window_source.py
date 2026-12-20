@@ -91,7 +91,7 @@ def run(base,cache,dest,threads,upper):
     out=pd.DataFrame(table)
     assert len(out)==36*upper and out.sha256.nunique()==len(out)
     print(out.sum(numeric_only=True), 'max',out.max_relative.max(),'time',round(time.monotonic()-start))
-    if upper==25:
+    if upper in (4,25):
         dest.mkdir(parents=True,exist_ok=True)
-        out.to_csv(dest/'source.csv',index=False)
+        out.to_csv(dest/('source.csv' if upper==25 else 'development.csv'),index=False)
 if __name__=='__main__':run(*map(Path,sys.argv[1:4]),*map(int,sys.argv[4:]))
