@@ -1,0 +1,5 @@
+{
+ "sequence":"Written after the pre-scoring completeness assertion stopped the run. Observed only timing, support, outcome counts within missing cells and excerpts of affected series. No S11 product estimates inspected.",
+ "problem":"45 of 27900 x and 160 of 27900 y marks unavailable, including early terminations and missing fixed frames. Missing y includes many down hits. Counts include all targets. No neighboring sample substitution.",
+ "analysis":"Restrict point estimates to edges with both axis coordinates available, with matching token pools, for all same-edge measurements. Preserve edges and target identity before eligibility. Report both axes at fixed horizon. Supplement by exact bounds for the full schedule including unobserved entries in both observed and reference terms. A product always uses distinct native trials. Therefore the difference is affine in each missing entry separately. Enumerate endpoints -1 and +1 per missing coordinate within run, then sum extrema and divide by the full per-person edge count. Show bootstrap lower and upper summaries as sensitivity, not a new significance criterion."
+}
