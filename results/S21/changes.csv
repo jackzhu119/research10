@@ -1,0 +1,5 @@
+axis,prior_ms,knot_ms,compared,changed
+LR,1000,999,9300,2
+LR,40,39,9300,38
+UD,1000,999,9300,4
+UD,40,39,9300,33
