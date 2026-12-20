@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S87-source",
+ "date_utc":"2026-12-20",
+ "scope":"Forenzo 1D. The 300 MI runs differ from 600 OSA/MIOSA runs both in maximum ticks (151 vs 226) and intertrial slack (4000 vs 4480 ms). S86 found a sign/time discordance. In participants 1 through 4 the end-side-signed 160 ms estimate peaks at the last step for MI, typically 6–7 ticks earlier for attention. Need longer-window signal tests, not output tuning.",
+ "data":"Read the original 900 public files in two stages (persons 1–4 development, 5–25 check). Verify byte count, CRC and SHA against S27, actual trial starts and lengths, label array and mapping, source rates and replicate all 160 ms reference powers in each active segment. Keep only 6 Laplacian rows and alignment arrays in ephemeral private scratch space. No current end code or sign used in spectral construction. No change to existing cached signals. Share receipts, metadata, aggregate outputs and code only."
+}
