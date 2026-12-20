@@ -1,2 +1,5 @@
 source_id	role	authors	year	title	doi	record_checked
 Kassis2026	procedural resources for design and audit	Timothy Kassis, Vinayak Agarwal, Yuhuan He, Darshil Patel, Aubrey M. Brueckner	2026	Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents	10.48550/arXiv.2609.00065	https://arxiv.org/abs/2609.00065 (v2 metadata retrieved 2026-12-20)
+Shin2022	online parameters and trial design	Shin, Suma, He	2022	Closed-loop motor imagery EEG simulation for brain-computer interfaces	10.3389/fnhum.2022.951591	PMC9428352 (full text, 2026-12-20)
+BCI2000-N	adaptation and buffers	BCI2000 Wiki		User Reference Normalizer		https://www.bci2000.org/mediawiki/index.php/User_Reference:Normalizer (2026-12-20)
+BCI2000-C	position and speed units	BCI2000 Wiki		User Reference CursorTask		https://www.bci2000.org/mediawiki/index.php/User_Reference:CursorTask (2026-12-20)
