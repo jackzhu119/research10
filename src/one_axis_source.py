@@ -29,7 +29,11 @@ def extract(raw,key):
         labels=[string(t).upper() for t in references('labels')]
         assert len(labels)==len(set(labels))==64
         x=e['data'][()]
-        assert x.shape==(len(value('times')),68) and np.all(np.diff(value('times'))==1)
+        times=value('times')
+        assert x.shape==(len(times),68)
+        # Some native time arrays differ from integer milliseconds by <1 ulp
+        # of the recording span. No rounding of event indices is allowed.
+        np.testing.assert_allclose(times-times[0],np.arange(len(times)),rtol=0,atol=4*np.spacing(float(len(times))))
         assert np.all(lat>=0) and np.all(lat+duration<=len(x))
     n=len(y)
     slack=np.diff(lat)-duration[:-1]
@@ -93,8 +97,11 @@ def download(args):
                 r=json.loads(rec.read_text());assert sha(cache.read_bytes())==r['cache_sha256'] and r['crc32']==info.CRC
                 continue
             try:
-                h.fill_member(info)
-                raw=z.read(info)
+                witness=folder.parent/'probe1d'/(name+'.mat')
+                if witness.is_file():raw=witness.read_bytes()
+                else:
+                    h.fill_member(info)
+                    raw=z.read(info)
                 assert len(raw)==info.file_size and zipfile.crc32(raw)==info.CRC
                 record=dict(name=info.filename,bytes=len(raw),publisher_zip_id=source['id'],sha256=sha(raw),crc32=info.CRC)
                 vals=extract(raw,key)
