@@ -61,7 +61,7 @@ def read(base,visits):
             k=x['keys']
             assert np.array_equal((y['overlap'][1:]!=0),np.diff(k[:,2])==0)
             yield p,v,k,x['noisy'],y['strict'],a,b
-def analyze(base,out,visits):
+def analyze(base,out,visits,validation=6):
     result=[];coverage=[];proof=[]
     for p,v,k,noisy,scores,a,b in read(base,visits):
         coverage.append(dict(visit=v,**{s:b[s] for s in ['within','across','within_equal','within_equal_1000','across_equal_1000','across_supported_1000','unexpected_tail','overlap_values','max_abs_logpower_error']}))
@@ -86,7 +86,7 @@ def analyze(base,out,visits):
     for key,d in df.groupby(dims):
         v,ax,lag,metric,phase=key
         if len(d)<2:continue
-        main=v==6 and lag==1 and ((phase=='shared' and metric=='attained_given_requested') or (phase=='unique' and metric=='requested_given_attained'))
+        main=v==validation and lag==1 and ((phase=='shared' and metric=='attained_given_requested') or (phase=='unique' and metric=='requested_given_attained'))
         assert len(d)==d.person.nunique()
         rows_out.append(dict(zip(dims,key),primary=main,pairs=d.pairs.sum(),**describe(d.sort_values('person').value)))
     est=pd.DataFrame(rows_out)
