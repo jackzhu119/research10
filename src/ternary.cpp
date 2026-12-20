@@ -38,3 +38,28 @@ extern "C" void evaluate_edits(
     }
  }
 }
+
+// Compare every x-vector to every y-vector through their per-trial radii.
+extern "C" void cross_edits(int n,int nx,int ny,int nPairs,int threads,
+ const double *a,const double *b,const int64_t *ii,const int64_t *jj,
+ const double *mass,double *cost){
+ #pragma omp parallel num_threads(threads)
+ {
+    std::vector<double> radius(n);
+    #pragma omp for schedule(static)
+    for(int x=0;x<nx;x++){
+        const double *u=a+x*n;
+        for(int y=0;y<ny;y++){
+            const double *v=b+y*n;
+            for(int h=0;h<n;h++)radius[h]=std::max(u[h],v[h]);
+            double s=0.;
+            for(int p=0;p<nPairs;p++){
+                const double left=radius[ii[p]],right=radius[jj[p]],sum=left+right;
+                const double r=sum>0 ? (left-right)/sum : 0.;
+                s+=mass[p]*r*r;
+            }
+            cost[x*ny+y]=s;
+        }
+    }
+ }
+}

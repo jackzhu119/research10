@@ -11,7 +11,9 @@ def native():
     with tempfile.TemporaryDirectory() as tmp:
         target=Path(tmp)/'ternary.so'
         subprocess.run(['g++','-O3','-std=c++17','-fopenmp','-fPIC','-shared',str(Path(__file__).with_name('ternary.cpp')),'-o',str(target)],check=True)
-        fn=ctypes.CDLL(str(target)).evaluate_edits
+        library=ctypes.CDLL(str(target))
+        fn=library.evaluate_edits
+        fn.library=library
     f=np.ctypeslib.ndpointer(dtype='float64',flags='C_CONTIGUOUS')
     i=np.ctypeslib.ndpointer(dtype='int64',flags='C_CONTIGUOUS')
     fn.argtypes=5*[ctypes.c_int]+6*[f]+[i,i,f,i,f]
