@@ -45,8 +45,16 @@ def main(visits):
     assert __debug__ and sha(TRIAL.read_bytes())==LOCK
     assert sha(src.PUBLISHER.read_bytes())==json.loads(Path('protocol/S8-Inputs.json').read_text())['publisher_metadata_sha256']
     P.mkdir(parents=True,exist_ok=True)
-    names=[f'S{i}_Session_{v}.mat' for v in visits for i in range(1,63)]
-    assert set(names).issubset(src.file_sources())
+    assert len(set(visits))==len(visits) and set(visits)<=set(range(5,12))
+    files=src.file_sources()
+    names=[]
+    for v in visits:
+        group=sorted([k for k in files if src.source_key(k)[1]==v],key=src.source_key)
+        assert len(group)==(62 if v<=7 else 41)
+        assert all(src.source_key(k)[0] in range(1,63) for k in group)
+        if v>7:
+            assert all(k.replace(f'_Session_{v}.','_Session_8.') in files for k in group)
+        names.extend(group)
     start=time.monotonic()
     with ProcessPoolExecutor(max_workers=3) as pool:
         records=[]

@@ -32,4 +32,10 @@ S4	Stieger	Excess repeat double wrong +1.88 per 100. Signed persistence extends 
 S5	Stieger	Later LR and UD repeat excess +1.97 and +1.72. Log loss gains 0.00330 and 0.00418 nats miss 0.005.	close forecast	S5/estimates.csv
 S6	Forenzo	MI repeat excess +3.49 per 100 vs OSA +0.09. Controllers related.	check repeated participants	S6/estimates.csv
 S7	Stieger and Forenzo	Conditional switch signed excess +4.44 LR +4.31 UD +5.79 MI.	advance timing	S7/estimates.csv
-S8	Stieger	62 clock bundles recovered and matched. Prior launch found without a verified result.	locked replay pending	S8-Timing-Recovery.zip
+S8	Stieger	Recovered and replayed 62 archives. At 40 ms switch UD +3.01 [1.38,4.67] vs conditional expectation. LR unclear.	verified independently, no evidence of growth	../results/S8/primary.csv
+S9	Stieger	Same edges in reverse did not separate sequence direction.	no directional carryover inference	../results/S9/reversal.csv
+S10	Stieger	Shared signed drift across paired prompts. Past-only correction did not improve target ranking reliably.	close fixed history subtraction	../results/S10/bootstrap_refit.csv
+S11	Stieger	V5–7 unrequested axis motion and signed selection show local persistence. Missing-coordinate bounds wider on Y.	extend in later visits	../results/S11/bounds.csv
+S12	Stieger and Forenzo	Excess identical off-axis wrong pairs +1.19 and +2.06 per 100 eligible adjacent pairs.	check error exposure	../results/S12/estimates.csv
+S13	Stieger and Forenzo	Signs cluster even with error opportunities fixed. More dual errors when orthogonal MI vs OSA. Conditional role difference unresolved.	no MI-specific directional effect established	../results/S13/decomposition.csv
+S14	Forenzo	Concurrent event-relative signal assigned to off-axis role out-ranks exchanged component by 5.79 pp [4.00,7.51]. Prior signal advantage unclear.	separate current configuration from carryover	../results/S14/estimates.csv

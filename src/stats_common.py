@@ -9,14 +9,14 @@ def holm(p):
     q=np.minimum(1,np.maximum.accumulate(p[j]*np.arange(len(p),0,-1)))
     return q[np.argsort(j)]
 
-def describe(x, seed=12202026, draws=20000):
+def describe(x, seed=12202026, draws=20000, *, null=0.):
     x=np.asarray(x,float)
     assert x.ndim==1 and np.isfinite(x).all() and len(x)>1
     n=len(x)
     samples=np.random.default_rng(seed).choice(x,(draws,n)).mean(axis=1)
     low,high=np.percentile(samples,[2.5,97.5])
-    pos=int((x>0).sum());neg=int((x<0).sum())
-    p=ttest_1samp(x,0).pvalue if np.ptp(x)>0 else float(x[0]==0)
+    pos=int((x>null).sum());neg=int((x<null).sum())
+    p=ttest_1samp(x,null).pvalue if np.ptp(x)>0 else (1.0 if x[0]==null else np.nan)
     loo=(x.sum()-x)/(n-1)
     return dict(n=n,estimate=x.mean(),lo=low,hi=high,median=np.median(x),sd=x.std(ddof=1),
                 positive=pos,negative=neg,tied=n-pos-neg,p=p,
