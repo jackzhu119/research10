@@ -9,6 +9,7 @@ def rows():
         m={}
         for r in csv.DictReader(f):
             k=tuple(map(int,re.fullmatch('S([0-9]+)_Session_([0-9]+).mat',r['name']).groups()))
+            assert len(bytes.fromhex(r['publisher_md5']))==16
             m[k]=dict(id=int(r['id']),name=r['name'],size=int(r['bytes']),trials=int(r['trials']),
                       md5=r['publisher_md5'],trial_sha256=r['trial_sha256'],
                       download_url='https://ndownloader.figshare.com/files/'+r['id'])
