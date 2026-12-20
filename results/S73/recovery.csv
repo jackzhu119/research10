@@ -1,0 +1,5 @@
+result,rows,compared_fields,maximum_absolute,limit,match
+coverage,69,all,0.0,0.0,True
+coefficients,3,command drive,4.985670765123018e-09,1e-05,True
+scores,1692,mean median sd,4.343817602148192e-05,0.01,True
+changes,635,estimate median,4.446548192049704e-05,0.01,True
