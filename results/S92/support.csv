@@ -1,0 +1,7 @@
+axis,match,people,paired,events,matched,strata,overlap
+2D,group,62,61,1196,831,460,213
+2D,visit,62,48,1196,176,1007,88
+2D,prefix,62,62,1196,1026,275,176
+UD,group,62,62,1196,1189,124,123
+UD,visit,62,62,1196,582,598,291
+UD,prefix,62,62,1196,1196,62,62

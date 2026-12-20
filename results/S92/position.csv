@@ -1,0 +1,17 @@
+slot,command,earlier,events,hit,down,quartets
+2,1,False,219,0,215,first
+2,1,True,97,46,20,first
+2,2,False,217,0,217,first
+2,2,True,89,34,17,first
+3,1,False,80,0,80,first
+3,1,True,203,79,49,first
+3,2,False,100,0,100,first
+3,2,True,214,82,46,first
+2,1,False,995,296,315,later
+2,1,True,503,189,135,later
+2,2,False,1020,334,277,later
+2,2,True,468,158,120,later
+3,1,False,486,182,124,later
+3,1,True,1026,357,288,later
+3,2,False,506,174,135,later
+3,2,True,997,332,277,later
