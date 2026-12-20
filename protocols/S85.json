@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S85",
+ "date_utc":"2026-12-20",
+ "reason":"S84 correctly used half-screen times dt over FeedbackDuration. The 3 second Shin baseline at dt=40 ms would imply 27.3 position units/SD. That violates the previously established S82 and S83 Stieger physical unit 54.6. Transfer the latter movement unit. No search of goal geometry or speed.",
+ "fixed":"Rerun S84 identically with .04 s step and 54.6/4095 full screen per standardized step on the three 40 ms releases. Equivalent half-screen travel time 1.5 s. Forenzo 226-tick subprograms retain the duration-ratio analogue, 2.25 s. Leave Shin unchanged. These are released support tests, not independent confirmation or proof of the native configuration.",
+ "analysis":"Same four paired tests as S84, as a new explicitly post hoc family. Include disk, wall and square for two axes. Focus on failure mode and whether the independently known physical change moves the exact event as well as direction. Include every trial on the existing support."
+}
