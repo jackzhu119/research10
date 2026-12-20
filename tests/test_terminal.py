@@ -61,4 +61,39 @@ class Timing(unittest.TestCase):
         b=measurements(trajectories(x,y,25))
         for k in a:np.testing.assert_array_equal(a[k][:25],b[k][:25])
 
+
+class NoFuture(unittest.TestCase):
+    def test_end_label_and_future_substitution(self):
+        from lookahead import evaluate
+        rng=np.random.default_rng(420)
+        x=[rng.normal(size=(n,1,2)) for n in rng.integers(26,152,75)]
+        y=np.resize(np.arange(1,5),75)
+        u=rng.integers(1,5,75)
+        meta=dict(person=1,visit=1,task='MI',block=1)
+        def call(x,y,u):
+            return evaluate(None,(meta,x,y,u,25,25,('MI',)),False)[2]
+        a=call(x,y,u)
+        def measure(b):
+            return np.array([r[k] for r in b if r['slot']==1 and r['horizon']==1000 for k in ('F','P','H','own','speed','terminal','order')])
+        # All outcomes exchanged. Current and future prompt labels are corrupted.
+        u=1+u%4
+        y[50:]=1+y[50:]%4
+        # The first held trial is lengthened or shortened, preserving only its prefix.
+        x[50]=np.vstack([x[50][:25],np.zeros((100,1,2))])
+        for i in range(51,75):x[i]*=-4
+        b=call(x,y,u)
+        self.assertEqual(len(measure(a)),7)
+        np.testing.assert_array_equal(measure(a),measure(b))
+    def test_no_within_stream_pairs(self):
+        import pandas as pd
+        from lookahead import score_independent
+        a=[]
+        for b in [1,2]:
+            for step in [30,90]:
+                x=1/step
+                a.append(dict(person=1,visit=2,command=1,task='MI',block=b,horizon=1000,steps=step,available=True,later=int(step<=50),
+                       terminal=x,order=x,F=x,H=x,P=x,own=x,speed=x))
+        z=score_independent(pd.DataFrame(a),True)
+        self.assertEqual(len(z),2)
+        self.assertTrue(z.terminal.eq(100).all())
 if __name__=='__main__':unittest.main()
