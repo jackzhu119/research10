@@ -1,0 +1,25 @@
+{
+  "doi": "10.1184/R1/32293995.v1",
+  "id": 32293995,
+  "version": 1,
+  "license_api": "CC BY-NC 4.0",
+  "files": [
+    {
+      "id": 64710750,
+      "name": "BCI2000Control.zip",
+      "size": 8669070345,
+      "md5": "b939407c0073fd16aee46e115245a668",
+      "download_url": "https://ndownloader.figshare.com/files/64710750"
+    },
+    {
+      "id": 64711080,
+      "name": "README.txt",
+      "size": 14994,
+      "md5": "88a62d097590e9bdf6f20f40dfaee754",
+      "download_url": "https://ndownloader.figshare.com/files/64711080"
+    }
+  ],
+  "license_registry": [
+    "cc-by-nc-4.0"
+  ]
+}
