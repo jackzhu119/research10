@@ -12,9 +12,9 @@ DRAWS=19999
 RULES={'group':['person','group','prefix'],'visit':['person','visit','prefix'],'prefix':['person','prefix']}
 
 def schedule(job):
-    base,p=job
+    base,p,*correction=job
     out=[]
-    for b in stieger(base,p):
+    for b in stieger(base,p,*correction):
         if b.axis=='LR':continue
         w=2*b.dim
         y=b.command[b.run==1][:24].reshape(-1,w)
@@ -99,8 +99,8 @@ def position(t):
                 rows.append(dict(quartets=block,slot=slot,quantity=k,matched_cells=len(z),**describe(v)))
     return dict(position=pd.concat(totals,ignore_index=True),position_changes=pd.DataFrame(rows))
 
-def run(base,dest,j):
-    with ProcessPoolExecutor(max_workers=j) as pool:res=list(pool.map(schedule,[(base,p) for p in range(1,63)]))
+def run(base,dest,j,correction=None):
+    with ProcessPoolExecutor(max_workers=j) as pool:res=list(pool.map(schedule,[(base,p,correction) for p in range(1,63)]))
     t,z=[pd.concat(a,ignore_index=True) for a in zip(*res,strict=True)]
     assert len(t)==2392 and t.prefix.map(len).max()==2
     out={**signal(t),**position(z)}

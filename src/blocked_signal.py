@@ -31,9 +31,9 @@ def scores(before,late,active,orientation):
     return out
 
 def unit(job):
-    base,p=job
+    base,p,*correction=job
     rows=[]
-    for b in stieger(base,p):
+    for b in stieger(base,p,*correction):
         if b.axis=='LR':continue
         y=int(b.axis=='UD')
         i=0 if y else int(np.flatnonzero(b.command<=2)[0])
@@ -91,9 +91,9 @@ def ranks(t):
     e=pd.DataFrame(tests);assert e.primary.sum()==4
     e.loc[e.primary,'holm']=holm(e.loc[e.primary,'p'])
     return dict(coverage=pd.DataFrame(coverage),scores=pd.DataFrame(summary),changes=e)
-def run(base,dest,j):
+def run(base,dest,j,correction=None):
     with ProcessPoolExecutor(max_workers=j) as pool:
-        t=pd.concat(pool.map(unit,[(base,p) for p in range(1,63)]),ignore_index=True)
+        t=pd.concat(pool.map(unit,[(base,p,correction) for p in range(1,63)]),ignore_index=True)
     assert len(t)==2392 and not t.duplicated(['person','visit','group','axis']).any()
     out=ranks(t)
     dest.mkdir(exist_ok=True,parents=True)

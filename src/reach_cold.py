@@ -67,9 +67,9 @@ def coordinates(base,b,m):
     return stack
 
 def unit(job):
-    base,ds,p=job
+    base,ds,p,*correction=job
     events=[];xyz=[]
-    for b in READERS[ds](base,p):
+    for b in READERS[ds](base,p,*correction):
         m=replay(b)
         events.append(timing(b,m))
         if ds=='Stieger':xyz.extend(coordinates(base,b,m))
@@ -79,10 +79,10 @@ def split(t):
     return np.where((t.dataset=='Stieger')&(t.person==1),'development','remaining')
 def scores(t,cols,fields):
     return t.groupby(cols)[fields].sum().join(t.groupby(cols).person.nunique().rename('people')).reset_index()
-def run(base,tmp,dest,j):
+def run(base,tmp,dest,j,correction=None):
     native();binding()
     with ProcessPoolExecutor(max_workers=j) as pool:
-        v=list(pool.map(unit,[job for job in jobs(base) if job[1]!='Wang']))
+        v=list(pool.map(unit,[(*job,correction) if job[1]=='Stieger' else job for job in jobs(base) if job[1]!='Wang']))
     t,xyz=[pd.concat([r for r in a if r is not None],ignore_index=True) for a in zip(*v,strict=True)]
     t['partition']=split(t);xyz['partition']=split(xyz)
     tmp.mkdir(exist_ok=True,parents=True)

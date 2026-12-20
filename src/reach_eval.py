@@ -46,17 +46,17 @@ def calculate(b):
           min_slack=np.where(reached,b.n-lower,np.nan))))
     return out
 def person(job):
-    base,p=job
-    return pd.concat([a for b in stieger(base,p) if b.axis!='LR' for a in calculate(b)],ignore_index=True)
+    base,p,*correction=job
+    return pd.concat([a for b in stieger(base,p,*correction) if b.axis!='LR' for a in calculate(b)],ignore_index=True)
 def summary(t,key):
     z=t.groupby(key)
     w=z[FIELDS[:-2]].sum().join(z[FIELDS[-2:]].min())
     return w.join(z.lower.median().rename('med_lower')).join(z.upper.median().rename('med_upper')).reset_index()
 
-def run(base,tmp,dest,j):
+def run(base,tmp,dest,j,correction=None):
     native()
     with ProcessPoolExecutor(max_workers=j) as pool:
-        t=pd.concat(pool.map(person,[(base,p) for p in range(1,63)]),ignore_index=True)
+        t=pd.concat(pool.map(person,[(base,p,correction) for p in range(1,63)]),ignore_index=True)
     assert len(t)==89700*6 and np.all(t.lower<=t.upper)
     t['session']=np.where(((t.person==35)&(t.visit==7))|((t.person==15)&(t.visit==2)),'two_exceptions','other')
     tmp.mkdir(exist_ok=True,parents=True)

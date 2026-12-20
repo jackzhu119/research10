@@ -78,10 +78,22 @@ class TrialBlock:
 def stieger_files():
     return rows()
 
-def stieger(base,p):
+def stieger(base,p,correction=None):
     for (j,v),m in sorted(stieger_files().items()):
         if j!=p:continue
         n,x,a=data(base,'Stieger',m['name'])
+        if correction is not None:
+            file=Path(correction)/Path(m['name']).with_suffix('.npz').name
+            if file.exists():
+                from stieger_eeg import digest
+                import json
+                rec=json.loads(file.with_suffix('.json').read_text())
+                assert rec['derived']==digest(file)
+                assert sources('Stieger').loc[m['name'],'sha256']==rec['sha256']
+                with np.load(file) as z:
+                    np.testing.assert_array_equal(n,z['n'])
+                    x=np.split(z['steps'],n.cumsum()[:-1])
+                    a=z['pre']
         with np.load(base/f'spectral/V{v:02d}/S{p:02d}.npz') as q:k=q['keys']
         np.testing.assert_array_equal(k[:,6],n*40)
         for task,axis in enumerate(('LR','UD','2D'),1):
