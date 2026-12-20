@@ -63,7 +63,7 @@ def summarize(t):
         b=r.numerator/r.denom.replace(0,np.nan)
         scores.append(dict(**stats,people=len(r),events=s.events.sum(),nominal=s.nominal.sum(),finite=s.finite.sum(),
            used=r.used.sum(),within_one_pct=100*(r.within/r.used).mean(),rms=np.sqrt(r.sse/r.used).mean(),
-           slope=b.mean(),median_slope=b.median(),slope_people=b.count(),**z.mean().to_dict()))
+           slope=b.mean(),median_slope=b.median() if b.count() else np.nan,slope_people=b.count(),**z.mean().to_dict()))
         if len(r)<2:continue
         for mode in ['ordinary','omitted','oldest','always','pooled']:
             gain=z[mode]-z.pending
