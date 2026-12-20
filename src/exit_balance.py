@@ -16,7 +16,7 @@ def knots(base,p,v):
     with np.load(base/f'knots/V{v:02d}/S{p:02d}.npz') as f:
         return f['keys'],(f['points']-.5)*4095
 
-def paths(base,b):
+def paths(base,b,through_stop=False):
     if b.dataset=='Stieger':
         k,q=knots(base,b.person,b.visit)
         code=['LR','UD','2D'].index(b.axis)+1
@@ -28,7 +28,7 @@ def paths(base,b):
         assert np.array_equal(k[ix,2]-starts[0]+1,b.run)
         z=q[ix]
         j=[0,1] if code==3 else [code-1]
-        return [p[:n,j] for p,n in zip(z,b.n,strict=True)]
+        return [p[:n+int(through_stop),j] for p,n in zip(z,b.n,strict=True)]
     assert b.dataset=='Wang'
     t=old('Wang')
     g=t[t.person.eq(b.person)&t.visit.eq(b.visit)&t.axis.eq(b.axis)].sort_values('run')
