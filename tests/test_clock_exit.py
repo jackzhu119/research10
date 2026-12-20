@@ -41,5 +41,14 @@ class TestStoppedClock(unittest.TestCase):
         np.testing.assert_array_equal(q['law'],z['law'])
         np.testing.assert_array_equal(c,profile(a.prior(),ages))
         with self.assertRaises(ValueError):profile(a,ages)
+    def test_nine_second_cap(self):
+        r=np.repeat([1,2,3],8)
+        y=np.tile([1,2],12);n=np.tile([151,226,153,188],6)
+        rng=np.random.default_rng(218)
+        q=Epochs(r,y,n,[rng.normal(size=(i,1)) for i in n],0,1,226)
+        self.assertEqual(q.prior().cap,226)
+        z=profile(q.prior(),np.arange(10,12))
+        self.assertEqual(z.shape,(2,1,2))
+        self.assertTrue(np.isfinite(z).all())
     def test_pairs(self):
         self.assertAlmostEqual(pairs(np.array([[0.],[2.],[0.],[4.]]))[0],(4+1/3)/6)

@@ -53,7 +53,7 @@ def estimates(rows):
 def prediction(a,laws):
     ix,q=models(a,laws)
     ans={};disp={}
-    ok=(a.n[ix]<151)&(a.n[ix]>a.missing)
+    ok=(a.n[ix]<a.cap)&(a.n[ix]>a.missing)
     for name,mom in q.items():
         delta=displacements(a,ix,mom)
         assert np.isfinite(delta).all()

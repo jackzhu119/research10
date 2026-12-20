@@ -1,0 +1,3 @@
+{
+ "check":"The S67 hard-coded 151-step maximum halted the first S68 load before estimation. Restore the S38 native caps by controller. Forenzo 1D OSA and joint MI+OSA are capped at 226 updates (9040 ms). Pure MI is capped at 151. All other S68 blocks use 151. Native timeouts agree exactly. Include events at 151 in the 226-step conditions when fitting. No threshold tuning or clipping."
+}

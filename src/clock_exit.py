@@ -12,16 +12,17 @@ class Epochs:
     x:list
     missing:int=3
     dim:int=2
+    cap:int=151
     def __post_init__(self):
         assert len(self.x)==len(self.run)==len(self.command)==len(self.n)
         assert np.isin(self.command,np.arange(1,1+2*self.dim)).all()
         assert self.dim in (1,2) and self.missing in (0,3)
         assert (np.diff(self.run)>=0).all()
         assert all(v.shape==(max(n-self.missing,0),self.dim) for n,v in zip(self.n,self.x,strict=True))
-        assert (self.n>0).all() and (self.n<=151).all()
+        assert self.cap in (151,226) and (self.n>0).all() and (self.n<=self.cap).all()
     def prior(self,reverse=False):
         idx=np.concatenate([np.flatnonzero(self.run==r)[::(-1 if reverse else 1)] for r in (1,2)])
-        return Epochs(self.run[idx],self.command[idx],self.n[idx],[self.x[i] for i in idx],self.missing,self.dim)
+        return Epochs(self.run[idx],self.command[idx],self.n[idx],[self.x[i] for i in idx],self.missing,self.dim,self.cap)
     def events(self):
         steps=self.x if self.dim==2 else [v.repeat(2,axis=1) for v in self.x]
         return timeline(steps,self.run,self.command,self.n,missing=self.missing)
@@ -68,7 +69,7 @@ def routes(dim):
 def profile(a,ages=AGES):
     if (a.run>2).any():raise ValueError('Only training runs are allowed')
     ix,_,h,f=histories(a,2,ages)
-    ok=(a.n[ix]<151)&(a.n[ix]>a.missing)
+    ok=(a.n[ix]<a.cap)&(a.n[ix]>a.missing)
     out=[]
     for q in [h,f]:
         z=abs(displacements(a,ix[ok],q[ok,:,:,:a.dim]))
