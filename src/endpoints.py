@@ -55,6 +55,13 @@ def forenzo(root,out):
                               crc=m['crc'],n=len(y),nominal_slack_ms=nominal,gaps=int(sum(~continuous)),native_run=n,native_task=nk,renumbered=n!=r,conflict=nk!=k))
     proof=pd.DataFrame(proof);proof.to_csv(out/'source.csv',index=False)
     expected=set(product(range(1,26),range(1,4),['MI','OSA','MIOSA','MIOSA1','MIOSA2'],range(1,4)))
+    # Actual release, checked at member and native level before comparisons.
+    for j in range(1,4):
+        expected.remove((9,2,'MIOSA1',j))
+        expected.add((9,2,'MIOSA',j+3))
+    expected.remove((17,2,'OSA',3))
+    expected.add((17,2,'OSA',4))
+    assert proof.nominal_slack_ms.eq(4000).all() and proof.gaps.sum()==0
     missing=expected-set(manifest);extra=set(manifest)-expected
     if missing or extra:raise ValueError((len(missing),sorted(missing)[:6],len(extra),sorted(extra)[:6]))
     d=pd.concat(data,ignore_index=True)
@@ -109,7 +116,7 @@ def edges(d,lag=1):
     e['opposite_excess']=e.opposite_raw-e.opposite_ref
     np.testing.assert_allclose(e.K,e.same_excess-e.opposite_excess,atol=1e-12)
     e['role']=np.where(((e.task=='MIOSA1')&(e.axis=='x'))|((e.task=='MIOSA2')&(e.axis=='y')),'MI','OSA')
-    e.loc[~e.task.isin(['MIOSA1','MIOSA2'])|((e.person==20)&(e.session==3)),'role']='other'
+    e.loc[~e.task.isin(['MIOSA1','MIOSA2'])|((e.person==20)&(e.session==3))|((e.person==9)&(e.session==2)),'role']='other'
     return e
 def report(e,out):
     rows=[];support=[]
