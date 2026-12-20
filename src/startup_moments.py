@@ -36,6 +36,7 @@ class Buffer:
         out=np.full((len(METHODS),2),np.nan)
         if a:
             out[:-1]=np.mean(a,axis=0)
+        if self.pool:
             x=np.array(self.pool)
             u=x[np.isfinite(x)]
             if len(u):out[-1]=[u.mean(),(u*u).mean()]
