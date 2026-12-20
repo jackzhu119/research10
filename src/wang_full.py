@@ -12,8 +12,12 @@ from scalp import LABELS,LAP
 from wide_data import SMALL
 from rekernel import burg
 
-def source():
+def source(one=False):
     frame=pd.read_csv(ROOT/'results/S31/source/wang.csv')
+    if one:
+        d=frame[frame.axis.isin(['LR','UD'])]
+        assert len(d)==200 and d.n.sum()==7560
+        return d
     d=frame[frame.axis=='2D']
     assert len(d)==132 and d.n.sum()==7040
     return d
@@ -68,8 +72,8 @@ def reduce(base,r,raw):
     return d
 
 def batch(job):
-    base,people=job
-    rows=source();rows=rows[rows.person.isin(people)]
+    base,people,one=job
+    rows=source(one);rows=rows[rows.person.isin(people)]
     out=[]
     with RecoverableRangeFile(meta('wang_v1')[0]) as handle,zipfile.ZipFile(handle) as z:
         for r in rows.itertuples():
@@ -83,12 +87,12 @@ def batch(job):
             out.append(rec)
     return out
 
-def run(base,dest,n):
+def run(base,dest,n,one=False):
     with ProcessPoolExecutor(max_workers=n) as pool:
-        q=pd.DataFrame([r for group in pool.map(batch,[(base,a) for a in np.array_split(np.arange(1,9),n)]) for r in group])
-    assert len(q)==132 and q.sha256.nunique()==132
+        q=pd.DataFrame([r for group in pool.map(batch,[(base,a,one) for a in np.array_split(np.arange(1,9),n)]) for r in group])
+    assert len(q)==q.sha256.nunique()==(200 if one else 132)
     dest.mkdir(exist_ok=True,parents=True)
     q.sort_values('source').drop(columns='derived').to_csv(dest/'source.csv',index=False)
     print(q[['n','short','bytes','complete_windows','checked']].sum().to_string(),q.relative_error.max())
 
-if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]),int(sys.argv[3]))
+if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]),int(sys.argv[3]),sys.argv[4:]==["one"])

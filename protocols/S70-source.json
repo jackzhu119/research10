@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S70-source",
+ "date_utc":"2026-12-20",
+ "source":"Same Wang v1 BCI2000Control archive as S31 and S61. Reopen all 200 one-dimensional or screening MATs, verify uncompressed CRC and SHA256 against S31. This is a local diagnostic derivative only. Use matching 62-site amplitudes and two complete raw surface Laplacians on the nominal EEG clock, as S61. Preserve full native steps and no earlier windows. Include 8 presession screening runs only for separate generalization, not memory estimation. Do not change S69 measurements.",
+ "rationale":"LR velocities have consistently large residuals throughout sessions 1..3, unlike UD. Test distinct sensor versus temporal transformation signatures before interpreting the horizontal state fit. No controller retraining or behavioral intervention."
+}
