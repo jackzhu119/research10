@@ -36,7 +36,7 @@ def counts(y,u,n,pred,used,occ,task,person,dataset,axis,method):
 def simulate(x,mom,occ,y,u,n,task,p,ds,ax,cap,step=.04,fb=3.):
     methods=[('pending',1,'disk',fb),('ordinary',0,'disk',fb),('pooled',5,'disk',fb)]
     if x[0].shape[1]==2:methods.extend([('square',1,'square',fb),('wall',1,'wall',fb)])
-    if cap==226:methods.append(('rescaled',1,'disk',4.5))
+    if cap==226:methods.append(('rescaled',1,'disk',1.5*fb))
     mu,sd=location_scale(mom)
     common=np.isfinite(sd[:,:,[0,1,5]]).all((1,2))
     z=np.concatenate([v for ok,v in zip(common,x,strict=True) if ok])
@@ -50,7 +50,7 @@ def simulate(x,mom,occ,y,u,n,task,p,ds,ax,cap,step=.04,fb=3.):
     return out
 
 def collect(job):
-    base,ds,p=job;rows=[]
+    base,ds,p,fb=job;rows=[]
     for b in READERS[ds](base,p):
         rep,rule=law(b);a=b.project(rep)
         mom,count=rolling(a,rule)
@@ -58,7 +58,7 @@ def collect(job):
         assert count[ix].min()>0
         occ=np.where(count[ix].min((1,2))<rule[2],'partial','full')
         rows.extend(simulate([a.x[i] for i in ix],mom[ix],occ,b.command[ix],b.actual[ix],b.n[ix],
-                             b.task,p,ds,b.axis,b.cap))
+                             b.task,p,ds,b.axis,b.cap,fb=fb))
     return pd.concat(rows,ignore_index=True).groupby(KEY)[FIELDS].sum().reset_index()
 
 def shin(job):
@@ -100,10 +100,11 @@ def summary(t):
     test.loc[test.primary,'holm']=holm(test.loc[test.primary,'p'])
     return dict(scores=pd.DataFrame(scores),changes=test)
 
-def run(base,folder,dest,threads):
+def run(base,folder,dest,threads,mode="S84"):
+    fb={"S84":3.,"S85":1.5}[mode]
     native();path,_=source(folder)
     with ProcessPoolExecutor(max_workers=threads) as pool:
-        results=list(pool.map(collect,[j for j in jobs(base) if j[1]!='Wang']))
+        results=list(pool.map(collect,[(*j,fb) for j in jobs(base) if j[1]!='Wang']))
         results.extend(pool.map(shin,[j for j in shin_jobs(path,range(3,11)) if j[1][:2] in ['BW','CV']]))
     out=summary(pd.concat(results,ignore_index=True))
     dest.mkdir(exist_ok=True,parents=True)
@@ -111,4 +112,4 @@ def run(base,folder,dest,threads):
     print(out['scores'].query("task=='all' and occupancy=='all'")[
       ['dataset','axis','method','n','usable','exact_pct','correct_pct','premature_pct','censored_pct','error_exact_pct','cap_exact_pct']].round(3).to_string(index=False))
     print(out['changes'].query("primary")[['dataset','axis','n','estimate','lo','hi','positive','holm']].round(6).to_string(index=False))
-if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]),int(sys.argv[4]))
+if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]),int(sys.argv[4]),*sys.argv[5:])
