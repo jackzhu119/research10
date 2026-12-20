@@ -1,0 +1,5 @@
+{
+  "observation":"Before Forenzo pair scoring, all 15 public 2D runs of participant 20 session 3 had distinct waveform and member fingerprints. All three named MIOSA1 contain MIOSA R01 through R03. The named MIOSA runs contain MIOSA R04 through R06. The named MIOSA2 files contain MIOSA2. No certain reclassification is possible.",
+  "change":"Use all 15 only for task-independent aggregation. Set the three inconsistent files to unresolved, retain both native and member names. Exclude unresolved runs from any named-task estimate. Remove that participant-session from BOTH swapped arms for role contrast balance. Show all-file K excluding these 3 and all renumbered files as sensitivities. The 24-trial run belongs to P02 session 1 MIOSA R01, with consistent 4000 sample slack. No gap repair.",
+  "interpretation":"Published file identity is sufficient to avoid bridging runs. The trial target and result are interpretable separately from the control mode."
+}

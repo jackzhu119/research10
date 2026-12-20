@@ -1,0 +1,4 @@
+{
+ "seen_before_scoring":"Subject03 Session1 2D MIOSA2, published run names 02 and 03 contain internal run strings R04 and R05. Both have 25 trials, participant/session/task match. Matched ZIP CRC. No paired effect inspected.",
+ "rule":"Retain publication member and original label separately. Check uniqueness of source digest and within-task native run identity. No order is inferred between runs. Pairs never bridge files. Record the discrepancy and show exclusion sensitivity. Any ambiguous task/axis identity remains ineligible for that contrast."
+}
