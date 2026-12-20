@@ -74,7 +74,7 @@ def gap(before,end,absolute=False):
     """Unit-free incompatibility. No arbitrary epsilon for a zero pair."""
     delta=abs(before-end) if absolute else np.maximum(before-end,0.)
     denom=before+end
-    return np.divide(delta,denom,out=np.zeros_like(delta),where=denom>0)
+    return np.divide(delta,denom,out=np.zeros_like(delta,dtype=float),where=denom>0)
 
 def costs(peak,end,reversed,length,cap=151):
     """Each early stop upper-bounds every other preterminal maximum."""

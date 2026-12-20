@@ -118,7 +118,7 @@ def dispersion(end):
     assert len(end)>=2
     i,j=np.triu_indices(len(end),1)
     denominator=abs(end[i])+abs(end[j])
-    return np.divide(abs(end[i]-end[j]),denominator,out=np.zeros_like(denominator),where=denominator>0).mean(0)
+    return np.divide(abs(end[i]-end[j]),denominator,out=np.zeros_like(denominator,dtype=float),where=denominator>0).mean(0)
 
 def blind_fit(axis,disp,steps,supported):
     mapping,refs,known=roster(axis)
