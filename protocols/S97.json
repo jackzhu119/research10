@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S97",
+ "date_utc":"2026-12-20",
+ "question":"Can each S93 lower bound on the corrected states be attained in the model allowing arbitrary nonnegative pairs? Three equal states in S31 V1 have a gap of 42–45 ticks, for the upper target only. At this state the zero-amplitude drift is close to the upper-right corner.",
+ "construction":"Keep S93 bounds unchanged. Add an optional witness when lower < upper. Replay zero amplitudes for lower minus one steps with the stated saturation, checking earlier target contacts. On the last step project the free-drift point to the horizontal interval of the top goal, minimizing b*y+a*abs(x−driftX) over the disk-dilated rectangle. On success return a nonnegative raw pair and recheck it in an independent forward simulation of the whole packet. Otherwise retain both bounds. No trajectory labels or measured signals are used to choose the witness.",
+ "verification":"For every corrected Stieger 2D and UD state and every target inside the horizon verify the constructive upper time against a distinct integration and point-to-rectangle distance implementation, including absence of earlier arrivals. Allow only double-precision roundoff on a mathematical tangency, report near-boundary numerical sensitivity separately. No human or physical EEG feasibility follows from the relaxed amplitude paths. Use a single capped category after 151 ticks and list unresolved counts. Reversal and scaling invariance and independent adversarial simulated inputs as in S93."
+}
