@@ -1,0 +1,187 @@
+{
+  "doi": "10.1184/R1/23677098.v1",
+  "id": 23677098,
+  "version": 1,
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "files": [
+    {
+      "name": "Subject01.zip",
+      "id": 41612202,
+      "size": 3393282286,
+      "computed_md5": "3e103b0f03f37a4db6c77cfc352c2214",
+      "download_url": "https://ndownloader.figshare.com/files/41612202"
+    },
+    {
+      "name": "Subject02.zip",
+      "id": 41612205,
+      "size": 3884801000,
+      "computed_md5": "f9085fbcc58cfecd6f021bcd76070c5a",
+      "download_url": "https://ndownloader.figshare.com/files/41612205"
+    },
+    {
+      "name": "Subject03.zip",
+      "id": 41612334,
+      "size": 3872852829,
+      "computed_md5": "374d9eef59924f084c33e793943170d2",
+      "download_url": "https://ndownloader.figshare.com/files/41612334"
+    },
+    {
+      "name": "Subject04.zip",
+      "id": 41612337,
+      "size": 3791856845,
+      "computed_md5": "cf775433667e8efe52b4d24f905a46db",
+      "download_url": "https://ndownloader.figshare.com/files/41612337"
+    },
+    {
+      "name": "Subject05.zip",
+      "id": 41612352,
+      "size": 3598849248,
+      "computed_md5": "5358bbbcf23128d707a18f30811b90d0",
+      "download_url": "https://ndownloader.figshare.com/files/41612352"
+    },
+    {
+      "name": "Subject06.zip",
+      "id": 41612376,
+      "size": 3709614314,
+      "computed_md5": "c1becc5b0dc7fa35d3a143f5eaa74e23",
+      "download_url": "https://ndownloader.figshare.com/files/41612376"
+    },
+    {
+      "name": "Subject07.zip",
+      "id": 41612382,
+      "size": 4150581567,
+      "computed_md5": "e10dda538130134927e3419894671a54",
+      "download_url": "https://ndownloader.figshare.com/files/41612382"
+    },
+    {
+      "name": "Subject08.zip",
+      "id": 41612409,
+      "size": 4176573848,
+      "computed_md5": "af31e32b34e559db51c073dba5e589f0",
+      "download_url": "https://ndownloader.figshare.com/files/41612409"
+    },
+    {
+      "name": "Subject09.zip",
+      "id": 41612421,
+      "size": 3059785399,
+      "computed_md5": "5129014e6068b1a5d96794adff2bd219",
+      "download_url": "https://ndownloader.figshare.com/files/41612421"
+    },
+    {
+      "name": "Subject10.zip",
+      "id": 41612460,
+      "size": 3815481732,
+      "computed_md5": "092e04d8d4757bd94bb85035ffac4542",
+      "download_url": "https://ndownloader.figshare.com/files/41612460"
+    },
+    {
+      "name": "Subject11.zip",
+      "id": 41612535,
+      "size": 3716309754,
+      "computed_md5": "4f5c75b481dee010a90410121e1836db",
+      "download_url": "https://ndownloader.figshare.com/files/41612535"
+    },
+    {
+      "name": "Subject12.zip",
+      "id": 41612562,
+      "size": 3706943303,
+      "computed_md5": "77aaf8f4ddddeba5f2f5f86ec6647d5c",
+      "download_url": "https://ndownloader.figshare.com/files/41612562"
+    },
+    {
+      "name": "Subject13.zip",
+      "id": 41612574,
+      "size": 3853539567,
+      "computed_md5": "a1c173c45b283f65da2964b61e9f6746",
+      "download_url": "https://ndownloader.figshare.com/files/41612574"
+    },
+    {
+      "name": "Subject14.zip",
+      "id": 41612586,
+      "size": 3611007535,
+      "computed_md5": "e3ae395ed92d39bc1d971b9bae4a66c6",
+      "download_url": "https://ndownloader.figshare.com/files/41612586"
+    },
+    {
+      "name": "Subject15.zip",
+      "id": 41612721,
+      "size": 3433004042,
+      "computed_md5": "d2a81df83acbd3109e5335f6709198af",
+      "download_url": "https://ndownloader.figshare.com/files/41612721"
+    },
+    {
+      "name": "Subject16.zip",
+      "id": 41612736,
+      "size": 3993998080,
+      "computed_md5": "49776f23bfc653dd14978a866d6fd540",
+      "download_url": "https://ndownloader.figshare.com/files/41612736"
+    },
+    {
+      "name": "Subject17.zip",
+      "id": 41612748,
+      "size": 3996843753,
+      "computed_md5": "c427c685e2809c2ac8056368e2d27c16",
+      "download_url": "https://ndownloader.figshare.com/files/41612748"
+    },
+    {
+      "name": "Subject18.zip",
+      "id": 41612757,
+      "size": 3693645155,
+      "computed_md5": "c7e781c37109da3e805a7eb5870aa8d1",
+      "download_url": "https://ndownloader.figshare.com/files/41612757"
+    },
+    {
+      "name": "Subject19.zip",
+      "id": 41612760,
+      "size": 4047464331,
+      "computed_md5": "e838cb4a1698a4bf8126372cc7295d97",
+      "download_url": "https://ndownloader.figshare.com/files/41612760"
+    },
+    {
+      "name": "Subject20.zip",
+      "id": 41612907,
+      "size": 3641330906,
+      "computed_md5": "6193a1c1fc8f39f5374da6c58050c137",
+      "download_url": "https://ndownloader.figshare.com/files/41612907"
+    },
+    {
+      "name": "Subject21.zip",
+      "id": 41612913,
+      "size": 3567987346,
+      "computed_md5": "9cae7eb4e01e5239560fc3ba3a74d193",
+      "download_url": "https://ndownloader.figshare.com/files/41612913"
+    },
+    {
+      "name": "Subject22.zip",
+      "id": 41612949,
+      "size": 4184378025,
+      "computed_md5": "c891ba1633c9be0bf4b11d6453268f58",
+      "download_url": "https://ndownloader.figshare.com/files/41612949"
+    },
+    {
+      "name": "Subject23.zip",
+      "id": 41613000,
+      "size": 3819068893,
+      "computed_md5": "192cc350924af364a02fc499dec2d74e",
+      "download_url": "https://ndownloader.figshare.com/files/41613000"
+    },
+    {
+      "name": "Subject24.zip",
+      "id": 41613033,
+      "size": 3757268261,
+      "computed_md5": "46a64ed6ba02df769697652ff112d19c",
+      "download_url": "https://ndownloader.figshare.com/files/41613033"
+    },
+    {
+      "name": "Subject25.zip",
+      "id": 41613144,
+      "size": 3709432684,
+      "computed_md5": "13bf3f1674ac75a3efc89d6e6fe4673a",
+      "download_url": "https://ndownloader.figshare.com/files/41613144"
+    }
+  ]
+}
