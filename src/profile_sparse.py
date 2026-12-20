@@ -59,7 +59,7 @@ def compare(key,models,test,prior):
         fits.append(dict(**info,reference_from_s49=prior,**meta,best_ties=ties,naming_ties=len(names),
                       signed_rows=sum(matches)/len(names),held_blocks=len(q),events=sum(valid),mistakes=sum(wrong),
                       **{x:s.mean() for x,s in by[ref].items()}))
-        curves.extend([dict(**info,**t) for t in log])
+        curves.extend([dict(**info, **{('selected_start' if k=='selected' else k):v for k,v in t.items()}) for t in log])
     effects=[]
     for base in [second,prior]:
         for metric,s in by[active].items():
