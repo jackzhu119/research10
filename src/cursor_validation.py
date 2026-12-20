@@ -72,7 +72,7 @@ def summarize(t):
         coverage.append(dict(**tags,people=len(z),events=a.events,eligible=a.eligible,nominal=a.nominal,
              measured=a.observed,missing=a.missing,interpolated=a.interpolated,changed=a.disagreement,
              mean_lookahead_ms=40*a.future_ticks/a.interpolated if a.interpolated else None,
-             max_lookahead_ms=int(z.max_ticks.max())))
+             max_lookahead_ms=40*int(z.max_ticks.max())))
         d=z[z.observed>0];values={}
         if not len(d):continue
         for mode in MODES:
