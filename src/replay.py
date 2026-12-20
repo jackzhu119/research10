@@ -133,7 +133,7 @@ def summarize(scores,totals,out,temporal=False):
                         if mod=='H' or (name!='all' and metric!='reached'):continue
                         d=(q.H-q[mod]).dropna()
                         if len(d)<2:continue
-                        main=temporal and axis=='2D' and h=='end' and name=='all' and metric=='reached' and mod in ['own','F','P','frozen_H']
+                        main=temporal and axis=='2D' and task=='MI' and h=='end' and name=='all' and metric=='reached' and mod in ['own','F','P','frozen_H']
                         changes.append(dict(**tags,primary=main,**describe(d)))
     a=pd.DataFrame(changes)
     if temporal:
