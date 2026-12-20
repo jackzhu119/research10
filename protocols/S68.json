@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S68",
+ "date_utc":"2026-12-20",
+ "status":"Cross-task scope test after S66–67. Are 2D laws tied to the study or shared across control dimensions? All behavior data have been examined in earlier stages. No calibration with side labels or motion and no assumption of disjoint people across studies.",
+ "data":"Every S31 eligible Wang and Kim LR or UD triple. Stieger all 598 files, including S34 visit 2 second LR run 3 with 24 trials. Forenzo 300 one-dimensional triples, S27 inclusion and native ordering. No imputation. Use full nominal feedback frames except Wang at 4..n. S51 oriented MI rows for the corresponding direction in Stieger, Wang and Kim. In Forenzo 1D use S27 assignment and combined additive projection supported by S27 and S52. Controllers explicitly supplied, no blind sensor discovery here.",
+ "estimand":"Same S67 estimation and reverse-order control, separately by release and axis, using the two prompt histories of the 1D task. Held run 3 endpoints of excluded participants. Report scope of transfer of frozen 2D memory assumptions in Wang (250 fresh), Stieger (750 carry), Forenzo (750 carry), plus both for Kim where no 2D reference is available. P retains up to 1500 available frames. Report dispersion and errors on attained sides and mistakes. Use the same behavior-blind support for every method.",
+ "test":"Four primary tests on Wang only. Compare 250 fresh with 750 carry on resolved 1D endpoints in LR and UD and separately compare S67 exit-estimated vs P for those axes. Paired exact sign flips, 20000 equal-person resamples, Holm across the four. Report other studies descriptively. If minimizers disagree with the 2D law do not migrate a release-wide calibration across task families."
+}
