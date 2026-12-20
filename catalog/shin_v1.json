@@ -1,0 +1,37 @@
+{
+  "doi": "10.6084/m9.figshare.20383716.v1",
+  "article": "10.3389/fnhum.2022.951591",
+  "title": "Data from: Closed-loop motor imagery EEG simulation for brain-computer interfaces",
+  "id": 20383716,
+  "version": 1,
+  "license_api": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "license_registry": [
+    {
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc-by-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "files": [
+    {
+      "id": 36436944,
+      "name": "bci-simuator-data-README.md",
+      "size": 1116,
+      "md5": "d30f2ae606e5fc8429869ba01b7482f8",
+      "download_url": "https://ndownloader.figshare.com/files/36436944"
+    },
+    {
+      "id": 36438960,
+      "name": "study-2022-data-anonymized.zip",
+      "size": 353215261,
+      "md5": "c59c1f1a07256d06a2d9feb649409072",
+      "download_url": "https://ndownloader.figshare.com/files/36438960"
+    }
+  ]
+}

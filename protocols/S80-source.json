@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S80-source",
+ "date_utc":"2026-12-20",
+ "question":"Can the exposure-clock method be challenged with designed live parameter changes? Prior cycle E ruled out direct transport of a fixed sensor set and unresolved arrow onset. Here physical measurement of the active online decoder requires neither. No reuse of any simulated signal as human EEG.",
+ "source":"Shin, Suma and He, doi 10.3389/fnhum.2022.951591, data 10.6084/m9.figshare.20383716.v1. Public CC BY 4.0 per DataCite, unpopulated license field in Figshare response. Verify original MD5, zip CRC and SHA-256 for both live and simulator components. Keep raw streams private. Do not execute original programs.",
+ "boundary":"Engineering pilot S01 and S02 only for format, active clock, mapping, conventions and numerical validation. Enumerate archive entries and hash remaining sources without inspecting per-subject calibration outcomes. Freeze a protocol before fitting or evaluating remaining eight subjects. Use original parameter fields at other subjects only for independently declared setup inputs and as an audit reference. Separate the BW, CV and NT factors. The paper reports no clear BW behavioral effect. No individual trait inference, clinical use or use of current EEG to certify a pre-cue decision."
+}
