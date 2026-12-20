@@ -1,0 +1,17 @@
+{
+  "source_slots": 55800,
+  "max_x_error": 0.0,
+  "LR": {
+    "max_error": 2.0539125955565396e-15,
+    "rank_comparisons": 22829,
+    "block_edges": 6141,
+    "reverse_max_error": 3.3306690738754696e-16
+  },
+  "UD": {
+    "max_error": 4.163336342344337e-16,
+    "rank_comparisons": 22557,
+    "block_edges": 6171,
+    "reverse_max_error": 4.440892098500626e-16
+  },
+  "status": "matched S9 time differences and S10 block and conditional rank means and paired t probabilities"
+}

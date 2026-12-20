@@ -1,0 +1,33 @@
+{
+  "date_utc": "2026-12-20",
+  "scope": "Focused methods check. No exhaustive novelty claim. DOI-based deduplication excluding entries with missing DOI.",
+  "sources": {
+    "OpenAlex": "429 on five discovery queries",
+    "EuropePMC": "five queries returned records",
+    "Crossref": "four queries returned records, one 429",
+    "PMC": "six HTML full texts retrieved after Europe PMC XML 503"
+  },
+  "unique_dois_screened_by_title": 130,
+  "checked_methods": {
+    "10.1038/s41597-021-00883-1": "Stieger et al. C4-C3 and C4+C3, 160 ms order-16 spectral estimator, trial-type buffers, 40 ms cursor updates. See Methods paragraphs 14\u201316.",
+    "10.1109/TBME.2023.3298957": "Forenzo et al. spatial attention and imagery, autoregressive features, recent-output normalization. Related controller lineage.",
+    "10.1126/scitranslmed.aac7328": "Jarosiewicz et al. intracortical velocity bias tracking and retrospective target inference. Generic bias tracking predates these analyses.",
+    "10.1088/1741-2560/7/1/016003": "Regression approaches to 2D sensorimotor control.",
+    "10.1016/j.neunet.2009.05.005": "Open-loop simulation and closed-loop performance distinction.",
+    "10.1093/cercor/bhaa234": "Original study context, shared participants."
+  },
+  "europepmc": [
+    "(TITLE_ABS:\"brain-computer interface\" OR TITLE_ABS:\"brain-machine interface\") AND TITLE_ABS:cursor AND (TITLE_ABS:bias OR TITLE_ABS:drift OR TITLE_ABS:translation OR TITLE_ABS:recalibration)",
+    "TITLE_ABS:(\"cursor control\") AND TITLE_ABS:(\"sensorimotor rhythms\" OR \"motor imagery\")",
+    "(TITLE_ABS:BCI OR TITLE_ABS:EEG) AND TITLE_ABS:(\"previous trial\" OR \"sequential effects\" OR \"trial history\") AND TITLE_ABS:(\"motor imagery\" OR \"motor cortex\" OR \"motor control\")",
+    "DOI:10.1038/s41597-021-00883-1 OR DOI:10.1093/cercor/bhaa234 OR DOI:10.1109/TBME.2023.3298957",
+    "TITLE_ABS:(\"brain computer interface\" OR \"neural decoding\") AND TITLE_ABS:(\"bias correction\" OR \"velocity bias\" OR \"baseline drift\")"
+  ],
+  "openalex_crossref": [
+    "brain computer interface cursor bias correction velocity drift",
+    "EEG brain computer interface two dimensional cursor control normalization sensorimotor rhythms",
+    "brain computer interface movement history carryover previous trial sensorimotor rhythm",
+    "motor imagery BCI trial sequence effect bias adaptation",
+    "brain computer interface orthogonal error cursor axis control decoding"
+  ]
+}
