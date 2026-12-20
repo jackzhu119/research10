@@ -1,0 +1,5 @@
+visit,axis,mask,endpoint,source,n_a,n_b,estimate,lo,hi,p,holm
+1,LR,common_history,pvc,workbook,21,15,-0.40447503,-3.938424488,3.321275275,0.8344438525,1
+1,UD,common_history,pvc,workbook,21,15,0.9124677973,-2.625508584,4.312489266,0.6167643756,1
+2,LR,common_history,pvc,workbook,10,11,-4.200716221,-7.430665174,-1.198501483,0.02270082738,0.0908033095
+2,UD,common_history,pvc,workbook,10,11,1.576647281,-3.706614597,7.296488431,0.5973685246,1
