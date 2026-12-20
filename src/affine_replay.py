@@ -40,13 +40,14 @@ def fit(x,v):
             'Signed':signed(x,v),
             'Reversed':magnitude(x,abs(v[:,::-1]))}
 
-def replay(d,a,v):
+def replay(d,a,v,extra=None):
     n=d.n.to_numpy()
     sx,total,mu,sd,tail,change=a[:,:6].transpose(1,0,2)
     x=a[:,6:]
     assert np.all(n>8) and np.isfinite(x).all() and np.isfinite(v).all()
     assert np.allclose(sx,x.sum(1))
     model=fit(x,v)
+    if extra is not None:model.update(extra)
     first=model['Unordered']
     model.update(History=(1/sd,-mu/sd,np.full(len(n),np.nan)),
                  Prefix=(np.zeros_like(first[0]),first[0]*sx/5+first[1],first[2]))
