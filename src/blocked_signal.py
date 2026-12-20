@@ -47,7 +47,7 @@ def unit(job):
         obs=paths(base,b,True)[i]
         k=obs[25,0] if valid else np.nan
         rows.append(dict(person=p,visit=b.visit,axis=b.axis,group=b.group,order=i+1,positive=b.command[i]==1,
-             available=valid,registered=k,**values))
+             prefix=tuple(b.command[:i].tolist()),available=valid,registered=k,**values))
     return pd.DataFrame(rows)
 
 MEASURES=['B','D','A','B_other','D_other','A_other','D_ratio','A_ratio','registered']
