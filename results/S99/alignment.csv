@@ -1,0 +1,15 @@
+practice,axis,alignment,prehistory,events,people,errors,hits,resolved
+False,LR,first,False,5358,37,200,3245,4237
+False,LR,first,True,2442,37,40,1610,1989
+False,UD,first,False,4897,37,203,3067,4216
+False,UD,first,True,2828,37,38,1819,2503
+False,UD,second,False,48,1,0,35,46
+False,UD,second,True,27,1,26,16,26
+True,LR,first,False,168,3,1,77,108
+True,LR,first,True,57,3,0,34,40
+True,LR,second,False,1749,33,128,1065,1401
+True,LR,second,True,726,33,513,458,588
+True,UD,first,False,285,5,4,110,213
+True,UD,first,True,90,5,14,34,66
+True,UD,second,False,1515,31,28,885,1293
+True,UD,second,True,810,31,647,499,715

@@ -1,0 +1,4 @@
+visit,allowed,files,size,trials,within,shared,across,shared_across
+1,True,36,18327642338,10800,10368,10350,396,0
+2,False,1,585236222,300,288,288,11,0
+2,True,34,16855611930,10200,9792,9773,374,0
