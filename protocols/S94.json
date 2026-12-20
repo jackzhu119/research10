@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S94",
+ "date_utc":"2026-12-20",
+ "reason":"All 39 clock violations from S93 concentrate on S35 V7, whose FC4 is marked. S15 V2 has the next most S90 mismatches, with C6 marked. Twelve other sessions with a marked member of the ten-site montage had 450/450 exact contact events under the ordinary montage. All S90 baseline results already known.",
+ "source":"Verify the labels and noise flag for each of the 598 source sessions via the preparatory caches and re-read all 14 source files with any flagged electrode in the C3/C4 Laplacians. Verify the publisher MD5, local archive SHA, named channel indices and raw noise flags, event and movement arrays. Save an ephemeral copy of the ten active and 120 ms pre-active input rows; verify spectral powers against S72 on each program.",
+ "alternatives":"No tunable sensor weight. For each flagged neighbor remove it and either renormalize to equally weighted remaining neighbors, or keep the original −.25 coefficients without redistribution. Leave marked centers unchanged explicitly. Control by applying both alternatives to every other neighbor-marked session. Same raw clock, nominal tasks, memory and contact law. Do not assign a cause from a change in agreement.",
+ "checks":"For all alternatives count exact time and side, accurate observed coordinates after the S83 rendering, and S93 lower-bound contradictions separately. Also provide first and later runs for out-of-sample follow-up. If strict ablation fails, directly invert the spatial map from early velocity instead of arbitrarily changing the montage. No threshold selection. Do not drop problematic recordings or rewrite previous outputs."
+}
