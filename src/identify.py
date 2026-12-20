@@ -12,13 +12,18 @@ from stats_common import describe,holm
 ROOT=Path(__file__).resolve().parents[1]
 ALL_MAPS=tuple(MAPS)
 
-def stieger(base,visits):
+def stieger(base,visits,hide=False):
     for (p,v),_ in sorted(rows().items()):
         if v not in visits:continue
         with np.load(base/'spectral'/f'V{v:02d}/S{p:02d}.npz') as q:
             k=q['keys'];assert q['first']==FIRST
             ix=np.flatnonzero(k[:,1]==3);assert len(ix)==150
             amp=np.sqrt(q['power'][ix,1-FIRST:]);k=k[ix]
+        if hide:
+            with np.load(base/'posterior'/f'V{v:02d}/S{p:02d}.npz') as q:
+                assert q['first']==FIRST and q['sensors'].tolist()==['P3','P4','PZ','POZ']
+                np.testing.assert_array_equal(q['keys'],k)
+                amp=np.concatenate([amp,np.sqrt(q['power'][:,1-FIRST:])],axis=-1)
         for number,ids in enumerate(np.split(np.arange(len(k)),2),1):
             t=k[ids]
             assert len(t)==75 and np.all(np.diff(t[:,0])==1)
@@ -26,9 +31,11 @@ def stieger(base,visits):
             assert np.all((t[:,6]%40==0)&(t[:,6]>0))
             if not all(np.isfinite(amp[i,:k[i,6]//40]).all() for i in ids):
                 raise ValueError(f'non-finite component in S{p} V{v} block {number}')
-            x=[amp[i,:k[i,6]//40]@np.array(MAPS['MI'])[:,:2].T for i in ids]
+            maps=ALL_MAPS if hide else ('MI',)
+            mat=np.array([MAPS[m] for m in maps]).reshape(-1,6)[:,:amp.shape[2]].T
+            x=[(amp[i,:k[i,6]//40]@mat).reshape(-1,len(maps),2) for i in ids]
             meta=dict(person=p,visit=v,task='MI',block=number,regular=True)
-            yield meta,[a[:,None,:] for a in x],t[:,4],t[:,5],25,25,('MI',)
+            yield meta,x,t[:,4],t[:,5],25,25,maps
 
 def forenzo(base,source):
     src,meta=ledger(source)
@@ -141,6 +148,8 @@ def analyze(dataset,generator,dest):
 def run(base,out,early=False):
     if early:
         a=analyze('Stieger V1-4',stieger(base,range(1,5)),out/'Stieger_early')
+        b=analyze('Stieger hidden V1-4',stieger(base,range(1,5),True),out/'Stieger_hidden')
+        np.testing.assert_allclose(a.estimate,b.estimate,rtol=0,atol=1e-12)
         assert len(a)==2
         filename='transport.csv'
     else:
