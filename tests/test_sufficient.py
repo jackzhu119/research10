@@ -29,3 +29,15 @@ class PastMoments(TestCase):
             a,b=s.design(k),t.design(k)
             np.testing.assert_array_equal(a.g,b.g)
             np.testing.assert_array_equal(a.cov,b.cov)
+    def test_mean_preserving_shuffle(self):
+        from inverse_stress import permute
+        item=artificial()
+        _,s=process((1,item))
+        d=s.design('own')
+        z,rate=permute(d,s.n,s.cmd,8771)
+        self.assertGreater(rate,.25)
+        np.testing.assert_array_equal(z.cov,d.cov)
+        ratio=np.linalg.norm(z.g,axis=(1,2))/np.linalg.norm(d.g,axis=(1,2))
+        for c in range(1,5):
+            i=s.cmd==c
+            np.testing.assert_allclose(np.sort(s.n[i]),np.sort((s.n*ratio)[i]))
