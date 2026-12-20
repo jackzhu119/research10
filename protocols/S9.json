@@ -1,0 +1,12 @@
+{
+  "id": "S9",
+  "design": "Exploratory falsification after seeing S8, session 5 only. No independent replication claim. Sessions 6–7 trajectory outcomes remain unused.",
+  "question": "Is the attained side preferentially coupled to the next trajectory, or similarly coupled to the previous trajectory?",
+  "unit": "All 62 people, each contributes an equal-weight mean per axis. Never bridge a run. Same switch edges and source coding as S8.",
+  "tokens": "U is attained sign, zero for timeout. C is trajectory sign at 40 ms or 1000 ms on the original S8 clock. Compare U_i C_j to C_i U_j on the very same ordered switch edge i to j.",
+  "reference": "For each direction subtract the product of group means within run by previous and current requested direction. Switches use disjoint pools. Preserve true order and all outcomes. Reconstruct the S8 forward effect first.",
+  "family": "Two-sided paired t over participants on forward minus reverse. Holm across two axes times two horizons. Percentile 95% paired bootstrap, 20000 draws seed 12202026. Nominal intervals. No claims of equivalence.",
+  "rivals": "Shared drift can yield positive forward AND reverse products. A positive time asymmetry is compatible with an end-to-start process, unequal time gaps or normalization dynamics. Future outcomes are negative-time diagnostics, never decoder inputs.",
+  "checks": "Algebraic swap antisymmetry. At equal marks U versus U the asymmetry must vanish. Examine both directions, their average, paired UD-LR contrast at 40 ms, and conditional residual correlation by lag 1 through 6 for signed endpoint and early positions, descriptive only.",
+  "decision": "If time asymmetry is unsupported stop interpreting forward coupling alone as directional. If shared direction remains, test local state versus schedule in an unused recording. Do not optimize a lag or threshold."
+}

@@ -1,0 +1,6 @@
+axis,active_first,active_terminal_gap,active_gaps,active_after,active_initial_center,end_on_40ms_grid,count
+LR,4000,1,0,0,1,1,9253
+LR,4000,41,0,0,1,1,45
+LR,4000,81,0,0,1,1,2
+UD,4000,1,0,0,1,1,9287
+UD,4000,41,0,0,1,1,13
