@@ -1,0 +1,13 @@
+precision,anomaly,section,ties,trials,blocks,time_lo,time_hi,joint_lo,joint_hi,side_lo,side_hi,min_margin,people
+compact,False,later,1,14750,295,14005,14005,14003,14003,14247,14247,1,25
+compact,False,later,4,50,1,2,10,2,9,5,30,0,1
+compact,False,prefix,1,3835,295,3791,3791,3790,3790,3808,3808,1,25
+compact,False,prefix,4,13,1,1,1,0,1,0,2,0,1
+compact,False,rest,1,3539,295,3498,3498,3498,3498,3516,3516,1,25
+compact,False,rest,4,12,1,0,1,0,0,0,2,0,1
+double,False,later,1,3750,75,3584,3584,3584,3584,3653,3653,3,25
+double,False,prefix,1,975,75,972,972,972,972,972,972,3,25
+double,False,rest,1,900,75,900,900,900,900,900,900,3,25
+double,True,later,1,200,4,200,200,200,200,200,200,5,2
+double,True,prefix,1,52,4,52,52,52,52,52,52,5,2
+double,True,rest,1,48,4,48,48,48,48,48,48,5,2
