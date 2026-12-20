@@ -1,5 +1,5 @@
 """S38. Fit on one-axis stopped streams, predict sign under a neutral command."""
-import sys
+import json,sys
 from pathlib import Path
 from multiprocessing import Pool
 import numpy as np
@@ -38,7 +38,8 @@ def kim_one(base):
     table=pd.read_csv(ROOT/'results/S31/source/kim.csv')
     for rec in table[table.allowed].itertuples():
         path=base/'kim'/Path(rec.source).with_suffix('.npz')
-        assert digest(path)==rec.derived
+        receipt=json.loads(path.with_suffix(".json").read_text())
+        assert digest(path)==receipt["derived"] and receipt["sha256"]==rec.sha256
         with np.load(path) as d:
             assert d['first']==1-STEP
             a=np.sqrt(d['power']);y=d['command'];u=d['edge'];n=d['duration']//40
