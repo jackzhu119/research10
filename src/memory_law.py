@@ -4,15 +4,15 @@ import numpy as np
 AGES=np.arange(4,1501)
 INIT=('carry','fresh')
 
-def timeline(steps,run,command,n):
+def timeline(steps,run,command,n,missing=3):
     """Inputs indexed by physical trial. Clocks advance even at unavailable early steps."""
     assert len(n)==len(steps)==len(command)==len(run)
     length=np.array([len(x) for x in steps])
-    assert np.all(length==np.maximum(np.asarray(n)-3,0))
+    assert missing in (0,3) and np.all(length==np.maximum(np.asarray(n)-missing,0))
     assert np.all(np.diff(run)>=0)
     raw=np.full((np.sum(n),2),np.nan)
     prior=np.r_[0,np.cumsum(n)[:-1]]
-    use=np.arange(len(raw))-np.repeat(prior,n)>=3
+    use=np.arange(len(raw))-np.repeat(prior,n)>=missing
     raw[use]=np.concatenate(steps)
     assert np.isfinite(raw[use]).all()
     return raw,prior,np.repeat(command,n),np.repeat(run,n)
