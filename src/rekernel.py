@@ -28,7 +28,7 @@ def burg(data,idx,mode):
 def independent(signal,mode,center=12.):
     # Shrinking arrays, independent update and complex frequency evaluation.
     x=np.array(signal,float)
-    t=np.linspace(-1,1,160)
+    t=np.linspace(-1,1,len(x))
     if mode==2:x-=np.polyval(np.polyfit(t,x,1),t)
     elif mode==1:x-=x.mean()
     f=b=x

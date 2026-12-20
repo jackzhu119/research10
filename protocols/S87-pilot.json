@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S87-pilot",
+ "date_utc":"2026-12-20",
+ "scope":"Participants 1–4, six 1D program/axis pairs, both visits, all runs. Only tests of new support, not a new sample. S86 mean signal at termination and preterminal maximum motivate testing a longer spectral window. In Shin the header specifies .5 s. The documented estimator can take seconds or blocks. Evaluate 500 ms and 12 or 13 whole 40 ms blocks surrounding it as competing acquisition hypotheses, also the 160 ms law reproducibly used before. Keep contacts and history unchanged.",
+ "construction":"Burg order 16 with 15 midpoints 10.5–13.5 Hz. Keep S72 mean or linear detrending as explicit alternatives, power and amplitude, same six physical sites, no polarity fit. Start at native event, include immediately preceding signal when needed by a window. Active updates only. No endpoint code used in constructing the time compatibility statistic. Test exact warm-start histories or report failure. For a longer support check independent shrinking-array estimates.",
+ "outcomes":"S86 valid and cross-run feasible fractions, median interval limits, terminal side and instantaneous direction disagreement, and number of pre-cap pairs. Analyses are diagnostic. Do not optimize an output trigger. Separate impossible order from uncertainty in velocity."
+}

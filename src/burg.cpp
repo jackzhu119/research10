@@ -6,7 +6,11 @@
 #include <cstdint>
 #include <limits>
 namespace {
-constexpr int N=160,P=16,B=15;
+#ifndef R10_WINDOW
+#define R10_WINDOW 160
+#endif
+constexpr int N=R10_WINDOW,P=16,B=15;
+static_assert(N>P && N<=4096);
 struct Basis {
     double re[B][P+1], im[B][P+1];
     explicit Basis(double hz){
@@ -32,12 +36,12 @@ double estimate(const float *x,int mode,double *others=nullptr){
     double f[N],b[N],a[P+1]={1.0},copy[P+1];
     double mu=0, beta=0, power=0;
     if(mode==1 || mode==2){
-        for(int j=0;j<N;j++){mu+=x[j]; beta+=x[j]*(j-79.5);}
+        for(int j=0;j<N;j++){mu+=x[j]; beta+=x[j]*(j-(N-1.)/2.);}
         mu/=N;
         beta=(mode==2)?beta/(N*(N*N-1.)/12.):0;
     }
     for(int j=0;j<N;j++){
-        double y=x[j]-mu-beta*(j-79.5);
+        double y=x[j]-mu-beta*(j-(N-1.)/2.);
         f[j]=b[j]=y;power+=y*y;
     }
     power/=N;
