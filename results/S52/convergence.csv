@@ -1,0 +1,8 @@
+split,design,step,cost,n0,n1,n2,n3,n4,ref0,ref1,ref2,ref3,ref4
+primary,shared,0,0.024399136834329566,48,41,44,37,22,own,own,own,own,own
+primary,shared,1,0.016932515023174083,39,37,39,35,42,own,own,own,own,own
+primary,shared,2,0.016932515023174083,39,37,39,35,42,own,own,own,own,own
+reverse,shared,0,0.014174661557382574,34,35,38,33,37,own,own,own,own,own
+reverse,shared,1,0.014174661557382574,34,35,38,33,37,own,own,own,own,own
+primary,scrambled,0,0.14025085273440735,36,38,46,38,34,frozen_H,F,frozen_P,frozen_H,H
+primary,scrambled,1,0.14025085273440735,36,38,46,38,34,frozen_H,F,frozen_P,frozen_H,H
