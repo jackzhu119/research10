@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S56-source",
+ "date_utc":"2026-12-20",
+ "coverage":"Stieger all 350 visits V5-11 native two central Laplacians, all 52500 2D trials. Forenzo all 1125 public 2D files including excluded triplets, all 28124 trials. Read original Forenzo files by ZIP CRC, length and SHA against S27, and verify all Stieger cache hashes against source receipts. Do not publish waveforms or trial features. No outcome relationship inspected. Ten Stieger waveforms used only to check finiteness.",
+ "features":"For each 2D trial take the exact raw 840 ms B, C and D frames used by S53. Use S55 unchanged on both central Laplacians in Stieger and all six sensor Laplacians in Forenzo. Compute reference amplitude, Fourier and cosine derivatives by frequency, finite removal of all Fourier modes at and above 64 Hz within each frame, and log 64–125 Hz power in the input. Compare every reconstructed amplitude with S21 and S27 at native precision. Verify band sums, the zero-mean gradient, and an independent high-band gain perturbation per file.",
+ "controls":"In Forenzo retain summaries for the three frontal bipolar signals used as monitors in S18 plus each of four columns for which the release provides no labels. Record means, centered SDs and log powers in 1–4, 8–16, 32–64 and 64–125. Keep four unnamed columns anonymous and never infer physiological modality from another release. Use only strictly disjoint 840 ms recordings. Store regional control averages locally. No later shift, selection by achieved side, ocular or muscle conclusion."
+}
