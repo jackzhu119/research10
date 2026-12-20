@@ -1,0 +1,35 @@
+stage	dataset	finding_or_limit	disposition	source
+R1	Forenzo	MI matched vs ternary -0.29 pp (interval crosses 0).	archive	R1/primary-comparison.csv
+R2	Forenzo	MI issued correct -1.17 pp for primary comparison.	archive gates	R2/Paired-Summary.csv
+R3	Forenzo	Even/odd contrast in both MI and OSA. Use native order and run boundaries.	control schedule	R3/Paired-Order-Contrast.csv
+R4	OpenBMI	Frozen anchor BA 59.64%, source_ba lower by 1.84 pp.	keep baseline	R4/Paired.csv
+R5	Cho and Graz	Lateral correction vs frozen CSP -0.08 and -0.23 pp.	stop	R5/Primary-and-Replication.csv
+R6	Dreyer	slat vs equal AUC +0.72 pp. Comparisons depend on the reference.	separate ranking and decisions	R6/R6-Recomputed.csv
+R7	Cho	Center shift larger than axis shift under changed history.	do not equate recall shift with improved ranking	R7/R7-Mechanism.csv
+R8–9	Stieger	V1–2 and V3 rest vs task history recall response +3.96 and +4.14 pp. V3 worst BA vs half rest +0.19 [-0.21,0.60].	close mixture adjustment	R8/Effects.csv and R9/Effects.csv
+R10	Stieger	V4 precue lag 1 -0.236 SD [-0.375,-0.096]. Lags 2 and 3 near zero.	keep lag-specific observation	R10/Effects.csv
+P0	Stieger	At fixed switch fraction rest vs task frequent-side recall +5.29 pp.	designed stress only	SR-P0-Proportion-and-Switch-Verified-Evidence.zip
+2A	Stieger	BBSE prior MAE +42.89 pp vs constant half.	stop prior inversion	SR-Stage2A-Verified-Closeout.zip
+Alignment	Stieger and PhysioNet	Natural scalar to matrix contrasts did not survive Holm.	stop	SR-Final-Alignment-Verified-Evidence.zip
+B–D	Stieger	Additional rolling rest +0.60 pp BA vs fixed 20, losses in 25/62. CSP linked vs shuffled +1.43 pp under fixed next-hand proportion.	differentiate temporal structure and cost	SR/Paired-Summary.csv and SR/Paired-Effects.csv
+E	Shin	Original head lacks channel coverage. Arrow timestamp not verified.	ineligible for exact transport	Cycle-E-Eligibility-Closeout.zip
+External	Kumar and Zhou	Reweighted contrasts differ from natural performance. Zhou BA lower CI equals -1 pp and misses strict criterion.	close reweighting	Heldout-Natural-Zhou.json
+External	Liu and Leeuwis	Perfect alternation or shared sequence prevents unrestricted attribution.	schedule control	Research10-Cloud-Validation/Readout.md
+External	Pan2023	Two-source replay L -3.30 pp R +3.74 pp BA +0.22 [-0.76,1.23].	track both hands	Pan2023-Two-Source-Readout.zip
+Geometry	Pan2023 and Yang	Pan quiet-state change dominated by scale and lacked central specificity. Yang interval crossed zero.	insufficient for lateral-error mechanism	Yang-Independent-Mechanism-Results.zip
+Controls	Yang and Brandl	Ocular correction inconclusive. Closed-eye auditory separation +0.443 [0.220,0.697].	do not infer a neural source	Brandl-Auditory-Transfer-Evidence.zip
+Transfer	SHU and Kaya	Beta minus mu drift unclear. Local weaker-side gain -1.16 pp [-3.31,0.80].	stop local gain	Kaya-Local-Gain-Evidence.zip
+Controls	Guttmann and OpenBMI	Fixation depends on actual display clock. Late cross-day benefit uncertain.	keep measured time base	Guttmann-Final-Display-Evidence.zip
+Laterality	Graz 2b	Late C4/C3 AUC 0.650 [0.559,0.746] exploratory. MDM primary uncertain.	keep compact comparator	Graz-2B-Short-Cue-Evidence.zip
+Clock	Hosseini Bobrov Alawieh MOVING CMU	Phase attribution, labels or source alignment limited. CMU release lacks certified pre-cue support.	no pooled effect	Research10-Cloud-Validation/Readout.md
+Laterality	Vagaja and Batista	First-second central AUC 0.668 and 0.646. EMG and mechanical checks incomplete. Batista execution but no clear imagery carryover.	separate tasks and decision bias	Research10-Cloud-Validation/Readout.md
+History	HGD	Executed movement first-second previous-hand D -0.459 [-0.680,-0.249] in 11 held people.	boundary for imagery extrapolation	cloud.csv
+S1	Stieger	Switch minus repeat offline +11.44 pp BA, later +10.07 pp.	offline signal only	S1/estimates.csv
+S2	Kumar	Game first correct input -8.98 pp on switches. Course asymmetry limits explanation.	do not pool with EEG decisions	S2/estimates.csv
+S2B	Kumar	Live success +0.64 pp [-2.86,3.89] on switches. No corrected primary.	negative transport	S2B/estimates.csv
+S3	Stieger	Actual switch advantage +2.93 pp vs offline +10.91 pp in matched pairs.	compare delivered outcomes	S3/estimates.csv
+S4	Stieger	Excess repeat double wrong +1.88 per 100. Signed persistence extends beyond lag one.	preserve timeouts	S4/estimates.csv
+S5	Stieger	Later LR and UD repeat excess +1.97 and +1.72. Log loss gains 0.00330 and 0.00418 nats miss 0.005.	close forecast	S5/estimates.csv
+S6	Forenzo	MI repeat excess +3.49 per 100 vs OSA +0.09. Controllers related.	check repeated participants	S6/estimates.csv
+S7	Stieger and Forenzo	Conditional switch signed excess +4.44 LR +4.31 UD +5.79 MI.	advance timing	S7/estimates.csv
+S8	Stieger	62 clock bundles recovered and matched. Prior launch found without a verified result.	locked replay pending	S8-Timing-Recovery.zip

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.local/
+raw/
+private/
+.r10-*/
+*.mat
+*.edf
+*.bdf
+*.gdf
+*.zip
+*.npz
