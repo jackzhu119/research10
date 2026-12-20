@@ -1,0 +1,168 @@
+{
+  "date_utc": "2026-12-20",
+  "role": "Bounded metadata searches after S30. Mechanical deduplication by DOI or provider ID for literature. Separate DataCite result rows retain versions and overlap. Index numbers are zero-based. No exhaustiveness or priority inference. Only the subset in literature_scope.tsv has a recorded evidence assessment.",
+  "literature": [
+    {
+      "service": "epmc",
+      "terms": "(TITLE_ABS:\"brain computer interface\" OR TITLE_ABS:\"brain-machine interface\") AND (TITLE_ABS:\"cursor control\" OR TITLE_ABS:\"cursor movement\") AND (TITLE_ABS:normalization OR TITLE_ABS:reconstruction OR TITLE_ABS:replay OR TITLE_ABS:\"velocity bias\" OR TITLE_ABS:\"target acquisition\")",
+      "limit": 100,
+      "status": 200,
+      "total": 5,
+      "received": 5
+    },
+    {
+      "service": "epmc",
+      "terms": "(TITLE_ABS:\"neural decoding\" OR TITLE_ABS:\"brain computer interface\") AND (TITLE_ABS:\"unlabeled\" OR TITLE_ABS:\"self-supervised\" OR TITLE_ABS:\"unsupervised\") AND (TITLE_ABS:cursor OR TITLE_ABS:kinematics OR TITLE_ABS:calibration)",
+      "limit": 100,
+      "status": 200,
+      "total": 36,
+      "received": 36
+    },
+    {
+      "service": "epmc",
+      "terms": "(TITLE_ABS:\"first passage\" OR TITLE_ABS:\"stopping time\" OR TITLE_ABS:\"hitting time\") AND (TITLE_ABS:\"inverse problem\" OR TITLE_ABS:\"system identification\" OR TITLE_ABS:inference) AND (TITLE_ABS:neuronal OR TITLE_ABS:neurons OR TITLE_ABS:integrate OR TITLE_ABS:\"decision making\")",
+      "limit": 100,
+      "status": 200,
+      "total": 5,
+      "received": 5
+    },
+    {
+      "service": "epmc",
+      "terms": "(TITLE_ABS:\"motor imagery\" OR TITLE_ABS:\"sensorimotor rhythm\") AND (TITLE_ABS:prestimulus OR TITLE_ABS:\"baseline power\" OR TITLE_ABS:\"slow fluctuations\" OR TITLE_ABS:\"sequential effects\" OR TITLE_ABS:pre-trial OR TITLE_ABS:intertrial) AND TITLE_ABS:EEG",
+      "limit": 100,
+      "status": 200,
+      "total": 20,
+      "received": 20
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(\"motor imagery\" OR \"spatial attention\") AND (AUTH:\"Forenzo D\" OR AUTH:\"Stieger JR\" OR AUTH:\"He B\") AND (TITLE_ABS:\"dataset\" OR TITLE_ABS:\"cursor\" OR TITLE_ABS:online)",
+      "limit": 100,
+      "status": 200,
+      "total": 29,
+      "received": 29
+    },
+    {
+      "service": "epmc",
+      "terms": "(TITLE_ABS:BCI OR TITLE_ABS:\"brain-machine interface\") AND (TITLE_ABS:\"offline trajectory\" OR TITLE_ABS:\"retrospective\" OR TITLE_ABS:\"replay\" OR TITLE_ABS:\"decoder adaptation\") AND TITLE_ABS:\"cursor\"",
+      "limit": 100,
+      "status": 200,
+      "total": 7,
+      "received": 7
+    },
+    {
+      "service": "epmc",
+      "terms": "(TITLE_ABS:\"brain-computer interface\" OR TITLE_ABS:\"brain computer interface\") AND (TITLE_ABS:\"previous trials\" OR TITLE_ABS:\"trial history\" OR TITLE_ABS:\"sequential dependence\" OR TITLE_ABS:\"alpha variability\" OR TITLE_ABS:\"inter-trial\") AND (TITLE_ABS:control OR TITLE_ABS:EEG)",
+      "limit": 100,
+      "status": 200,
+      "total": 24,
+      "received": 24
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(EEG OR cortex) AND TITLE_ABS:(alpha OR mu) AND TITLE_ABS:(\"long-range temporal\" OR \"serial correlation\") AND TITLE_ABS:(power OR amplitude)",
+      "limit": 100,
+      "status": 200,
+      "total": 43,
+      "received": 43
+    },
+    {
+      "service": "crossref",
+      "terms": "brain computer interface unlabelled calibration decoder estimation cursor target acquisition timing",
+      "limit": 25,
+      "status": 200,
+      "total": 111718,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "inverse identification integrate fire threshold crossing times unknown system parameters",
+      "limit": 25,
+      "status": 200,
+      "total": 98957,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "EEG sensorimotor rhythms BCI offset gain normalization moving average adaptation",
+      "limit": 25,
+      "status": 200,
+      "total": 13030,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "serial dependence prestimulus alpha motor imagery performance prediction trials",
+      "limit": 25,
+      "status": 200,
+      "total": 4303908,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "EEG BCI cursor control simultaneous motor imagery attention datasets trial level feedback",
+      "limit": 25,
+      "status": 200,
+      "total": 195591,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "blind system identification integrate and fire event time encoding machines spiking unknown filter",
+      "limit": 25,
+      "status": 200,
+      "total": 232770,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "brain computer interface motor imagery cursor offline reconstruction controller dynamics replay",
+      "limit": 25,
+      "status": 200,
+      "total": 139661,
+      "received": 25
+    },
+    {
+      "service": "arxiv",
+      "terms": "all:\"time encoding machines\" AND all:\"identification\"",
+      "limit": 20,
+      "status": 200,
+      "received": 0
+    },
+    {
+      "service": "arxiv",
+      "terms": "all:\"brain computer interface\" AND all:\"cursor\" AND all:\"recalibration\"",
+      "limit": 20,
+      "status": 200,
+      "received": 0
+    }
+  ],
+  "items_received": 344,
+  "unique_records": 339,
+  "dataset_search": [
+    {
+      "index": 0,
+      "service": "datacite",
+      "terms": "(titles.title:(\"motor imagery\" OR \"brain-computer interface\") AND (titles.title:cursor OR descriptions.description:\"cursor control\" OR descriptions.description:\"BCI2000\"))",
+      "total": 31,
+      "received": 31
+    },
+    {
+      "index": 1,
+      "service": "datacite",
+      "terms": "(subjects.subject:EEG OR titles.title:EEG) AND (descriptions.description:\"target acquisition\" OR descriptions.description:\"target hit\" OR descriptions.description:\"cursor movement\" OR descriptions.description:\"cursor control\")",
+      "total": 30,
+      "received": 30
+    },
+    {
+      "index": 2,
+      "service": "datacite",
+      "terms": "creators.name:\"Forenzo\" OR titles.title:\"motor imagery and spatial attention\"",
+      "total": 19,
+      "received": 19
+    }
+  ],
+  "dataset_records": 80,
+  "dataset_dois": 58,
+  "dataset_distinct_first_titles": 25
+}

@@ -1,0 +1,9 @@
+collection	relevant_limit	application	support
+EEG Flagship Study	recall shift need not improve balanced accuracy, schedule controls matter	distinguish achieved directions, requested goals and full probability scores	S24, S26, S37
+Innovation_Exploration_2026	task and opportunity filters change populations	make eligibility and censored assignments explicit	S27, S31
+Longitudinal Class Covariance	changes after alignment require a matched longitudinal comparator	keep fixed and updated references on common recordings	S22, S29
+Paper 1 MI EEG Follow-up	previously closed comparisons are not independent confirmations	log exclusions and overlaps rather than pooling project histories	S9, S24
+Research12	uncertainty across runs and controller assignments	separate model choice from supervised controls and sensor exchange	S28, S35, S36
+Research6 Event Semantics	nominal timing matters for MI and spatial attention, possible oculomotor contribution	use relative clocks, avoid claiming physiological source identification	S20, S35
+Research7 EEG Order	same-display assignment swaps have precedents and timing inferences are limited	treat the swap as a control, distinguish mechanical timing and prospective risk	S14, S20, S38
+Research9 EEG Montage	distinct graph or phase quantities cannot substitute for the actual control record	keep recorded outcomes separate from EEG model reconstruction	S30, S39, S40

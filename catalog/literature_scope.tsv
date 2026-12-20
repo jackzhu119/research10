@@ -1,0 +1,11 @@
+key	access	evidence_scope	decision
+L2-017	PMC9734147	performance correlates for unsupervised ECoG adaptation	separate from recovery of physical projection weights
+L2-027	PMC5391120	learning from known label proportions for online BCI	unsupervised adaptation has precedents, test distinct timing information
+L2-041	PMC13021154	first passage likelihood inference	inverse passage-time estimation is established
+L2-045	abstract	leaky integrate-and-fire estimation from interspike intervals	keep as related inverse problem, no priority claim
+L2-055	abstract	pre-trial spatio-spectral features for motor imagery performance	prediction before movement is established, distinguish conditional side
+L2-066	PMC11579365	continuous pursuit dataset	different stop mechanism, exclude from common timing pool
+L2-068	PMC13373212	sensory-guided learning with BCI2000 and other conditions	use only verified native BCI2000 support for transfer
+L2-075	PMC9428352	closed-loop MI simulation and temporal normalization changes	precedent for dynamic normalization, distinct sensor and clock controls
+L2-081	PMC6219871	simultaneous attention and motor imagery in 3D	prior combined control, avoid treating assignments as new
+L2-140	PMC8193084	long-range correlations in motor EEG	consider slow state and sample overlap before attributing a short-lived history signal

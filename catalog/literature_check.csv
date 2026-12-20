@@ -1,0 +1,340 @@
+key,doi,alternate_id,pmc,year,title,search_indices
+L2-000,10.64898/2026.03.24.714020,,,2026,EEG Foundation Model Improves Online Directional Motor Imagery Brain-computer Interface Control,0 4
+L2-001,10.1088/1741-2560/6/5/056002,,PMC4075430,2009,Evaluation of a modified Fitts law brain-computer interface target acquisition task in able and motor disabled individuals.,0
+L2-002,10.1109/embc.2012.6347536,,,2012,Control of a biomimetic brain machine interface with local field potentials: performance and stability of a static decoder over 200 days.,0
+L2-003,10.1109/tnsre.2011.2107750,,PMC3294291,2011,Point-and-click cursor control with an intracortical neural interface system by humans with tetraplegia.,0
+L2-004,10.1016/s0079-6123(06)59026-0,,,2006,Brain-computer interface signal processing at the Wadsworth Center: mu and sensorimotor beta rhythms.,0
+L2-005,10.1109/tbme.2026.3653024,,,2026,RUNet: A Zero-Calibration Framework for Cross-Domain EEG Decoding via Riemannian and Unsupervised Representation Learning.,1
+L2-006,10.1109/tbme.2026.3681334,,,2026,Zero-Calibration MI Decoding via Self-Supervised Representation and Ensemble Learning.,1
+L2-007,10.1093/nsr/nwag466,,PMC13818692,2026,"EEG-FM-Compass: progress, benchmarking and future directions for EEG foundation models.",1
+L2-008,10.3390/s26123694,,,2026,Personalized Adaptive Gabor Filtering with Three-Stage Semi-Supervised Domain-Adversarial Learning for Cross-Subject SSVEP Decoding.,1
+L2-009,10.1109/tbme.2025.3631604,,,2026,SDDA: Spatial Distillation Based Distribution Alignment for Cross-Headset EEG Classification.,1
+L2-010,10.64898/2026.04.20.719731,,,2026,Lightning Pose 3D: an uncertainty-aware framework for data-efficient multi-view animal pose estimation,1
+L2-011,10.1088/2057-1976/ae2772,,,2025,Cross-domain correlation analysis to improve SSVEP signals recognition in brain-computer interfaces.,1
+L2-012,10.1016/j.neunet.2024.106617,,,2024,Contrastive fine-grained domain adaptation network for EEG-based vigilance estimation.,1
+L2-013,10.1088/1741-2552/ae0c3d,,,2025,Source-free domain adaptation for SSVEP-based brain-computer interfaces.,1
+L2-014,10.1109/tbme.2023.3303289,,,2024,T-TIME: Test-Time Information Maximization Ensemble for Plug-and-Play BCIs.,1
+L2-015,10.1093/pnasnexus/pgae076,,PMC10903645,2024,Transfer learning promotes acquisition of individual BCI skills.,1
+L2-016,10.1109/tnsre.2023.3259991,,,2023,Eliminating or Shortening the Calibration for a P300 Brain-Computer Interface Based on a Convolutional Neural Network and Big Electroencephalography Data: An Online Study.,1
+L2-017,10.1038/s41598-022-25049-w,,PMC9734147,2022,Unsupervised adaptation of an ECoG based brain-computer interface using neural correlates of task performance.,1
+L2-018,10.1109/tnsre.2022.3192448,,,2022,A Semi-Supervised Progressive Learning Algorithm for Brain-Computer Interface.,1
+L2-019,10.1109/tbme.2021.3133594,,,2022,Online Adaptation Boosts SSVEP-Based BCI Performance.,1
+L2-020,10.3389/fnins.2021.733546,,PMC8417074,2021,A Review on Signal Processing Approaches to Reduce Calibration Time in EEG-Based Brain-Computer Interface.,1
+L2-021,10.1109/tnnls.2023.3243339,,,2024,EEG-Based Motor Imagery Recognition Framework via Multisubject Dynamic Transfer and Iterative Self-Training.,1
+L2-022,10.3389/fnins.2021.779231,,PMC8595943,2021,Selective Cross-Subject Transfer Learning Based on Riemannian Tangent Space for Motor Imagery Brain-Computer Interface.,1
+L2-023,10.3389/fnins.2016.00430,,PMC5032911,2016,Spectral Transfer Learning Using Information Geometry for a User-Independent Brain-Computer Interface.,1
+L2-024,10.1155/2022/1603104,,PMC9592202,2022,Supervised and Semisupervised Manifold Embedded Knowledge Transfer in Motor Imagery-Based BCI.,1
+L2-025,10.1109/embc.2016.7590999,,,2016,Soft drink effects on sensorimotor rhythm brain computer interface performance and resting-state spectral power.,1
+L2-026,10.3389/fnhum.2021.635777,,PMC7952767,2021,Long-Term Mutual Training for the CYBATHLON BCI Race With a Tetraplegic Pilot: A Case Study on Inter-Session Transfer and Intra-Session Adaptation.,1
+L2-027,10.1371/journal.pone.0175856,,PMC5391120,2017,Learning from label proportions in brain-computer interfaces: Online unsupervised learning with guarantees.,1
+L2-028,10.1088/1741-2560/11/3/035004,,,2014,Self-calibration algorithm in an asynchronous P300-based brain-computer interface.,1
+L2-029,10.1371/journal.pone.0051077,,PMC3517594,2012,Online adaptation of a c-VEP Brain-computer Interface(BCI) based on error-related potentials and unsupervised learning.,1
+L2-030,10.1371/journal.pone.0102504,,PMC4113217,2014,True zero-training brain-computer interfacing--an online study.,1
+L2-031,10.1088/1741-2552/aa5847,,,2017,Unsupervised frequency-recognition method of SSVEPs using a filter bank implementation of binary subband CCA.,1
+L2-032,10.1088/1741-2560/13/3/036018,,,2016,Context-aware adaptive spelling in motor imagery BCI.,1
+L2-033,10.1088/1741-2552/aa6baf,,,2017,EEG source space analysis of the supervised factor analytic approach for the classification of multi-directional arm movement.,1
+L2-034,10.1109/tbme.2013.2261994,,,2013,An online semi-supervised brain-computer interface.,1
+L2-035,10.1109/tbme.2010.2093133,,,2011,Toward unsupervised adaptation of LDA for brain-computer interfaces.,1
+L2-036,10.1109/tnsre.2009.2015197,,,2009,Unsupervised brain computer interface based on intersubject information and online adaptation.,1
+L2-037,10.1109/embc.2012.6346529,,,2012,Online semi-supervised learning with KL distance weighting for motor imagery-based BCI.,1
+L2-038,10.3389/fnsys.2014.00139,,PMC4124519,2014,An electrocorticographic BCI using code-based VEP for control in video applications: a single-subject study.,1
+L2-039,10.1088/1741-2560/4/3/010,,,2007,Transductive SVM for reducing the training effort in BCI.,1
+L2-040,10.1155/2009/864564,,PMC2676320,2009,A robust and self-paced BCI system based on a four class SSVEP paradigm: algorithms and protocols for a high-transfer-rate direct brain communication.,1
+L2-041,10.1007/s11222-026-10854-4,,PMC13021154,2026,Efficient Inference in First Passage Time Models.,2
+L2-042,10.1162/neco_a_01733,,,2025,Toward a Free-Response Paradigm of Decision Making in Spiking Neural Networks.,2
+L2-043,10.1016/j.mex.2025.103779,,PMC12828541,2026,Real-time vehicle control via edge cloud sensor fusion and CNN based perceptron.,2
+L2-044,10.1093/amrx/abp008,,PMC3480186,2009,Closed-Form Approximations of First-Passage Distributions for a Stochastic Decision-Making Model.,2
+L2-045,10.1007/s10827-007-0047-5,,,2008,Parameter estimation for a leaky integrate-and-fire neuronal model from ISI data.,2
+L2-046,10.64898/2026.09.10.750602,,,2026,Does Pre-Sensorimotor Brain Activity Modulate TMS-Evoked Potentials?,3
+L2-047,10.64898/2026.09.14.26363000,,,2026,Intensive Home-Based Motor Imagery Neurofeedback Training Using Mobile EEG to Assess Changes in Brain Activity and Motor Function in Stroke Survivors: A Multiple Baseline Design (MINTS Study Protocol),3
+L2-048,10.21203/rs.3.rs-11452392/v1,,,2026,Effects of closed-loop BCI-triggered iTBS over the DLPFC on upper-limb Motor and cognitive recovery after stroke: a randomized controlled trial,3
+L2-049,10.3389/fnhum.2026.1697837,,PMC13095819,2026,EEG-based brain-computer interface with immersive virtual reality for phantom limb pain: a single-center pilot neurofeedback trial.,3
+L2-050,10.1101/2025.08.27.25334613,,,2025,"Motor Imagery-based Neurofeedback Using Visual, Auditory, Vibrotactile, and Proprioceptive Senses: A Randomized Controlled Trial",3
+L2-051,10.3390/biomimetics10020094,,PMC11852476,2025,A Personalized Multimodal BCI-Soft Robotics System for Rehabilitating Upper Limb Function in Chronic Stroke Patients.,3
+L2-052,10.1186/s12984-025-01723-8,,PMC12379318,2025,Multimodal assessment of a BCI system for stroke rehabilitation integrating motor imagery and motor attempts: a randomized controlled trial.,3
+L2-053,10.1186/s12984-026-01935-6,,PMC13159314,2026,The reorganization mechanism of brain functional networks by long term actual exercise and exercise imagination training: spectrum and network topology analysis based on EEG.,3
+L2-054,10.3389/fnhum.2023.1134869,,PMC10101208,2023,Review of public motor imagery and execution datasets in brain-computer interfaces.,3
+L2-055,10.1109/embc44109.2020.9175929,,,2020,Prediction of Motor Imagery Performance based on Pre-Trial Spatio-Spectral Alertness Features.,3
+L2-056,10.1038/s41597-020-0535-2,,PMC7305171,2020,Multi-channel EEG recording during motor imagery of different joints from the same limb.,3
+L2-057,10.1109/embc.2018.8513417,,,2018,Current source density estimates improve the discriminability of scalp-level brain connectivity features related to motor-imagery tasks.,3
+L2-058,10.1310/tsr2102-137,,,2014,Effect of neurofeedback and electromyographic-biofeedback therapy on improving hand function in stroke patients.,3
+L2-059,10.1186/s13063-019-3596-9,,PMC6712668,2019,MOTANA: study protocol to investigate motor cerebral activity during a propofol sedation.,3
+L2-060,10.1007/s10484-018-9407-3,,PMC6223724,2018,EEG Neurofeedback Is Under Strong Control of Psychosocial Factors.,3
+L2-061,10.1186/s12883-020-01826-w,,PMC7320550,2020,"The Promotoer, a brain-computer interface-assisted intervention to promote upper limb functional motor recovery after stroke: a study protocol for a randomized controlled trial to test early and long-term efficacy and to identify determinants of response.",3
+L2-062,10.1088/1741-2552/ab4943,,,2019,Development of a robust asynchronous brain-switch using ErrP-based error correction.,3
+L2-063,10.1088/1741-2560/11/6/066004,,,2014,Achieving a hybrid brain-computer interface with tactile selective attention and motor imagery.,3
+L2-064,10.3389/fneng.2014.00030,,PMC4114185,2014,Brain-computer interface-based robotic end effector system for wrist and hand rehabilitation: results of a three-armed randomized controlled trial for chronic stroke.,3
+L2-065,,604359,,2007,Comparison of SMR and SCP training employing a newly developed discrete-trial based biofeedback system,3
+L2-066,10.1038/s41597-024-04090-6,,PMC11579365,2024,A continuous pursuit dataset for online deep learning-based EEG brain-computer interface.,4
+L2-067,10.1109/tbme.2023.3298957,,PMC10803074,2024,Integrating Simultaneous Motor Imagery and Spatial Attention for EEG-BCI Control.,4 12
+L2-068,10.1038/s41467-026-75435-5,,PMC13373212,2026,Sensory-guided human-machine joint learning accelerates the acquisition of motor imagery brain computer interface control.,4
+L2-069,10.1101/2025.04.16.25325551,,,2025,Continuous Reaching and Grasping with a BCI Controlled Robotic Arm in Healthy and Stroke-Affected Individuals,4
+L2-070,10.1109/tnsre.2025.3611821,,PMC12548837,2025,Continuous Reaching and Grasping With a BCI Controlled Robotic Arm in Healthy and Stroke-Affected Individuals.,4
+L2-071,10.1101/2023.02.20.529307,,,2023,Integrating simultaneous motor imagery and spatial attention for EEG-BCI control,4 12
+L2-072,10.1109/tnsre.2022.3198041,,PMC9420068,2022,On the Deep Learning Models for EEG-Based Brain-Computer Interface Using Motor Imagery.,4
+L2-073,10.7507/1001-5515.202510021,,PMC13311050,2026,[Deep learning-driven high-frequency ultrasound method for skin aging assessment].,4
+L2-074,10.1088/1741-2552/ac0584,,PMC9305984,2021,Benefits of deep learning classification of continuous noninvasive brain-computer interface control.,4
+L2-075,10.3389/fnhum.2022.951591,,PMC9428352,2022,Closed-loop motor imagery EEG simulation for brain-computer interfaces.,4
+L2-076,10.1038/s41597-021-00883-1,,PMC8016873,2021,Continuous sensorimotor rhythm based brain computer interface learning in a large population.,4
+L2-077,10.3389/fnins.2020.584971,,PMC7858648,2020,Effects of Long-Term Meditation Practices on Sensorimotor Rhythm-Based Brain-Computer Interface Learning.,4
+L2-078,10.1101/2020.09.09.289462,,,2020,Benefits of Deep Learning Classification of Continuous Noninvasive Brain-Computer Interface Control,4
+L2-079,10.1142/s0129065725500364,,,2025,Global-Local Feature Fusion Network Based on Nonlinear Spiking Neural Convolutional Model for MRI Brain Tumor Segmentation.,4
+L2-080,10.1088/1741-2552/abc0b4,,PMC8041920,2020,Spatial-temporal aspects of continuous EEG-based neurorobotic control.,4
+L2-081,10.1109/tbme.2018.2872855,,PMC6219871,2018,Three-Dimensional Brain-Computer Interface Control Through Simultaneous Overt Spatial Attentional and Motor Imagery Tasks.,4
+L2-082,10.1101/2020.09.09.290080,,,2020,Effects of Long-Term Meditation Practices on Sensorimotor Rhythm Based BCI Learning,4
+L2-083,10.1109/embc.2012.6346274,,,2012,EEG-based motor imagery classification accuracy improves with gradually increased channel number.,4
+L2-084,10.1109/access.2017.2751069,,PMC5798644,2017,Effects of Soft Drinks on Resting State EEG and Brain-Computer Interface Performance.,4
+L2-085,10.3389/fnins.2018.00227,,PMC5897442,2018,A Study of the Effects of Electrode Number and Decoding Algorithm on Online EEG-Based BCI Behavioral Performance.,4
+L2-086,10.1016/j.brs.2016.07.003,,PMC5143161,2016,Sensorimotor Rhythm BCI with Simultaneous High Definition-Transcranial Direct Current Stimulation Alters Task Performance.,4
+L2-087,10.1088/1741-2560/10/4/046003,,PMC3839680,2013,Quadcopter control in three-dimensional space using a noninvasive motor imagery-based brain-computer interface.,4
+L2-088,10.1109/tnsre.2006.875567,,PMC1989674,2006,An enhanced time-frequency-spatial approach for motor imagery classification.,4
+L2-089,10.1055/s-0038-1625398,,,2007,Enhancement of classification accuracy of a time-frequency approach for an EEG-based brain-computer interface.,4
+L2-090,10.1109/tnsre.2008.2003384,,PMC2597339,2008,Cortical imaging of event-related (de)synchronization during online control of brain-computer interface using minimum-norm estimates in frequency domain.,4
+L2-091,10.1088/1741-2560/1/1/001,,,2004,An efficient rhythmic component expression and weighting synthesis strategy for classifying motor imagery EEG in a brain-computer interface.,4
+L2-092,10.1016/j.clinph.2004.06.022,,,2004,Classifying EEG-based motor imagery tasks by means of time-frequency synthesized spatial patterns.,4
+L2-093,10.1179/016164104225013950,,,2004,Motor imagery task classification for brain computer interface applications using spatiotemporal principle component analysis.,4
+L2-094,10.1101/2024.11.25.625180,,,2024,A reinforcement learning based software simulator for motor brain-computer interfaces,5
+L2-095,10.1016/j.bandc.2016.09.009,,,2017,Performance monitoring for brain-computer-interface actions.,5 6
+L2-096,10.1109/tnsre.2012.2185066,,,2012,Closed-loop decoder adaptation on intermediate time-scales facilitates rapid BMI performance improvements independent of decoder initialization conditions.,5
+L2-097,10.1109/iembs.2011.6091387,,,2011,Exploring time-scales of closed-loop decoder adaptation in brain-machine interfaces.,5
+L2-098,10.1016/j.jphysparis.2017.03.001,,PMC5591042,2016,Retrospectively supervised click decoder calibration for self-calibrating point-and-click brain-computer interfaces.,5
+L2-099,10.1109/embc.2013.6609493,,,2013,Brain-machine interface control using broadband spectral power from local field potentials.,5
+L2-100,10.1088/1741-2560/11/2/026002,,,2014,Subject-specific modulation of local field potential spectral power during brain-machine interface control in primates.,5
+L2-101,10.21203/rs.3.rs-10796304/v1,,,2026,DualAttentionNet: A Lightweight Dual-Attention Framework for Robust Multi-Class EEG Digit Decoding,6
+L2-102,10.1109/tbme.2026.3704419,,,2026,Training and transfer effect of evoked brain responses by brain-computer interaction.,6
+L2-103,10.1109/embc58623.2025.11251802,,,2025,EEG features and suitable decoding algorithm of RSVP-based brain-computer interface in continuous scenes.,6
+L2-104,10.1109/embc53108.2024.10781933,,,2024,Prediction errors from distinct perspectives induce separable EEG features for brain-computer interface.,6
+L2-105,10.1109/tbme.2023.3309255,,,2024,Single-Trial EEG Classification Using Spatio-Temporal Weighting and Correlation Analysis for RSVP-Based Collaborative Brain Computer Interface.,6
+L2-106,10.1088/1741-2552/ad3f50,,,2024,Exploring inter-trial coherence for inner speech classification in EEG-based brain-computer interface.,6
+L2-107,10.64898/2025.12.12.693875,,,2025,Low-Frequency Textured Gabor Flicker Enhances Neural Entrainment and Visual Comfort for Brain-Computer Interface Control,6
+L2-108,10.1109/embc58623.2025.11254803,,,2025,A Novel Approach to Improve SSVEP-BCI Performance Through Neurofeedback Training.,6
+L2-109,10.3389/fnins.2024.1402154,,PMC11371794,2024,Group-member selection for RSVP-based collaborative brain-computer interfaces.,6
+L2-110,10.1186/s13034-022-00539-x,,PMC9878772,2023,Home-based brain-computer interface attention training program for attention deficit hyperactivity disorder: a feasibility trial.,6
+L2-111,10.3389/fnagi.2022.870871,,PMC9029075,2022,Robot Assisted Treatment of Hand Functional Rehabilitation Based on Visual Motor Imagination.,6
+L2-112,10.3390/s22155631,,PMC9371069,2022,Driving Mode Selection through SSVEP-Based BCI and Energy Consumption Analysis.,6
+L2-113,10.1109/embc46164.2021.9630218,,,2021,Prediction Deviants with Varying Degrees Induce Separable Error-related EEG Features.,6
+L2-114,10.1088/1741-2552/abc8d5,,,2021,Enhancing the EEG classification in RSVP task by combining interval model of ERPs with spatial and temporal regions of interest.,6
+L2-115,10.1088/1741-2552/ace380,,,2023,TRCA-Net: using TRCA filters to boost the SSVEP classification with convolutional neural network.,6
+L2-116,10.1109/tnsre.2015.2411574,,,2015,Language-Model Assisted Brain Computer Interface for Typing: A Comparison of Matrix and Rapid Serial Visual Presentation.,6
+L2-117,10.1109/tnsre.2013.2279680,,,2013,L1-regularized Multiway canonical correlation analysis for SSVEP-based BCI.,6
+L2-118,10.1109/iembs.2011.6090623,,,2011,A vision-free brain-computer interface (BCI) paradigm based on auditory selective attention.,6
+L2-119,10.1016/j.neuroimage.2011.03.032,,PMC3128889,2011,A hierarchical Bayesian approach for learning sparse spatio-temporal decompositions of multichannel EEG.,6
+L2-120,10.3389/fnsys.2014.00169,,PMC4166901,2014,"Neural rhythmic symphony of human walking observation: Upside-down and Uncoordinated condition on cortical theta, alpha, beta and gamma oscillations.",6
+L2-121,10.1515/bmte.2002.47.1-2.3,,,2002,Estimating the mutual information of an EEG-based Brain-Computer Interface.,6
+L2-122,10.1016/j.clinph.2013.03.006,,,2013,Daily training with realistic visual feedback improves reproducibility of event-related desynchronisation following hand motor imagery.,6
+L2-123,10.1016/j.jneumeth.2011.02.007,,,2011,Classification of selective attention to auditory stimuli: toward vision-free brain-computer interfacing.,6
+L2-124,10.1016/j.yebeh.2026.111226,,,2026,Quantitative electroencephalogram analysis in juvenile myoclonic epilepsy and its clinical significance.,7
+L2-125,10.1007/s00406-026-02275-1,,,2026,Altered long-range temporal correlations in delta oscillatory amplitude dynamics in gambling disorder.,7
+L2-126,10.21203/rs.3.rs-9180547/v1,,,2026,Functional Brain Variability Predicts Cognitive Performance Independent of Mean EEG Power,7
+L2-127,10.7717/peerj.21220,,PMC13242198,2026,After-effects of parieto-occipital gamma transcranial alternating current stimulation on behavioral performance and neural activity in visuo-spatial attention task.,7
+L2-128,10.1016/j.jpsychires.2025.11.013,,,2026,Long-range temporal correlations in violence and psychosis: An EEG-based study.,7
+L2-129,10.3389/fninf.2026.1823408,,PMC13229972,2026,Long-range correlations in alpha-band of electroencephalogram: a nonlinear embedding and detrended fluctuation analysis.,7
+L2-130,10.1523/jneurosci.1871-24.2025,,PMC12311758,2025,Unveiling Cortical Criticality Changes along the Prodromal to the Overt Continuum of Alpha-Synucleinopathy.,7
+L2-131,10.1111/epi.18513,,PMC12605706,2025,Neuronal oscillatory imbalances in GNAO1-related disorders associated with disease severity.,7
+L2-132,10.3390/brainsci15121269,,PMC12730206,2025,Mixed-Frequency rTMS Rapidly Modulates Multiscale EEG Biomarkers of Excitation-Inhibition Balance in Autism Spectrum Disorder: A Single-Case Report.,7
+L2-133,10.1101/2024.10.06.616926,,,2024,After-effects of Parieto-occipital Gamma Transcranial Alternating Current Stimulation on Behavioral Performance and Neural Activity in Visuo-spatial Attention Task,7
+L2-134,10.64898/2026.01.31.703018,,,2026,Assessing whole-cortex excitability from electromagnetic brain signals,7
+L2-135,10.1016/j.neurobiolaging.2021.10.006,,,2022,Relationship between regional white matter hyperintensities and alpha oscillations in older adults.,7
+L2-136,10.1038/s41598-023-39398-7,,PMC10412611,2023,Abnormal spectral and scale-free properties of resting-state EEG in girls with Rett syndrome.,7
+L2-137,10.3389/fpsyt.2023.1132996,,PMC10169687,2023,Breakdown of long-range spatial correlations of infraslow amplitude fluctuations of EEG oscillations in patients with current and past major depressive disorder.,7
+L2-138,10.1109/embc40787.2023.10340775,,,2023,Brain Criticality EEG analysis for tracking neurodevelopment from Childhood to Adolescence.,7
+L2-139,10.21203/rs.3.rs-2273718/v1,,,2022,Abnormal spectral and scale-free properties of resting-state EEG in girls with Rett Syndrome,7
+L2-140,10.3389/fnins.2021.660032,,PMC8193084,2021,Dynamics of Long-Range Temporal Correlations in Broadband EEG During Different Motor Execution and Imagery Tasks.,7
+L2-141,10.1101/2020.09.04.283200,,,2020,Relationship between Regional White Matter Hyperintensities and Alpha Oscillations in Older Adults,7
+L2-142,10.1007/s11571-022-09852-9,,PMC10229524,2023,Aberrant temporal correlations of ongoing oscillations in disorders of consciousness on multiple time scales.,7
+L2-143,10.3389/fnins.2022.879451,,PMC9134117,2022,Bumetanide Effects on Resting-State EEG in Tuberous Sclerosis Complex in Relation to Clinical Outcome: An Open-Label Study.,7
+L2-144,10.1016/j.bpsc.2021.08.009,,,2023,Prediction of Behavioral Improvement Through Resting-State Electroencephalography and Clinical Severity in a Randomized Controlled Trial Testing Bumetanide in Autism Spectrum Disorder.,7
+L2-145,10.1016/j.bbr.2018.10.024,,,2019,Dynamics of spontaneous alpha activity correlate with language ability in young children.,7
+L2-146,10.1101/443192,,,2018,Dynamics of spontaneous alpha activity correlate with language ability in young children,7
+L2-147,10.1016/j.neuroimage.2018.05.069,,PMC6545227,2018,Long-range temporal correlations in the brain distinguish conscious wakefulness from induced unconsciousness.,7
+L2-148,10.1016/j.neuroimage.2018.12.001,,,2019,Power and temporal dynamics of alpha oscillations at rest differentiate cognitive performance involving sustained and phasic cognitive control.,7
+L2-149,10.1371/journal.pcbi.1006924,,PMC6469813,2019,Modeling neuronal avalanches and long-range temporal correlations at the emergence of collective oscillations: Continuously varying exponents mimic M/EEG results.,7
+L2-150,10.1016/j.neuroscience.2016.06.015,,,2016,Long-Range Temporal Correlations in the amplitude of alpha oscillations predict and reflect strength of intracortical facilitation: Combined TMS and EEG study.,7
+L2-151,10.3389/fpsyg.2020.01850,,PMC7676901,2020,EEG Correlates of Learning From Speech Presented in Environmental Noise.,7
+L2-152,10.3389/fnhum.2018.00159,,PMC5928216,2018,Long-Range Temporal Correlations in Alpha Oscillations Stabilize Perception of Ambiguous Visual Stimuli.,7
+L2-153,10.1523/jneurosci.2816-12.2013,,PMC6618606,2013,Long-range temporal correlations in resting-state α oscillations predict human timing-error dynamics.,7
+L2-154,10.1111/ejn.13672,,PMC6221163,2018,Strong long-range temporal correlations of beta/gamma oscillations are associated with poor sustained visual attention performance.,7
+L2-155,10.1016/j.clinph.2010.02.163,,,2010,"Human EEG shows long-range temporal correlations of oscillation amplitude in Theta, Alpha and Beta bands across a wide age range.",7
+L2-156,10.1002/hbm.22816,,PMC6869015,2015,Power-law dynamics in neuronal and behavioral data introduce spurious correlations.,7
+L2-157,10.1101/818229,,,2019,The Dynamics of Resting-State Alpha Oscillations Predict Individual Differences in Creativity,7
+L2-158,10.3389/fphys.2016.00576,,PMC5126110,2016,More Severe Insomnia Complaints in People with Stronger Long-Range Temporal Correlations in Wake Resting-State EEG.,7
+L2-159,10.1016/j.neuroscience.2015.04.013,,,2015,Correlation between cortical and subcortical neural dynamics on multiple time scales in Parkinson's disease.,7
+L2-160,10.1007/s11571-014-9313-1,,PMC4454127,2015,Long range temporal correlations in EEG oscillations of subclinically depressed individuals: their association with brooding and suppression.,7
+L2-161,10.1523/jneurosci.3083-07.2007,,PMC6673639,2007,Genetic contributions to long-range temporal correlations in ongoing oscillations.,7
+L2-162,10.1016/j.neuroimage.2014.05.041,,,2014,The effect of linear mixing in the EEG on Hurst exponent estimation.,7
+L2-163,10.1109/tbme.2014.2306424,,,2014,Abnormal dynamics of EEG oscillations in schizophrenia patients on multiple time scales.,7
+L2-164,10.1016/j.neuroscience.2004.10.007,,,2005,"Long-range temporal correlations in electroencephalographic oscillations: Relation to topography, frequency band, age and gender.",7
+L2-165,10.1016/j.neuroimage.2012.03.008,,,2012,Attenuation of long-range temporal correlations in the amplitude dynamics of alpha and beta neuronal oscillations in patients with schizophrenia.,7
+L2-166,10.1016/j.physbeh.2007.05.047,,,2007,The human EEG--physiological and clinical studies.,7
+L2-167,10.7554/elife.10015.003,,,0,Figure 1. Closed-loop control of a brain-machine interface (BMI) cursor.,8
+L2-168,10.1016/j.bica.2018.06.001,,,2018,Multi-target way of cursor movement in brain computer interface using unsupervised learning,8
+L2-169,10.1016/j.clinph.2009.02.048,,,2009,42. A new development of EEG-based brain–computer interface: For cursor control with calibration of suitable frequency band,8
+L2-170,10.1016/j.bspc.2022.104453,,,2023,Decoder calibration framework for intracortical brain-computer interface system via domain adaptation,8
+L2-171,10.1101/2023.08.29.23294785,,,2023,Mental Tasks for Controlling Cursor Movements in a Brain Computer Interface,8
+L2-172,10.7554/elife.18554.009,,,0,Figure 2—figure supplement 1. Data collection protocol for quantitative performance evaluation sessions.,8
+L2-173,10.1109/iww-bci.2019.8737305,,,2019,Estimation of speed and direction of arm movements from M1 activity using a nonlinear neural decoder,8
+L2-174,10.1088/1741-2560/13/1/016009,,,2015,Brain-state classification and a dual-state decoder dramatically improve the control of cursor movement through a brain-machine interface,8
+L2-175,10.21203/rs.3.rs-137821/v1,,,2020,Cursor Movement Detection in Brain-Computer-Interface Systems Using the Hybrid K-Means Clustering Method and LSVM,8
+L2-176,10.1007/978-1-84628-664-3_10,,,0,The Beam Cursor: A Pen-based Technique for Enhancing Target Acquisition,8
+L2-177,10.1109/bci60775.2024.10480526,,,2024,A Signal Acquisition Approach for Implantable Brain-Machine Interface System,8
+L2-178,10.2139/ssrn.5177121,,,2025,Recursive Sample Weighted – N-Way Partial Least Square for Brain-Computer Interface Decoder Online Learning with Class Imbalance,8
+L2-179,10.64898/2026.06.23.733968,,,2026,Brain Control of a Computer Cursor for Online Target Selection - A Non-Invasive BCI for Continuous Movement Decoding,8
+L2-180,10.1109/bibm66473.2025.11356351,,,2025,Multi-Adversarial Domain Adaptation-Based Decoder Calibration for Intracortical Brain-Computer Interfaces,8
+L2-181,10.1007/978-981-13-1544-2_34,,,2018,Multi-target-Based Cursor Movement in Brain-Computer Interface Using CLIQUE Clustering,8
+L2-182,10.1049/el:20050892,,,2005,Visual evoked potential actuated brain computer interface: a brain-actuated cursor system,8
+L2-183,10.3389/fnhum.2022.882557,,,2022,Target-Related Alpha Attenuation in a Brain-Computer Interface Rapid Serial Visual Presentation Calibration,8
+L2-184,10.4018/ijmhci.2016010101,,,2016,BezelCursor,8
+L2-185,10.1109/ner52421.2023.10123740,,,2023,Months-long High-performance Fixed LSTM Decoder for Cursor Control in Human Intracortical Brain-computer Interfaces,8
+L2-186,10.1201/9781003241386-10,,,2022,Designing an EEG Acquisition System,8
+L2-187,10.3791/1319,,,2009,Using an EEG-Based Brain-Computer Interface for Virtual Cursor Movement with BCI2000,8
+L2-188,10.9734/jerr/2026/v28i92009,,,2026,A Calibration-Efficient 64-Target c-VEP Brain–Computer Interface with Grouped Quinary Relative-Color Modulation and TDCA–MLP Decoding,8
+L2-189,10.1109/bci60775.2024.10480514,,,2024,Sample Dominance Aware Framework via Non-Parametric Estimation for Spontaneous Brain-Computer Interface,8
+L2-190,10.3791/1319-v,,,2009,Using an EEG-Based Brain-Computer Interface for Virtual Cursor Movement with BCI2000,8
+L2-191,10.36227/techrxiv.23747640.v1,,,2023,Advancing Brain-Computer Interface System Performance in Hand Trajectory Estimation with NeuroKinect,8
+L2-192,10.1021/acs.jpcb.6c05943.s001,,,0,Distributions of Threshold-Crossing Times of Messenger RNA,9
+L2-193,10.2307/j.ctv1931hj6.8,,,2020,Crossing into Threshold,9
+L2-194,10.1021/acsaelm.4c00482.s001,,,0,Threshold Switching Memristor Based on 2D SnSe for Nociceptive and Leaky-Integrate and Fire Neuron Simulation,9
+L2-195,10.1515/jiip-2024-0074,,,2025,Minimal identification of sums of exponentials with unknown parameters,9
+L2-196,10.1109/iembs.2008.4649703,,,2008,Fixed threshold modeling of an adjustable threshold integrate-and-fire neuronal model,9
+L2-197,10.1002/(sici)1098-111x(199704)12:4<255::aid-int1>3.3.co;2-u,,,1997,System identification for chaotic integrate‐and‐fire dynamics,9
+L2-198,10.1002/(sici)1098-111x(199704)12:4<255::aid-int1>3.0.co;2-n,,,1997,System identification for chaotic integrate-and-fire dynamics,9
+L2-199,10.1515/9780691231532-005,,,2022,4 Crossing the Political Threshold,9
+L2-200,10.1103/physreve.76.041906,,,2007,Parameters of stochastic diffusion processes estimated from observations of first-hitting times: Application to the leaky integrate-and-fire neuronal model,9
+L2-201,10.3724/sp.j.1146.2012.01065,,,2014,Tracking and Identification for GPS/DR Integrated Navigation System with Unknown Parameters,9
+L2-202,10.2307/j.ctv25c4zgx.7,,,2022,Crossing the Political Threshold,9
+L2-203,10.64898/2026.08.20.745891,,,2026,Distributions of threshold crossing times of messenger RNA,9
+L2-204,10.1515/9780691231532-006,,,2022,5 Crossing the Economic Threshold in China,9
+L2-205,10.1109/cdc.1983.269792,,,1983,A spline-based approximation method for inverse problems for a hyperbolic system including unknown boundary parameters,9
+L2-206,10.21203/rs.3.rs-4383393/v1,,,2024,Extraction of parameters of a stochastic integrate-and-fire model with adaptation from voltage recordings,9
+L2-207,10.2307/j.ctv25c4zgx.8,,,2022,Crossing the Economic Threshold in China,9
+L2-208,10.1115/imece2005-79420,,,2005,On-Board System Identification of Systems With Unknown Input Nonlinearity and System Parameters,9
+L2-209,10.1109/spi.2005.1500937,,,0,Computation of signal -threshold crossing times,9
+L2-210,10.1023/a:1011434711375,,,2001,Identification and Identifiability of Unknown Parameters in Multibody Dynamic Systems,9
+L2-211,10.1080/03096564.2025.2541981,,,2025,Sproken as Historical Record? A Previously Unknown Middle Dutch Poem About the Mechelen City Fire of 1342,9
+L2-212,10.1101/2021.08.20.457050,,,2021,Exact distribution of threshold-crossing times for protein concentrations: Implication for biological timekeeping,9
+L2-213,10.1007/s00422-021-00899-1,,,2021,Mapping input noise to escape noise in integrate-and-fire neurons: a level-crossing approach,9
+L2-214,10.1016/s0925-2312(02)00437-x,,,2002,Adjusting stochastic resonance in a leaky integrate and fire neuron to sub-threshold stimulus distributions,9
+L2-215,10.1101/2024.08.05.606600,,,2024,Exact distributions of threshold crossing times of proteins under post-transcriptional regulation by small RNAs,9
+L2-216,10.70675/d34cb7e9z9244z4af6z86f5z6ded2d733389,,,0,Identification of unknown model parameters and sensitivity analysis for abrasive waterjet milling process,9
+L2-217,10.21009/jvote.v8i2.71692,,,2025,Two-Stage Adaptive Normalization Based on Exponential Moving Average for DC Offset and Variance Non-Stationarity Compensation in Real-Time Volcanic Seismic Signal Preconditioning,10
+L2-218,10.1109/iembs.2009.5334130,,,2009,Cortical imaging of sensorimotor rhythms for BCI applications,10
+L2-219,10.1002/adbi.202400004,,,2024,Rehabilitation Based on BCI: An Innovative Enhancement for Sensorimotor Cortex Rhythms Systemization,10
+L2-220,10.1016/s1388-2457(08)60091-7,,,2008,"Sensorimotor EEG rhythms during execution, imagination and observation of movement",10
+L2-221,10.1371/journal.pone.0157581,,,2016,Correction: Decoding Sensorimotor Rhythms during Robotic-Assisted Treadmill Walking for Brain Computer Interface (BCI) Applications,10
+L2-222,10.1371/journal.pone.0264354,,,2022,The effect of visual and proprioceptive feedback on sensorimotor rhythms during BCI training,10
+L2-223,10.1109/iww-bci.2019.8737307,,,2019,Reconsidering Spatial Priors In EEG Source Estimation : Does White Matter Contribute to EEG Rhythms?,10
+L2-224,10.1109/access.2025.3595953,,,2025,Time-Domain Versus Frequency-Embedded EEG Sequences for Sensorimotor BCI Using 1D-CNN,10
+L2-225,10.21203/rs.3.rs-10475933/v1,,,2026,Average Rankings Mask Per-Subject Optimality: A Friedman–Nemenyi Benchmark of EEG Motor-Imagery BCI Decoders,10 12
+L2-226,10.1162/pres.16.1.111,,,2007,Viewing Moving Objects in Virtual Reality Can Change the Dynamics of Sensorimotor EEG Rhythms,10
+L2-227,10.1109/lascas.2015.7250414,,,2015,A study to implement a Brain-Computer Interface (BCI) based on Sensorimotor Rhythms,10
+L2-228,10.1016/j.neuropsychologia.2014.02.015,,,2014,The effect of action experience on sensorimotor EEG rhythms during action observation,10
+L2-229,10.1109/icta70310.2026.11809962,,,2026,A 10GS/s 8-bit Time-Interleaved SAR ADC with Exponential Moving Average-Based Gain and Offset Calibration and Current-Controlled Bit-Distribution-Based Ping-Pong Comparator Offset Calibration,10
+L2-230,10.1016/s0167-8760(98)90134-9,,,1998,134 ERD/ERS based brain computer interface (BCI): Effects of motor imagery on sensorimotor rhythms,10
+L2-231,10.1109/usbereit48449.2020.9117785,,,2020,Independent Component Analysis for Different Movements Detection in BCI Application Based on Sensorimotor Rhythms,10
+L2-232,10.1109/bci51272.2021.9385289,,,2021,Meta-learning: Towards Fast Adaptation in Multi-Subject EEG Classification,10
+L2-233,10.7717/peerj.3983,,,2017,EEG sensorimotor rhythms’ variation and functional connectivity measures during motor imagery: linear relations and classification approaches,10
+L2-234,10.1017/s0140525x0022325x,,,2000,Sensorimotor EEG rhythms and their connection to local/global neocortical dynamic theory,10
+L2-235,10.1109/smc.2016.7844955,,,2016,Imagined 3D hand movement trajectory decoding from sensorimotor EEG rhythms,10
+L2-236,10.1109/isscs.2013.6651213,,,2013,Detecting sensorimotor rhythms from the EEG signals using the independent component analysis and the coefficient of determination,10
+L2-237,10.1109/iww-bci.2013.6506645,,,2013,Power consumption of wireless EEG device for BCI application: Portable EEG system for BCI,10
+L2-238,10.1109/access.2020.3017888,,,2020,An Effective Zeros-Time Windowing Strategy to Detect Sensorimotor Rhythms Related to Motor Imagery EEG Signals,10
+L2-239,10.1016/0013-4694(94)90166-x,,,1994,EEG rhythms of the sensorimotor region during hand movements,10
+L2-240,10.1016/j.jneumeth.2011.08.035,,,2012,Adaptive estimation of EEG-rhythms for optimal band identification in BCI,10
+L2-241,10.1371/journal.pone.0137910,,,2015,Decoding Sensorimotor Rhythms during Robotic-Assisted Treadmill Walking for Brain Computer Interface (BCI) Applications,10
+L2-242,10.1167/jov.22.14.3801,,,2022,Prestimulus alpha phase modulates serial dependence at delta rhythms,11
+L2-243,10.1037/0894-4105.18.4.638.supp,,,2004,Supplemental Material for Motor Areas Beyond Motor Performance: Deficits in Serial Prediction Following Ventrolateral Premotor Lesions,11
+L2-244,10.7759/cureus.82938,,,2025,Effect of Motor Imagery on Serial Reaction Time Task Performance in Healthy Adults: A Randomized Crossover-Controlled Trial,11
+L2-245,10.31234/osf.io/3d5ge_v2,,,2025,Switching the motor response weakens confidence serial dependence,11
+L2-246,10.18297/etd/148,,,0,"Motor observation, motor performance, and motor imagery : an ERP study.",11
+L2-247,10.31234/osf.io/3d5ge,,,2024,Switching the motor response weakens confidence serial dependence,11
+L2-248,10.1111/ejn.16181/v1/review1,,,2023,"Review for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-249,10.1111/ejn.16181/v2/review1,,,2023,"Review for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-250,10.1111/ejn.16181/v1/review3,,,2023,"Review for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-251,10.1111/ejn.16181/v1/review2,,,2023,"Review for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-252,10.1111/ejn.16181/v2/review2,,,2023,"Review for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-253,10.3390/brainsci16020147,,,2026,Different Factors Determining Motor Execution and Motor Imagery Performance in a Serial Reaction Time Task with Intrinsic Variability,11
+L2-254,10.31234/osf.io/3yxpt,,,2023,Prestimulus alpha power signals attention to retrieval,11
+L2-255,10.1111/ejn.16181/v1/decision1,,,2023,"Decision letter for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-256,10.1111/ejn.16181/v2/review3,,,2023,"Review for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-257,10.1111/ejn.16181/v2/decision1,,,2023,"Decision letter for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-258,10.1016/j.neulet.2007.06.013,,,2007,Prestimulus EEG alpha activity reflects prestimulus top-down processing,11
+L2-259,10.31234/osf.io/dtv4p,,,2024,The assumed motor capabilities of a partner influence motor imagery in a joint serial disc transfer task,11
+L2-260,10.1111/ejn.16181/v3/decision1,,,2023,"Decision letter for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-261,10.1037/0894-4105.18.4.638,,,2004,Motor Areas Beyond Motor Performance: Deficits in Serial Prediction Following Ventrolateral Premotor Lesions.,11
+L2-262,10.1162/jocn_a_01513,,,2020,Attention for Speaking: Prestimulus Motor-cortical Alpha Power Predicts Picture Naming Latencies,11
+L2-263,10.1111/ejn.16181/v2/response1,,,2023,"Author response for ""Prestimulus alpha power signals attention to retrieval""",11
+L2-264,10.1101/2024.01.29.577737,,,2024,Prestimulus alpha phase modulates visual temporal integration,11
+L2-265,10.1177/003151250109200301,,,2001,Coefficients Alpha for the Tactual Performance Test Trials,11
+L2-266,10.7554/elife.20047.010,,,0,Figure 3—source data 1. Model prestimulus firing rates in repeated and non-repeated choice trials.,11
+L2-267,10.1109/tbme.2023.3298957/mm1,,,0,Integrating Simultaneous Motor Imagery and Spatial Attention for EEG-BCI Control_supp1-3298957.pdf,12
+L2-268,10.1109/bci48061.2020.9061647,,,2020,Importance of Reliable EEG Data in Motor Imagery Classification: Attention Level-based Approach,12
+L2-269,10.1109/raai67517.2025.11423376,,,2025,Multi-Directional Cursor Control via Motor Imagery-Based BCI Using Scalp EEG: A Comparative Machine Learning Approach,12
+L2-270,10.1109/ccdc.2013.6561736,,,2013,EEG classification for multiclass motor imagery BCI,12
+L2-271,10.1109/aim.2018.8452292,,,2018,Effect of a Click-Like Feedback on Motor Imagery in EEG-BCI and Eye-Tracking Hybrid Control for Telepresence,12
+L2-272,10.23919/chicc.2017.8028220,,,2017,Motion control of a four-wheel-independent-drive electric vehicle by motor imagery EEG based BCI system,12
+L2-273,10.21203/rs.3.rs-11745609/v1,,,2026,Learned Population-Level Electrode Reduction for Motor Imagery BCI Decoding,12
+L2-274,10.3390/s22249788,,,2022,Investigating User Proficiency of Motor Imagery for EEG-Based BCI System to Control Simulated Wheelchair,12
+L2-275,10.1088/1741-2552/ac74e0/v2/review1,,,2022,"Review for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",12
+L2-276,10.1088/1741-2552/ac74e0/v1/review2,,,2022,"Review for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",12
+L2-277,10.1088/1741-2552/ac74e0/v1/review3,,,2022,"Review for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",12
+L2-278,10.2139/ssrn.7353471,,,2026,"RIEC-BCI: Auditing Evidence-World Dependence, Policy Distinguishability, and Bounded Inference in Motor-Imagery EEG Model Selection",12
+L2-279,10.1109/ccmb.2011.5952128,,,2011,EEG-based continuous control of a game using a 3 channel motor imagery BCI: BCI game,12
+L2-280,10.1109/bci51272.2021.9385319,,,2021,Object Movement Motor Imagery for EEG based BCI System using Convolutional Neural Networks,12
+L2-281,10.1109/iccas.2014.6988001,,,2014,A hybrid EEG-fNIRS BCI: Motor imagery for EEG and mental arithmetic for fNIRS,12
+L2-282,10.1088/1741-2552/ac74e0/v1/review1,,,2021,"Review for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",12
+L2-283,10.1016/j.bspc.2016.09.007,,,2017,Comparison of signal decomposition methods in classification of EEG signals for motor-imagery BCI system,12
+L2-284,10.1016/j.bspc.2025.108715,,,2026,A channel selection MLP-Mixer network for EEG-based motor imagery BCI,12
+L2-285,10.1016/j.neuroimage.2015.04.020,,,2015,Real-time EEG feedback during simultaneous EEG–fMRI identifies the cortical signature of motor imagery,12
+L2-286,10.1088/1741-2552/ac74e0/v1/decision1,,,2022,"Decision letter for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",12
+L2-287,10.1088/1741-2552/ac74e0/v2/decision1,,,2022,"Decision letter for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",12
+L2-288,10.1109/bci69045.2026.11435043,,,2026,Utilization of Mahalanobis Distance on Motor Imagery EEG Channel Selection,12
+L2-289,10.1109/tsp.2026.3697154/mm1,,,0,Adaptive Integrate-and-Fire Time Encoding Machine with Quantization_supp1-3697154.pdf,13
+L2-290,10.1021/acs.jpclett.6c01632.s001,,,0,Spiking without Resets: Continuous Integrate-and-Fire Dynamics in Neuronal Circuits,13
+L2-291,10.1016/j.neucom.2004.10.034,,,2005,Multichannel time encoding with integrate-and-fire neurons,13
+L2-292,10.23919/eusipco63174.2024.10715196,,,2024,Adaptive Integrate-and-Fire Time Encoding Machine,13
+L2-293,10.1109/iscas45731.2020.9181092/video,,,0,"Video for Ultra-Compact, Entirely Graphene-Based Nonlinear Leaky Integrate-and-Fire Spiking Neuron",13
+L2-294,10.1109/icassp40776.2020.9053294,,,2020,Encoding and Decoding Mixed Bandlimited Signals Using Spiking Integrate-and-Fire Neurons,13
+L2-295,10.1109/sampta45681.2019.9030899,,,2019,Time encoding and perfect recovery of non-bandlimited signals with an integrate-and-fire system,13
+L2-296,10.1109/sips66314.2025.11261317,,,2025,Symbol Detection Using an Integrate-and-Fire Time Encoding Receiver,13
+L2-297,10.1021/acsnano.5c11481.s001,,,0,Thermally Activated Negative Differential Resistance VOx Memristor with Switchable Rate and Leaky Integrate-and-Fire Spiking Dynamics,13
+L2-298,10.64898/2026.05.19.726261,,,2026,Equilibrium Propagation with Predictive Learning in Leaky Integrate-and-Fire Spiking Neural Networks,13
+L2-299,10.1016/j.neucom.2004.01.022,,,2004,Time encoding with an integrate-and-fire neuron with a refractory period,13
+L2-300,10.1021/acsaelm.4c01408.s001,,,0,Analysis of Leaky Integrate-and-Fire Neuron Using Al2O3/Si3N4 Gate Insulator Stack for Spiking Neural Network,13
+L2-301,10.1109/wcnc65185.2026.11555595,,,2026,Timing Recovery and Sequence Detection for Integrate-and-Fire Time Encoding Receivers,13
+L2-302,10.2139/ssrn.5167246,,,2025,Low Power Cmos Implementation of a Leaky Integrate and Fire Spiking Neuron,13
+L2-303,10.1007/978-3-319-27177-4_8,,,2016,Integrate-and-Fire Spiking (IFS) Neuron,13
+L2-304,10.1101/2020.07.23.217265,,,2020,An integrate-and-fire spiking neural network model simulating artificially induced cortical plasticity,13
+L2-305,10.36227/techrxiv.170905886.62702188/v1,,,2024,Accelerating Spiking Neural Networks with Parallelizable Leaky Integrate-and-Fire Neurons,13
+L2-306,10.1007/978-3-319-57081-5_3,,,2017,A Novel Framework for Reconstructing Bandlimited Signals Encoded by Integrate-and-Fire Neurons,13
+L2-307,10.1109/icassp49660.2025.10888540,,,2025,A Lowrate Variable-Bias Integrate-and-Fire Time Encoding Machine,13
+L2-308,10.1109/tsp.2026.3697154,,,2026,Adaptive Integrate-and-Fire Time Encoding Machine With Quantization,13
+L2-309,10.1109/access.2025.3548318,,,2025,Time-Frame Integrate-and-Fire Neuron Circuit for Low Energy Inference Hardware Spiking Neural Networks,13
+L2-310,10.1109/icassp55912.2026.11460677,,,2026,Adaptive Compressed Integrate-and-Fire Time Encoding Machine,13
+L2-311,10.36227/techrxiv.11389827.v1,,,2019,Improved Integrate-and-Fire Neuron Models for Inference Acceleration of Spiking Neural Networks,13
+L2-312,10.36227/techrxiv.11389827,,,2019,Improved Integrate-and-Fire Neuron Models for Inference Acceleration of Spiking Neural Networks,13
+L2-313,10.2139/ssrn.4530204,,,2023,Deep Spiking Neural Networks with Integrate and Fire Neuron Using Steep Switching Device,13
+L2-314,10.23883/ijrter.2017.3243.nwz7t,,,2017,A Survey on Various Motor Imagery-Based Brain-Computer Interface Techniques,14
+L2-315,10.1109/tnsre.2025.3600824/mm1,,,0,Uncovering Low-dimensional Manifolds of Neural Dynamics for Motor-Imagery based Stroke Rehabilitation: An EEG-based Brain-Computer Interface study_supp1-3600824.pdf,14
+L2-316,10.5772/intechopen.78695,,,2018,Brain-Computer Interface and Motor Imagery Training: The Role of Visual Feedback and Embodiment,14
+L2-317,10.70675/3053c2dbz1722z4208zadd5zd005b633e11e,,,0,Vibrotactile feedback to support kinesthetic motor imagery in a brain-computer interface for post-stroke motor rehabilitation,14
+L2-318,10.1109/bci51272.2021.9385321,,,2021,Phase Transition in previous Motor Imagery affects Efficiency of Motor Imagery based Brain-computer Interface,14
+L2-319,10.1109/iww-bci.2017.7858143,,,2017,Towards sign language recognition using EEG-based motor imagery brain computer interface,14
+L2-320,10.1109/iceeict62016.2024.10534379,,,2024,EEG-based Mouse Cursor Control using Motor Imagery Brain-Computer Interface,14
+L2-321,10.1109/iww-bci.2018.8311524,,,2018,Effective motor imagery training with visual feedback for non-invasive brain computer interface,14
+L2-322,10.17504/protocols.io.kxygx4mekl8j/v1,,,2025,Filter Bank CSP with Riemannian Weighting for Disability-Centric Motor Imagery Brain Computer Interface v1,14
+L2-323,10.32657/10356/46231,,,0,Efficient EEG frequency band selection techniques for a robust motor imagery based brain-computer interface,14
+L2-324,10.1016/j.bspc.2020.102100,,,2020,A method from offline analysis to online training for the brain-computer interface based on motor imagery and speech imagery,14
+L2-325,10.1109/bci51272.2021.9385309,,,2021,Asynchronous Motor Imagery Brain-Computer Interface for Simulated Drone Control,14
+L2-326,10.7287/peerj.12027v0.2/reviews/2,,,2021,"Peer Review #2 of ""Discriminating three motor imagery states of the same joint for brain-computer interface (v0.2)""",14
+L2-327,10.1109/iww-bci.2018.8311517,,,2018,Classification of motor imagery for Ear-EEG based brain-computer interface,14
+L2-328,10.7287/peerj.12027v0.2/reviews/1,,,2021,"Peer Review #1 of ""Discriminating three motor imagery states of the same joint for brain-computer interface (v0.2)""",14
+L2-329,10.7287/peerj.12027v0.1/reviews/2,,,2021,"Peer Review #2 of ""Discriminating three motor imagery states of the same joint for brain-computer interface (v0.1)""",14
+L2-330,10.1109/iww-bci.2018.8311520,,,2018,Study of wavelet-based performance enhancement for motor imagery brain-computer interface,14
+L2-331,10.7287/peerj.12027v0.1/reviews/1,,,2021,"Peer Review #1 of ""Discriminating three motor imagery states of the same joint for brain-computer interface (v0.1)""",14
+L2-332,10.3791/6572,,,2023,Erratum: Motor Imagery Brain-Computer Interface in Rehabilitation of Upper Limb Motor Dysfunction After Stroke,14
+L2-333,10.1109/iww-bci.2013.6506625,,,2013,Design of a robotic wheelchair with a motor imagery based brain-computer interface,14
+L2-334,10.1109/iww-bci.2016.7457447,,,2016,Adaptation in motor imagery brain-computer interfaces and its implication in rehabilitation,14
+L2-335,10.1109/tcds.2025.3645622/mm1,,,0,Noisy Label-Resilient Motor Imagery Brain-Computer Interface for Diagnosing Developmental Coordination Disorder in Children_supp1-3645622.docx,14
+L2-336,10.37247/pasen.2.2022.21,,,2022,Brain–Computer Interface Using Non-Invasive Motor Imagery and Machine Learning,14
+L2-337,10.64898/2026.08.18.745436,,,2026,EEG Microstate Sequences as Potential Brain-Computer Interface Triggers Derived from Motor Imagery Classification,14
+L2-338,10.20944/preprints202206.0053.v1,,,2022,Classification of EEG Motor Imagery Using Deep Learning for Brain-Computer Interface Systems,14
