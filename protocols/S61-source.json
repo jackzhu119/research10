@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S61-source",
+ "date_utc":"2026-12-20",
+ "purpose":"Check whether the poor S31 and S33 Wang terminal transfer means the active electrodes themselves cannot be found from motion, or whether the primary error is downstream of the instantaneous map. Require full-montage amplitudes on a second center-out source.",
+ "data":"Wang et al., doi 10.1184/R1/32293995.v1, research only under CC BY-NC 4.0. Reread every one of 132 variable-length 2D BCI2000Control files against S31 SHA and native CRC. Validate 7040 trials on all 62 scalp labels, exact S47 Laplacian map and S21 estimates only on complete 160-ms windows inside each trial. Independently confirm the prior six-site signals. Preserve S31 and S33 exclusions for their respective comparisons, including the single out-of-schedule 165-tick initial trial. Original data remain outside Git."
+}
