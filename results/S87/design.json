@@ -1,0 +1,31 @@
+{
+ "skill": "exploratory-data-analysis v1.4",
+ "source": "S27/source.csv, 1D",
+ "unit": "One raw MAT member per run. Each person contributed two sessions. Sessions are paired within person.",
+ "fields": "Pseudonymous person. Visit number. Ordered run within a triplet. Cell=axis x task. n counts trials actually present. steps sums active 40 ms updates. Slack in ms. Split by person: 1\u20134 vs 5\u201325. No filling, deletion or weighting by duration.",
+ "rows": 900,
+ "truncated": false,
+ "flags": {
+  "entity_tokens_in_multiple_splits": 0,
+  "group_tokens_in_multiple_splits": 6,
+  "identical_row_hashes_in_multiple_splits": 0,
+  "overlapping_split_time_interval_pairs": 0,
+  "rows_with_missing_split": 0,
+  "scope_warning": "No finding is not proof of no leakage, especially for truncated scans or unprovided entity/group/time roles.",
+  "status": "potential_leakage_detected",
+  "tracking_truncated": false,
+  "unparseable_nonmissing_time_values": 0
+ },
+ "interpretation": "All six task cells are shared by design. No person is in two groups. Earlier S86 used all participants. The split concerns the new long-window analysis only.",
+ "steps": {
+  "interquartile_range": 2028.75,
+  "mean": 3266.39,
+  "median": 3478.0,
+  "median_absolute_deviation": 963.0,
+  "q1": 2243.0,
+  "q3": 4271.75,
+  "sample_standard_deviation": 1157.002945317231
+ },
+ "missing_count": 0,
+ "iqr_flagged": 0
+}

@@ -1,0 +1,13 @@
+split,axis,task,people,files,trials,runs_24,updates,slack_ms
+development,LR,MI,4,24,599,1,46118,4000
+development,LR,MIOSA,4,24,600,0,78708,4480
+development,LR,OSA,4,24,600,0,88887,4480
+development,UD,MI,4,24,600,0,48642,4000
+development,UD,MIOSA,4,24,600,0,84303,4480
+development,UD,OSA,4,24,598,2,92341,4480
+subsequent,LR,MI,21,126,3148,2,256246,4000
+subsequent,LR,MIOSA,21,126,3150,0,433454,4480
+subsequent,LR,OSA,21,126,3150,0,540525,4480
+subsequent,UD,MI,21,126,3150,0,231501,4000
+subsequent,UD,MIOSA,21,126,3150,0,490802,4480
+subsequent,UD,OSA,21,126,3150,0,548224,4480
