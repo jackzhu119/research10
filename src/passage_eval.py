@@ -40,8 +40,8 @@ def worker(job):
     out=[]
     for k,q in pd.DataFrame(rows).groupby(KEY):
         sm=q.drop(columns=KEY+['person','lower','upper']).sum()
-        out.append(dict(zip(KEY,k),person=p,**sm.to_dict(),median_lower=np.median(np.concatenate(q.lower)),
-                        median_upper=np.median(np.concatenate(q.upper))))
+        out.append(dict(zip(KEY,k),person=p,**sm.to_dict(),median_lower=np.median(np.concatenate(q.lower.tolist())),
+                        median_upper=np.median(np.concatenate(q.upper.tolist()))))
     return pd.DataFrame(out)
 def run(base,dest,threads):
     with ProcessPoolExecutor(max_workers=threads) as pool:
