@@ -10,12 +10,7 @@ from forenzo_source import sha
 from reconstruct import FIRST
 
 EXCHANGE={'MI':'OSA','OSA':'MI','MIOSA1':'MIOSA2','MIOSA2':'MIOSA1','MIOSA':'sum'}
-# Independent linear contrast matrices in C3 C4 P3 P4 PZ POZ order.
-X_M=[-1,1,0,0,0,0]; Y_M=[-1,-1,0,0,0,0]
-X_O=[0,0,1,-1,0,0]; Y_O=[0,0,0,0,-1,-1]
-Y_C=[-1,-1,0,0,-1,-1]
-MAPS={'MI':(X_M,Y_M),'OSA':(X_O,Y_O),'MIOSA1':(X_M,Y_O),'MIOSA2':(X_O,Y_M),
-      'MIOSA':([-1,1,-1,1,0,0],Y_C),'sum':([-1,1,1,-1,0,0],Y_C)}
+from controller import MAPS
 
 def controls(amp,task,axis):
     c3,c4,p3,p4,pz,poz=amp.T
