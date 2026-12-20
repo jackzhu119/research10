@@ -1,0 +1,6 @@
+{
+ "provider":"Forenzo and He, CMU KiltHub doi 10.1184/R1/23677098.v1 CC BY 4.0",
+ "concept":"Field order, participant, session, task and run keyed to actual published ZIP members. Preserve CRC, full member SHA256 and file-level metadata, valid channel labels, discontinuities and timing. No guessed missing trials or outcomes.",
+ "signals":"Retain local 250 Hz downsampled continuous small surface Laplacian proxies (C3 C4 P3 P4 PZ POZ) and frontal controls. These are offline transformations of the 64 labelled channels only, not the actual controller stream. No filtering across runs. Also retain exact native run means of 11–13 Hz spectral power for time-local non-leaking features if possible. Native TrialStart is an event reference, not a validated visual cue timestamp.",
+ "purpose":"Cross-axis endpoint check and preparation for a separate sensor-based test. No publication of raw participant data."
+}
