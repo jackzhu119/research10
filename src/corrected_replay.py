@@ -51,7 +51,7 @@ def materialize(base,folder,tmp,dest):
         short=power[len(end):].reshape(len(n),3,18,3,2)
         pre=np.stack([np.sqrt(short).mean(2),short.mean(2)],axis=2).astype('f')
         destfile=overlay/Path(r['source']).with_suffix('.npz').name
-        with destfile.open('wb') as stream:np.savez_compressed(stream,n=n,steps=power[:len(end)].astype('f'),pre=pre)
+        with destfile.open('wb') as stream:np.savez_compressed(stream,n=n,steps=power[:len(end)].astype('f'),pre=pre,baseline=np.sqrt(short[:,0,:,1]))
         rec=dict(source=r['source'],sha256=r['sha256'],left=select.at['C3','choice'],right=select.at['C4','choice'],
             events=len(n),steps=n.sum().item(),checked=len(check),max_relative=max(check))
         destfile.with_suffix('.json').write_text(json.dumps(dict(rec,derived=digest(destfile)),indent=1)+'\n')
