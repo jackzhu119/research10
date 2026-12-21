@@ -1,0 +1,12 @@
+key	access	evidence_scope	decision
+L3-006	PMC4765319	Retrospective target inference from self-selected target positions and velocity bias correction in intracortical typing	Distinguish prior instructed cues in the adaptive state from a voluntarily selected endpoint
+L3-011	abstract	Speed-accuracy and gain effects with an intercept kept at a recent mean	Do not claim adaptive recentering is novel
+L3-021	abstract	Effects of partitioning on supervised EEG models	Test physical label dependence directly even when there is no train/test split
+L3-038	PMC10547830	Subject and trial level cross-validation after cropping EEG	Keep sample overlap separate from a controller-mediated trail of past prompts
+L3-053	PMC3499737	Unsupervised adaptation using a cost with simulated BMI trajectories	Do not describe adaptation without access to targets as new
+L3-054	abstract	Unsupervised LDA adaptation from calibration to feedback	Use a label-independent comparator
+L3-068	abstract	Inverse reward estimation from BMI behavior	Do not infer subjective reward or intention from controller inversion
+L3-080	PMC9305984	Methods paragraph P18 explicitly describes 30 s trial-type buffers for balanced horizontal and vertical normalization with 40 ms movement updates	The buffer design is prior work. Distinguish the observed routing, initial state, timing consequences and delayed observability
+L3-093	PMC6232881	Response latency, accuracy and number of classes in hand-movement BCI evaluation	Treat late retrospective accuracy separately from contemporaneous decoding
+L3-302	arXiv abstract 1103.4039v1	Left invertibility of discrete-time linear systems with quantized outputs and finite alphabet inputs, title also at L3-236	General input observability predates this exercise. Do not import the linear result for nonlinear empirical variances
+L3-304	arXiv abstract 2203.07338v2	Inverse online learning of decision policies from behavior	Known deterministic normalization is a different inference target

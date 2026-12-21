@@ -1,0 +1,171 @@
+{
+  "date_utc": "2026-12-21",
+  "role": "Follow-up metadata scoping after S117. Record all service returns, including unreviewed and irrelevant results. No priority inference. Full texts and abstracts used to limit interpretation are listed separately in catalog/controller_scope.tsv. First successful response per search. Query 14 retried after HTTP 429.",
+  "deduplication": "Exact lower-cased DOI or provider ID. Preprints retained separately. Prior search linked by DOI. Indices zero-based.",
+  "services": {
+    "epmc": "Europe PMC REST search, resultType=core",
+    "crossref": "works query.bibliographic, select DOI,title,abstract,published",
+    "arxiv": "export API search_query"
+  },
+  "received": 315,
+  "records": 305,
+  "prior_doi_match": 23,
+  "literature": [
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(\"brain computer interface\" OR \"brain machine interface\" OR BCI2000) AND TITLE_ABS:(\"gain adaptation\" OR \"moving average\" OR \"bias correction\" OR \"adaptive normalization\" OR \"normalization parameters\" OR \"velocity bias\" OR \"cursor bias\")",
+      "limit": 100,
+      "status": 200,
+      "total": 12,
+      "received": 12
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(EEG OR \"neural decoding\") AND TITLE_ABS:(\"information leakage\" OR \"target leakage\" OR \"label leakage\" OR \"data leakage\") AND TITLE_ABS:(trial OR temporal OR motor OR movement OR feedback OR \"brain computer\")",
+      "limit": 100,
+      "status": 200,
+      "total": 27,
+      "received": 27
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(EEG OR \"brain machine interface\" OR BCI2000 OR \"brain computer interface\") AND TITLE_ABS:(\"previous target\" OR \"target history\" OR \"previous cue\" OR \"previous label\" OR \"previous direction\" OR \"prior trial\") AND TITLE_ABS:(decoder OR decoding OR cursor OR motor)",
+      "limit": 100,
+      "status": 200,
+      "total": 5,
+      "received": 5
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(\"brain computer interface\" OR \"brain machine interface\" OR BCI2000) AND TITLE_ABS:(\"unsupervised adaptation\" OR \"online adaptation\" OR \"bias adaptation\") AND TITLE_ABS:(motor OR calibration)",
+      "limit": 100,
+      "status": 200,
+      "total": 15,
+      "received": 15
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(\"brain computer interface\" OR \"brain machine interface\" OR BCI2000) AND TITLE_ABS:(\"closed loop\" OR \"closed-loop\") AND TITLE_ABS:(\"confound\" OR \"artifact\" OR \"circularity\" OR \"sham\" OR \"contamination\") AND TITLE_ABS:(visual OR feedback OR online)",
+      "limit": 100,
+      "status": 200,
+      "total": 8,
+      "received": 8
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(\"brain computer interface\" OR \"brain machine interface\" OR BCI2000) AND TITLE_ABS:(\"label recovery\" OR \"inverse model\" OR \"inverse optimal control\" OR \"identifiability\" OR \"inverse reinforcement learning\" OR \"retrospective target\" OR \"intention estimation\" OR \"retrospective inference\")",
+      "limit": 100,
+      "status": 200,
+      "total": 9,
+      "received": 9
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(\"brain computer interface\" OR \"brain machine interface\" OR BCI2000) AND TITLE_ABS:(\"trial length\" OR \"response time\" OR \"trial duration\" OR \"movement duration\" OR \"stopping time\") AND TITLE_ABS:(motor OR cursor OR control)",
+      "limit": 100,
+      "status": 200,
+      "total": 33,
+      "received": 33
+    },
+    {
+      "service": "epmc",
+      "terms": "TITLE_ABS:(\"directional bias\" OR \"velocity bias\" OR \"neural drift\" OR \"baseline shift\" OR \"adaptive filtering\" OR \"nonstationarity\") AND TITLE_ABS:(\"cursor control\" OR \"BCI2000\" OR \"motor imagery BCI\")",
+      "limit": 100,
+      "status": 200,
+      "total": 3,
+      "received": 3
+    },
+    {
+      "service": "crossref",
+      "terms": "EEG online closed-loop cursor control BCI2000 adaptation normalization target code buffers velocity control prior trial",
+      "limit": 25,
+      "status": 200,
+      "total": 89319,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "brain computer interface label leakage EEG temporal confounding trial history offline motor decoding online",
+      "limit": 25,
+      "status": 200,
+      "total": 228482,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "sensorimotor rhythm BCI decoder normalization optimal adaptation calibration velocity bias intercept gain cursor",
+      "limit": 25,
+      "status": 200,
+      "total": 9061,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "brain machine interface decoder inverse control cursor trajectory estimate intended targets retrospective inference",
+      "limit": 25,
+      "status": 200,
+      "total": 141858,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "EEG BCI feedback duration stopping time classification confound outcome decoding trial duration",
+      "limit": 25,
+      "status": 200,
+      "total": 178119,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "input reconstruction left invertibility discrete finite alphabet switched linear system mode observability quantized output",
+      "limit": 25,
+      "status": 200,
+      "total": 177078,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "inverse online learning inferring labels adaptive learning observations model updates inverse bandit mechanistic identification",
+      "limit": 25,
+      "status": 200,
+      "total": 3029091,
+      "received": 25
+    },
+    {
+      "service": "crossref",
+      "terms": "unsupervised normalization label free sensorimotor rhythm BCI calibration bias balance prior drift stages",
+      "limit": 25,
+      "status": 200,
+      "total": 36716,
+      "received": 25
+    },
+    {
+      "service": "arxiv",
+      "terms": "all:\"brain computer interface\" AND all:\"label leakage\"",
+      "limit": 20,
+      "status": 200,
+      "received": 0
+    },
+    {
+      "service": "arxiv",
+      "terms": "all:\"brain computer interface\" AND all:\"trial history\"",
+      "limit": 20,
+      "status": 200,
+      "received": 0
+    },
+    {
+      "service": "arxiv",
+      "terms": "all:\"left invertibility\" AND all:\"quantized\"",
+      "limit": 20,
+      "status": 200,
+      "received": 2
+    },
+    {
+      "service": "arxiv",
+      "terms": "all:\"inverse online learning\"",
+      "limit": 20,
+      "status": 200,
+      "received": 1
+    }
+  ]
+}
