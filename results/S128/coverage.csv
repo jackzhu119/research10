@@ -1,0 +1,5 @@
+task,fs,files,people,minimum_uV,maximum_uV,max_drift,sidecar_affected,flat_channels,at_rail,outside,seconds,values,events,sidecar,matched_printed,missing_printed,extra_printed,matched_chain,missing_chain,extra_chain,outside_both,nominal_drift,block_printed,block_chain,integer_duration_fail,active,short,unsupported,nonfinite,valid,left,right,missing_pre
+ME,128,9,3,-629,778,6,9,0,0,0,1113,9117696,300,174,174,126,0,147,153,27,0,138,0,0,0,150,0,0,0,150,76,74,6
+ME,160,318,106,-713,846,8,3,0,0,0,39310,402534400,9554,9492,9492,62,0,9492,62,0,0,13,0,0,0,4777,0,0,0,4777,2395,2382,0
+MI,128,9,3,-615,801,6,9,0,0,0,1113,9117696,300,174,174,126,0,147,153,27,0,138,0,0,0,150,0,0,0,150,74,76,6
+MI,160,318,106,-700,846,8,3,0,0,0,39246,401879040,9536,9488,9488,48,0,9488,48,0,0,6,0,0,0,4768,1,0,0,4767,2405,2362,0

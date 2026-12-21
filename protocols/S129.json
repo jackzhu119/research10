@@ -1,0 +1,9 @@
+{
+ "experiment_id":"R10-S129",
+ "date_utc":"2026-12-21",
+ "question":"Why is the WFDB sidecar missing exactly a subset of EDF annotations? Is this a byte-position effect of the EDF+ serialization?",
+ "origin":"S128 across all unilateral tasks found 362 omitted events confined to 24 files and no extra events. Inspection of four subject examples suggests losses when the fractional character widths of timestamp and duration put the event text at one of the two byte positions of a 16-bit word. This hypothesis is post hoc for unilateral data. Original source of conversion not presumed.",
+ "fixed_prediction":"For an annotation T0, T1 or T2, predict loss if the letter T has odd zero-based byte position from the beginning of that second's EDF annotation signal. Inspect raw bytes without formatting reconstructed floats. Establish the equivalent rule for the fixed prefix. For each EDF and WFDB pair match by original printed timestamp rounded to nearest sample, duration rounded to samples and code. Do not change direction on failure. Include omitted and retained examples on both sides of the 100 s boundary.",
+ "external":"Before accessing the bilateral original files in this round, fix the held-out prediction for all 109 participants and runs 5,6,9,10,13,14. Same repository and participants, different files. S128 used only runs 3,4,7,8,11,12. Also audit both one-minute baseline runs without adapting the prediction. No lateral hand inference from bilateral codes. Keep any malformed files and ambiguous annotations explicit.",
+ "decision":"If a simple parity accounts for losses, characterize numerical-equivalence counterexamples by re-encoding TALs, compare to independent EDF readers and inspect public conversion sources. A predictive rule is not proof of which program generated the files. Close after the audit and return to independent real-drive validation."
+}

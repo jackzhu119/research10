@@ -1,0 +1,7 @@
+{
+  "fingerprint": "b8c474c4f496005ed9f0a0a251cefabc5681b25a00a6686acd0af77efc27ef0e",
+  "files": 654,
+  "records": 19690,
+  "retained": 9844,
+  "note": "SHA-256 of the ordered feature ledger. Full QC, features and ledger reside in private storage."
+}
