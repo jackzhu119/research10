@@ -1,8 +1,15 @@
 import numpy as np
 import unittest
-from extra_signal import covariances,protocol,epochs
+from extra_signal import state_field,covariances,protocol,epochs
 from mi_four import covs
 class Test(unittest.TestCase):
+    def test_shift(self):
+        a=np.random.default_rng(14).integers(0,256,(300,9),dtype='u1')
+        for loc in [0,18,21,55]:
+            expected=np.asarray([(int.from_bytes(row.tobytes(),'little')>>loc)&65535 for row in a])
+            got=state_field(a,[f'A 16 0 {loc//8} {loc%8}'],'A',16)
+            np.testing.assert_array_equal(got,expected)
+        with self.assertRaises(ValueError):state_field(a,['A 16 0 8 0'],'A',16)
     def test_cov(self):
         rng=np.random.default_rng(13)
         x=rng.normal(size=(10,14,100))

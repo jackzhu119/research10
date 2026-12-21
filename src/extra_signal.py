@@ -47,12 +47,23 @@ def protocol(y,k):
     return dict(n=len(y),groups=len(g),invalid=(np.sort(g,axis=1)!=np.arange(k)).any(1).sum(),
         types=len(u),peak=c.max(),word=hashlib.sha256(bytes(y.tolist())).hexdigest())
 
+def state_field(state,header,key,width):
+    """BCI2000 block layout is specified separately in every recording."""
+    fields,=[s.split() for s in header if s.startswith(key+' ')]
+    n,init,byte,bit=map(int,fields[1:])
+    stop=byte+(bit+n+7)//8
+    if n!=width or init!=0 or not 0<=bit<8 or not 0<=byte<stop<=state.shape[1]:
+        raise ValueError('Invalid state bounds')
+    z=np.zeros(len(state),dtype=np.uint32)
+    for j in range(byte,stop):
+        z|=state[:,j].astype(np.uint32)<<(8*(j-byte))
+    return ((z>>bit)&((1<<n)-1)).astype(int)
+
 def parse_tava(b):
     first=b[:200].splitlines()[0].decode('ascii')
     h=re.fullmatch(r'BCI2000V= 1.1 HeaderLen= (\d+) SourceCh= 280 StatevectorLen= 9 DataFormat= float32',first)
     if not h:raise ValueError('Unexpected header')
     stop=int(h[1]);txt=b[:stop].decode('latin1').splitlines()
-    assert 'StimulusCode 16 0 0 0' in txt and 'StimulusBegin 1 0 2 1' in txt
     def val(k):
         row,=[t for t in txt if ' '+k+'= ' in t]
         return row.split(' '+k+'= ')[1].split('//')[0].split()
@@ -67,11 +78,11 @@ def parse_tava(b):
     assert dt.itemsize==1129
     a=np.frombuffer(b,dtype=dt,offset=stop)
     state=a['state']
-    s=state[:,0].astype(int)+256*state[:,1].astype(int)
+    s=state_field(state,txt,'StimulusCode',16)
     assert set(s)==set(range(5)) and s[0]==s[-1]==0
     t=np.flatnonzero((s[1:]!=0)&(s[1:]!=s[:-1]))+1
     ends=np.flatnonzero((s[1:]==0)&(s[:-1]!=0))+1
-    pulse=(state[:,2]&2)>0
+    pulse=state_field(state,txt,'StimulusBegin',1)>0
     np.testing.assert_array_equal(np.flatnonzero(pulse[1:]&~pulse[:-1])+1,t)
     # P03 Se01 has one 2960 ms pulse. Retain native widths and check
     # predeclared support, without filling or relocating any samples.
