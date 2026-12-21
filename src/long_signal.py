@@ -103,9 +103,13 @@ def brandl_clocks(h,base,p):
 
 def brandl(base,p,folder):
     code=f'Brandl-{p:02}'
-    key=f'sourcedata/pp{p}.mat';src=base/code/key
-    ref=pd.read_csv(ROOT/'catalog/source_Brandl.csv').set_index('file').loc[key]
-    assert ref.dataset==code and 'sha256:'+sha(src)==ref.identity and src.stat().st_size==ref.bytes
+    # DepositOnce is authoritative. The NEMAR snapshot ends prematurely
+    # for pp16, so consume its full university copy only (S160a).
+    name=f'pp{p}.mat'
+    src=base/'Berlin'/name if p==16 else base/code/'sourcedata'/name
+    ref=pd.read_csv(ROOT/'results/S158/Brandl_primary.csv').set_index('file').loc[name]
+    assert sha(src)==ref.sha256 and src.stat().st_size==ref.bytes
+    assert ref.mirror_check==('exact_prefix' if p==16 else 'identical')
     files=[]
     with h5py.File(src) as h:
         records,links=brandl_clocks(h,base,p)
