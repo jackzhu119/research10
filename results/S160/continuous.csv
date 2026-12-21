@@ -1,0 +1,10 @@
+signal,method,accuracy,difference,units,cohort
+early,iid,90.0,4.524585938808762,5,main
+early,trained,90.0,3.582805644597272,5,main
+early,untrained,0.0,-1.4827072316842131,5,main
+pre,iid,60.0,0.045696686467072256,5,main
+pre,trained,65.0,0.07688432246329019,5,main
+pre,untrained,50.0,0.539960715216849,5,main
+task,iid,70.0,1.3532183734420236,5,main
+task,trained,70.0,0.7751687274194833,5,main
+task,untrained,0.0,-2.420090341985869,5,main

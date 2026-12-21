@@ -1,0 +1,5 @@
+part,n,runs,people,trials,pairs,violations,perfect,extra_ticks,clock_pairs,clock_violations,clock_perfect,min_interval,max_interval,min_after_final,unique_schedules
+0,71,1,1,71,35,3,0,9,34,6,0,7.079,40.983,17.583,1
+0,72,15,15,1080,540,0,15,152,522,80,2,7.04,113.328,9.442,5
+1,71,5,4,355,175,45,0,35,167,18,1,7.039,52.969,10.771,5
+1,72,91,16,6552,3276,0,91,1018,3120,576,6,7.037,433.788,9.76,44
