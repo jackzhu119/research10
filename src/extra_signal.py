@@ -79,10 +79,17 @@ def parse_tava(b):
     a=np.frombuffer(b,dtype=dt,offset=stop)
     state=a['state']
     s=state_field(state,txt,'StimulusCode',16)
-    assert set(s)==set(range(5)) and s[0]==s[-1]==0
+    assert set(s)==set(range(5)) and s[-1]==0
     t=np.flatnonzero((s[1:]!=0)&(s[1:]!=s[:-1]))+1
     ends=np.flatnonzero((s[1:]==0)&(s[:-1]!=0))+1
+    # P08 file 1 opens with an already nonzero state, without a start
+    # pulse. Represent separately from observed onsets with full support.
+    opening=int(ends[0]) if s[0] else 0
+    if opening:
+        assert opening<t[0]-1000
+        ends=ends[1:]
     pulse=state_field(state,txt,'StimulusBegin',1)>0
+    assert not pulse[0] and len(t)==len(ends)
     np.testing.assert_array_equal(np.flatnonzero(pulse[1:]&~pulse[:-1])+1,t)
     # P03 Se01 has one 2960 ms pulse. Retain native widths and check
     # predeclared support, without filling or relocating any samples.
@@ -90,7 +97,7 @@ def parse_tava(b):
     assert (np.diff(t)>=6000).all()
     y=s[t]-1
     x=a['x'][:,:32].T.copy().astype(float)*.0238419
-    return x,t,y,ends-t
+    return x,t,y,ends-t,opening
 
 def verify_blob(data,pin):
     if len(data)!=pin['bytes'] or hashlib.sha256(data).hexdigest()!=pin['sha256']:raise ValueError('Source digest')
@@ -113,7 +120,7 @@ def tava(base,p,folder):
                 dat,=inner.namelist()
                 b=inner.read(dat)
             ref=pins[key+'/'+dat];verify_blob(b,ref)
-            x,t,y,width=parse_tava(b)
+            x,t,y,width,opening=parse_tava(b)
             del b,blob
             other=root/f'sub-{p}/ses-{day-1}/eeg'
             files=list(other.glob('*events.tsv'))
@@ -125,11 +132,11 @@ def tava(base,p,folder):
                 np.testing.assert_array_equal(info.trial_type,np.array(['rest','right_hand','right_elbow_flexion'])[y[y<3]])
                 np.testing.assert_array_equal(info.value,np.array([1,3,2])[y[y<3]])
             else:assert p in (2,3) and day==1 and dat=='HS001R01.DAT'
-            v=epochs(x,1000,t,[('pause',5.,6.)]);v.update(y=y,cue=t,width=width,fs=1000)
+            v=epochs(x,1000,t,[('pause',5.,6.)]);v.update(y=y,cue=t,opening=opening,width=width,fs=1000)
             saved=write(folder,f'Tava-{p:02}-{day}',v)
             diag=dict(person=p,day=day,mapped=int(bool(files)),source_bytes=ref['bytes'],source_digest=ref['sha256'],
                   first=t[0]/1000.,minimum=np.diff(t).min()/1000.,maximum=np.diff(t).max()/1000.,
-                  shorter=(width<3000).sum(),longer=(width>3000).sum(),min_width=width.min(),max_width=width.max(),
+                  opening=opening,shorter=(width<3000).sum(),longer=(width>3000).sum(),min_width=width.min(),max_width=width.max(),
                   gap3=np.diff(t[y<3]).max()/1000.,support=(x.shape[1]-t[-1])/1000.)
             out.append(dict(**diag,**saved,**protocol(y,4),**{'three_'+k:v for k,v in protocol(y[y<3],3).items()}))
     pd.DataFrame(out).to_csv(folder/f'Tava-{p:02}.csv',index=False)
