@@ -1,0 +1,5 @@
+day,phase,trials,checked,packets,unique,ordered,people
+1,calibration,3600,1800,900,3600,900,15
+1,feedback,2400,1200,600,2400,600,15
+2,calibration,3600,1800,900,3600,900,15
+2,feedback,2400,1200,600,2400,600,15
