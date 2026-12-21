@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-External-3",
+ "date_utc":"2026-12-21",
+ "scope":"Screen the publicly listed NEMAR catalogue retrieved via api.nemar.org/datasets with paginated offsets. Only inspect records plausibly relevant to motor execution or imagery. Record discovery data and reasoned decisions. A catalogue does not imply availability or subject independence. No contact or sharing of data.",
+ "priority":"Independent counterbalancing checks, continuous EEG with interpretable timing, adequate surrounding support for fixed post-action intervals, repeated within-person trials and documented trial order. Seek both protocol matches and negative controls with different balance units. Require release and original task evidence plus a usable licence. Distinguish BIDS mirrors, different tasks, overlapping people and previous R10 results. Use electrodes only as available. Do not infer intended task phase from file name alone. Avoid cross-person joins not supported in the release.",
+ "analysis":"Choose fixed physiological contrasts after source checks and before new neural data are scored. Conditional evaluation under a known schedule remains distinct from calibration and guessing from trial number. Capture exact event timing and verified training inputs in Drive. Charge each new result to its study and original people. No clinical extrapolation."
+}
