@@ -1,0 +1,7 @@
+dataset,offset,omitted,events,people,false,formula
+baseline,0,0,2,1,0,0
+baseline,1,1,218,109,0,2
+bilateral,0,0,19311,109,0,0
+bilateral,1,1,348,4,0,0
+unilateral,0,0,19328,109,0,0
+unilateral,1,1,362,4,0,0
