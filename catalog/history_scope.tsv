@@ -1,0 +1,12 @@
+search_row	access	evidence	domain_limit	decision
+21	PMC12110600	Real and imagined postmovement beta response with unimanual versus bimanual comparisons	Lateralization was not the primary focus, discussion notes possible distribution effects	Avoid identifying a universal motor signature from the fixed late cross-task contrast
+29	PMC9221354	Beta rebound as a hand motor-imagery classification feature	Different target than the next random cue	Do not claim post-trial class readout as new
+31	Europe PMC abstract 10.1016/j.jneumeth.2013.03.026	System-paced three-channel during and post imagery BCI	Study uses post imagery features for choosing controls	Strong established precedent for decoding signals after nominal task
+32	Europe PMC abstract 10.1016/j.clinph.2013.05.006	Unilateral foot imagery classification by beta rebound	Effectors differ	Lateral information precedent
+34	Europe PMC abstract 10.1016/j.clinph.2008.09.027	Post-imagery single-trial Laplacian beta switch	Foot versus rest scope	Not a novel filter
+39	Europe PMC abstract 10.1016/j.clinph.2012.01.013	Beta rebound may also accompany withheld movements	Does not identify cause here	Do not infer completed motor action or cortical origin
+55	Europe PMC abstract 10.1162/neco_a_00474	Data-space and bias adaptation in EEG	Adaptation may outperform shifting the bias	Compare against recentring and keep separate the value of counting constraints
+56	Europe PMC abstract 10.1109/TBME.2010.2093133	Unsupervised adaptive LDA in MI including online tests	Algorithm not reproduced from abstract	Use transparent running mean and complete packet controls. No novelty claim on bias adaptation itself
+153	PMC12061888 via Europe PMC title match to peer-reviewed 10.3389/fnins.2025.1547916	MEG button presses. With separation at least 15 s, beta returned to baseline about 4 to 5 s after movement	Do not export the exact timing to a different task or to EEG	Long carryover and baseline effects are known. Check overlap and prohibit attributing a past-only prediction to next intent
+335	PMC5391120	P300 learning from label proportions, two mixtures with different proportions	Our complete groups all have the same class proportions	Keep known balance as a deployment assumption. No claim of first BCI use
+388	arXiv abstract	Dispute of temporal-correlation attribution in visual EEG	Visual paradigm differs and correlation does not imply use	Use shifted and non-paired controls before causal claims

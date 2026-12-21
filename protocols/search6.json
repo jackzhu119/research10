@@ -1,0 +1,114 @@
+{
+ "date_utc": "2026-12-21",
+ "purpose": "targeted search only. Not a systematic review or proof of priority.",
+ "queries": [
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(\"previous trial\" OR \"preceding action\" OR \"previous movement\" OR \"trial history\") AND TITLE_ABS:(\"decoding\" OR \"electroencephalography\" OR \"EEG\" OR \"beta rebound\") AND TITLE_ABS:(motor OR movement OR action)",
+   "returned": 21
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(\"post-movement beta\" OR \"postmovement beta\" OR \"beta rebound\" OR \"beta synchronization\") AND TITLE_ABS:(\"BCI\" OR \"brain-computer interface\" OR \"motor imagery\" OR decoding)",
+   "returned": 20
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(\"EEG\" OR \"electroencephalography\") AND TITLE_ABS:(\"stimulus sequence\" OR \"sequence learning\" OR \"pre-stimulus\" OR \"prestimulus\") AND TITLE_ABS:(\"predictability\" OR \"confound\" OR \"carryover\") AND TITLE_ABS:(motor OR decoding)",
+   "returned": 4
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(\"EEG\" OR \"BCI\") AND TITLE_ABS:(\"bias adaptation\" OR \"unsupervised adaptation\" OR \"covariate shift\" OR \"re-centering\" OR \"moving average\") AND TITLE_ABS:(\"sensorimotor\" OR \"motor imagery\")",
+   "returned": 16
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(\"permuted block\" OR \"block randomization\") AND TITLE_ABS:(\"prediction\" OR \"imbalance\" OR \"guess\")",
+   "returned": 59
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(\"Bayesian\" OR \"joint classification\" OR \"ordered\" OR \"sequence\") AND TITLE_ABS:(\"class proportions\" OR \"label proportions\" OR \"without replacement\") AND TITLE_ABS:(prediction OR classification OR decoding)",
+   "returned": 8
+  },
+  {
+   "engine": "crossref",
+   "text": "EEG motor imagery BCI post movement beta rebound decoding laterality class carryover next trial",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "previous movement bias next choice beta rebound anticipation pre-stimulus motor EEG MEG",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "decoding sequence of cues EEG confound previous trials random permutation prestimulus trial order",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "EEG BCI motor imagery online discriminant adaptive bias unsupervised mean shift drift updating class means",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "multi-class motor imagery BCI calibration probability uncertainty decoding Riemannian alignment tangent space covariate shift",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "joint Bayesian classification without replacement known class counts dynamic programming sequential inference unknown class bias label constraints",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "conditional likelihood eliminate nuisance location shift classification matched sets order permutation randomization inference",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "Bayesian speaker adaptation unsupervised classification integrate mean shift unknown nuisance parameters online sequence recognition",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "brain computer interface training label proportions unsupervised sequence protocol target priors P300",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "neural decoding leakage predictable task design pseudo-random labels trial time information motor imagery",
+   "returned": 30
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"motor imagery\" AND (all:\"trial order\" OR all:\"confound\" OR all:\"temporal leakage\" OR all:\"carryover\"))",
+   "returned": 5
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"brain-computer interface\" AND (all:\"unsupervised adaptation\" OR all:\"label proportions\" OR all:\"bias adaptation\" OR all:\"mean shift\"))",
+   "returned": 4
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"classification\" AND (all:\"class constraints\" OR all:\"class proportions\" OR all:\"label proportions\") AND (all:\"online\" OR all:\"sequential\" OR all:\"Bayesian\"))",
+   "returned": 4
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"EEG\" AND (all:\"temporal confound\" OR all:\"block design\" OR all:\"randomization\" OR all:\"previous trial\"))",
+   "returned": 55
+  }
+ ],
+ "limits": {
+  "arxiv": 55,
+  "epmc": 100,
+  "crossref": 30
+ },
+ "key": "first exact title, then lowercase DOI when available",
+ "raw": 495,
+ "unique": 441
+}
