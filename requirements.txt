@@ -4,3 +4,4 @@ pandas==2.2.3
 requests==2.34.2
 h5py==3.16.0
 sympy==1.14.0
+pyedflib==0.1.42
