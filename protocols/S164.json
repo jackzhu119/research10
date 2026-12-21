@@ -1,0 +1,9 @@
+{
+ "experiment_id":"R10-S164",
+ "date_utc":"2026-12-21",
+ "question":"Do primary source clocks match the apparent three-way or long-interval two-way groups in three new external datasets?",
+ "Tavakolan":"PLOS ONE 10.1371/journal.pone.0174161, Dryad 10.5061/dryad.6qs86, data via Zenodo 18967205, NEMAR nm000151 v1.0.4. 46 BIDS EEG event tables for 48 DAT files. Source presence of two differently named sessions to check. Publication analyses 3 classes, loader describes a fourth. Inspect actual BCI2000 state changes, exact slot and header mappings, data dimensions, session identities, duplicates, temporal coverage. Never create virtual trial history by collapsing non-primary classes unexamined. Verify archives, compressed streams and all native DAT bytes against independent pins. If four actual classes, preserve those and also check the public projection.",
+ "ShinA":"Shin et al. IEEE TNSRE 10.1109/TNSRE.2016.2628057. Public NEMAR nm000267 v1.2.0 source MAT pairs. Imagery EEG only. Match native markers to the three imagery sessions per person, with high-precision timing accounting for any grid differences and no NIRS-dependent inputs. Document source preprocessing and limitations on absolute timing.",
+ "Vagaja":"Embodiment-primed MI training in VR, Zenodo 10.5281/zenodo.8086086 and NEMAR nm000292 v1.0.1. Verify original near-21-second spacing, source subject mapping and nominal order. Preserve the distinction between prompts, feedback, actual movement and rest. Audit all imagery runs and do not pool people across sources.",
+ "scope":"First derivative table per dataset, source descriptions, MOABB loaders and public manifest structure inspected. No classifier or physiological results seen. This stage is a structural check. Stage-specific algorithms, membership, windows, controls and hypotheses are to be frozen separately before scoring. All research source data private in Drive. Do not publish subject-level inputs."
+}
