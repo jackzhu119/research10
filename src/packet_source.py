@@ -23,6 +23,7 @@ class Example:
     packets:list
     prompt:np.ndarray
     initial:np.ndarray
+    edge:object=None
     def fields(self):
         return dict(dataset=self.dataset,person=self.person,visit=self.visit,group=self.group,axis=self.axis,task=self.task,route=self.route)
     def engine(self):return Clocks(self.packets,self.route,self.initial)
@@ -39,12 +40,12 @@ def synth(seed,route):
     x=right-left
     y=-amp[:,:,2:4].sum(-1) if route=='HV' else -(left+right)
     latent=np.stack([x,y],axis=2)[:,:,:d]
-    h=Axes(route=route);packets=[]
+    h=Axes(route=route);packets=[];edge=[]
     for raw,k in zip(latent,cmd,strict=True):
-        _,tick=simulate(raw,h.affine())
+        side,tick=simulate(raw,h.affine());edge.append(side)
         if tick<0:raise ArithmeticError('Degenerate synthetic history')
         packets.append(raw[:tick].copy());h.consume(k,packets[-1])
-    return Example('Simulated',seed,1,1,'LR' if route=='H' else '2D','independent',route,packets,cmd,DEFAULT)
+    return Example('Simulated',seed,1,1,'LR' if route=='H' else '2D','independent',route,packets,cmd,DEFAULT,np.array(edge))
 
 def examples(job):
     base,correction,ds,p=job
@@ -58,14 +59,14 @@ def examples(job):
             a=b.projected('C')
             ix=a.run==1
             yield Example(ds,p,b.visit,b.part,b.axis,b.task,'H' if b.dim==1 else 'HV',
-                       a.x[:ix.sum()],a.command[ix],b.initial())
+                       a.x[:ix.sum()],a.command[ix],b.initial(),b.actual[ix])
         return
     it=stieger(base,p,correction) if ds=='Stieger' else kim(base,p)
     for b in it:
         rep,rule=law(b)
         a=b.project(rep);ix=b.run==1
         sample='Kim_practice' if ds=='Kim' and b.visit==1 and b.group==1 else ds
-        yield Example(sample,p,b.visit,b.group,b.axis,b.task,rule[1],a.x[:ix.sum()],a.command[ix],DEFAULT)
+        yield Example(sample,p,b.visit,b.group,b.axis,b.task,rule[1],a.x[:ix.sum()],a.command[ix],DEFAULT,b.actual[ix])
 
 def jobs(base,correction):
     for ds,n in [('Stieger',62),('Forenzo',25),('Kim',37)]:
