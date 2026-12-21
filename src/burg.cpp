@@ -32,7 +32,8 @@ inline double integrate(const Basis& band, const double *a,double power){
     }
     return res*(3./B)*(2./1000.);
 }
-double estimate(const float *x,int mode,double *others=nullptr){
+template<typename Sample>
+double estimate(const Sample *x,int mode,double *others=nullptr){
     double f[N],b[N],a[P+1]={1.0},copy[P+1];
     double mu=0, beta=0, power=0;
     if(mode==1 || mode==2){
@@ -105,4 +106,10 @@ extern "C" void evaluate_triad(const float *data,const int64_t *pos,
         out[3*k]=out[3*k+2]=std::numeric_limits<double>::quiet_NaN();
         out[3*k+1]=estimate(data+pos[k],mode,out+3*k);
     }
+}
+
+extern "C" void evaluate_f64(const double *data,const int64_t *pos,
+                              int count,int mode,double *out){
+    #pragma omp parallel for schedule(static)
+    for(int k=0;k<count;k++)out[k]=estimate(data+pos[k],mode);
 }
