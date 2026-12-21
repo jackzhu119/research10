@@ -1,0 +1,4 @@
+analysis,identifiers,clusters,files,unique_files,events,unique_events,repeated_rows,training,held,held_unique,within_train_leak,any_train_leak,conflicting_labels
+all_as_released,19,16,456,408,14431,12988,2352,3607,10824,9931,356,712,0
+primary_disjoint,14,14,336,336,10736,10736,0,2685,8051,8051,0,0,0
+components_exclude_self_copy,18,16,432,402,13705,12796,1818,3429,10276,9739,0,356,0

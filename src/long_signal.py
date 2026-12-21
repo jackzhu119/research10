@@ -136,7 +136,12 @@ def finish(base,key,folder,dest):
             assert v['task'].shape==v['pre'].shape==v['early'].shape==(r.n,13,13)
             seen.update(v['digest'])
     print(key,len(seen),int(t.n.sum()),'unique and total')
-    if len(seen)!=t.n.sum():raise ValueError('Repeated segments require a source check')
+    if len(seen)!=t.n.sum():
+        if key!='NET' or len(seen)!=12988 or t.n.sum()!=14431:raise ValueError('Repeated segments require a source check')
+        # S159a retains contaminated source files for the archive, and locks
+        # disjoint subjects for inference independently of their performance.
+        from net_identity import check
+        check(base,base/'NetCheck',dest)
     t.to_csv(folder/'receipts.csv',index=False)
     if key=='Brandl':
         publish(t,dest,'Brandl')
