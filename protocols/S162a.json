@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S162-short-record",
+ "date_utc":"2026-12-21",
+ "trigger":"Input validation stopped before localization. S106R05 has four source cues, leaving three matched targets. There are 1269 runs with 14 targets and two others with 12 and 21 targets. Three observations cannot supply two equal-length crops with two edges each.",
+ "action":"Preserve every real interval. Count a 50 percent tied abstention at every endpoint for that one four-cue run, with no contribution to phase margin. Also report means when that run is omitted within S106. No subject exclusion, override of crop, tuning or imputation."
+}

@@ -22,7 +22,7 @@ from stats_common import describe,holm
 
 def features(x,fs,t):
     """One stream. No label or nominal origin required."""
-    if x.shape[0]!=17 or fs!=160 or len(t)<8:raise ValueError
+    if x.shape[0]!=17 or fs!=160 or len(t)<4:raise ValueError
     current=t[1:]
     if np.min(np.diff(t))<8.2*fs:raise ValueError
     v={}
@@ -82,6 +82,7 @@ def get(archive,base,folder):
     print(d.groupby('task').agg(runs=('n','size'),n=('n','sum'),lead=('lead','min'),last=('last_end','min')))
 
 def localize(x,lag):
+    if len(x)<6:return dict(accuracy=50.,margin=0.,n=len(x),crop=0)
     v=score(masked(x,2),2)
     phase=(np.arange(2)+1+lag)%2
     return dict(accuracy=50*sum(fraction(a,j) for a,j in zip(v,phase)),
@@ -102,7 +103,12 @@ def outcomes(folder):
 def test(folder,dest):
     dest.mkdir(exist_ok=True,parents=True)
     t=pd.DataFrame(outcomes(folder))
+    short=t[t.crop==0]
+    assert len(short)==15 and (short.person==106).all() and (short.run==5).all() and (short.n==3).all()
     t.to_csv(folder/'scores.csv',index=False)
+    fields=['task','signal','method']
+    v=t[t.crop>0].groupby(['person']+fields).accuracy.mean().groupby(level=fields).mean()
+    v.to_csv(dest/'supported.csv')
     u=t.groupby(['person','task','signal','method'])[['accuracy','margin','n','crop']].mean().reset_index()
     assert len(u)==106*4*5*3
     tests=[];table=[]

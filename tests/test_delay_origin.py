@@ -17,4 +17,5 @@ class Delay(unittest.TestCase):
         x=np.array([1.,1.,0.,0.,1.,1.,0.,0.,1.,1.])[:,None]
         self.assertEqual(localize(x,0)['accuracy'],100)
         self.assertEqual(localize(x,1)['accuracy'],0)
+        self.assertEqual(localize(x[:3],0)['accuracy'],50)
         self.assertEqual(localize(x*0,1)['accuracy'],50)
