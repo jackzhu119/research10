@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S160-source-amendment",
+ "date_utc":"2026-12-21",
+ "trigger":"Before any EEG scoring the 16th Brandl MAT failed to open. The NEMAR v1.0.7 copy has the SHA256 in its own source manifest, size 644087808, but internal file length 688791303. The author archive TU Berlin 10.14279/depositonce-9827.2 lists 688791303 bytes for this exact file.",
+ "action":"Read the full file from DepositOnce, require a match with the registry checksum and the entire NEMAR byte prefix. Compare the other 15 using source checksums and independent SHA256. Preserve both the shortened and the authoritative source in Drive, use only the intact file for analysis. No edits to trials or hypotheses."
+}
