@@ -1,0 +1,178 @@
+doi,title,publisher
+10.82901/nemar.nm000137.v1.2.0,"Classical motor imagery dataset with left hand, right hand, and rest",NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000299.v1.1.0,WRCC2023_MI_C: Three-class motor imagery dataset from the World Robot Contest 2023 (MI-C),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000306.v1.1.0,Jia2019: Motor-imagery EEG dataset for stroke patients (Jia 2019),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm001695,A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm001208,EEG datasets of stroke patients,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000338,Lee et al. 2019 (Motor Imagery) — EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000339,Stieger et al. 2021 — Continuous sensorimotor rhythm based brain computer interface learning in a large population,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000335,Sensory-guided joint-learning MI-BCI study,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm001411,EEG-fMRI Dataset for A Whole-Brain EEG-Informed fMRI Analysis Across Multiple Motor Conditions,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.on008859,EEG MI-BCI Multidirectional Mouse Cursor Dataset - OpenBCI recordings,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000347.v1.0.5,Shi et al. 2025 — HEFMI-ICH: a hybrid EEG-fNIRS motor imagery dataset for brain-computer interface in intracerebral hemorrhage,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.5281/zenodo.23679730,CCRR: Selective error correction through calibrated fusion and routing for cross-session motor-imagery EEG decoding — source data and original implementation,Zenodo
+10.5281/zenodo.23665650,Weibo2014 left hand vs right hand motor imagery EEG classification dataset,Zenodo
+10.82901/nemar.nm000335.v1.0.0,Wang2026: Sensory-guided joint-learning MI-BCI study from Wang et al. (2026),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000295.v1.0.1,Kodera2023: Left/right-hand motor-imagery EEG dataset,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000325.v1.0.1,Wang2025: Four-class motor imagery dataset (ZJU-MI-EEG / MI4),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000237.v1.1.0,7-day motor imagery BCI EEG dataset from Zhou et al 2021,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000139.v1.0.3,BNCI 2014-001 Motor Imagery dataset,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000146.v1.0.3,Motor Imagery dataset from Weibo et al 2014,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000177.v1.0.5,Multi-session longitudinal motor imagery EEG dataset (Kumar et al. 2024),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000312.v1.0.0,Alawieh2025: Motor-imagery BCI dataset with transcutaneous spinal stimulation,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000297,WRCC2023_MI_A: WRCC2023 MI-A three-class motor imagery dataset,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000298,WRCC2023_MI_B: Three-class motor imagery dataset (MI-B) of the BCI competition WRCC2023,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000296,MIMED2024: Motor Imagery MIMED dataset from Wirawan et al. 2024,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.5281/zenodo.23093817,HUST-HandRaiseMI: An EEG Dataset for Left-Hand and Right-Hand Raising Motor Imagery,Zenodo
+10.82901/nemar.nm000274,BEETL Competition 2021 Motor Imagery Dataset B — transfer learning benchmark,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000246,Multi-day MI-BCI dataset (WBCIC-SHU) from Yang et al 2025,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000220,BEETL Competition 2021 Motor Imagery Dataset A — transfer learning benchmark,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000209,Motor imagery + spatial attention dataset from Forenzo &amp; He 2023,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000156,Hybrid EEG-fNIRS MI dataset for ICH from Shi et al 2025,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000115,Zhou2016,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.5281/zenodo.5882499,Motor-Imagery EEG Dataset During Robot-Arm Control,Zenodo
+10.5281/zenodo.20727885,A Harmonized Multi-Dataset EEG Benchmark for Cross-Hardware Generalization,Zenodo
+10.5281/zenodo.7664068,Physiological Signals During Motor Imagery Brain-Computer Interface Training Using Virtual Reality and Haptics,Zenodo
+10.57760/sciencedb.30795,SEFMEID: A Synchronous EEG-fNIRS Motor Execution and Imagery Dataset,Science Data Bank
+10.5281/zenodo.18288104,A Human Motor Imagery EEG Dataset Covering Diverse Cognitive States and Neural Response Patterns,Zenodo
+10.82901/nemar.nm000172.v1.0.3,High-gamma dataset described in Schirrmeister et al. 2017,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000141.v1.0.2,Motor execution dataset from Wairagkar et al 2018,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000348.v1.0.2,Yang et al. 2025 — A multi-day and high-quality EEG dataset for motor imagery brain-computer interface,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000142.v1.0.1,Ear-EEG motor execution dataset from Wu et al 2020,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.7910/dvn/gh74zg,Cross-Session Motor Imagery EEG dataset,Harvard Dataverse
+10.6084/m9.figshare.31939692.v1,Single-Session Motor Imagery EEG Sample (WBCIC-MI Subset),figshare
+10.21227/0532-g541,"""bci 2a\/2b""",IEEE DataPort
+10.5281/zenodo.18988317,Zhou2020 — 7-day motor imagery BCI EEG dataset (repackaged),Zenodo
+10.5281/zenodo.18970792,"GuttmannFlury2025 — Eye-BCI multimodal dataset: Motor Imagery (re-hosted from Synapse, EEG converted to BDF)",Zenodo
+10.60809/drum.24465871,Motor and Speech Imagery EEG Dataset,University of Malta
+10.17632/msgzn862ns.1,EEG signals of KMI levels of the right and left hands,Mendeley Data
+10.17632/rz2jhpvhp3.2,EEG MI-BCI Multidirectional Mouse Cursor Dataset (Open-BCI Ultra cortex mark-IV),Mendeley Data
+10.17632/x8psbz3f6x,MILimbEEG: An EEG Signals Dataset based on Upper and Lower Limb Task During the Execution of Motor and Motorimagery Tasks,Mendeley
+10.6084/m9.figshare.2061654.v2,three-class motor imagery EEG data.zip,figshare
+10.17632/zs25xxjkm9,MIMED,Mendeley Data
+10.17632/c92c2n5t34,EEG MI-BCI Multidirectional Mouse Cursor Dataset,Mendeley Data
+10.17632/zgtryg9wvg,EEG MI-BCI Mouse Cursor Dataset,Mendeley Data
+10.5281/zenodo.15454355,A Multi-Session EEG Dataset of Longitudinal Motor Imagery BCI Training with Transcutaneous Spinal Stimulation in Able-Bodied and Spinal Cord Injury Participants,Zenodo
+10.17632/z8y3tctjc6,Supernumerary BCI dataset: exploring the imagination of a third arm using BCI,Mendeley Data
+10.5522/04/28156016,Longitudinal ALS EEG Dataset for Motor Imagery Studies,University College London
+10.21227/katb-zv89,BCI Competition 2008–Graz data set A,IEEE DataPort
+10.5281/zenodo.8086085,Electrophysiological Signals of Embodiment and MI-BCI Training in VR,Zenodo
+10.6084/m9.figshare.14602872.v1,rawData.zip,figshare
+10.6084/m9.figshare.14602872.v2,Multiday motor imagery with and without feedback,figshare
+10.12751/g-node.hmzqun,Left and right hand motion imagination experiment data set,G-Node
+10.21227/vs5z-s224,EEG dataset of 7-day Motor Imagery BCI,IEEE DataPort
+10.6084/m9.figshare.2061654.v1,data.zip,figshare
+10.82901/nemar.nm000308,NeuroTUMBCI2025: Motor imagery dataset from the neuroTUM 2024 Cybathlon BCI,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000315.v1.1.0,Shin2022: Closed-loop 1D left/right motor imagery EEG dataset (live recordings),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000294,Farabbi2020: Motor-Imagery EEG dataset during robot-arm control,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000307,Perdikis2018: CNBI EPFL Cybathlon BCI-race motor-imagery dataset,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000158,"Liu, Lv et al. 2023 — EEG datasets of stroke patients (motor imagery)",NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000250,Dreyer et al. 2023 — A large EEG database with users' profile information for motor imagery brain-computer interface research,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm001650,A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.5281/zenodo.25153035,"Information-time audit for cross-session motor imagery EEG decoding: software, data splits and results",Zenodo
+10.82901/nemar.nm001507,"A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State",NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm001372,Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.5281/zenodo.25149255,"Cross-Session Non-Stationarity in Motor-Imagery BCI: Geometric Structure, Decoder-Relevant Shift, and a Past-Only Benchmark (code and result tables)",Zenodo
+10.5281/zenodo.25107741,"Code, trained models and result tables for ""Is a shared training recipe neutral? An augmentation, the classification head and cue-locked signal in a preregistered comparison of motor-imagery EEG decoders""",Zenodo
+10.5281/zenodo.23858553,Hand-Closure Motor Imagery EEG Dataset for Training and Closed-Loop Control of a Pneumatic Rehabilitation Glove,Zenodo
+10.5281/zenodo.24967884,Data and code for: Motor imagery EEG brain-computer interfaces: are participants ranked the same way by two different processing pipelines? An exploratory study,Zenodo
+10.14279/depositonce-9827.2,BCI under distraction: Motor imagery in a pseudo realistic environment,Technische Universität Berlin
+10.6084/m9.figshare.30747806.v5,HS Stroke dataset: an upper-limb motor imagery EEG dataset of chronic stroke patients,figshare
+10.5281/zenodo.22885170,Preprocessed EEG epochs and analysis code for a motor imagery leakage study,Zenodo
+10.5281/zenodo.24338232,Three-channel EEG recordings during cued relaxation and right-hand motor imagery with analysis code,Zenodo
+10.18112/openneuro.ds007221.v1.0.3,Cross-Environment Multi-Paradigm Motor Imagery EEG Dataset,OpenNeuro
+10.5281/zenodo.23958218,Participant-Level Results and Trial-Level Predictions for Cross-Dataset Motor Imagery EEG Decoding Using Euclidean Alignment,Zenodo
+10.82901/nemar.on004362,EEG Motor Movement/Imagery Dataset,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.6084/m9.figshare.34857147.v1,Screening and Data Extraction Workbook for a Scoping Review in AI-Driven EEG Motor Imagery Brain-Computer Interfaces for Post-Stroke Rehabilitation,figshare
+10.5281/zenodo.23665510,AlexMI right hand vs feet motor imagery EEG classification dataset,Zenodo
+10.6084/m9.figshare.34516350,EEG Dataset of Affected-Hand Motor Imagery Training with Robotic Feedback in 20 Stroke Participants: First and Last Sessions,figshare
+10.82901/nemar.nm000270,Liu et al. 2025 — Lower limb motor imagery EEG dataset based on the multi-paradigm and longitudinal-training of stroke patients (Tianjin University),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000318,Batista2022: Motor-imagery EEG during NeuRow VR/haptics BCI training,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.on007327,Basketball Motor Imagery EEG Dataset,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000305,NETBCI2026: NETBCI: longitudinal right-hand motor imagery vs rest BCI training,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000309,PardoGarcia2026: Mu/beta motor-imagery EEG in chronic MCA stroke and healthy controls,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000233,BCI Competition 2020 Track 4 — Upper-limb grasping motor imagery,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000316,IMUMIA2026: Multi-paradigm motor-imagery EEG dataset (IMU-MI_A),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000148,Motor imagery BCI dataset with pupillometry augmentation,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.12751/g-node.r1qcqe,Resting-state and continuous motor imagery EEG from stroke and control participants,G-Node
+10.82901/nemar.nm000292,Vagaja2023: Motor-imagery EEG during embodiment-primed MI-BCI training in VR,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000327,Leeuwis2021: Left- vs right-hand motor-imagery EEG dataset,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000328,MILimbEEG: Motor and motor-imagery limb EEG dataset (MILimbEEG),NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.17605/osf.io/tq4u8,Introducing an In-Ear EEG Dataset Recorded During a Binary Motor Imagery Task,OSF
+10.5281/zenodo.23086388,"Per-subject results, analysis code and verification scripts for ""Session Alignment Placement and Sparse Representation-Based Classification in Cross-Session Motor Imagery EEG Decoding: A Two-Dataset Comparison""",Zenodo
+10.5281/zenodo.21969321,"Supplementary data and verification scripts for ""A Controlled Decomposition of Cross-Session Transfer in Motor-Imagery EEG Decoding""",Zenodo
+10.82901/nemar.on005342,EEG data offline and online during motor imagery for standing and sitting,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.on004022,Multimodal EEG and fNIRS Biosignal Acquisition during Motor Imagery Tasks in Patients with Orthopedic Impairment,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.on003810,Motor Imagery vs Rest - Low-Cost EEG System,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.on002338,A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP2,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.on002336,A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000329,Brandl et al. 2020 — Motor Imagery Under Distraction: An Open Access BCI Dataset,NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.82901/nemar.nm000265,"Guttmann-Flury et al. 2025 (Motor Imagery) — Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms",NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)
+10.5281/zenodo.22848293,"Result files for ""Annealed Search over Directed-Acyclic-Graph Ensembles for Subject-Specific Motor-Imagery EEG Decoding""",Zenodo
+10.5281/zenodo.17561968,EEG-Based Dataset Explicitly Targets the Transitions between Sitting and Standing for Exploring Neural Activation Patterns in Motor Imagery and Execution,Zenodo
+10.5281/zenodo.21470455,EEG Dataset for Grip-Force-Level Motor Imagery,Zenodo
+10.6084/m9.figshare.33173546.v3,<i>A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions</i>,figshare
+10.6084/m9.figshare.33440344.v1,"A multi-paradigm EEG dataset for visual motor imagery of driving, home automation and hand movement for BCI",figshare
+10.5522/04/33353229,"An Online Multi-session, Multi-model Dataset during EEG Motor Imagery",University College London
+10.57760/sciencedb.34326,MIND：A Multimodal fNIRS-EEG Dataset for Unilateral Limb Motor Imagery,Science Data Bank
+10.5281/zenodo.17629949,EEG-Based Dataset Explicitly Targets the Transitions between Sitting and Standing for Exploring Neural Activation Patterns in Motor Imagery and Execution [Preprocessed Dataset],Zenodo
+10.5281/zenodo.21969322,"Supplementary data and verification scripts for ""Session Alignment, Not Its Geometry: Cross-Session Sparse Representation-Based Classification of Motor-Imagery EEG""",Zenodo
+10.5281/zenodo.20155398,32-Channel Four-Class Motor Imagery EEG Dataset from 13 Healthy Right-Handed Young Participants,Zenodo
+10.5281/zenodo.20599605,"EEG Motor Imagery — CNN Feature Vectors, Average FFT (BCI2000, 109 Subjects)",Zenodo
+10.5281/zenodo.20599236,"EEG Motor Imagery — Processed Segment Data (BCI2000, 109 Subjects)",Zenodo
+10.6084/m9.figshare.33140315.v1,SDU-MI: An EEG Dataset for Eight-Class Motor Imagery Decoding,figshare
+10.6084/m9.figshare.28652463,Motor imagery EEG microstates are influenced by alpha power,Taylor & Francis
+10.34740/kaggle/dsv/18377359,Dual-Paradigm SSVEP and Motor Imagery EEG Dataset,Kaggle
+10.57760/sciencedb.41373,Impact of Movement Amplitude in Dynamic Visual Cues on Motor Imagery Ability and BCI Classification,Science Data Bank
+10.6084/m9.figshare.30509165.v11,A multi-paradigm and longitudinal EEG dataset including the “sixth-finger” and “affected-hand” motor imagery of stroke patients,figshare
+10.6084/m9.figshare.30509165.v9,A multi-paradigm and longitudinal EEG dataset including the “sixth-finger” and “affected-hand” motor imagery of stroke patient,figshare
+10.18112/openneuro.ds002338.v2.0.0,A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and MRI acquisition during a motor imagery neurofeedback task: XP2,OpenNeuro
+10.18112/openneuro.ds002338.v1.0.0,"An open access, multi-modal human neuroimaging dataset for data integration: simultaneous EEG and MRI acquisition during a motor imagery neurofeedback task: XP2",OpenNeuro
+10.18112/openneuro.ds002336.v2.0.0,A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and MRI acquisition during a motor imagery neurofeedback task: XP1,OpenNeuro
+10.18112/openneuro.ds002336.v1.0.0,"An open access, multi-modal human neuroimaging dataset for data integration: simultaneous EEG and MRI acquisition during a motor imagery neurofeedback task: XP1",OpenNeuro
+10.1184/r1/32293995.v1,EEG Datasets for Sensory-Guided Joint Learning in Motor Imagery Brain-Computer Interfaces,Carnegie Mellon University
+10.34740/kaggle/dsv/16266868,SSVEP and Motor Imagery 16-Channel EEG Dataset,Kaggle
+10.6084/m9.figshare.32176734.v1,"Bayesian and Frequentist Motor Imagery EEG Classification: Model Scores, Compute Profiling, and MCMC Convergence Diagnostics",figshare
+10.7910/dvn/251now,A cross-session motor imagery EEG dataset,Harvard Dataverse
+10.7910/dvn/rbn3xg,Multi-channel EEG recording during motor imagery of different joints from the same limb,Harvard Dataverse
+10.7910/dvn/o5cqfa,Replication Data for: A cross-session motor imagery EEG dataset,Harvard Dataverse
+10.7910/dvn/28932,EEG And Pupillometry During Hand Motor Imagery,Harvard Dataverse
+10.7910/dvn/27306,EEG data of simple and compound limb motor imagery,Harvard Dataverse
+10.5281/zenodo.18987384,"Liu2025 — Lower limb motor imagery EEG dataset for stroke patients (re-hosted from Figshare, BIDS-converted)",Zenodo
+10.18112/openneuro.ds007327.v1.0.2,Basketball Motor Observation and Motor Imagery EEG Dataset,Openneuro
+10.6084/m9.figshare.25773342,EEG Kinesthetic motor imagery levels,figshare
+10.13140/rg.2.2.29480.08960/1,Supplementary Resources II: Public EEG-based motor imagery (MI) datasets,Unpublished
+10.13140/rg.2.2.10885.88800,طبقه¬بندی سیگنال EEG تصور حرکتی با ماشین بردار پشتیبان بهینه¬شده توسط الگوریتم تکامل تفاضلی Motor Imagery EEG Signal Classification using Support Vector Machine Optimized by Differential Evolution Algorithm,Unpublished
+10.5281/zenodo.17240622,EEG Motor Imagery data for Educational BCI handbook exercise,Zenodo
+10.5281/zenodo.17240373,EEG Error Potential and Motor Imagery data for Educational BCI handbook exercise,Zenodo
+10.6084/m9.figshare.28955456.v3,HEFMI-ICH: A Hybrid EEG-fNIRS Motor Imagery Dataset for Brain-Computer Interface in Intracerebral Hemorrhage,figshare
+10.6084/m9.figshare.20383716.v1,Data from: Closed-loop motor imagery EEG simulation for brain-computer interfaces,figshare
+10.25452/figshare.plus.22671172.v1,Brain Computer Interface Motor Imagery-EEG Dataset,Figshare+
+10.6084/m9.figshare.7636301.v6,EEG data of motor imagery for stroke,figshare
+10.17632/rcxnhsbffh,Right-hand and Feet Motor Imagery (EEG Signals),Mendeley
+10.17632/5c2z92vw3g,"The Relative Contribution of High-Gamma Linguistic Processing Stages of Word Production, and Motor Imagery of Articulation in Class Separability of Covert Speech tasks in EEG data",Mendeley
+10.6084/m9.figshare.27130299.v1,Lower limb motor imagery EEG dataset based on the multi-paradigm and longitudinal-training of stroke patients,figshare
+10.17632/bfn2pksz45,EEG Motor imagery open/close hands with C4 electrode dataset,Mendeley Data
+10.6084/m9.figshare.5579461.v1,Evaluating the versatility of EEG models generated from motor imagery tasks: an exploratory investigation on upper-limb elbow-centered motor imagery tasks,figshare
+10.5524/100295,"Supporting data for ""EEG datasets for motor imagery brain computer interface""",GigaScience Database
+10.5281/zenodo.15399490,Motor Imagery EEG Dataset for BCI-based Neurorehabilitation,Zenodo
+10.21227/xgzb-6s98,"""REH-MI: EEG Motor Imagery Dataset from the Same Limb for Rehabilitation Applications""",IEEE DataPort
+10.6084/m9.figshare.21185362.v2,A new EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton. DECODED: a EUROBENCH subproject,figshare
+10.1184/r1/23677098.v1,EEG-BCI Dataset for Motor Imagery and Overt Spatial Attention EEG-BCI Control,Carnegie Mellon University
+10.34740/kaggle/dsv/10514614,EEG Motor Movement/Imagery Hierarchical,Kaggle
+10.5281/zenodo.13760210,Neurophysiologically meaningful motor imagery EEG simulated data,Zenodo
+10.6084/m9.figshare.26577179.v1,Additional file 1 of Motor imagery EEG signal classification with a multivariate time series approach,figshare
+10.5281/zenodo.7893846,EEG motor imagery,Zenodo
+10.21227/f1m3-fh49,Upper Limb Rehabilitation Motor Imagery EEG Signals,IEEE DataPort
+10.17026/dans-xe9-hemh,HANDS - Influence of visuo-proprioceptive illusion of movement and motor imagery of the wrist on EEG cortical excitability in healthy participants,DANS Data Station Life Sciences
+10.5281/zenodo.8089820,A large EEG database with users' profile information for motor imagery Brain-Computer Interface research,Zenodo
+10.5281/zenodo.7516451,"A large database of motor imagery EEG signals and users' demographic, personality and cognitive profile information for Brain-Computer Interface research",Zenodo
+10.21227/8qw6-f578,Six classes of motor imagery EEG signals in the upper limb,IEEE DataPort
+10.21227/h8sg-t780,Preprocessed 32 channel EEG during motor imagery task and real/sham rTMS,IEEE DataPort
+10.5281/zenodo.4699202,Motor imagery EEG data of the same joint,Zenodo
+10.5281/zenodo.806023,"Eeg Motor Imagery Dataset From The Phd Thesis ""Commande Robuste D'Un Effecteur Par Une Interface Cerveau Machine Eeg Asynchrone""",Zenodo
+10.6084/m9.figshare.7290740.v1,Additional file 1: of Precise estimation of human corticospinal excitability associated with the levels of motor imagery-related EEG desynchronization extracted by a locked-in amplifier algorithm,figshare
+10.6084/m9.figshare.7636301.v1,EEG data of motor imagery for stroke patients,figshare
+10.6084/m9.figshare.12278444.v1,Metadata record for: Multi-channel EEG recording during motor imagery of different joints from the same limb,figshare
+10.14457/ku.the.2011.109,Hand motor imagery EEG classification using adaptive band selection for brain-computer interface,"Kasetsart University,"
+10.17632/y23s2xg6x4.1,EEG and EMG Dataset for Analyzing Movement-Related Cortical Potentials in Hand Gesture Tasks,Mendeley Data
