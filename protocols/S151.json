@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S151",
+ "date_utc":"2026-12-21",
+ "question":"What schedules and clocks can be established from independent public event records, before fitting any EEG models?",
+ "exposure":"NEMAR catalogue and first records of each study inspected. UCL random order may be balanced in groups of five. Sun four-action cues may be in complete permutations, despite an inconsistent README. Eye-BCI ME is a candidate negative-control schedule. No EEG scores seen in these sources.",
+ "selection":"Use all runs of Damm et al. finger imagery (ds008446), all task-graz runs of Sun et al. (ds007221) with four recorded actions, and all ME runs of Guttmann-Flury et al. (10.1038/s41597-025-04861-9) including original annotations. Retrieve pinned metadata and all corresponding timestamps, including delayed or irregular events. Do not assume independence among versions. No demographics, videos or eye-tracking files required.",
+ "checks":"Verify SHA256 or Git object identity. Count maximal changes of task in samplewise UCL labels, validate the units against consecutive samples and the EDF duration as in the MOABB Damm2026 loader. Audit native time vs event id mapping, number and coverage of disjoint groups, repeated symbols, words and shared sequences across runs and people. Check agreement with original annotations or markers when available. Check overlaps of full 40-cue words against prior MI4 and HGD in the common class order and explicit duplicates. Treat short words and fixed schedules as design evidence only. Protocol controls and neural endpoints to be specified separately before scoring."
+}
