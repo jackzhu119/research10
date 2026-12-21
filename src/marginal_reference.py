@@ -57,6 +57,16 @@ class Marginal:
         self.usum=np.zeros_like(self.partial)
         self.psum=np.zeros_like(self.p)
         self.msum=np.zeros_like(self.before)
+    def finish_group(self):
+        """At a known boundary, integrate a final short packet without using its unseen labels."""
+        if not self.slot:return
+        if not self.packets:raise ValueError('At least one complete group must precede a short group')
+        remain=self.w-self.slot
+        self.base=(self.rsum+remain*self.base)/self.w
+        self.partial=(self.usum+remain*self.partial)/self.w
+        self.p=(self.psum+remain*self.p)/self.w
+        self.before=self.current.copy()
+        self.slot=0;self.packets+=1;self.clear()
     def moments(self):return self.current.copy()
     def affine(self):return normalize(self.current,self.initial)[0]
     def consume(self,completed):

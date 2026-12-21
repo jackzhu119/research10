@@ -88,3 +88,22 @@ class TestMarginal(unittest.TestCase):
         self.assertEqual(score['hit_lower'].sum(),2)
         self.assertEqual(score['hit_upper'].sum(),3)
         self.assertEqual(score['joint'].sum(),3)
+    def test_boundary(self):
+        from native_signal import Axes
+        rng=np.random.default_rng(122)
+        v=[rng.normal(size=(n,1)) for n in [3,5,2,4,2,3,4,6,3]]
+        c=Marginal(2,11,[[0.,1.]])
+        for j,x in enumerate(v):
+            c.consume(x)
+            if j in [2,5]:
+                y=c.moments()
+                c.finish_group()
+                np.testing.assert_array_equal(c.moments(),y)
+            if j<2:continue
+            obs=[]
+            for b in product([0,1],repeat=6):
+                a=Axes(route='H',length=11)
+                labels=sum(([1+h,2-h] if k%2==0 else [1+h] for k,h in enumerate(b)),[])
+                for z,k in zip(v[:j+1],labels[:j+1],strict=True):a.consume(k,z)
+                obs.append(raw(a.affine()))
+            np.testing.assert_allclose(c.moments(),np.mean(obs,axis=0),atol=1e-12)
