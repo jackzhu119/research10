@@ -110,7 +110,7 @@ def summarize(blocks,signals,receipts,match,dest,target):
     print(r.to_string())
     d.groupby(['dataset','phase'])[['rows','hands','available','left','right','flagged','missing_end','adjacent','switch']].sum().to_csv(dest/'phase.csv')
     h=d[d.dataset=='Graz2b']
-    h.groupby(['session','phase','hands']).person.size().rename('visits').to_csv(dest/'2b.csv')
+    if len(h):h.groupby(['session','phase','hands']).person.size().rename('visits').to_csv(dest/'2b.csv')
     if match:
         z=pd.DataFrame(match)
         a=z[['events','wave','labels','flags','deltas','identical']].sum().to_dict()
@@ -128,6 +128,7 @@ def run(base,raw,graz,target,dest,vault,lookup,workers,only=None):
     index={}
     if only is None or set(only)&(set(LEGACY)|{'Graz2a'}):index=legacy_index(locate)
     ref={(('Graz2a' if k=='Graz' else k),p):v for (k,p),v in index.items()}
+    if only is not None and 'ZJU' in only:ref.update({('ZJU',p):None for p in range(1,16)})
     for ds,n in NATIVE.items():
         for p in range(1,n+1):ref.setdefault((ds,p),None)
     todo=[(k,v,base,raw,graz,target) for k,v in ref.items() if only is None or k[0] in only]

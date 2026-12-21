@@ -1,0 +1,2 @@
+dataset,rows,hands,available,left,right,flagged,missing_end,adjacent,switch,people,visits,min_events,max_events,switch_rate,unique_visit_order,reused_across_people,reused_in_person,duplicate_waves,cross_study
+ZJU,12000,6000,6000,3000,3000,0,0,5940,4510,15,30,200,200,0.7592592592592593,30,0,0,0,0
