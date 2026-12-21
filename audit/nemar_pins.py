@@ -13,7 +13,7 @@ def selected(key,path):
     if path in ('README.md','dataset_description.json','CHANGES','sourcedata/README.md',
                 'sourcedata/sourcedata_provenance.json'):return 'meta'
     if key=='EyeME':
-        if re.fullmatch(r'sourcedata/S\d+/Sess\d+/ME\d+\.bdf',path):return 'signal'
+        if re.fullmatch(r'sourcedata/S\d+/Sess\d+/ME\d+(?:bis)?\.bdf',path):return 'signal'
         if path.endswith('_annotations.json') and path.startswith('sourcedata/'):return 'meta'
     if not path.startswith('sub-') or '/eeg/' not in path:return
     if key=='Sun' and '_task-graz_' not in path:return
