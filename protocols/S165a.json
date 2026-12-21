@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S165-records",
+ "date_utc":"2026-12-21",
+ "source":"All 48 native files validated, no scoring yet. Every stimulus window has support. Two 40 ms initial states had no independent start pulse, excluded from observed cues. Three 2960 ms stimuli all cover 2500 ms. 48 distinct physical files, 3840 distinct raw epochs, 47 session templates. Two held fourth sessions share exact sequence and times. Raw differential similarity does not exceed comparison records. Never imply that shared chronology establishes data duplication.",
+ "sensitivity":"Recompute the six primary estimates grouping the two people sharing the fourth session schedule into one block, with others unchanged. Descriptive only. Also remove both shared fourth runs and report day 3 alone. No endpoint modification.",
+ "controls":"To avoid treating 4 as absent from the physical clock, train on pause [5,6) after each actually observed donor to identify its own class (K4). On the following target, compare label-free prediction under one-step exclusion with flat prediction. At the start of a physical group use flat prediction. For K3, project the physical forecast onto its 3 classes; no transfer of an omitted class label. Timing information for this diagnostic uses all physical cue edges. Position baseline uses training run frequencies plus one count per class. S157 end-of-stream localization follows the equal-length procedure. All ancillary results exploratory."
+}
