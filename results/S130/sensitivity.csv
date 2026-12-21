@@ -1,0 +1,3 @@
+task,trials,closed,open,free_changed,free_trace_diff,native_free_closed,native_free_open,probes,relative_error
+ME,31392,0,6452,0,0,0,6879,17440,4.20798428720812e-15
+MI,31392,0,7031,0,0,0,7546,17440,4.375248008742521e-15
