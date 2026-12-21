@@ -1,0 +1,7 @@
+dataset,route,partition,evaluated,max_error
+Forenzo,HV,axis,373,5.177171924262521e-16
+Forenzo,HV,diagonal,373,2.220446049250313e-16
+Forenzo,HV,sign,373,2.220446049250313e-16
+Stieger,HH,axis,1196,5.934854732490234e-16
+Stieger,HH,diagonal,1196,2.5838542458114344e-16
+Stieger,HH,sign,1196,2.5838542458114344e-16

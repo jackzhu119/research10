@@ -1,0 +1,5 @@
+route,rule,events,sign_change,different_transform,joint_change,edge_change,time_change,visible_A,visible_B,same_path,seeds
+HH,actual,25600,12738,15741,11937,2053,11930,1308752,1304594,29,1024
+HH,axis,25600,12738,0,0,0,0,1309535,1309535,1024,1024
+HV,actual,25600,12879,18636,13059,2394,13042,1291980,1293814,2,1024
+HV,axis,25600,12879,0,0,0,0,1301383,1301383,1024,1024

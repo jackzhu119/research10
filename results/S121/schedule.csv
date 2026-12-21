@@ -1,0 +1,7 @@
+dataset,task,runs,packets,unbalanced,first_bad,tail
+Forenzo,MI,75,450,0,0,75
+Forenzo,MIOSA,77,462,7,1,76
+Forenzo,MIOSA1,73,438,0,0,73
+Forenzo,MIOSA2,75,450,0,0,75
+Forenzo,OSA,75,450,6,1,75
+Stieger,MI,1196,7176,0,0,1196
