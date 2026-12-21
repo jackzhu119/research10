@@ -54,7 +54,7 @@ def observe(base):
                             term,table=direct(x,v['stim'],v['y'],dt)
                             runs.append(dict(**z,**perf,**margins,**term,
                                       previous=b.accuracy.mean() if feature=='no_train' else np.nan))
-                            positions.extend(dict(**z,**x) for x in table)
+                            positions.extend({**z,'trials':n,**edge} for edge in table)
     return pd.DataFrame(runs),pd.DataFrame(positions)
 
 def run(base,folder,dest):
