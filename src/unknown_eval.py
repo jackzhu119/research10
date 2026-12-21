@@ -94,7 +94,13 @@ def summarize(t,phase,dest):
             flag=study in ['HGD','MI4','Sun'] and metric in ['phase','accuracy','learn']
             r.append(dict(study=study,comparison=metric,primary=flag,**describe(x)))
     d=pd.DataFrame(r);assert d.primary.sum()==9
-    d.loc[d.primary,'holm']=holm(d.loc[d.primary,'p'])
+    # Observed HGD phase hits the ceiling in every person. A finite t
+    # statistic does not exist. Retain missing p, label the sign fallback,
+    # and also report an all-sign family for a consistent sensitivity.
+    d['test']=np.where(np.isfinite(d.p),'t','exact_sign')
+    d['p_used']=d.p.fillna(d.sign_p)
+    d.loc[d.primary,'holm']=holm(d.loc[d.primary,'p_used'])
+    d.loc[d.primary,'sign_holm']=holm(d.loc[d.primary,'sign_p'])
     d.to_csv(dest/'effects.csv',index=False)
     print(a.round(3).to_string())
     print(act.accuracy.unstack(1).round(3).to_string())
