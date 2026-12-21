@@ -1,0 +1,5 @@
+dataset,trials,folds,people,methods,max_cov_delta,max_mask_delta
+HUST,1000,25,5,4,0.0,0.0
+Pan,3360,70,14,4,0.0,0.0
+PhysioNet,4918,545,109,6,0.0,1.5020207300153743e-12
+ZJU,6000,75,15,4,0.0,0.0
