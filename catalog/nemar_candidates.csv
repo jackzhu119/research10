@@ -1,0 +1,155 @@
+dataset_id,concept_doi,name,license,subject_count,n_channels,file_size_bytes,data_complete
+nm000106,10.82901/nemar.nm000106,FRL Handwriting: Handwriting Decoding from Surface Electromyography,CC-BY-NC 4.0,100,,48676581469,1.0
+nm000113,10.82901/nemar.nm000113,"2020 BCI competition, track 3",CC-BY-4.0,15,64.0,613453212,1.0
+nm000115,10.82901/nemar.nm000115,Zhou2016,CC-BY-4.0,4,14.0,159309908,1.0
+nm000135,10.82901/nemar.nm000135,BNCI 2014-004 Motor Imagery dataset,CC-BY-ND-4.0,9,3.0,695027057,1.0
+nm000137,10.82901/nemar.nm000137,"Classical motor imagery dataset with left hand, right hand, and rest",CC-BY-4.0,13,19.0,10572007389,1.0
+nm000138,10.82901/nemar.nm000138,Alex Motor Imagery dataset,CC-BY-SA-4.0,8,16.0,242885633,1.0
+nm000139,10.82901/nemar.nm000139,BNCI 2014-001 Motor Imagery dataset,CC-BY-ND-4.0,9,22.0,1485045581,1.0
+nm000140,10.82901/nemar.nm000140,BNCI 2015-001 Motor Imagery dataset,CC-BY-NC-ND-4.0,12,13.0,3042589065,1.0
+nm000141,10.82901/nemar.nm000141,Motor execution dataset from Wairagkar et al 2018,CC-BY-4.0,14,19.0,1320200085,1.0
+nm000142,10.82901/nemar.nm000142,Ear-EEG motor execution dataset from Wu et al 2020,CC-BY-4.0,6,122.0,19763610295,1.0
+nm000143,10.82901/nemar.nm000143,BNCI2003_IVa Motor Imagery dataset,CC-BY-4.0,5,118.0,770705659,1.0
+nm000144,10.82901/nemar.nm000144,BNCI 2015-004 Mental tasks dataset,CC-BY-NC-ND-4.0,9,30.0,2940737402,1.0
+nm000145,10.82901/nemar.nm000145,Munich Motor Imagery dataset,CC-BY-4.0,10,128.0,13637825667,1.0
+nm000146,10.82901/nemar.nm000146,Motor Imagery dataset from Weibo et al 2014,CC0-1.0,10,60.0,6060958533,1.0
+nm000148,10.82901/nemar.nm000148,Motor imagery BCI dataset with pupillometry augmentation,CC0 1.0,30,32.0,3449141659,1.0
+nm000149,10.82901/nemar.nm000149,BNCI 2019-001 Motor Imagery dataset for Spinal Cord Injury patients,CC-BY-4.0,10,61.0,5268748423,1.0
+nm000151,10.82901/nemar.nm000151,Motor imagery dataset for three imaginary states of the same upper extremity,CC0-1.0,12,32.0,55806134878,1.0
+nm000152,10.82901/nemar.nm000152,Upper-limb elbow-centered motor imagery dataset (10 classes),CC BY 4.0,12,17.0,4492240184,1.0
+nm000156,10.82901/nemar.nm000156,Hybrid EEG-fNIRS MI dataset for ICH from Shi et al 2025,CC-BY-NC-ND-4.0,37,32.0,2783148069,1.0
+nm000158,10.82901/nemar.nm000158,"Liu, Lv et al. 2023 — EEG datasets of stroke patients (motor imagery)",CC-BY-4.0,50,29.0,1234586181,1.0
+nm000160,10.82901/nemar.nm000160,Multi-joint upper-limb MI dataset from Yi et al. 2025,CC-BY-NC-ND-4.0,18,62.0,53647048275,1.0
+nm000166,10.82901/nemar.nm000166,"M3CV: Multi-subject, Multi-session, Multi-task EEG Database",CC BY 4.0,95,64.0,23200732356,1.0
+nm000167,10.82901/nemar.nm000167,Motor imagery dataset from Ma et al. 2020,CC-BY-4.0,25,62.0,57771362621,1.0
+nm000171,10.82901/nemar.nm000171,BNCI 2014-002 Motor Imagery dataset,CC-BY-ND-4.0,14,15.0,1658619022,1.0
+nm000173,10.82901/nemar.nm000173,Motor Imagery ataset from Ofner et al 2017,CC-BY-4.0,15,61.0,36508043745,1.0
+nm000175,10.82901/nemar.nm000175,fNIRS Finger Tapping,CC0,5,,49762013,1.0
+nm000177,10.82901/nemar.nm000177,Multi-session longitudinal motor imagery EEG dataset (Kumar et al. 2024),CC-BY-4.0,18,22.0,15492967179,1.0
+nm000184,10.82901/nemar.nm000184,"BCI Competition 2020 Track 5 — ERP during walking (scalp, ear-EEG, and IMU)",CC-BY-4.0,15,46.0,234464335,1.0
+nm000194,10.82901/nemar.nm000194,BNCI 2015-010 RSVP P300 dataset,CC-BY-NC-ND-4.0,12,63.0,6122110639,1.0
+nm000209,10.82901/nemar.nm000209,Motor imagery + spatial attention dataset from Forenzo & He 2023,CC-BY-4.0,25,64.0,197455867815,1.0
+nm000220,10.82901/nemar.nm000220,BEETL Competition 2021 Motor Imagery Dataset A — transfer learning benchmark,CC-BY-4.0,3,63.0,2329617771,1.0
+nm000227,10.82901/nemar.nm000227,Eye-BCI Motor Execution dataset from Guttmann-Flury et al 2025,CC0,31,66.0,32533444780,1.0
+nm000230,10.82901/nemar.nm000230,Lower-limb MI dataset for knee pain patients from Zuo et al. 2025,CC-BY-4.0,30,30.0,20814986500,1.0
+nm000233,10.82901/nemar.nm000233,BCI Competition 2020 Track 4 — Upper-limb grasping motor imagery,CC-BY-4.0,14,60.0,6644522003,1.0
+nm000235,10.82901/nemar.nm000235,Eye-BCI multimodal MI/ME dataset from Guttmann-Flury et al 2025,CC0,31,66.0,4989760540,1.0
+nm000237,10.82901/nemar.nm000237,7-day motor imagery BCI EEG dataset from Zhou et al 2021,CC-BY-4.0,20,41.0,101542340583,1.0
+nm000245,10.82901/nemar.nm000245,Motor Imagery dataset from Cho et al 2017,CC-BY-4.0,52,64.0,17947818557,1.0
+nm000246,10.82901/nemar.nm000246,Multi-day MI-BCI dataset (WBCIC-SHU) from Yang et al 2025,CC-BY-4.0,51,59.0,62733163053,1.0
+nm000250,10.82901/nemar.nm000250,Dreyer et al. 2023 — A large EEG database with users' profile information for motor imagery brain-computer interface research,CC-BY-4.0,87,27.0,16972780037,1.0
+nm000265,10.82901/nemar.nm000265,"Guttmann-Flury et al. 2025 (Motor Imagery) — Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms",CC0,31,62.0,36094932414,1.0
+nm000267,10.82901/nemar.nm000267,Shin et al. 2017 (Experiment A) — Open Access Dataset for EEG+NIRS Single-Trial Classification,GPL-3.0,29,30.0,9027434825,1.0
+nm000270,10.82901/nemar.nm000270,Liu et al. 2025 — Lower limb motor imagery EEG dataset based on the multi-paradigm and longitudinal-training of stroke patients (Tianjin University),CC-BY-NC-ND-4.0,27,64.0,60831824430,1.0
+nm000271,10.82901/nemar.nm000271,Chang et al. 2025 — A multi-paradigm EEG dataset for studying upper limb rehabilitation exercises (Lanzhou Jiaotong University),CC-BY-4.0,28,59.0,50529693448,1.0
+nm000274,10.82901/nemar.nm000274,BEETL Competition 2021 Motor Imagery Dataset B — transfer learning benchmark,CC-BY-4.0,2,32.0,2135466246,1.0
+nm000290,10.82901/nemar.nm000290,"PROTEUS BCI Bordeaux — EEG/EMG Foundation Challenge 2026, Track 02",CC-BY-4.0,10,41.0,1593504588,1.0
+nm000291,10.82901/nemar.nm000291,Pan2023: Cross-session motor imagery dataset from Pan et al. 2023,CC0-1.0,14,28.0,1066954792,1.0
+nm000292,10.82901/nemar.nm000292,Vagaja2023: Motor-imagery EEG during embodiment-primed MI-BCI training in VR,CC-BY-4.0,26,32.0,3916180640,1.0
+nm000293,10.82901/nemar.nm000293,MOVING2024: Motor imagery / motor execution dataset from the MOVING study,CC-BY-4.0,11,32.0,431397307,1.0
+nm000294,10.82901/nemar.nm000294,Farabbi2020: Motor-Imagery EEG dataset during robot-arm control,CC-BY-4.0,12,32.0,7124143999,1.0
+nm000295,10.82901/nemar.nm000295,Kodera2023: Left/right-hand motor-imagery EEG dataset,CC-BY-4.0,29,9.0,3139997191,1.0
+nm000296,10.82901/nemar.nm000296,MIMED2024: Motor Imagery MIMED dataset from Wirawan et al. 2024,CC-BY-4.0,30,14.0,43199343,1.0
+nm000297,10.82901/nemar.nm000297,WRCC2023_MI_A: WRCC2023 MI-A three-class motor imagery dataset,CC0-1.0,9,59.0,1929465559,1.0
+nm000298,10.82901/nemar.nm000298,WRCC2023_MI_B: Three-class motor imagery dataset (MI-B) of the BCI competition WRCC2023,CC0-1.0,9,59.0,1929411545,1.0
+nm000299,10.82901/nemar.nm000299,WRCC2023_MI_C: Three-class motor imagery dataset from the World Robot Contest 2023 (MI-C),CC0-1.0,8,59.0,2045447924,1.0
+nm000300,10.82901/nemar.nm000300,Pan2025: Cross-session motor imagery dataset from Pan et al. 2025,CC0-1.0,10,28.0,1080114507,1.0
+nm000302,10.82901/nemar.nm000302,PoloHortiguela2025: Motor imagery of ankle dorsiflexion/plantarflexion dataset,CC-BY-4.0,6,28.0,3095851267,1.0
+nm000304,10.82901/nemar.nm000304,PerezBlanco2026: Wrist-motion (4-direction pointing) motor-execution dataset,CC-BY-4.0,45,8.0,5721291780,1.0
+nm000305,10.82901/nemar.nm000305,NETBCI2026: NETBCI: longitudinal right-hand motor imagery vs rest BCI training,CC-BY-4.0,19,74.0,11960348887,1.0
+nm000306,10.82901/nemar.nm000306,Jia2019: Motor-imagery EEG dataset for stroke patients (Jia 2019),CC-BY-4.0,15,63.0,2431763681,1.0
+nm000307,10.82901/nemar.nm000307,Perdikis2018: CNBI EPFL Cybathlon BCI-race motor-imagery dataset,CC-BY-4.0,2,16.0,5941428611,1.0
+nm000308,10.82901/nemar.nm000308,NeuroTUMBCI2025: Motor imagery dataset from the neuroTUM 2024 Cybathlon BCI,CC-BY-4.0,2,24.0,561987200,1.0
+nm000309,10.82901/nemar.nm000309,PardoGarcia2026: Mu/beta motor-imagery EEG in chronic MCA stroke and healthy controls,CC-BY-4.0,18,59.0,11218462893,1.0
+nm000311,10.82901/nemar.nm000311,Multimodal upper-limb MI/ME EEG (Jeong et al. 2020),CC0-1.0,25,71.0,349748825198,1.0
+nm000312,10.82901/nemar.nm000312,Alawieh2025: Motor-imagery BCI dataset with transcutaneous spinal stimulation,CC-BY-4.0,27,32.0,3793721088,1.0
+nm000314,10.82901/nemar.nm000314,MartinezPeon2024: Kinesthetic motor imagery at graded force levels,CC-BY-4.0,10,14.0,57336241,1.0
+nm000315,10.82901/nemar.nm000315,Shin2022: Closed-loop 1D left/right motor imagery EEG dataset (live recordings),CC BY 4.0,10,16.0,1136480094,1.0
+nm000316,10.82901/nemar.nm000316,IMUMIA2026: Multi-paradigm motor-imagery EEG dataset (IMU-MI_A),CC-BY-4.0,5,64.0,3487669894,1.0
+nm000318,10.82901/nemar.nm000318,Batista2022: Motor-imagery EEG during NeuRow VR/haptics BCI training,CC-BY-4.0,20,32.0,5884212891,1.0
+nm000320,10.82901/nemar.nm000320,Ortiz2023: Motor imagery during walking with a lower-limb exoskeleton,CC-BY-4.0,10,27.0,4059007301,1.0
+nm000322,10.82901/nemar.nm000322,NeBULA2025: Standardized reaching motor-execution EEG dataset (NeBULA),CC-BY-4.0,39,127.0,29217668421,1.0
+nm000323,10.82901/nemar.nm000323,Lee et al. 2019 (ERP) — EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy,GPL-3.0,54,62.0,141388339396,1.0
+nm000324,10.82901/nemar.nm000324,Thapa2025: Freewill reach-and-grasp motor-execution dataset from Thapa et al. 2025,CC-BY-4.0,23,31.0,10942541731,1.0
+nm000325,10.82901/nemar.nm000325,Wang2025: Four-class motor imagery dataset (ZJU-MI-EEG / MI4),ODC-BY,15,62.0,5718736062,1.0
+nm000327,10.82901/nemar.nm000327,Leeuwis2021: Left- vs right-hand motor-imagery EEG dataset,CC-BY-4.0,55,16.0,5692944636,1.0
+nm000328,10.82901/nemar.nm000328,MILimbEEG: Motor and motor-imagery limb EEG dataset (MILimbEEG),CC-BY-4.0,60,16.0,1185725941,1.0
+nm000329,10.82901/nemar.nm000329,Brandl et al. 2020 — Motor Imagery Under Distraction: An Open Access BCI Dataset,CC-BY-NC-ND-4.0,16,63.0,77411213645,1.0
+nm000330,10.82901/nemar.nm000330,Leelakittisin2025: Sit-to-stand / stand-to-sit transition motor imagery dataset,CC0-1.0,22,60.0,62469692013,1.0
+nm000335,10.82901/nemar.nm000335,Sensory-guided joint-learning MI-BCI study,CC-BY-NC-4.0,38,62.0,103173518905,1.0
+nm000338,10.82901/nemar.nm000338,Lee et al. 2019 (Motor Imagery) — EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy,GPL-3.0,54,62.0,130115888561,1.0
+nm000339,10.82901/nemar.nm000339,Stieger et al. 2021 — Continuous sensorimotor rhythm based brain computer interface learning in a large population,CC-BY-NC-4.0,62,60.0,775737488950,1.0
+nm000347,10.82901/nemar.nm000347,Shi et al. 2025 — HEFMI-ICH: a hybrid EEG-fNIRS motor imagery dataset for brain-computer interface in intracerebral hemorrhage,CC-BY-NC-ND-4.0,37,32.0,6894292006,1.0
+nm000348,10.82901/nemar.nm000348,Yang et al. 2025 — A multi-day and high-quality EEG dataset for motor imagery brain-computer interface,CC-BY-4.0,51,59.0,165139405847,1.0
+nm000352,10.82901/nemar.nm000352,IEEG004: A library of human electrocorticographic data and analyses (Kai J. Miller) - calibrated task subset,CC-BY-SA-4.0,24,,15067055093,1.0
+nm000369,10.82901/nemar.nm000369,"Sensorimotor alpha and beta ECoG during movement imagery (Stolk et al. 2019, shared participants S4-S6)",CC-BY-4.0,3,,695675963,1.0
+nm000425,10.82901/nemar.nm000425,Data from: Fully implanted brain-computer interface in a locked-in patient with ALS,CC0-1.0,1,,1164154,1.0
+nm000750,10.82901/nemar.nm000750,Evaluating Balance Tasks using fNIRS,CC0-1.0,13,,32354798,1.0
+nm000766,10.82901/nemar.nm000766,fNIRS based dataset for motor task,CC-BY-4.0,20,,48271171,1.0
+nm000791,10.82901/nemar.nm000791,An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System,CC-BY-4.0,17,,59466397,1.0
+nm001093,10.82901/nemar.nm001093,Raw EMG and isometric force data from a pilot study of assistive myoelectric control with adaptive visual feedback in virtual reality in chronic stroke survivors,CC-BY-4.0,3,,151842564,1.0
+nm001096,10.82901/nemar.nm001096,A multimodal biomechanics and electromyography dataset of drop vertical jump under virtual-reality visual height perturbations in individuals with and without chronic ankle instability,CC-BY-4.0,17,,151354825,1.0
+nm001097,10.82901/nemar.nm001097,An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking,CC-BY-4.0,30,32.0,1245407300,1.0
+nm001112,10.82901/nemar.nm001112,Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions,CC-BY-4.0,10,,574315493,1.0
+nm001160,10.82901/nemar.nm001160,Hyperbrain features of team mental models within a juggling paradigm: a proof of concept,CC0-1.0,2,29.0,396104736,1.0
+nm001208,10.82901/nemar.nm001208,EEG datasets of stroke patients,CC-BY-4.0,50,33.0,528703686,1.0
+nm001266,10.82901/nemar.nm001266,EEG files - Mu Suppression experiment,CC0-1.0,65,32.0,22184847934,1.0
+nm001285,10.82901/nemar.nm001285,Comprehensive Human Locomotion and Electromyography Dataset: Gait120,CC-BY-4.0,120,,1332570476,1.0
+nm001289,10.82901/nemar.nm001289,EMG and data glove dataset for dexterous myoelectric control,CC-BY-4.0,12,,32652702158,1.0
+nm001296,10.82901/nemar.nm001296,Dataset: Combining video telemetry and wearable MEG for naturalistic imaging,CC-BY-4.0,5,,7653366087,1.0
+nm001298,10.82901/nemar.nm001298,Data from: Electromyography data for non-invasive naturally controlled robotic hand prostheses,CC0-1.0,78,,56883388137,1.0
+nm001341,10.82901/nemar.nm001341,High-Density EEG and Multi-Muscle EMG Dataset during Object Prehension with a sensorized Grasping Box in Humans,CC0-1.0,14,62.0,6273573450,1.0
+nm001358,10.82901/nemar.nm001358,Neuromotor control of walking balance in individuals with cerebral palsy,CC0-1.0,34,,4897148758,1.0
+nm001359,10.82901/nemar.nm001359,U-Limb: Hannover Medical School raw surface EMG subset,CC0-1.0,40,,860021855,1.0
+nm001361,10.82901/nemar.nm001361,"Jeong2020 — Multimodal EEG for 11 intuitive movement tasks (resampled 1000 Hz, part 4/5: sub16-sub20)",CC-BY-4.0,5,64.0,54968672261,1.0
+nm001364,10.82901/nemar.nm001364,"LOVW-8.5K: derivative ICA-cleaned EEG during handwriting of letters L, O, V and W in 19 sessions",CC-BY-4.0,4,31.0,459111866,1.0
+nm001372,10.82901/nemar.nm001372,Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients,CC-BY-4.0,30,30.0,8776871646,1.0
+nm001377,10.82901/nemar.nm001377,A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults,CC-BY-4.0,28,65.0,62976398147,1.0
+nm001382,10.82901/nemar.nm001382,WBCIC-SHU Motor Imagery Dataset,CC-BY-4.0,62,59.0,88359656184,1.0
+nm001411,10.82901/nemar.nm001411,EEG-fMRI Dataset for A Whole-Brain EEG-Informed fMRI Analysis Across Multiple Motor Conditions,CC-BY-NC-4.0,17,63.0,3040625069,1.0
+nm001425,10.82901/nemar.nm001425,Data from: A mosaic of whole-body representations on the human precentral gyrus,CC0-1.0,6,,1589721042,1.0
+nm001463,10.82901/nemar.nm001463,Comparison of Feature Vector Compositions to Enhance the Performance of NIRS-BCI-triggered Robotic Hand Orthosis for Post-stroke Motor Recovery,CC0-1.0,7,,7877793,1.0
+nm001507,10.82901/nemar.nm001507,"A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State",CC-BY-4.0,18,,180791680,1.0
+nm001513,10.82901/nemar.nm001513,Local Field Potential (LFP) data recorded from externalized Essential Tremor DBS Patients during 3 upper-limb movement tasks,CC-BY-SA-4.0,8,,779358693,1.0
+nm001514,10.82901/nemar.nm001514,Left-handers activate more bilaterally than right-handers during a simple motor task: a cross-sectional fNIRS study,CC-BY-4.0,49,,1395894196,1.0
+nm001561,10.82901/nemar.nm001561,A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces (Experiment FREEFORM-2States subset),CC0-1.0,1,22.0,25172628,1.0
+nm001591,10.82901/nemar.nm001591,EEG Dataset for Imagined Handwriting of the English Alphabet,CC0-1.0,15,32.0,3862563189,1.0
+nm001604,10.82901/nemar.nm001604,A multimodal EEG–EMG–IMU dataset of lower-limb locomotion in stroke patients and healthy adults,CC-BY-4.0,70,59.0,18693038983,1.0
+nm001646,10.82901/nemar.nm001646,Brain-machine interface based on deep learning to control asynchronously a lower-limb robotic exoskeleton: a case-of-study,CC-BY-4.0,5,28.0,1636991984,1.0
+nm001647,10.82901/nemar.nm001647,The Effects of Cognitive–Perceptual Style on the Multilevel  Organization of Postural Control During Motor Imagery and Immersive Virtual Reality,CC-BY-4.0,54,,340592059,1.0
+nm001650,10.82901/nemar.nm001650,A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions,CC-BY-4.0,30,32.0,1116809427,1.0
+nm001660,10.82901/nemar.nm001660,Indonesian Motor Imagery Dataset (InMID),CC-BY-4.0,23,14.0,2082951749,1.0
+nm001661,10.82901/nemar.nm001661,"KIMHu: A Kinematic, Imaging and electroMyography dataset for Human muscular manipulation index prediction",CC0-1.0,20,,118094027,1.0
+nm001683,10.82901/nemar.nm001683,NeuXus artifact reduction validation data,CC-BY-4.0,1,31.0,232454252,1.0
+nm001684,10.82901/nemar.nm001684,A Multimodal Physiological Dataset for Hand Gesture Classification for Prosthetic Control,CC-BY-4.0,40,13.0,459430143,1.0
+nm001687,10.82901/nemar.nm001687,A dataset for the investigation of upper limb torque prediction from EMG signals,CC-BY-SA-4.0,17,,741086034,1.0
+nm001695,10.82901/nemar.nm001695,A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces,CC0,12,21.0,6013662532,1.0
+nm001752,10.82901/nemar.nm001752,"HuangheZhang/UpperMyo (Zhang et al., 2026)",CC-BY-4.0,24,,96168157,1.0
+on002336,10.82901/nemar.on002336,A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1,CC0,10,,19300636682,1.0
+on002338,10.82901/nemar.on002338,A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP2,CC0,17,,27802577817,1.0
+on003810,10.82901/nemar.on003810,Motor Imagery vs Rest - Low-Cost EEG System,CC0,10,15.0,72706815,1.0
+on004022,10.82901/nemar.on004022,Multimodal EEG and fNIRS Biosignal Acquisition during Motor Imagery Tasks in Patients with Orthopedic Impairment,CC0,7,18.0,665775118,1.0
+on004362,10.82901/nemar.on004362,EEG Motor Movement/Imagery Dataset,CC0,109,64.0,11958759498,1.0
+on004444,10.82901/nemar.on004444,The BMI-HDEEG dataset 1,CC0,30,129.0,52204976381,1.0
+on004446,10.82901/nemar.on004446,The BMI-HDEEG dataset 2,CC0,30,129.0,31382986800,1.0
+on004447,10.82901/nemar.on004447,The BMI-HDEEG dataset 3,CC0,22,129.0,22253516772,1.0
+on004448,10.82901/nemar.on004448,The BMI-HDEEG dataset 4,CC0,56,129.0,40980950475,1.0
+on004785,10.82901/nemar.on004785,EEG data for paper titled - Precise cortical contributions to feedback sensorimotor control during reactive balance,CC0,17,32.0,368226263,1.0
+on004998,10.82901/nemar.on004998,Exploring the electrophysiology of Parkinson's disease - magnetoencephalography combined with deep brain recordings from the subthalamic nucleus.,CC0,20,,173726033459,1.0
+on005342,10.82901/nemar.on005342,EEG data offline and online during motor imagery for standing and sitting,CC0,32,17.0,2181614134,1.0
+on005931,10.82901/nemar.on005931,Visuomotor_task,CC0,8,,857406579,1.0
+on005963,10.82901/nemar.on005963,FRESH Motor Dataset,CC0,10,,245806104,1.0
+on006126,10.82901/nemar.on006126,TDCS Modulation of Visual Cortex in Motor Imagery,CC0,5,3.0,1159690424,1.0
+on006502,10.82901/nemar.on006502,Skill learning and consolidation in healthy humans,CC0,31,,102813004901,1.0
+on006840,10.82901/nemar.on006840,IACKD: Intention Action Conflict EEG-Hand Kinematics Dataset,CC0,15,26.0,7966800179,1.0
+on006903,10.82901/nemar.on006903,ball_squeeze_2025,CC0,17,,5826264114,1.0
+on006945,10.82901/nemar.on006945,Dataset: T1-Weighted Structural MRI and fMRI of Participants Viewing Self-Avatar Exoskeleton Walking (11 SWS Cycles),CC0,5,59.0,6124878338,1.0
+on006963,10.82901/nemar.on006963,Motor Control Processes Moderate Visual Working Memory Gating Dataset,CC0,32,64.0,56696995697,1.0
+on007221,10.82901/nemar.on007221,Cross-Environment Multi-Paradigm Motor Imagery EEG Dataset,CC0,84,69.0,154154441728,1.0
+on007327,10.82901/nemar.on007327,Basketball Motor Imagery EEG Dataset,CC0,35,64.0,75606306751,1.0
+on007554,10.82901/nemar.on007554,Multimodal dataset from the CMx7-MM Experiment,CC0,30,32.0,4515886760,1.0
+on007788,10.82901/nemar.on007788,Dataset: EEG-Controlled Exoskeleton for Walking and Standing - A Longitudinal Study of Healthy Individuals,CC0,7,60.0,3884594010,1.0
+on008017,10.82901/nemar.on008017,Learning regularities in noise (ASRT MEG),CC0,15,,241678056123,0.0
+on008161,10.82901/nemar.on008161,Auditory-motor EEG (one-channel),CC0,33,4.0,102490455895,1.0
+on008446,10.82901/nemar.on008446,Random and Sequential Order Finger Motor Imagery,CC0,20,64.0,32902819045,1.0
+on008859,10.82901/nemar.on008859,EEG MI-BCI Multidirectional Mouse Cursor Dataset - OpenBCI recordings,CC0,7,8.0,24275118,1.0
