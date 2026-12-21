@@ -1,0 +1,11 @@
+candidate	source	evidence_or_reason	decision
+NETBCI	nm000305	Native EEG, original triggers and 250 Hz BIDS conversion cross-checkable, longitudinal feedback, full electrodes.	Retain. Published 32-trial protocol differs from distribution, inspect timing.
+Brandl	nm000329	Original continuous recordings and chronological event logs, repeated secondary tasks, auditory cues.	Retain. Avoid condition-sorted sequence and use original clocks. Cite original authors and study. Treat under dataset-specific NC ND terms, no public signal files.
+Wu	nm000142	Ear EEG motor execution. Lead geometry differs.	Not a direct match to the 14 central-lead protocol.
+Same upper extremity	nm000151	Three actions including rest and single-arm variants. Distinct nonstandard acquisition.	Candidate K=3, original DAT and protocol verification needed.
+Liu	nm000158	First word is deterministic alternation. Stroke sample.	Do not conflate predictable sequences with unconstrained actions, avoid clinical inferences.
+Shi	nm000156	First word deterministic.	Related release nm000347 requires overlap audit.
+Chang	nm000271	First word lacks adjacent repeats.	Mixed paradigm. Need mapping before any interpretation.
+Shin experiment A	nm000267	Unusual locations and long interstimulus gap.	Clock negative candidate. Do not combine with Shin 2022.
+Vagaja	nm000292	First record has disjoint equal pairs, longer gaps and reduced montage.	Long interval candidate, outside fixed montage.
+Limb record	nm001097	Alternating rest and movement events.	Distinguish interval boundaries from task choices.
