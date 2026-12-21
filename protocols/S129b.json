@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S129b",
+ "date_utc":"2026-12-21",
+ "basis":"The parity rule predicts 39569/39569 entries. The shorter equivalent-width rule assumes just one annotated TAL after timekeeping and fails twice for second annotations in baseline records. WFDB 10.5.23 NEWS dates the rdedfann fix to March 2014. Source diff 10.5.22 to 10.5.23 continues an incomplete annotation even when the next 16-bit word is zero.",
+ "test":"Build unmodified conversion source from 10.4.23, 10.5.22, 10.5.23 and 10.7.0 against the same 10.7.0 WFDB library. On all 1526 original recordings compare sample indices, event names and durations to both sidecars and EDF+ annotations. Use published raw files with no event reclassification, errors retained. If possible re-serialize WFDB notes and compare original bytes. Matching bytes do not identify who created a file or the exact original toolchain.",
+ "negative_control":"Change only the spelling of each final event time within a frame. Append one trailing fractional zero for a decimal or .00 for an integer. Rebuild bytes inside the existing EDF annotation padding, retaining the same EEG, onsets and duration values. Predict reversed sidecar agreement on those last events in legacy conversion output, unchanged fixed conversion. Check pyedflib event and waveform equality.",
+ "stop":"Report as an external resource integrity check for historical prior work. The underlying reader issue is previously known. Do not treat corrected event counts as new human results."
+}
