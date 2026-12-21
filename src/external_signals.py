@@ -11,6 +11,20 @@ from mi_four import bands,covs
 from wide_source import filtering
 from external_clocks import SUN_NAMES,damm
 
+def observed_starts(stim):
+    """A nonzero value at sample zero has no observable onset.
+
+    It is not admitted as a task event. Every observed transition to a
+    nonzero level must match *both* independent event tables exactly.
+    """
+    on=np.flatnonzero((stim[1:]!=0)&(np.diff(stim)!=0))+1
+    initial=0
+    if stim[0]!=0:
+        initial=int(np.flatnonzero(stim!=stim[0])[0])
+        if stim[initial]!=0 or not len(on) or initial>=on[0]:
+            raise ValueError('Unresolved leading trigger')
+    return on,initial
+
 def read_bv(p,meta):
     raw=meta.with_suffix('.vhdr').read_text(encoding='utf-8-sig')
     for field in ('DataFile='+p.name,'SamplingInterval=1000.0','DataFormat=BINARY',
@@ -22,12 +36,12 @@ def read_bv(p,meta):
     assert labs[-1]=='TRIGGER' and len(set(labs))==len(labs)
     b=np.memmap(p,mode='r',dtype='<f4').reshape(-1,69)
     stim=b[:,-1].astype(float)
-    on=np.flatnonzero((stim!=0)&np.r_[True,np.diff(stim)!=0])
+    on,leading=observed_starts(stim)
     codes=stim[on]/1.e7
     if not np.allclose(codes,np.rint(codes),rtol=0,atol=1.e-5):raise ValueError('Auxiliary marker scaling')
     ix=columns(labs,LEADS)
     v=np.stack([b[:,k].astype(float)*float(leads[k][2]) for k in ix])
-    return v,labs,on,np.rint(codes).astype(int),0
+    return v,labs,on,np.rint(codes).astype(int),0,leading
 
 def binary(p,fs,study,event,info):
     with pyedflib.EdfReader(str(p)) as f:
@@ -60,7 +74,7 @@ def binary(p,fs,study,event,info):
             cue,y,_,_=damm(event,info)
             np.testing.assert_array_equal(on,cue)
             np.testing.assert_array_equal(code,y+1)
-        return v,names,on,code,int(rails)
+        return v,names,on,code,int(rails),0
 
 def align(base,rec):
     sub=rec.person;day=rec.day;run=rec.run
@@ -82,8 +96,8 @@ def align(base,rec):
     else:p=base/code/q
     ref=pd.read_csv(ROOT/'catalog'/('source_'+key+'.csv')).set_index('file').loc[str(p.relative_to(base/code))]
     assert ref.dataset==code and p.stat().st_size==ref.bytes and 'sha256:'+sha(p)==ref.identity
-    if key=='Sun':x,names,cue,values,rails=read_bv(p,meta)
-    else:x,names,cue,values,rails=binary(p,fs,key,event,info)
+    if key=='Sun':x,names,cue,values,rails,leading=read_bv(p,meta)
+    else:x,names,cue,values,rails,leading=binary(p,fs,key,event,info)
     y=values-1
     channels=pd.read_csv(sidecar('channels.tsv'),sep='\t')
     if key!='EyeME':np.testing.assert_array_equal(channels.name.str.upper(),names)
@@ -97,7 +111,7 @@ def align(base,rec):
         np.testing.assert_array_equal(labels['y'],y)
     assert len(cue)==rec.n and hashlib.sha256(bytes(y.tolist())).hexdigest()==rec.schedule_sha256
     assert np.isfinite(x).all() and (np.ptp(x,axis=1)>0).all()
-    return stem,x,y,cue,fs,rails
+    return stem,x,y,cue,fs,rails,leading
 
 def epochs(x,y,cue,fs,pause):
     assert x.shape[0]==len(LEADS) and np.isfinite(x).all()
@@ -137,12 +151,12 @@ def participant(base,key,sub,folder):
     assert use.any()
     records=[]
     for rec in rows[use].itertuples():
-        stem,x,y,cue,fs,rails=align(base,rec)
+        stem,x,y,cue,fs,rails,leading=align(base,rec)
         pause=7 if key=='Damm' else 5
         v=epochs(x,y,cue,fs,pause)
         witness=write(folder,stem,v)
         records.append(dict(**witness,study=rec.study,person=sub,day=rec.day,run=rec.run,n=len(y),
-            valid=v['valid'].sum(),raw_marker_matches=len(y),rail_samples=rails,
+            valid=v['valid'].sum(),raw_marker_matches=len(y),rail_samples=rails,leading=leading,
             min_lead=np.diff(cue).min()/fs-pause-1,images_bad=rec.mismatched_images))
     pd.DataFrame(records).to_csv(folder/f'{key}-{sub:02}.csv',index=False)
     return len(records)
@@ -181,6 +195,12 @@ def finish(folder,key,dest):
         with np.load(f) as v:
             assert v['task'].shape==(r.n,13,13)
             seen.update(v['digest'])
+    if key=='Sun':
+        # Earlier strict reader failed if even one initial nonzero level was present.
+        # Its successful rows necessarily had zero leading samples.
+        rows['leading']=rows['leading'].fillna(0).astype(int)
+        dest.mkdir(parents=True,exist_ok=True)
+        rows[rows.leading>0][['study','person','day','run','leading','n','raw_marker_matches']].to_csv(dest/'leading.csv',index=False)
     rows.to_csv(folder/'receipts.csv',index=False)
     t=rows.groupby('study').agg(runs=('file','size'),people=('person','nunique'),trials=('n','sum'),
         delayed=('valid','sum'),verified_trigger=('raw_marker_matches','sum'),min_lead=('min_lead','min'),
