@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S127a",
+ "status":"Algebraic correction before running S127, original prediction retained as a falsifiable claim.",
+ "date_utc":"2026-12-21",
+ "error":"For a nonzero remainder r and q>=2, the first mature half-pair at M=q+2 can link the most recent pair to only two prior nodes, leaving q-1 nodes isolated. At M=4, n=2,L=5 the edge set is (3,0),(3,1). Node 2 remains isolated.",
+ "corrected":"Check both the original onset M=q+2 and corrected onset M=2q+1. For q>=1 and r>0, c=M up through M=q+1 and c=1+max(0,2q+1-M) afterwards. The mature graph with a single missing observation is always evaluated explicitly. In synthetic tests omit the central eligible reading in the missing-value control. Keep M=20, L=750, n=100,125,150,151 and 64 streams each, seed 127. Report uncertainty in relative signs after quotienting one global exchange."
+}
