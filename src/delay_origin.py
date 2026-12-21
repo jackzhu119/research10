@@ -104,8 +104,9 @@ def test(folder,dest):
     dest.mkdir(exist_ok=True,parents=True)
     t=pd.DataFrame(outcomes(folder))
     short=t[t.crop==0]
+    (folder.parent/"s162out").mkdir(parents=True,exist_ok=True)
     assert len(short)==15 and (short.person==106).all() and (short.run==5).all() and (short.n==3).all()
-    t.to_csv(folder/'scores.csv',index=False)
+    t.to_csv(folder.parent/'s162out'/'scores.csv',index=False)
     fields=['task','signal','method']
     v=t[t.crop>0].groupby(['person']+fields).accuracy.mean().groupby(level=fields).mean()
     v.to_csv(dest/'supported.csv')
