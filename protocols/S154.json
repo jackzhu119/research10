@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S154",
+ "date_utc":"2026-12-21",
+ "question":"Can weak five-class finger imagery recordings support past-only cue forecasts in a distinct motor protocol, and is the same inference identifiable under deterministic cycles?",
+ "data":"Damm et al. OpenNeuro ds008446. Use all 20 people, train run 1 and test run 2 within each condition. Do not assume chronology across conditions. Random always forms exact packets except two tail trials in a truncated training run. Deterministic condition is a design control with a 100% label-only index baseline, not an independent test of anticipation. Use true EDF marker comparisons, exclude samples with inadequate support. No tuning.",
+ "scores":"Same fixed 14-channel trial-local active and pre-cue readouts as S153, K=5. End of finger task is 6 seconds, so use 7-8 seconds only for a one-second delayed window 1 s after its end. Never read through a future event. Analyze current prefix vs unary and shifted, earlier evidence alone for forecasting and direct pre-cue scores. Estimate accuracy and log scores and expected agreement with a uniform remaining draw, as a diagnostic only where justified. Include cross-condition scoring by training random run 1 then testing sequential run 2, not an online claim. Time index and schedule baselines are separate.",
+ "tests":"Holm family for the random run 2: unary active vs 20, gain of prefix over active, middle forecast (slots 2-4) from earlier active vs 20, middle forecast from earlier delay vs 20. Other results descriptive. Person unit with bootstrap, t and sign, retain failures. Pre-cue prediction absent matching timing evidence does not establish intent."
+}

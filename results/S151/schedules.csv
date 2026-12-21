@@ -1,0 +1,5 @@
+study,people,runs,n,groups,exact,partial,shifted,shift_groups,distinct,cross_person,runs_reused,max_people,min_gap,max_gap,same_within,same_boundary,mismatched
+Damm-R,20,40,2982,596,596,2,126,557,40,0,0,1,12.0,12.0,0,125,0
+Damm-S,20,40,3000,600,600,0,560,560,1,1,40,20,12.0,12.0,0,0,0
+EyeME,31,63,2519,1259,701,1,665,1197,63,0,0,1,7.033,8.663,558,532,23
+Sun,14,170,6800,1700,1700,0,355,1530,53,23,140,11,8.009,9.727,0,352,0

@@ -63,6 +63,8 @@ def get(folder,key,group,n=5):
             for x in rows:
                 if x['file'] in a:
                     original=a[x['file']]
-                    assert int(original['bytes'])==x['bytes'] and 'sha256:'+original['sha256']==x['identity']
+                    assert int(original['bytes'])==x['bytes']
+                    identity=x['identity'] if x['dataset']!=code else 'sha256:'+hashlib.sha256((f/x['file']).read_bytes()).hexdigest()
+                    assert 'sha256:'+original['sha256']==identity
         save(ROOT/'catalog'/(key+'_metadata.csv'),[dict(file=x['file'],bytes=x['bytes'],sha256=x['sha256']) for x in out])
 if __name__=='__main__':get(Path(sys.argv[1]),sys.argv[2],sys.argv[3],int(sys.argv[4]) if len(sys.argv)>4 else 5)
