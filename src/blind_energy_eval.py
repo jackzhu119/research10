@@ -48,7 +48,9 @@ def replay(base):
         a=score(masked(t,k),k)
         y=u['y']
         truth=truth_scale(x,y,k) if study!='Graz' else np.nan
-        f=m/f'{study}-{p:02}-{d}-{run}.npz'
+        # In S155 day indexes fits, so Sun model 1 scores session 2.
+        fit_id=1 if study=='Sun' else d
+        f=m/f'{study}-{p:02}-{fit_id}-{run}.npz'
         assert sha(f)==index.loc[f.name].sha256
         with np.load(f) as v:
             np.testing.assert_array_equal(y,v['y'])
@@ -74,7 +76,7 @@ def simulate(dest):
         drift=np.arange(n)[None,:,None]//k
         changes=gen.normal(size=(b,11,k)).cumsum(axis=1).repeat(k,axis=1)
         for mode,x,theory in [('iid',noise,0),('ar',ar,0),('label',ar+scale[label],2./k),
-               ('random_step',noise+changes,np.nan),('linear',noise+drift*0+np.arange(n)[None,:,None]/k,0)]:
+               ('random_step',noise+changes,np.nan),('linear',noise+np.arange(n)[None,:,None]/k,0)]:
             s=score(x,k)
             rows.append(dict(scenario=mode,k=k,n=b,expected=theory,empirical=s[:,0].mean(),
                   se=s[:,0].std(ddof=1)/np.sqrt(b),accuracy=(s.argmax(1)==0).mean()))
@@ -96,7 +98,7 @@ def run(base,folder,dest):
     tests=[]
     for (study,method),g in z.groupby(['study','method']):
         for field in ['excess','difference','contrast']:
-            primary=study in ('HGD','MI4','Sun') and method=='active' and field!='difference'
+            primary=study in ('HGD','MI4','Sun') and method=='active' and field!='contrast'
             tests.append(dict(study=study,method=method,metric=field,primary=primary,**describe(g[field])))
     a=pd.DataFrame(tests);assert sum(a.primary)==6
     a['test']=np.where(np.isfinite(a.p),'t','sign')
