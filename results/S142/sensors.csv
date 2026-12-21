@@ -1,0 +1,4 @@
+dataset,saturated,visits,anchors_at_limit,identical_channel_pairs,trials_any_duplicate,trials,minimum_file
+SHU2,0,152,0,0,0,30391,0.8084305243657611
+SHU2,1,1,395,0,0,200,0.6326971562060392
+SHU3,0,33,0,0,0,6599,0.9932609286101796

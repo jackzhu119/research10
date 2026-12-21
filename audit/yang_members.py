@@ -102,13 +102,13 @@ def audit(folder,dest):
         t,y,b,c=timeline(file,a,True)
         counts=np.bincount(b)[1:]
         intervals=np.diff(t)[np.diff(b)==0]
-        rows.append(dict(arm=a,day=d,sessions=1,events=len(c),hands=np.isin(y,[1,2]).sum(),trials=len(y),
+        rows.append(dict(arm=a,folder_day=d,sessions=1,events=len(c),hands=np.isin(y,[1,2]).sum(),trials=len(y),
               nominal=int(len(y)==100*a),blocks=len(counts),nominal_blocks=int(len(counts)==5 and np.all(counts==20*a)),
               extra_types=int(bool(set(c)-{1,2,3,7,8,9})),min_spacing=intervals.min(),max_spacing=intervals.max(),
               repeated=int(len(set(t))<len(t)),ordered=int(np.all(np.diff(t)>0))))
     z=pd.DataFrame(rows);assert len(z)==186
-    g=z.groupby(['arm','day'])
-    out=g[[k for k in z if k not in ['arm','day','min_spacing','max_spacing']]].sum()
+    g=z.groupby(['arm','folder_day'])
+    out=g[[k for k in z if k not in ['arm','folder_day','min_spacing','max_spacing']]].sum()
     out['min_spacing']=g.min_spacing.min();out['max_spacing']=g.max_spacing.max()
     dest.mkdir(exist_ok=True,parents=True)
     out.to_csv(dest/'bdf.csv');print(out.round(5).to_string())

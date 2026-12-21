@@ -1,0 +1,25 @@
+file,member,bytes,crc32,sha256
+C2-036-1.mat,derivatives/2C dataset_processeddata/sub-036/ses-01/eeg/sub-037_ses-01_task-motorimagery_eeg.mat,43044170,e3b2e2b2,7510f6ad306060efa4a6eeb487e0d22896264ca9c8cb712d00a37aea606ff619
+C2-036-2.mat,derivatives/2C dataset_processeddata/sub-036/ses-02/eeg/sub-037_ses-02_task-motorimagery_eeg.mat,42914030,a64613eb,493559da33ef2de69d31a43e690eeb49c4537293810409f280c9af0c603098c1
+C2-036-3.mat,derivatives/2C dataset_processeddata/sub-036/ses-03/eeg/sub-037_ses-03_task-motorimagery_eeg.mat,42847429,7c9c09b8,1286a285712f808871db53e8732724ed8de201ec18168e916dda148a6f64008d
+C2-037-1.mat,derivatives/2C dataset_processeddata/sub-037/ses-01/eeg/sub-038_ses-01_task-motorimagery_eeg.mat,42962455,0b60c999,aac043f836058c47d124a2efa74f3154a742a12a4bcd684ed337a0b71a54c914
+C2-037-2.mat,derivatives/2C dataset_processeddata/sub-037/ses-02/eeg/sub-038_ses-02_task-motorimagery_eeg.mat,42958908,b0f9f137,0daa46c8c682f9fa7d84b3db95089f0628bd9b152c06fdf7cb486dc961700635
+C2-037-3.mat,derivatives/2C dataset_processeddata/sub-037/ses-03/eeg/sub-038_ses-03_task-motorimagery_eeg.mat,43029121,938ad10c,9b87a23e03f0e729034f9ca26c0f60de70640d3d5ee0135a583c76fdaa3f7e8f
+C2-038-1.mat,derivatives/2C dataset_processeddata/sub-038/ses-01/eeg/sub-039_ses-01_task-motorimagery_eeg.mat,43011373,270bf941,3cb5b7a67d1ac8b23330a296f023ddcda914270116ce75dc4313f2082cfb5d34
+C2-038-2.mat,derivatives/2C dataset_processeddata/sub-038/ses-02/eeg/sub-039_ses-02_task-motorimagery_eeg.mat,43078063,ba906928,dc6fd440df681a738561c1ffa14761036470a587812c40a9e3291d71e8c5989e
+C2-038-3.mat,derivatives/2C dataset_processeddata/sub-038/ses-03/eeg/sub-039_ses-03_task-motorimagery_eeg.mat,43953644,23770a3b,cff3dc1d0a97a766feab89f34e5cd4db67e4d2804ab7c15626afb110aeb29016
+C2-039-1.mat,derivatives/2C dataset_processeddata/sub-039/ses-01/eeg/sub-040_ses-01_task-motorimagery_eeg.mat,43143375,d3b6e6d0,1d4383fdc07462af5e8029f17dee666d796d25a9b73e023e24b78957897ac9f6
+C2-039-2.mat,derivatives/2C dataset_processeddata/sub-039/ses-02/eeg/sub-040_ses-02_task-motorimagery_eeg.mat,43099508,ed96e655,d932f0873daff6553ecf71762750fc5af5474d57da648123a259425200b66c84
+C2-039-3.mat,derivatives/2C dataset_processeddata/sub-039/ses-03/eeg/sub-040_ses-03_task-motorimagery_eeg.mat,43154959,da2f067d,ac8149b65a6aa033b7f95d972bffadff6efa6d9e8867f15ca79ec4ac213a1faa
+C2-040-1.mat,derivatives/2C dataset_processeddata/sub-040/ses-01/eeg/sub-041_ses-01_task-motorimagery_eeg.mat,43121269,aaba6dd4,de600bbeedc6ef018e3e3042f97698301baebd387ec87e83d102043b3d2605ae
+C2-040-2.mat,derivatives/2C dataset_processeddata/sub-040/ses-02/eeg/sub-041_ses-02_task-motorimagery_eeg.mat,43113507,947e54fb,08aec3b052b5f12c48b8329a87b947a9c18690b093056698eb7a4b07c45f2e70
+C2-040-3.mat,derivatives/2C dataset_processeddata/sub-040/ses-03/eeg/sub-041_ses-03_task-motorimagery_eeg.mat,43112294,40d94281,0be50becd1302899f6753f7da9de3fe99f9b45a2b55d57d3229eeb024ae10bca
+C2-041-1.mat,derivatives/2C dataset_processeddata/sub-041/ses-01/eeg/sub-042_ses-01_task-motorimagery_eeg.mat,43053537,e41cbaa5,96cc63b638b491cf0c09a03bbf7c1bc94f2d6af41b5a40e8e71d23b8469d2682
+C2-041-2.mat,derivatives/2C dataset_processeddata/sub-041/ses-02/eeg/sub-042_ses-02_task-motorimagery_eeg.mat,43067726,a8ce6ca8,1f60b04ad091567766af73ecc671b765bd943d31748e15304ca76b6b661f99c9
+C2-041-3.mat,derivatives/2C dataset_processeddata/sub-041/ses-03/eeg/sub-042_ses-03_task-motorimagery_eeg.mat,43069261,247444c6,8298e3fc1c1dcb9c8cce72fb6492f8cd1a3173e0f2babbeb83a2b25730659f94
+C2-042-1.mat,derivatives/2C dataset_processeddata/sub-042/ses-01/eeg/sub-043_ses-01_task-motorimagery_eeg.mat,43096447,db7cba7f,637ecb78c413f1bfce8604bd0765042318f61fa0fca9eab73150e9d8b562546a
+C2-042-2.mat,derivatives/2C dataset_processeddata/sub-042/ses-02/eeg/sub-043_ses-02_task-motorimagery_eeg.mat,42821265,ede3a195,29349cb94647589cba37cf870ad9790001605907cf27d67bcad41645ef31dddc
+C2-042-3.mat,derivatives/2C dataset_processeddata/sub-042/ses-03/eeg/sub-043_ses-03_task-motorimagery_eeg.mat,42991311,7af36c1f,305d45f9062b9e7a0e8122fd59bbaa5574e7083259f3560b33db2f3ff5d0ec17
+C2-043-1.mat,derivatives/2C dataset_processeddata/sub-043/ses-01/eeg/sub-044_ses-01_task-motorimagery_eeg.mat,43026700,9897f191,52494ac6a655ad1e393ad602258463977e8482b4c238812d46e7443fbfd864d7
+C2-043-2.mat,derivatives/2C dataset_processeddata/sub-043/ses-02/eeg/sub-044_ses-02_task-motorimagery_eeg.mat,43019142,22fe0224,411519f80101f935c77f68a640beea700e55c7772c093dcaa4d5a2eb8e08e0c4
+C2-043-3.mat,derivatives/2C dataset_processeddata/sub-043/ses-03/eeg/sub-044_ses-03_task-motorimagery_eeg.mat,42998359,b605d7fb,66f0701a23b9b7d13825af5649ff9055442d992a5064ab9795f7c5f665ae2da5

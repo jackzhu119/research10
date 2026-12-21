@@ -1,4 +1,4 @@
-arm,day,sessions,events,hands,trials,nominal,blocks,nominal_blocks,extra_types,repeated,ordered,min_spacing,max_spacing
+arm,folder_day,sessions,events,hands,trials,nominal,blocks,nominal_blocks,extra_types,repeated,ordered,min_spacing,max_spacing
 2,1,51,10507,10198,10198,49,255,49,2,0,51,7.996000000000095,16.001000000000033
 2,2,51,10508,10198,10198,49,255,49,3,0,51,7.994000000000142,15.999000000000024
 2,3,51,10501,10195,10195,50,255,50,0,0,51,7.994999999999891,23.998000000000047
