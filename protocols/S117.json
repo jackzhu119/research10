@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S117",
+ "date_utc":"2026-12-21",
+ "question":"Is the single-update effect accidental to these signals? When are two candidate sign writes structurally indistinguishable?",
+ "object":"Each active mean and raw second moment has the same rational weights on time indices. Treat the pending zero as weight zero on the last index but preserve its divisor. Represent a sign pair of capacity L, current occupancies p,q, and n new observations by disjoint typed timestamps. Contrast writes to either sign or neither. The condition to test is L>=2, max(p,q)>=2, n>=1. Also exhaust the boundary outside this condition.",
+ "check":"Two independent constructions, queue operations versus reduced interval witnesses. Check each coefficient and all three pairwise equalities exactly for L=2..24, 0<=p,q<=L, n=1..L+1. Use the fact that n>=L shares the full-replacement case after reindexing. Enumerate all occupancy classes for L=750 by the derived case split and cross-check the witness at every production boundary. Also validate the 4-address HV and 3-class HH interpretation and a deterministic example of collisions at integer resolution.",
+ "scope":"The injective statement concerns a continuous first update conditional on known prehistory, no clipping, a nonsingular observed variance and absolute continuity of the driving samples on their support. Contact truncation can affect supports. Do not claim it for all human EEG, integer coordinates, unknown spatial operators, or actual class names when global swaps are unobserved. No p values for algebra."
+}
