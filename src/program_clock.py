@@ -96,10 +96,10 @@ def unit(job):
             before=series
     return out
 
-def run(base,raw,tmp,dest,workers):
+def run(base,raw,tmp,dest,workers,all_double=False):
     a=pd.read_csv(ROOT/'results/S27/source.csv').query("axis=='2D'")
     ref=pd.read_csv(ROOT/'results/S105/donor.csv',float_precision='round_trip')[['mu','sd']].values
-    use=set(subset().source)
+    use=set(a.source if all_double else subset().source)
     jobs=[(base,raw,p,v,g,use,ref) for (p,v),g in a.groupby(['person','session'])]
     with ProcessPoolExecutor(workers) as pool:z=pd.DataFrame([r for part in pool.map(unit,jobs) for r in part])
     tmp.mkdir(exist_ok=True,parents=True);dest.mkdir(exist_ok=True,parents=True)

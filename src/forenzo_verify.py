@@ -15,7 +15,7 @@ def digest(file):
 def text(dataset):
     return ''.join(chr(int(x)) for x in dataset[()].ravel()).strip()
 
-def read(raw,r):
+def raw_signals(raw,r):
     with h5py.File(io.BytesIO(raw)) as f:
         g=f['eeg']
         assert set(g)==set('axis data event fs labels outcome results run session subject targets task times'.split())
@@ -29,7 +29,7 @@ def read(raw,r):
             return out.astype(int)
         for key,value in [('subject',r.person),('session',r.session),('run',r.native_run)]:
             assert int(word(key).lstrip('R'))==value
-        assert word('axis')=='2D' and word('task')==r.native_task and word('fs')=='1000'
+        assert word('axis')==r.axis and word('task')==r.native_task and word('fs')=='1000'
         y=ints('targets');u=ints('results')
         np.testing.assert_array_equal(ints('outcome'),np.where(u==0,0,np.where(y==u,1,-1)))
         def refs(k):return [f[v] for v in g[k][()].ravel()]
@@ -42,9 +42,14 @@ def read(raw,r):
         assert len(names)==64 and g['data'].shape[1]==68
         data=laplacians(g['data'][:,:64],names)
     ends=np.concatenate([s+40*np.arange(1,i+1) for s,i in zip(start,n,strict=True)])
+    return data,ends,dict(n=n,command=y,actual=u,start=start)
+
+def read(raw,r):
+    assert r.axis=='2D'
+    data,ends,metadata=raw_signals(raw,r)
     a=amplitudes(data,ends)
     assert np.isfinite(a).all() and a.min()>0
-    return dict(x=a,n=n,command=y,actual=u,start=start)
+    return dict(x=a,**metadata)
 
 def checked(base,cache,member,r):
     name=Path(r.source).stem
