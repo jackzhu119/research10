@@ -1,0 +1,11 @@
+dataset,axis,blocks,none,unique,matches,cc_conflicts,rr_conflicts,cc_packets,rr_packets
+Forenzo,2D,375,5,370,369,225,3462,6750,6750
+Forenzo,LR,50,5,4,45,89,318,1850,1800
+Forenzo,UD,50,0,4,50,44,296,1850,1800
+Kim,LR,104,0,7,104,84,610,3848,3744
+Kim,UD,104,2,5,102,76,612,3848,3744
+Kim_practice,LR,36,4,0,32,92,196,1332,1296
+Kim_practice,UD,36,6,0,30,90,233,1332,1296
+Stieger,2D,1196,0,1196,1196,9,11306,21528,21528
+Stieger,LR,1196,1,1,1195,17,7143,44252,43056
+Stieger,UD,1196,0,0,1196,0,7154,44252,43056
