@@ -1,0 +1,9 @@
+{
+ "experiment_id":"R10-S158",
+ "date_utc":"2026-12-21",
+ "question":"Do additional longitudinal and distracted BCI studies support chronological order replay at all?",
+ "discovery":"First-file event screen of 56 candidate records. Selected NETBCI and Brandl, with usable protocol descriptions, many trials, complementary prompts, full central channels and original data. Both first examples suggested consecutive hand pairs. No neural outcomes inspected. NETBCI article says 32 trials, one public source event table contains 30. Brandl participants are exposed to changing secondary tasks within runs. Do not assume that converted file order equals acquisition order.",
+ "NETBCI":"Corsi et al., Sci Data 10.1038/s41597-026-08237-5, data 10.57745/RBJRC7. Use all designated public EEG task files from NEMAR nm000305 v1.0.1 original sourcedata. Verify each source SHA and all original event tables against original BrainVision marker, timing, channel header and derivative event mapping. Inspect duplicate files, ordering, number of invalid groups, clocks and trial coverage by distinct participant/day. Do not assume nominal numbers. Use one association label mapping without reading EEG spectra.",
+ "Brandl":"Brandl et al., Front Neurosci 10.3389/fnins.2020.566147. NEMAR nm000329 v1.0.7 CC BY NC ND as listed in dataset_description. Use original intact files privately for research. No raw data, adapted recordings, individual identifying variables or copyrighted text released. Check all derivative event files against original MATLAB marker order where available. Respect the secondary task and record-order distinction and any lost trials. Preserve ambiguous cases separately. No inferred gap filling.",
+ "retention":"Use source-verified data only. Record other candidates as lead decisions without calling them independent new datasets. Define outcome checks before neural scoring on the new cohorts. Retain outcome-independent limitations in every comparison."
+}
