@@ -1,0 +1,16 @@
+axis,h,status,observations,supported,unique,covered,recovered,correct_state,same_state,same_predictions,evaluated,low,high,timing_low,timing_high,schedule_resolved,schedule_hit
+2D,2,ambiguous_presence,43,43,0,43,0,0,0,0,946,569,946,570,946,43,43
+2D,2,ambiguous_prompt,266,266,0,266,0,0,0,0,5852,3241,5852,3244,5852,266,266
+2D,2,inconsistent,3,0,0,0,0,0,0,0,0,0,0,0,0,2,1
+2D,2,unique,56,56,56,56,56,56,56,56,1232,1232,1232,1232,1232,56,56
+2D,4,ambiguous_presence,9,9,0,9,0,0,0,0,180,120,180,120,180,9,9
+2D,4,ambiguous_prompt,118,118,0,118,0,0,0,0,2360,1457,2360,1459,2360,118,118
+2D,4,inconsistent,3,0,0,0,0,0,0,0,0,0,0,0,0,2,1
+2D,4,unique,238,238,238,238,238,238,238,238,4760,4760,4760,4760,4760,238,238
+LR,2,ambiguous_presence,6,6,0,6,0,0,0,0,132,78,132,78,132,6,6
+LR,2,ambiguous_prompt,12,12,0,12,0,0,0,0,264,143,264,143,264,12,12
+LR,2,inconsistent,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+LR,2,unique,30,30,30,30,30,30,30,30,660,660,660,660,660,30,30
+UD,2,ambiguous_prompt,6,6,0,6,0,0,0,0,132,60,132,60,132,6,6
+UD,2,inconsistent,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+UD,2,unique,43,43,43,43,43,43,43,43,946,946,946,946,946,43,43
