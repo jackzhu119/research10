@@ -1,0 +1,4 @@
+dataset,axis,kind,events,half_screen,other_fraction,distinct_affine,continuous_split,screen_split,true_split,true_value
+Stieger,2D,cold,9568,5,4,9568,9568,9261,9399,9557
+Stieger,LR,cold,9568,0,0,9568,9568,7918,7918,9567
+Stieger,UD,cold,9568,7,0,9568,9568,8404,8404,9560
