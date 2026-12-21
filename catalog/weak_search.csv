@@ -1,0 +1,279 @@
+n,index,rank,engine,title,doi,pmc,year
+0,0,1,epmc,Deep Source Semi-Supervised Transfer Learning (DS3TL) for Cross-Subject EEG Classification.,10.1109/tbme.2023.3333327,,2024
+1,0,2,epmc,AffectRoute: Role-Structured EEG and Peripheral Physiology for Subject-Independent Affect Regression,10.64898/2026.08.24.746535,,2026
+2,0,3,epmc,Anchor-free temporal localization of apnea events from EEG/EOG with state-space models.,10.1088/1361-6579/ae8ca8,,2026
+3,0,4,epmc,Foreground and Background Separation In Mouse Brain Tissues Using Statistical Tests. Can Tests Substitute For No Prior Knowledge ?,10.21203/rs.3.rs-9269152/v1,,2026
+4,0,5,epmc,3D Visual Discomfort Assessment With a Weakly Supervised Graph Convolution Neural Network Based on Inaccurately Labeled EEG.,10.1109/tnsre.2024.3371704,,2024
+5,0,6,epmc,"Subject-Disjoint, Imbalance-Aware Gameplay–Rest Classification in Pediatric Mobile EEG Using Enriched Topological Features",10.1101/2025.11.05.25339645,,2025
+6,0,7,epmc,Self-training EEG discrimination model with weakly supervised sample construction: An age-based perspective on ASD evaluation.,10.1016/j.neunet.2025.107337,,2025
+7,0,8,epmc,Learning from label proportions in brain-computer interfaces: Online unsupervised learning with guarantees.,10.1371/journal.pone.0175856,PMC5391120,2017
+8,0,9,epmc,Characterizing physiological high-frequency oscillations using deep learning.,10.1088/1741-2552/aca4fa,PMC10364130,2022
+9,0,10,epmc,Characterizing physiological high-frequency oscillations using deep learning,10.1101/2022.07.08.22277392,,2022
+10,0,11,epmc,Weak supervision as an efficient approach for automated seizure detection in electroencephalography.,10.1038/s41746-020-0264-0,PMC7170880,2020
+11,0,12,epmc,Refining epileptogenic high-frequency oscillations using deep learning: a reverse engineering approach.,10.1093/braincomms/fcab267,PMC8833577,2022
+12,1,1,epmc,Covariate shift estimation based adaptive ensemble learning for handling non-stationarity in motor imagery related EEG-based brain-computer interface.,10.1016/j.neucom.2018.04.087,PMC7086459,2019
+13,1,2,epmc,Adaptive feature extraction in EEG-based motor imagery BCI: tracking mental fatigue.,10.1088/1741-2552/ab53f1,,2020
+14,1,3,epmc,A semi-supervised support vector machine approach for parameter setting in motor imagery-based brain computer interfaces.,10.1007/s11571-010-9114-0,PMC2918756,2010
+15,2,1,epmc,Small Language Models as Graph Classifiers: Evaluating and Improving Permutation Robustness,10.20944/preprints202602.0946.v2,,2026
+16,2,2,epmc,Hypergraph-based clustering via nonlocal nonlinear evolution operators.,10.1063/5.0349918,,2026
+17,2,3,epmc,Progressive Training for Learning From Label Proportions.,10.1109/tnnls.2025.3590131,,2025
+18,2,4,epmc,Multi-target direction-of-arrival estimation of deep models with frame-level permutation invariant training in marine acoustic environment.,10.1121/10.0024349,,2024
+19,2,5,epmc,Hierarchical Active Learning with Label Proportions on Data Regions.,10.1109/tkde.2024.3419588,PMC12346140,2024
+20,2,6,epmc,LLP-GAN: A GAN-Based Algorithm for Learning From Label Proportions.,10.1109/tnnls.2022.3149926,,2023
+21,2,7,epmc,A classification-based approach to semi-supervised clustering with pairwise constraints.,10.1016/j.neunet.2020.04.017,,2020
+22,2,8,epmc,Hierarchical Active Learning with Overlapping Regions.,10.1145/3340531.3412022,PMC7676430,2020
+23,2,9,epmc,Fitting the data from embryo implantation prediction: Learning from label proportions.,10.1177/0962280216651098,,2018
+24,2,11,epmc,Genetic variation at MHC class II loci influences both olfactory signals and scent discrimination in ring-tailed lemurs.,10.1186/s12862-019-1486-0,PMC6704550,2019
+25,2,12,epmc,MHC Genetic Variation Influences both Olfactory Signals and Scent Discrimination in Ring-Tailed Lemurs,10.1101/337105,,2018
+26,2,13,epmc,Assessment of k-mer spectrum applicability for metagenomic dissimilarity analysis.,10.1186/s12859-015-0875-7,PMC4715287,2016
+27,2,14,epmc,Improving zero-training brain-computer interfaces by mixing model estimators.,10.1088/1741-2552/aa6639,,2017
+28,2,15,epmc,An Innovative Sequence-to-Structure-Based Approach to Drug Resistance Interpretation and Prediction: The Use of Molecular Interaction Fields to Detect HIV-1 Protease Binding-Site Dissimilarities.,10.3389/fchem.2020.00243,PMC7202381,2020
+29,2,16,epmc,Onboard Robust Visual Tracking for UAVs Using a Reliable Global-Local Object Model.,10.3390/s16091406,PMC5038684,2016
+30,2,17,epmc,Effectiveness of measures requiring and not requiring prior sequence alignment for estimating the dissimilarity of natural sequences.,10.1007/bf02602924,,1989
+31,3,1,crossref,Positive-Unlabeled Learning Using Pairwise Similarity and Parametric Minimum Cuts,10.5220/0012948100003838,,2024
+32,3,2,crossref,Label-efficient learning by exploiting unlabeled data with higher-quality supervision,10.14711/thesis-991013340451803412,,None
+33,3,3,crossref,Learning From Pairwise Confidence Comparisons and Unlabeled Data,10.1109/tetci.2024.3405911,,2025
+34,3,4,crossref,An Integrated Active Deep Learning Approach for Image Classification from Unlabeled Data with Minimal Supervision,10.3390/electronics13010169,,2023
+35,3,5,crossref,Beyond pointwise supervision: A pairwise-augmented approach for positive-unlabeled learning,10.1016/j.ins.2026.124075,,2027
+36,3,6,crossref,Differential Privacy for Positive and Unlabeled Learning With Known Class Priors,10.1109/ssp.2018.8450839,,2018
+37,3,7,crossref,Thyroid Nodule Classification via Weak Self-Supervision and Transfer Learning,10.5220/0014621400004067,,2026
+38,3,8,crossref,Multiple-Instance Learning From Unlabeled Bags With Pairwise Similarity,10.1109/tkde.2022.3232141,,2023
+39,3,9,crossref,Learning from not-all-negative pairwise data and unlabeled data,10.1016/j.patcog.2025.111442,,2025
+40,3,10,crossref,Data S5: Pairwise comparisons for all infection experiments,10.7717/peerj.2910/supp-5,,None
+41,3,11,crossref,Measuring Pairwise Similarity of Tandem Mass Spectra Using Pair Hidden Markov Model,10.1109/icmlc.2018.8527013,,2018
+42,3,12,crossref,Figure 3: Pairwise comparisons of the learning curves.,10.7717/peerj.13000/fig-3,,None
+43,3,13,crossref,Figure 1: GMPR starts with pairwise comparisons (upper). Each pairwise comparison calculates the median abundance ratio of those common OTUs between the pair of samples (lower).,10.7717/peerj.4600/fig-1,,None
+44,3,14,crossref,Supplemental Information 6: Sequence similarity distribution of pairwise comparisons between Mytilus spp. groups from present study.,10.7717/peerj.6245/supp-6,,None
+45,3,15,crossref,Graded Multilabel Classification by Pairwise Comparisons,10.1109/icdm.2014.102,,2014
+46,3,16,crossref,Supplemental Information 3: Amion acid sequence pairwise comparisons (% similarity) between sucrose synthase genes in B. juncea .,10.7717/peerj.10878/supp-3,,None
+47,3,17,crossref,Figure 2—figure supplement 2. Absolute directional coding during imagination is independent of locations and distances in Donderstown.,10.7554/elife.17089.011,,None
+48,3,18,crossref,Classification From Pairwise Similarities/Dissimilarities and Unlabeled Data via Empirical Risk Minimization,10.1162/neco_a_01373,,2021
+49,3,19,crossref,Figure 4: Classical multidimensional scaling (MSDS) of pairwise CSCS similarity among all pairs of leaf samples in four focal species.,10.7717/peerj.7536/fig-4,,None
+50,3,20,crossref,Supplemental Information 9: Pairwise comparisons in measurements of the six selected structures between all pair combinations of the five morphospecies.,10.7717/peerj.16781/supp-9,,None
+51,3,21,crossref,Pairwise Classification,10.1007/978-1-4899-7687-1_100356,,2017
+52,3,22,crossref,Learning Pairwise Similarity for Data Clustering,10.1109/icpr.2006.754,,2006
+53,3,23,crossref,Supervised Class-Pairwise Nmf for Data Representation and Classification,10.2139/ssrn.4117410,,2022
+54,3,24,crossref,Binary Classification Only from Unlabeled Data by Iterative Unlabeled-unlabeled Classification,10.1109/icassp.2019.8683118,,2019
+55,3,25,crossref,Leveraging Unlabeled Data for Lung Sound Classification Through Self-Supervised Contrastive Learning,10.2139/ssrn.4903335,,2024
+56,3,26,crossref,Variational Representation Learning with Gaussian Mixture Priors for Positive-Unlabeled Skin Cancer Classification*,10.1109/icipai70034.2026.11605761,,2026
+57,3,27,crossref,Cost-Sensitive Unbiased Risk Estimation for Observed-Class Detection under Multi-Class Positive–Unlabeled Supervision,10.2139/ssrn.6602260,,2026
+58,3,28,crossref,Figure 1—source data 2. Significance for pairwise comparisons for Figure 1.,10.7554/elife.23770.005,,None
+59,3,29,crossref,"Table 1: The results of the pairwise comparisons between species, visibility movement class and search movement outcome.",10.7717/peerj.3178/table-1,,None
+60,3,30,crossref,Unlabeled Data Selection for Active Learning in Image Classification,10.21203/rs.3.rs-2988304/v1,,2023
+61,4,1,crossref,Positive-unlabeled learning without instruments: identified sets for latent-class moments under selected-at-random labeling,10.2139/ssrn.6664249,,2026
+62,4,2,crossref,Multi-class object recognition using boosted linear discriminant analysis combined with masking covariance matrix method,10.1109/icvs.2006.44,,2006
+63,4,3,crossref,lcda: Latent Class Discriminant Analysis,10.32614/cran.package.lcda,,2009
+64,4,4,crossref,Estimating Latent Categorical Variables,10.4135/9781412984713.n3,,1987
+65,4,5,crossref,Three-Parameter Linear Logistic Latent Class Analysis,10.1017/cbo9780511499531.008,,2002
+66,4,6,crossref,"Log-linear Modeling, Latent Class Analysis, or Correspondence Analysis",10.1007/978-1-4757-5644-9_6,,1988
+67,4,7,crossref,Between-Class Covariance Correction For Linear Discriminant Analysis in Language Recognition,10.21437/odyssey.2016-10,,2016
+68,4,8,crossref,A linear feature extraction for multiclass classification problems based on class mean and covariance discriminant information,10.1109/tpami.2006.26,,2006
+69,4,9,crossref,LINEAR SCALES,10.4135/9781412984720.n4,,1998
+70,4,10,crossref,Modified estimation of between-class covariance matrix in linear discriminant analysis of speech,10.1109/iwssip.2013.6623480,,2013
+71,4,11,crossref,Latent Class Analysis,10.4135/9781412984713.n2,,1987
+72,4,12,crossref,Weighted Linear Discriminant Analysis: An Effective Feature Extraction Method for Multi-Class Imbalanced Datasets,10.3390/sym16121656,,2024
+73,4,13,crossref,LATENT CLASS MODELS,10.4135/9781412984720.n2,,1998
+74,4,14,crossref,Predicting Class I Major Histocompatibility Complex (MHC) Binders Using Multivariate Statistics: Comparison of Discriminant Analysis and Multiple Linear Regression,10.1021/ci600318z.s001,,None
+75,4,15,crossref,Table 2: Description of the samples and their counts against the class labels.,10.7717/peerj-cs.3052/table-2,,None
+76,4,16,crossref,Predicting Class I Major Histocompatibility Complex (MHC) Binders Using Multivariate Statistics: Comparison of Discriminant Analysis and Multiple Linear Regression,10.1021/ci600318z.s002,,None
+77,4,17,crossref,Class mean vector component and discriminant analysis,10.1016/j.patrec.2020.10.014,,2020
+78,4,18,crossref,An optimal discriminant rule in the class of linear and quadratic discriminant functions for large dimension and samples,10.32917/hmj/1150998164,,2004
+79,4,19,crossref,"Relationships Among Behavioral Profiles, Reading Performance, and Disability Labels: A Latent Class Analysis",10.3102/1442137,,2019
+80,4,20,crossref,Ultrahigh Dimensional Multi-Class Linear Discriminant Analysis by Pairwise Sure Independence Screening,10.2139/ssrn.2562126,,2015
+81,4,21,crossref,"Latent Class Analysis: The Empirical Study of Latent Types, Latent Variables, and Latent Structures",10.1017/cbo9780511499531.002,,2002
+82,4,22,crossref,Describing three-class task performance: three-class linear discriminant analysis and three-class ROC analysis,10.1117/12.710163,,2007
+83,4,23,crossref,Figure 11: Normalized confusion matrix showing the mean proportion of predicted labels for each class.,10.7717/peerj.19116/fig-11,,None
+84,4,24,crossref,Latent Class Cluster Analysis,10.1017/cbo9780511499531.004,,2002
+85,4,25,crossref,On the method of moments for estimation in latent linear models,10.70675/2ceb8cc2zcf75z442fzbf4dz69d3aa5692bd,,None
+86,4,26,crossref,Figure 2: The target class labels distributions analysis.,10.7717/peerjcs.2008/fig-2,,None
+87,4,27,crossref,Latent Class Models for Special Applications,10.1002/9780470891155.ch6,,2010
+88,4,28,crossref,Latent Class Models for Panel Data,10.1002/9780470891155.ch7,,2010
+89,4,29,crossref,Further Aspects of Latent Class Modeling,10.1002/9780470891155.ch5,,2010
+90,4,30,crossref,Linear Programming Approaches for Multiple-Class Discriminant and Classification Analysis,10.4018/978-1-4666-1589-2.ch016,,None
+91,5,1,crossref,Fast Learning from Label Proportions with Small Bags,10.1109/icip46576.2022.9897895,,2022
+92,5,2,crossref,Learning Bayesian network classifiers from label proportions,10.1016/j.patcog.2013.05.002,,2013
+93,5,3,crossref,Algorithms and Hardness for Learning Linear Thresholds from Label Proportions,10.52202/068431-0093,,2022
+94,5,4,crossref,PAC Learning Linear Thresholds from Label Proportions,10.52202/075280-2909,,2023
+95,5,5,crossref,Estimating labels from label proportions,10.1145/1390156.1390254,,2008
+96,5,6,crossref,Learning from Label Proportions with Dual-Proportion Constraints,10.1109/cvprf71909.2026.00728,,2026
+97,5,7,crossref,Lightweight Learning From Label Proportions On Satellite Imagery,10.36227/techrxiv.23552727,,2023
+98,5,8,crossref,Lightweight Learning From Label Proportions On Satellite Imagery,10.36227/techrxiv.23552727.v1,,2023
+99,5,9,crossref,Learning from Label Proportions by Learning with Label Noise,10.52202/068431-1952,,2022
+100,5,10,crossref,Label-Driven Learning Framework: Towards More Accurate Bayesian Network Classifiers through Discrimination of High-Confidence Labels,10.3390/e19120661,,2017
+101,5,11,crossref,Linear Twin SVM for Learning from Label Proportions,10.1109/wi-iat.2015.130,,2015
+102,5,12,crossref,Adapting linear discriminant analysis to the paradigm of learning from label proportions,10.1109/ssci.2016.7850150,,2016
+103,5,13,crossref,Multi-label learning of non-equilibrium labels completion with mean shift,10.1016/j.neucom.2018.09.033,,2018
+104,5,14,crossref,Multi-label Complementary Labels Learning under Hard Logical Constraints,10.14428/esann/2026.es2026-66,,2026
+105,5,15,crossref,Table 6: Machine learning classifiers’ results with the balanced dataset by selecting 280 samples from each class and unigram features.,10.7717/peerjcs.1107/table-6,,None
+106,5,16,crossref,Learning with confidence: training better classifiers from soft labels,10.1007/s10994-025-06860-8,,2025
+107,5,17,crossref,Learning Fair Classifiers with Partially Annotated Group Labels,10.1109/cvpr52688.2022.01010,,2022
+108,5,18,crossref,ESTIMATING THE LOGISTIC REGRESSION FROM LABEL PROPORTIONS,10.23860/thesis-2558,,None
+109,5,19,crossref,Hierarchical Active Learning with Label Proportions on Data Regions_supp1-3419588.pdf,10.1109/tkde.2024.3419588/mm1,,None
+110,5,20,crossref,Active learning from label proportions via pSVM,10.1016/j.neucom.2021.08.091,,2021
+111,5,21,crossref,Theoretical Proportion Label Perturbation for Learning from Label Proportions in Large Bags,10.3233/faia240740,,2024
+112,5,22,crossref,Noisy-label learning techniques,10.1016/b978-0-44-315441-6.00013-7,,2024
+113,5,23,crossref,LLP-AAE: Learning from label proportions with adversarial autoencoder,10.1016/j.neucom.2023.03.019,,2023
+114,5,24,crossref,Further inequalities involving the weighted geometric operator mean and the Heinz operator mean,10.1080/03081087.2021.1882369,,2021
+115,5,25,crossref,Partial Multi-Label Learning with Missing Labels via Feature-Label Disentanglement,10.20944/preprints202603.1692.v1,,2026
+116,5,26,crossref,Improving Type 2 Diabetes Prediction: Comparative Evaluation of Machine Learning Classifiers Using Balanced Data from the AWI-Gen Cohort,10.21203/rs.3.rs-8019155/v1,,2025
+117,5,27,crossref,Learning Conditional Linear Gaussian Classifiers with Probabilistic Class Labels,10.1007/978-3-642-40643-0_15,,2013
+118,5,28,crossref,Learning from data with uncertain labels by boosting credal classifiers,10.1145/1610555.1610561,,2009
+119,5,29,crossref,LABEL PROPAGATION FOR LEARNING WITH LABEL PROPORTIONS,10.1109/mlsp.2018.8517083,,2018
+120,5,30,crossref,Mining the Demographics of Political Sentiment from Twitter Using Learning from Label Proportions,10.1109/icdm.2017.84,,2017
+121,6,1,crossref,Simultaneous inference for proportions in multivariate stratified random sampling without replacement for service quality control using multiple choice questions,10.1016/j.seps.2024.101956,,2024
+122,6,2,crossref,Sampling Without Replacement,10.1002/9781118445112.stat00737,,2014
+123,6,3,crossref,Examples of Bayesian Inference,10.4135/9781529694680,,2016
+124,6,4,crossref,Bayesian Inference for Estimating Subset Proportions using Differentially Private Counts,10.1093/jssam/smab060,,2022
+125,6,5,crossref,Sampling With and Without Replacement,10.1002/9781118445112.stat05717,,2014
+126,6,6,crossref,Index of Examples,10.1016/b978-0-12-374854-6.00025-9,,2010
+127,6,7,crossref,Bayesian Inference: Examples of Continuous-Time Markov Chains,10.1201/9781315303598-7,,2017
+128,6,8,crossref,Inference for counts and proportions,10.1201/9781003285809-5,,2022
+129,6,9,crossref,Online bayesian inference for mixture of known components,10.1049/cp.2010.0496,,2010
+130,6,10,crossref,Bayesian inference on time-varying proportions,10.1016/s0731-9053(08)23016-1,,2008
+131,6,11,crossref,Characterizations based on order statistics under sampling without replacement,10.1016/j.jspi.2008.01.016,,2009
+132,6,12,crossref,Bayesian Sampling of Virtual Examples to Improve Classification Accuracy,10.1109/sice.2006.315740,,2006
+133,6,13,crossref,Bayesian Inference of Risk Ratio of Two Proportions Using a Double Sampling Scheme,10.1080/10543401003687137,,2011
+134,6,14,crossref,Consistency: Examples,10.1017/9781139029834.008,,2017
+135,6,15,crossref,Foraging as sampling without replacement: a Bayesian statistical model for estimating biases in target selection,10.31234/osf.io/zacr9,,2021
+136,6,16,crossref,Reconciliation of asymptotics for unequal probability sampling without replacement,10.1016/s0378-3758(01)00169-0,,2002
+137,6,17,crossref,Contraction Rates: Examples,10.1017/9781139029834.010,,2017
+138,6,18,crossref,Implementation of Gibbs Sampling within Bayesian Inference and its Applications in Actuarial Science,10.1137/17s016609,,2018
+139,6,19,crossref,"Counts, Rates, and Proportions, Statistical Methods for",10.1002/9781118445112.stat03896,,2014
+140,6,20,crossref,"Proportions,Percentages,and Counts",10.1201/9781420057614.ch4,,2000
+141,6,21,crossref,The impact of incomplete taxon sampling on inference of gene flow by Bayesian and summary methods using genomic sequence data,10.1101/2025.11.05.686701,,2025
+142,6,22,crossref,Monte Carlo sampling and deep generative models for Bayesian inference,10.70675/1a0f5c5bzcbe7z4ab2z9049zba66a2806232,,None
+143,6,23,crossref,Two Examples of Bayesian Evidence Synthesis with the Hierarchical Meta-Regression Approach,10.5772/intechopen.70231,,2017
+144,6,24,crossref,Bayesian Inference and Monte Carlo Sampling,10.1017/9781009552424.002,,2026
+145,6,25,crossref,Monitoring Operational Selection Systems Through Frequency Counts: An Application of Bayesian Predictive Inference,10.21236/ada360509,,1999
+146,6,26,crossref,Bayesian Inference for Proportions,10.1201/9781003715924-2,,2026
+147,6,27,crossref,Online Multi-Label Classification with Scalable Margin Robust to Missing Labels,10.1109/ickg59574.2023.00040,,2023
+148,6,28,crossref,Neuronal Sequence Models for Bayesian Online Inference,10.3389/frai.2021.530937,,2021
+149,6,29,crossref,Supplemental Information 2: The best-fit replacement models for the Bayesian Inference (BI).,10.7717/peerj.16550/supp-2,,None
+150,6,30,crossref,Examples of Invariant Measures,10.1007/978-3-662-06006-3_7,,2003
+151,7,1,crossref,poissonexact: Exact Conditional Inference for Poisson Regression,10.32614/cran.package.poissonexact,,2026
+152,7,2,crossref,Hidden conditional random field with distribution constraints for phone classification,10.21437/interspeech.2009-235,,2009
+153,7,3,crossref,Exact conditional inference in models for longitudinal designs,10.21203/rs.3.rs-8698448/v1,,2026
+154,7,4,crossref,Efficient SAT-Based Encodings of Conditional Cardinality Constraints,10.29007/kfjb,,None
+155,7,5,crossref,Exact conditional inference for two uniform populations,10.1016/j.jspi.2008.07.002,,2009
+156,7,6,crossref,Exact Inference in Discontinuous Firing Rate Estimation Using Belief Propagation,10.1143/jpsj.78.064003,,2009
+157,7,7,crossref,"A Memetic Method for Solving Portfolio Optimization Problem Under Cardinality, Quantity and Pre-Assignment Constraints",10.2139/ssrn.4457237,,2023
+158,7,8,crossref,Exact conditional inference in models for longitudinal designs,10.1007/s41237-026-00309-5,,2026
+159,7,9,crossref,Conditional Inference on the Weibull Distribution Parameters,10.21203/rs.3.rs-2120986/v1,,2022
+160,7,10,crossref,Conditional Inference on the Inverse Weibull Distribution Parameters,10.21203/rs.3.rs-2355905/v1,,2022
+161,7,11,crossref,Exact null distributions of quadratic distribution-free statistics for two-way classification,10.1016/s0378-3758(02)00498-6,,2004
+162,7,12,crossref,Conditional Inference on the Generalized Gamma Distribution Parameters,10.21203/rs.3.rs-2355819/v1,,2022
+163,7,13,crossref,Efficient stabilization of imprecise statistical inference through conditional belief updating,10.1101/2022.06.08.495322,,2022
+164,7,14,crossref,Analysing inference rules for cardinality constraints,10.1109/iti.2002.1024650,,None
+165,7,15,crossref,Approximate Inference by Belief Propagation,10.1017/cbo9780511811357.015,,2009
+166,7,16,crossref,Conditional Inference on the Burr Type-XII Distribution Parameters,10.21203/rs.3.rs-3276484/v1,,2023
+167,7,17,crossref,Optimal Inference in Crowdsourced Classification via Belief Propagation,10.1109/tit.2018.2846582,,2018
+168,7,18,crossref,Assignment Models for Constrained Marginals and Restricted Markets,10.1007/978-94-017-0061-0_21,,2002
+169,7,19,crossref,"Review for ""Operator delocalization in disordered spin chains via exact MPO marginals""",10.1088/1367-2630/ae774b/v1/review2,,2026
+170,7,20,crossref,Incorporating cardinality constraints and synonym rules into conditional functional dependencies,10.1016/j.ipl.2009.03.021,,2009
+171,7,21,crossref,"Review for ""Operator delocalization in disordered spin chains via exact MPO marginals""",10.1088/1367-2630/ae774b/v2/review1,,2026
+172,7,22,crossref,Pseudo-data augmentation for exact conditional likelihood inference in meta-analysis,10.1093/biomtc/ujag169,,2026
+173,7,23,crossref,Normal Forms of Conditional Belief Bases Respecting Inductive Inference,10.32473/flairs.v35i.130661,,2022
+174,7,24,crossref,Concept Descriptions with Set Constraints and Cardinality Constraints,10.25368/2022.232,,2017
+175,7,25,crossref,Conditional Inference on Pareto Distribution Based on Generalized Order Statistics,10.21203/rs.3.rs-3322238/v1,,2023
+176,7,26,crossref,A mixed bivariate distribution with exponential and geometric marginals,10.1016/j.jspi.2004.04.010,,2005
+177,7,27,crossref,Admissibility of exact conditional tests of stochastic order,10.1016/s0378-3758(97)00078-5,,1998
+178,7,28,crossref,"Review for ""Operator delocalization in disordered spin chains via exact MPO marginals""",10.1088/1367-2630/ae774b/v1/review1,,2026
+179,7,29,crossref,Conditional inference under simultaneous stochastic ordering constraints,10.1016/j.jspi.2006.04.014,,2007
+180,7,30,crossref,"Review for ""Operator delocalization in disordered spin chains via exact MPO marginals""",10.1088/1367-2630/ae774b/v2/review2,,2026
+181,8,1,crossref,GLM-based decoding of contour classification from EEG signals,10.7490/f1000research.1110653.1,,2015
+182,8,2,crossref,Table 4: The classification accuracies of each piece after applied to OVA in the classification of multi-class EEG signals using the Random Forests classifier with and without ADASYN using 5-FCV (the third and fourth approaches).,10.7717/peerj-cs.523/table-4,,None
+183,8,3,crossref,Table 5: The classification accuracies obtained for five different approaches in the classification of multi-class EEG signals with 5-FCV.,10.7717/peerj-cs.523/table-5,,None
+184,8,4,crossref,Explainable Deep Learning Framework for Multi‑Class Epileptic Seizure Classification from EEG Signals,10.2139/ssrn.6142792,,2026
+185,8,5,crossref,Real-Time 5-Class Mental State Classification Using Spectro-Temporal Deep Decoding of EEG Signals,10.1109/ciacon70148.2026.11689088,,2026
+186,8,6,crossref,"Systematic Review of Speech Restoration, Classification, Decoding, and Reconstruction from EEG-Based Signals Using Deep Learning Models (2019–2025)",10.2139/ssrn.5654071,,2025
+187,8,7,crossref,Table 6: The comparison of the other models and our work in the classification of multi-class EEG signals in the literature.,10.7717/peerj-cs.523/table-6,,None
+188,8,8,crossref,Table 3: The classification accuracies of each piece after applied to OVO in the Classification of multi-class EEG signals using Random Forests classifier with 5-FCV (the second approach).,10.7717/peerj-cs.523/table-3,,None
+189,8,9,crossref,Tracking the Sound of Human Affection: EEG Signals Reveal Online Decoding of Socio-Emotional Expression in Human Speech and Voice,10.5772/66418,,2017
+190,8,10,crossref,Speech imagery decoding using EEG signals and deep learning: A survey_supp1-3431224.docx,10.1109/tcds.2024.3431224/mm1,,None
+191,8,11,crossref,Superchords: decoding EEG signals in the millisecond range,10.7287/peerj.preprints.1265v1,,2015
+192,8,12,crossref,A novel multi-class imbalanced EEG signals classification based on the adaptive synthetic sampling (ADASYN) approach,10.7717/peerj-cs.523,,2021
+193,8,13,crossref,Decoding intrinsic fluctuations of engagement from EEG signals during fingertip motor tasks_supp1-3551819.pdf,10.1109/tnsre.2025.3551819/mm1,,None
+194,8,14,crossref,Decoding EEG Signals during the Observation of Robotic Arm Movements_supp1-3519699.pdf,10.1109/access.2024.3519699/mm1,,None
+195,8,15,crossref,Parallel Turbo Decoding for Permutation Polynomial Interleavers,10.1007/978-981-13-2625-7_6,,2018
+196,8,16,crossref,Four-class classification of fNIRS signals for decoding answers to multiple-choice questions,10.7490/f1000research.1000180.1,,2015
+197,8,17,crossref,Seizure classification in EEG signals utilizing Hilbert-Huang transform,10.1186/1475-925x-10-38,,2011
+198,8,18,crossref,EEG Classification for Visual Brain Decoding via Metric Learning,10.5220/0010270500002865,,2021
+199,8,19,crossref,Decoding Emotions: Emotion Classification from EEG brain signals using AI,10.1109/upcon59197.2023.10434423,,2023
+200,8,20,crossref,Permutation Matrix,10.1002/9781118445112.stat00801,,2014
+201,8,21,crossref,Spatial-aware Graph-based Representations for EEG Signals Classification,10.70675/a2fd0fecze0bcz4dbfz80bczbdefe7939880,,None
+202,8,22,crossref,One-class classification of propofol-induced sedation states using EEG signals,10.1109/ner.2019.8716908,,2019
+203,8,23,crossref,Brain Seizure Detection and Classification Using EEG Signals,10.1016/c2020-0-01737-8,,2022
+204,8,24,crossref,Classification of Normal and Pre-Ictal EEG Signals Using Permutation Entropies and a Generalized Linear Model as a Classifier,10.3390/e19020072,,2017
+205,8,25,crossref,Structure-Based Classification of Chemical Reactions without Assignment of Reaction Centers,10.1021/ci0502707.s001,,None
+206,8,27,crossref,"Table 1: Class, AHI value and sleep durations of selected EEG signals.",10.7717/peerj-cs.2718/table-1,,None
+207,8,28,crossref,Testing the Effectiveness of CNN and GNN and Exploring the Influence of Different Channels on Decoding Covert Speech from EEG Signals,10.1145/3486713.3486733,,2021
+208,8,29,crossref,Exploring the neural representation patterns in event-related EEG/MEG signals: The methods based on classification decoding and representation similarity analysis,10.3724/sp.j.1042.2023.00173,,2023
+209,8,30,crossref,Multi-Class Classification Methods for EEG Signals of Lower-Limb Rehabilitation Movements,10.3390/biomimetics10070452,,2025
+210,9,1,crossref,Online motor imagery BCI based on adaptive and incremental linear discriminant analysis algorithm,10.1109/iccsn.2017.8230254,,2017
+211,9,2,crossref,Cross-Session Motor Imagery Classification using Very Short EEG Windows and Unsupervised Domain Adaptation for Real-Time BCI,10.1109/icassp55912.2026.11461454,,2026
+212,9,3,crossref,Integrating Simultaneous Motor Imagery and Spatial Attention for EEG-BCI Control_supp1-3298957.pdf,10.1109/tbme.2023.3298957/mm1,,None
+213,9,4,crossref,Unsupervised feature extraction with autoencoders for EEG based multiclass motor imagery BCI,10.1016/j.eswa.2022.118901,,2023
+214,9,5,crossref,Calibration-free online test-time adaptation for electroencephalography motor imagery decoding,10.1109/bci60775.2024.10480468,,2024
+215,9,6,crossref,Adaptive Spatial Filtering and Linear Discriminant Learning for Robust Motor Imagery EEG Classification,10.1109/icrcicn68210.2025.11364727,,2025
+216,9,7,crossref,Unsupervised Adaptive Deep Learning Method for BCI Motor Imagery Decoding,10.23919/eusipco63174.2024.10715003,,2024
+217,9,8,crossref,Towards Applicability of Motor Imagery BCI: Study on Artificial EEG Data Generation Methods for Calibration Time Reduction,10.1109/ibiomed50285.2020.9487602,,2020
+218,9,9,crossref,Incremental Adaptive EEG Classification of Motor Imagery-based BCI,10.1109/ijcnn.2018.8489283,,2018
+219,9,10,crossref,Classification of EEG-Motor Imagery Based BCI Scheme for Lower Limb Using Power Spectrum Density and Linear Discriminant Analysis,10.1109/fitat70831.2026.11832585,,2026
+220,9,11,crossref,Voting Strategy to Enhance Multimodel EEG-Based Classifier Systems for Motor Imagery BCI,10.1109/jsyst.2014.2360433,,2016
+221,9,12,crossref,"Spatial Separability, Calibration Mismatch, and the Bias of Synthetic Artifact Injection in EEG Denoising for Motor Imagery Classification",10.1109/access.2026.3755135,,2026
+222,9,13,crossref,"Review for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",10.1088/1741-2552/ac74e0/v2/review1,,2022
+223,9,14,crossref,"Review for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",10.1088/1741-2552/ac74e0/v1/review2,,2022
+224,9,15,crossref,"Review for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",10.1088/1741-2552/ac74e0/v1/review3,,2022
+225,9,16,crossref,"RIEC-BCI: Auditing Evidence-World Dependence, Policy Distinguishability, and Bounded Inference in Motor-Imagery EEG Model Selection",10.2139/ssrn.7353471,,2026
+226,9,17,crossref,Discriminant-Preserving Causal Riemannian Alignment for Zero-Calibration Online Motor Imagery Decoding,10.21203/rs.3.rs-11912618/v1,,2026
+227,9,18,crossref,Unsupervised Few-Shot Adaptive Re-Learning for EEG-Based Motor Imagery Classification,10.1109/smc54092.2024.10831629,,2024
+228,9,19,crossref,SPD-DANN: An SPD manifold unsupervised domain adaptation method for cross subject motor imagery EEG decoding,10.1016/j.neunet.2026.109076,,2026
+229,9,20,crossref,Object Movement Motor Imagery for EEG based BCI System using Convolutional Neural Networks,10.1109/bci51272.2021.9385319,,2021
+230,9,21,crossref,Co-adaptive Training Improves Efficacy of a Multi-Day EEG-Based Motor Imagery BCI Training,10.3389/fnhum.2019.00362,,2019
+231,9,22,crossref,"Review for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",10.1088/1741-2552/ac74e0/v1/review1,,2021
+232,9,24,crossref,"Performance of Lip-sync instead of Speech Imagery, New Combination Signals, Supplement Bond Graph Classifier and Deep Formula Detection as Confidents Extraction and Roots Detection Classifier for EEG and BCI",10.20944/preprints202308.0528.v1,,2023
+233,9,25,crossref,"Decision letter for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",10.1088/1741-2552/ac74e0/v1/decision1,,2022
+234,9,26,crossref,"Decision letter for ""How to successfully classify EEG in motor imagery BCI: a metrological analysis of the state of the art""",10.1088/1741-2552/ac74e0/v2/decision1,,2022
+235,9,27,crossref,EEG classification for multiclass motor imagery BCI,10.1109/ccdc.2013.6561736,,2013
+236,9,28,crossref,Utilization of Mahalanobis Distance on Motor Imagery EEG Channel Selection,10.1109/bci69045.2026.11435043,,2026
+237,9,29,crossref,Spectrum-Weighted Tensor Discriminant Analysis for Motor Imagery-Based BCI,10.1109/access.2020.2995302,,2020
+238,9,30,crossref,Domain Adaptation with Source Selection for Motor-Imagery based BCI,10.1109/iww-bci.2019.8737340,,2019
+239,10,1,crossref,Unsupervised learning in a BCI chess application using label proportions and expectation-maximization,10.1080/2326263x.2020.1741072,,2020
+240,10,3,crossref,Multi-Class Learning from Label Proportions for Bank Customer Classification,10.1016/j.procs.2019.12.006,,2019
+241,10,6,crossref,Quantitative EEG for Brain–Computer Interfaces,10.1201/b17605-11,,2014
+242,10,8,crossref,A Fast Algorithm for Multi-Class Learning from Label Proportions,10.3390/electronics8060609,,2019
+243,10,11,crossref,Multi-class learning from class proportions,10.1016/j.neucom.2013.03.031,,2013
+244,10,12,crossref,Domain Adaptation for Learning from Label Proportions Using Domain-Adversarial Neural Network,10.1007/s42979-023-02090-8,,2023
+245,10,13,crossref,Figure 3: Relationship between expected proportions of the known diet and predicted proportions of food items in vole diets.,10.7717/peerj.11936/fig-3,,None
+246,10,14,crossref,Figure 2: Relationship between expected proportions of the known diet and predicted proportions of food items in meal mixtures.,10.7717/peerj.11936/fig-2,,None
+247,10,15,crossref,A Study on Mobile Customer Churn Based on Learning from Soft Label Proportions,10.1016/j.procs.2019.12.005,,2019
+248,10,16,crossref,Non-negative Matrix Factorization Based Learning from Label Proportions for Vehicle Loan Default Detection,10.1016/j.procs.2019.12.063,,2019
+249,10,17,crossref,MixBag: Bag-Level Data Augmentation for Learning from Label Proportions,10.1109/iccv51070.2023.01519,,2023
+250,10,20,crossref,Learning from Label Proportions by Optimizing Cluster Model Selection,10.1007/978-3-642-23808-6_23,,2011
+251,10,24,crossref,Three-Class EEG-fTCD Brain-Computer Interfaces,10.36227/techrxiv.12867260,,2020
+252,10,25,crossref,Three-Class EEG-fTCD Brain-Computer Interfaces,10.36227/techrxiv.12867260.v1,,2020
+253,10,26,crossref,Table 1: Subsampled bacterial class proportions.,10.7717/peerj.8534/table-1,,None
+254,10,28,crossref,Deep learning methods for motor imagery detection from raw EEG : applications to brain-computer interfaces,10.70675/e88205f1zf2bfz4c21z999dza3a216d76cdc,,None
+255,10,29,crossref,On the Complexity of Learning from Label Proportions,10.24963/ijcai.2017/232,,2017
+256,11,1,crossref,Leakage-audited subject-independent motor-imagery EEG decoding with label-free test-time alignment: a reproducible nested-LOSO benchmark on BCI-IV-2a and PhysioNet,10.2139/ssrn.7197508,,2026
+257,11,2,crossref,Leakage-Free Multi-Model Ensemble Learning for Session-to-Session Motor Imagery EEG Decoding,10.1109/bci69045.2026.11435096,,2026
+258,11,3,crossref,"Measuring Evaluation Leakage in EEG Motor Imagery Decoding, with an Application to Stroke Patients",10.65161/ojssc26.recpkqupapqwvbtsw,,2026
+259,11,4,crossref,Learned Population-Level Electrode Reduction for Motor Imagery BCI Decoding,10.21203/rs.3.rs-11745609/v1,,2026
+260,11,6,crossref,Incidental Identity Leakage in EEG Motor-Imagery Decoders,10.2139/ssrn.7459682,,2026
+261,11,7,crossref,Role of Scalp EEG Brain Connectivity in Motor Imagery Decoding for BCI Applications,10.1109/embc53108.2024.10781532,,2024
+262,11,8,crossref,Topa: Target Oriented Prototype Adaptation for Cross-Subject Motor Imagery Eeg Decoding,10.2139/ssrn.5263820,,2025
+263,11,9,crossref,A balanced multimodal decoding framework of EEG and fNIRS for motor imagery,10.1007/s11571-026-10530-3,,2026
+264,11,10,crossref,Development of EEG-Based Optimal Biomarkers for Decoding Fatigue during Motor Imagery Tasks,10.1109/bci65088.2025.10931327,,2025
+265,11,11,crossref,Data-efficient hand motor imagery decoding in EEG-BCI by using Morlet wavelets &amp; Common Spatial Pattern algorithms,10.1109/ner.2015.7146782,,2015
+266,11,12,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v1/review1,,2025
+267,11,18,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v2/review2,,2026
+268,11,19,crossref,Causal rest-referenced alignment with bounded updates for cross-subject motor-imagery EEG decoding,10.2139/ssrn.7493370,,2026
+269,11,20,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v1/review2,,2025
+270,11,21,crossref,Across-subject offline decoding of motor imagery from MEG and EEG,10.1101/349225,,2018
+271,11,22,crossref,A lightweight EEG decoding method for motor imagery classification in brain-computer interfaces,10.21203/rs.3.rs-11346659/v1,,2026
+272,11,23,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v2/review1,,2025
+273,11,24,crossref,Deep Learning-Based Decoding and Feature Visualization of Motor Imagery Speeds from EEG Signals_supp1-3645617.pdf,10.1109/ojemb.2025.3645617/mm1,,None
+274,11,26,crossref,Dual-Stage Prototype Representation for Robust Cross-Subject Motor Imagery EEG Decoding,10.21203/rs.3.rs-8952124/v1,,2026
+275,11,27,crossref,Deep Learning in Motor Imagery Eeg Signal Decoding: A Systematic Review,10.2139/ssrn.4592138,,2023
+276,11,28,crossref,CovMix: Covariance Mixing Regularization for Motor Imagery Decoding,10.1109/bci53720.2022.9734883,,2022
+277,11,29,crossref,Artifact-Aware EEG Processing for Participant-Independent Motor-Imagery Decoding,10.31224/8924,,2026

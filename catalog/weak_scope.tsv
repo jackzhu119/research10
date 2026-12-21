@@ -1,0 +1,5 @@
+row	access	relevance	disposition
+7	Europe PMC abstract PMC5391120	Class means from known different label proportions in an ERP speller	Existing LLP BCI precedent. Constant 1:1 bags do not give an invertible linear mixing matrix. Do not claim first use of unlabeled groups in BCI.
+48	Crossref abstract DOI 10.1162/neco_a_01373	Risk estimation from pairwise similarities and dissimilarities and unlabeled data	Existing weak supervision precedent. Do not claim dissimilar pairs as a new supervision type.
+102	Crossref title DOI 10.1109/SSCI.2016.7850150	Linear discriminant analysis for label proportions	Related method. No claims concerning technical assumptions without full text.
+239	Crossref title DOI 10.1080/2326263X.2020.1741072	Label proportions plus EM in a BCI chess application	Related BCI study. No claim that using a known prior in an online classifier is novel.

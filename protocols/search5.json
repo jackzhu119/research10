@@ -1,0 +1,61 @@
+{
+ "date_utc": "2026-12-21",
+ "queries": [
+  [
+   "epmc",
+   "TITLE_ABS:(\"EEG\" OR \"brain computer interface\" OR \"motor imagery\") AND TITLE_ABS:(\"weak supervision\" OR \"weakly supervised\" OR \"class proportion\" OR \"permutation learning\" OR \"learning from label proportions\" OR \"class proportions\")"
+  ],
+  [
+   "epmc",
+   "TITLE_ABS:(\"EEG\" OR \"brain computer interface\" OR \"motor imagery\") AND TITLE_ABS:(\"unsupervised calibration\" OR \"unsupervised adaptive\" OR \"zero-label\" OR \"blind source adaptation\" OR \"without labels\") AND TITLE_ABS:(\"motor imagery\" OR \"sensorimotor\")"
+  ],
+  [
+   "epmc",
+   "TITLE_ABS:(\"classification\" OR \"discrimination\") AND TITLE_ABS:(\"unlabeled pairs\" OR \"pairwise dissimilarity\" OR \"learning from label proportions\" OR \"permutation invariant training\")"
+  ],
+  [
+   "crossref",
+   "classification learning dissimilar pairs pairwise similarity unlabeled data equal class priors weak supervision pair comparisons"
+  ],
+  [
+   "crossref",
+   "linear discriminant analysis unlabeled class pairs dissimilar samples method of moments covariance latent labels estimating class mean"
+  ],
+  [
+   "crossref",
+   "learning from label proportions linear classifiers mean operator bags balanced labels group constraints"
+  ],
+  [
+   "crossref",
+   "online classification known counts of labels sequence of examples sampling without replacement Bayesian inference label proportions"
+  ],
+  [
+   "crossref",
+   "classification with cardinality constraints exact inference belief propagation marginals conditional assignment permanent distribution"
+  ],
+  [
+   "crossref",
+   "online decoding permutation matrix class likelihoods signals assignment without replacement classification EEG"
+  ],
+  [
+   "crossref",
+   "EEG motor imagery BCI unsupervised adaptive classifier bias adaptation linear discriminant mean calibration nonstationary"
+  ],
+  [
+   "crossref",
+   "unsupervised brain computer interfaces learning from label proportions known class proportions sequence ERP EEG"
+  ],
+  [
+   "crossref",
+   "decoding motor imagery EEG trial order leakage balanced randomization previous trials predict target without replacement contrast BCI"
+  ]
+ ],
+ "limits": {
+  "epmc": 100,
+  "crossref": 30
+ },
+ "raw": 302,
+ "unique": 278,
+ "key": "DOI or lowercased title, first occurrence",
+ "purpose": "targeted existing-method screen, not systematic or proof of priority"
+}
