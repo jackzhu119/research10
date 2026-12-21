@@ -59,6 +59,9 @@ def inequalities(x,display,step=54.6):
 
 def enclose(x,display,step=54.6):
     k,c,a,b=inequalities(x,display,step)
+    return project(k,c,a,b,step)
+
+def project(k,c,a,b,step):
     if not len(k):return UNKNOWN
     # Coefficients a,b are doubled integer displacements. Their cross
     # product differences retain integer zeros without a division.
