@@ -1,0 +1,8 @@
+test,sources,training,class_flip_error
+external,Cho|Dreyer|Farabbi|Graz2a|Graz2b|OpenBMI|Weibo,58524,7.562006576478097e-14
+omit_Cho,Dreyer|Farabbi|Graz2a|Graz2b|OpenBMI|Weibo,48004,4.2327252813834093e-16
+omit_Dreyer,Cho|Farabbi|Graz2a|Graz2b|OpenBMI|Weibo,37772,8.843085985699162e-12
+omit_Farabbi,Cho|Dreyer|Graz2a|Graz2b|OpenBMI|Weibo,52764,7.28583859910259e-16
+omit_Graz2a_Graz2b,Cho|Dreyer|Farabbi|OpenBMI|Weibo,49412,4.3021142204224816e-16
+omit_OpenBMI,Cho|Dreyer|Farabbi|Graz2a|Graz2b|Weibo,47724,8.002310897259335e-10
+omit_Weibo,Cho|Dreyer|Farabbi|Graz2a|Graz2b|OpenBMI,56944,1.03748563559658e-12
