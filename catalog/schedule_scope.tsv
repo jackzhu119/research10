@@ -1,0 +1,8 @@
+row	access	relevance	disposition
+4	abstract	EEG block nonindependence and temporal confounding for visual images	Do not infer an EEG model uses schedule from predictable labels
+5	abstract	Discussion of temporal controls and design	Use exact shifted-phase and resolved subject partitions
+54	PMC5935849	Dependence of future allocated signs on earlier assignments in permuted blocks	No claim that assignment predictability or pair balance is novel
+56	PMC2968741	Deterministic assignments with known preceding treatments and block structure	Separate known labels from past signals
+63	abstract	Properties of permuted-block randomization	Distinguish conditioned predictions from IID predictions
+92	abstract	Subject-disjoint label-free MI alignment and leakage benchmark preprint	Keep transfer score label-blind and freeze all weights before target observation
+207	abstract	MI evaluation leakage by pre-split fitting of a supervised spatial projection	All feature fitting in external source studies only

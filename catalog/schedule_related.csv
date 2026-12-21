@@ -1,0 +1,143 @@
+query,doi,title
+0,10.1016/j.procs.2019.12.006,Multi-Class Learning from Label Proportions for Bank Customer Classification
+0,10.1080/2150704x.2017.1362124,The impact of training class proportions on binary cropland classification
+0,10.1016/j.neucom.2013.03.031,Multi-class learning from class proportions
+0,10.1609/aaai.v34i04.6151,Fast Nonparametric Estimation of Class Proportions in the Positive-Unlabeled Classification Setting
+0,10.7717/peerj.8534/table-1,Table 1: Subsampled bacterial class proportions.
+0,10.1145/2063576.2063674,Semi-supervised SVMs for classification with unknown class proportions and a small labeled dataset
+0,10.1007/978-3-642-35428-1_19,A Localized MKL Method for Brain Classification with Known Intra-class Variability
+0,10.1007/978-3-319-02621-3_4,Classification Based on Homogeneous Logical Proportions
+0,10.1163/9789004531468_011,Classification of Things Known
+0,10.1093/biomet/79.4.842,Testing in normal mixture models when the proportions are known
+0,10.1002/sim.9187,Kernel density estimation in mixture models with known mixture proportions
+0,10.2307/2337241,Testing in Normal Mixture Models when the Proportions are Known
+1,10.1145/2801948.2802022,Ranking tokens with class label frequencies for medical article classification
+1,10.1016/j.eswa.2025.129784,CG-TRAN: A novel multi-label retinal disease classification model with partially known pathologies
+1,10.1534/genetics.166.4.2001,Recovering Frequencies of Known Haplotype Blocks From Single-Nucleotide Polymorphism Allele Frequencies
+1,10.1093/genetics/166.4.2001,Recovering Frequencies of Known Haplotype Blocks From Single-Nucleotide Polymorphism Allele Frequencies
+1,10.4018/978-1-60566-058-5.ch021,Multi-Label Classification
+1,10.4018/jdwm.2007070101,Multi-Label Classification
+1,10.21203/rs.3.rs-3133411/v1,Multi-Label Classification with Label Clusters
+1,10.1145/3419604.3419763,Multi-Label Classification
+1,10.1007/s10115-024-02270-9,Multi-label classification with label clusters
+1,10.1109/bracis.2018.00078,Label Expansion for Multi-label Classification
+1,10.4018/978-1-59904-951-9.ch006,Multi-Label Classification
+2,10.3758/bf03205167,Randomization without replacement using replacement without losing your place
+2,10.1201/b11493-5,Sampling without Replacement
+2,10.1002/0471667196.ess2338,Sampling without Replacement
+2,10.1002/9781118445112.stat00737,Sampling Without Replacement
+2,10.1002/0471667196.ess2338.pub2,Sampling Without Replacement
+2,10.4135/9781412963947.n516,Sampling Without Replacement
+2,10.1075/cilt.173.03cec,Without expletive replacement?
+2,10.1016/s0022-5223(19)41796-0,Valvulectomy without prosthetic replacement
+2,10.1007/978-1-4419-9863-7_100110,Binomial Distribution Without Replacement
+2,10.1214/17-bjps359,Weighted sampling without replacement
+2,10.1097/00002480-199201000-00015,Hemodiafiltration Without Replacement Fluid
+2,10.1016/s0022-5223(19)33944-3,Tricuspid valvulectomy without replacement
+3,10.1109/ems.2009.61,Emphatic Constraints Support Vector Machines for Multi-class Classification
+3,10.1016/0893-6080(95)00120-4,Network constraints and multi-objective optimization for one-class classification
+3,10.1006/aphy.1994.1049,Dirac′s Constrained Systems: The Classification of Second-Class Constraints
+3,10.5815/ijitcs.2017.05.03,A Frequency Based Approach to Multi-Class Text Classification
+3,10.1109/bibm52615.2021.9669443,Medical Frequency Domain Learning: Consider Inter-class and Intra-class Frequency for Medical Image Segmentation and Classification
+3,10.1007/978-3-030-16142-2_34,Multi-Constraints-Based Enhanced Class-Specific Dictionary Learning for Image Classification
+3,10.2307/j.ctv10crg0r.10,FIRST-CLASS CONSTRAINTS:
+3,10.1145/3156695.3122967,Quantified class constraints
+3,10.1145/3122955.3122967,Quantified class constraints
+3,10.1007/978-1-4612-1422-9_17,Second-Class Constraints
+3,10.1109/iscit.2005.1566992,Improving thai educational web page classification using inverse class frequency
+3,10.1109/iscit.2004.1413903,Analysis of inverse class frequency in centroid-based text classification
+4,10.18653/v1/2023.findings-emnlp.817,Learning under Label Proportions for Text Classification
+4,10.1186/s13634-017-0478-8,Learning from label proportions for SAR image classification
+4,10.1007/978-3-030-10925-7_19,Ordinal Label Proportions
+4,10.52202/085713-0267,Robust Label Proportions Learning
+4,10.1109/mlsp.2018.8517083,LABEL PROPAGATION FOR LEARNING WITH LABEL PROPORTIONS
+4,10.1109/icdmw.2017.144,Co-Training for Demographic Classification Using Deep Learning from Label Proportions
+4,10.52202/075280-0656,Easy Learning from Label Proportions
+4,10.1145/1390156.1390254,Estimating labels from label proportions
+4,10.1109/icassp.2019.8682748,Active Learning with Label Proportions
+4,10.1109/icassp55912.2026.11464374,Towards Privacy-Preserving Fine-Grained Visual Classification via Hierarchical Learning from Label Proportions
+4,10.52202/068431-1952,Learning from Label Proportions by Learning with Label Noise
+5,10.5220/0008864501490155,High Performance Multi-class Motor Imagery EEG Classification
+5,10.1007/978-981-92-8131-2_23,Revisiting Differentiable Signal-Processing Priors for Cross-subject EEG Motor Imagery Decoding
+5,10.1109/bigcomp.2019.8678917,Decoding Two-Class Motor Imagery EEG with Capsule Networks
+5,10.1109/smc63593.2026.11789057,Intra-Class Representation Regularization for EEG Motor Imagery Classification
+5,10.3390/computers15090588,Dual-Cascade GAN with Frequency-Domain Priors for Motor Imagery EEG Data Augmentation
+5,10.1016/j.neucom.2025.132532,Integrating channel priors and shared pattern learning for enhanced motor imagery EEG classification
+5,10.3389/fnins.2012.00151,Multi-Class Motor Imagery EEG Decoding for Brain-Computer Interfaces
+5,10.5220/0010425905910595,Multi-class Motor Imagery EEG Classification using Convolution Neural Network
+5,10.1109/tnsre.2024.3454088,Decoding Multi-Class Motor Imagery From Unilateral Limbs Using EEG Signals
+5,10.1109/mecnit48290.2020.9166652,EEG-based BMI using Multi-Class Motor Imagery for Bionic Arm
+5,10.47392/irjash.2022.073,Comparison of multi-class motor imagery classification methods for EEG signals
+5,10.1109/icsmc.2011.6083634,A multi-class pattern recognition method for motor imagery EEG data
+6,10.1109/icvrv67992.2025.00060,Spectral-Temporal Convolutional Transformer for EEG Decoding
+6,10.1016/j.bspc.2025.108783,The impacts of temporal autocorrelations on EEG decoding
+6,10.1109/ccdc69976.2026.11559977,EEG-ECTHNet: A Enhanced Convolution Temporal Hybrid Network for MI-EEG Decoding
+6,10.1038/s41598-025-16219-7,Temporal convolutional transformer for EEG based motor imagery decoding
+6,10.1109/access.2020.3047678,Temporal Pyramid Pooling for Decoding Motor-Imagery EEG Signals
+6,10.1155/2019/9210785,Single-Trial Decoding of Scalp EEG under Natural Conditions
+6,10.1101/481630,Single-Trial Decoding of Scalp EEG Under Natural Conditions
+6,10.1109/issc61953.2024.10603079,Learning Exemplar Representations in Single-Trial EEG Category Decoding
+6,10.1109/icsess.2018.8663955,ELSTM-Based Visual Decoding from Singal-Trial EEG Recording
+6,10.1109/smc54092.2024.10831757,Decoding Musical Timbre Perception from Single-Trial EEG Data
+6,10.1121/10.0019034,Single-trial decoding of stimulus pitch from EEG-FFR
+6,10.1109/jbhi.2025.3576088,Frequency-Aware Spatial-Temporal Attention Explainable Network for EEG Decoding
+7,10.1109/smc.2015.546,Cortical Source Localization for Analysing Single-Trial Motor Imagery EEG
+7,10.1109/iembs.2010.5626453,Trial pruning for classification of single-trial EEG data during motor imagery
+7,10.1007/s00521-017-3174-6,Classification of single-trial motor imagery EEG by complexity regularization
+7,10.1109/icnc.2008.601,Application of Second-Order Blind Identification in Motor Imagery EEG Classification
+7,10.1016/j.bspc.2020.102171,Recognizing single-trial motor imagery EEG based on interpretable clustering method
+7,10.1109/iembs.2004.1403076,Classification of single trial EEG during motor imagery based on ERD
+7,10.1109/iembs.2006.259673,Phase Synchrony Measurement in Motor Cortex for Classifying Single-trial EEG during Motor Imagery
+7,10.1016/j.cogbrainres.2005.08.014,Imagery of motor actions: Differential effects of kinesthetic and visual–motor mode of imagery in single-trial EEG
+7,10.1109/isbi53787.2023.10230450,Motor Imagery Classification Using EEG Spectrograms
+7,10.1109/iembs.2006.260004,EEG Features Extraction for Motor Imagery
+7,10.1140/epjs/s11734-026-02523-4,Higher-order triadic interactions in the EEG sensorimotor network during motor imagery
+7,10.1109/iembs.2006.4397608,EEG Features Extraction for Motor Imagery
+8,10.1111/j.1467-842x.1991.tb00424.x,BERNOULLI SAMPLING
+8,10.1016/s0168-1923(00)00147-7,Conditional sampling revisited
+8,10.1007/978-0-387-76371-2_8,General Conditional Sampling
+8,10.1080/00224065.1978.11980843,Conditional Double Sampling
+8,10.1093/oso/9780198563426.003.0011,Conditional Sampling Techniques
+8,10.1155/2014/838625,Sum of Bernoulli Mixtures: Beyond Conditional Independence
+8,10.1177/0008068319840301,Sequential Bernoulli Sampling Plans Re-Examined
+8,10.5626/jok.2019.46.12.1322,Optimization of Distributed Binary Bernoulli Sampling
+8,10.1201/9781351166607-5,Conditional Latin Hypercube Sampling
+8,10.1080/03610929208830895,Conditional double sampling system
+8,10.1080/03610929708831977,Conditional single sampling procedure
+8,10.1109/tit.2004.839490,Conditional Importance Sampling Estimators
+9,10.4018/978-1-5225-7796-6.ch003,Classification Algorithms for EEG-Based Brain-Computer Interface
+9,10.1088/1742-6596/1879/2/022092,Brain Computer Interface using EEG Based Sequential Minimal Optimization algorithms
+9,10.37314/jjem.2020.040208,Back Propagation Classification of EEG for Brain-Computer Interface
+9,10.1109/csnt54456.2022.9787644,Imagined Speech Classification using EEG based Brain-Computer Interface
+9,10.1109/mercon63886.2024.10688451,EEG Based Brain-Computer Interface for Inner Speech Classification
+9,10.1109/tnsre.2005.862695,Robust classification of EEG signal for brain-computer interface
+9,10.1109/tnnls.2015.2476656,Sparse Bayesian Classification of EEG for Brain–Computer Interface
+9,10.1109/icspis.2017.8311585,Classification of EEG-based attention for brain computer interface
+9,10.3233/978-1-60750-072-8-229,SVM Classification of EEG Signals for Brain Computer Interface
+9,10.37314/jjem.2021.040208,Back Propagation Classification of EEG for Brain-Computer Interface
+9,10.4304/jsw.4.6.550-554,EEG Based Brain Computer Interface
+9,10.1227/01.neu.0000309671.48828.dd,EEG Driven Brain Computer Interface
+10,10.1117/12.2224172,Single-trial EEG RSVP classification using convolutional neural networks
+10,10.1088/1741-2552/ad3f50,Exploring inter-trial coherence for inner speech classification in EEG-based brain–computer interface
+10,10.1109/embc.2017.8037573,Music-evoked emotion classification using EEG correlation-based information
+10,10.1109/icsai.2014.7009378,Inter comparison of classification techniques for vowel speech imagery using EEG sensors
+10,10.1049/ic:20050346,Classification of single-trial EEG signals
+10,10.1016/b978-044450270-4/50025-5,LVQ and single trial EEG classification
+10,10.1101/2023.02.09.527905,Trial Averaging for Deep EEG Classification
+10,10.1109/tnsre.2019.2913142,Multiclass Support Matrix Machines by Maximizing the Inter-Class Margin for Single Trial EEG Classification
+10,10.1109/tnsre.2021.3059429,Enhancing EEG-Based Classification of Depression Patients Using Spatial Information
+10,10.1109/mlsp.2011.6064595,Dimensionality reduction for EEG classification using Mutual Information and SVM
+10,10.1109/embc.2016.7590717,Classification in emotional BCI using phase information from the EEG
+10,10.1109/coginf.2010.5599713,EEG hidden information mining using hierarchical feature extraction and classification
+11,10.1109/siu.2012.6204593,Visual stimulus placement comparison for Turkish P300 speller
+11,10.1109/iembs.2011.6091428,A novel selective stimulus presentation for P300 speller
+11,10.1109/iww-bci.2013.6506644,P300 speller using a new stimulus presentation paradigm
+11,10.1016/j.clinph.2012.08.002,The effects of stimulus timing features on P300 speller performance
+11,10.1088/1741-2552/ac2f04,Improve P300-speller performance by online tuning stimulus onset asynchrony (SOA)
+11,10.1002/ima.20282,A hierarchical stimulus presentation paradigm for a P300‐based Hangul speller
+11,10.1088/1741-2560/8/2/025022,P300 audio-visual speller
+11,10.1109/coginf.2010.5599730,Comparison of stimulus types in visual P300 speller of brain-computer interfaces
+11,10.18494/sam4479,Stimulus Presentation and Analysis Methods for Improving Discrimination Accuracy in P300 Speller
+11,10.1007/s11571-021-09669-y,Evaluation of color modulation in visual P300-speller using new stimulus patterns
+11,10.1109/iww-bci.2017.7858164,A brain-computer interface speller using peripheral stimulus-based SSVEP and P300
+11,10.1016/j.jneumeth.2007.07.017,Toward enhanced P300 speller performance

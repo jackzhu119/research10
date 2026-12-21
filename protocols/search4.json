@@ -1,0 +1,88 @@
+{
+ "date_utc": "2026-12-21",
+ "queries": [
+  [
+   "epmc",
+   "TITLE_ABS:(EEG OR BCI OR electroencephalography) AND TITLE_ABS:(\"trial order\" OR \"trial sequence\" OR \"stimulus order\" OR \"block design\" OR \"class order\") AND TITLE_ABS:(decoding OR classification OR leakage OR classifier)"
+  ],
+  [
+   "epmc",
+   "TITLE_ABS:(\"brain computer interface\" OR \"motor imagery\") AND TITLE_ABS:(\"class proportions\" OR \"prior probabilities\" OR \"class priors\" OR \"target sequence\" OR \"sequential dependencies\" OR \"trial structure\") AND TITLE_ABS:(EEG OR BCI)"
+  ],
+  [
+   "epmc",
+   "TITLE_ABS:(\"motor imagery\" AND (BCI OR EEG)) AND TITLE_ABS:(\"previous trial\" OR \"preceding trial\" OR \"trial history\" OR \"intertrial\" OR \"trial-to-trial\" OR \"order effects\")"
+  ],
+  [
+   "epmc",
+   "TITLE_ABS:(\"motor imagery\" OR \"brain computer interface\") AND TITLE_ABS:(\"conditional random field\" OR \"hidden Markov\" OR \"Bayesian sequential\" OR \"dynamic programming\" OR \"sequential decoding\") AND TITLE_ABS:(EEG OR electroencephalography)"
+  ],
+  [
+   "epmc",
+   "TITLE_ABS:(\"brain computer interface\" OR \"BCI\" OR EEG) AND TITLE_ABS:(\"target-to-target interval\" OR \"sequence constraints\" OR \"pseudorandom sequence\" OR \"transitional probabilities\") AND TITLE_ABS:(decoder OR decoding OR classifier OR classification OR inference)"
+  ],
+  [
+   "epmc",
+   "TITLE_ABS:(\"random permuted blocks\" OR \"permuted-block randomization\" OR \"blocked randomization\") AND TITLE_ABS:(prediction OR predictability OR predict OR guessing)"
+  ],
+  [
+   "crossref",
+   "brain computer interface motor imagery label information leakage experimental design temporal confounds randomized blocks EEG"
+  ],
+  [
+   "crossref",
+   "motor imagery BCI sequence classification left right decoding previous trials prior knowledge randomization balance paired labels without feedback"
+  ],
+  [
+   "crossref",
+   "EEG motor imagery BCI P300 classification decoding prior probabilities temporal sequence constraints sampling without replacement"
+  ],
+  [
+   "crossref",
+   "classification with known class counts test labels finite population constrained assignment optimal joint classification"
+  ],
+  [
+   "crossref",
+   "classification under class proportion constraints online prediction without replacement elementary symmetric polynomial conditional Bernoulli"
+  ],
+  [
+   "crossref",
+   "EEG decoding spurious performance inflation trial order motor imagery same stimulus sequence time leakage"
+  ],
+  [
+   "crossref",
+   "motor imagery brain computer interface conditional likelihood paired trial order comparison contrastive classification"
+  ],
+  [
+   "crossref",
+   "BCI competition labels time order predictable class sequence trial bias block EEG acquisition settings"
+  ]
+ ],
+ "limits": {
+  "epmc": 100,
+  "crossref": 30
+ },
+ "raw": 304,
+ "unique": 276,
+ "key": "DOI or lowercased title, first occurrence",
+ "purpose": "targeted prior-art screen, not systematic or proof of priority",
+ "extra_queries": {
+  "crossref_title": [
+   "classification with known class proportions",
+   "classification with known label frequencies",
+   "classification without replacement",
+   "classification with class frequency constraints",
+   "classification with label proportions",
+   "EEG motor imagery class priors",
+   "EEG decoding temporal leakage trial structure",
+   "EEG motor imagery trial order",
+   "conditional Bernoulli sampling",
+   "EEG sequential classification brain computer interface",
+   "EEG classification using inter trial information",
+   "p300 speller stimulus sequence prior"
+  ],
+  "rows": 12,
+  "result_count": 144,
+  "unique_doi": 142
+ }
+}

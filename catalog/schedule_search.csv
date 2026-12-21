@@ -1,0 +1,277 @@
+n,index,rank,engine,title,doi,pmc,year
+0,0,1,epmc,Decoding motor imagery related to major mimetic muscles from electroencephalography,10.21203/rs.3.rs-7908162/v1,,2025
+1,0,2,epmc,Reactive and predictive processes during unpredictable driving collisions in virtual reality: an exploratory immersive study with multimodal neurophysiological monitoring,10.64898/2026.09.24.754154,,2026
+2,0,3,epmc,A Robust Multi-Branch CNN-LSTM Architecture for Cross-Subject Motor Imagery Classification.,10.3390/s26113310,PMC13259246,2026
+3,0,4,epmc,[Parameter transfer learning based on shallow visual geometry group network and its application in motor imagery classification].,10.7507/1001-5515.202108060,PMC9927742,2022
+4,0,5,epmc,The Perils and Pitfalls of Block Design for EEG Classification Experiments.,10.1109/tpami.2020.2973153,,2020
+5,0,6,epmc,Correct block-design experiments mitigate temporal correlation bias in EEG classification,10.1101/2020.12.05.403402,,2020
+6,0,7,epmc,Optimizing fMRI experimental design for MVPA-based BCI control: Combining the strengths of block and event-related designs.,10.1016/j.neuroimage.2018.10.080,,2019
+7,0,8,epmc,Block design enhances classification of 3D reach targets from electroencephalographic signals.,10.1016/j.neuroscience.2016.05.015,,2016
+8,0,9,epmc,Performance predictors of motor imagery brain-computer interface based on spatial abilities for upper limb rehabilitation.,10.1109/embc.2017.8036998,,2017
+9,0,10,epmc,Brain-Machine Neurofeedback: Robotics or Electrical Stimulation?,10.3389/fbioe.2020.00639,PMC7358603,2020
+10,0,11,epmc,Real-time fMRI using brain-state classification.,10.1002/hbm.20326,PMC6871430,2007
+11,0,12,epmc,EEG patterns during 'cognitive' tasks. I. Methodology and analysis of complex behaviors.,10.1016/0013-4694(79)90296-7,,1979
+12,0,13,epmc,EEG and cognitive impairment in presenile dementia.,10.1111/j.1600-0404.1979.tb02933.x,,1979
+13,1,1,epmc,Closed-loop EEG study on visual recognition during driving.,10.1088/1741-2552/abdfb2,,2021
+14,1,2,epmc,Learned Motor Patterns Are Replayed in Human Motor Cortex during Sleep.,10.1523/jneurosci.2074-21.2022,PMC9233445,2022
+15,1,3,epmc,Improving P300 Spelling Rate using Language Models and Predictive Spelling.,10.1080/2326263x.2017.1410418,PMC6294452,2018
+16,1,4,epmc,Performances evaluation and optimization of brain computer interface systems in a copy spelling task.,10.1109/tnsre.2007.897024,,2007
+17,2,1,epmc,Does Pre-Sensorimotor Brain Activity Modulate TMS-Evoked Potentials?,10.64898/2026.09.10.750602,,2026
+18,2,2,epmc,Trading time for space: a new approach to investigate the EEG neural mechanisms of fine motor brain based on ICA-optimized traceability network analysis.,10.1007/s11571-025-10405-z,,2026
+19,2,3,epmc,A shallow mirror transformer for subject-independent motor imagery BCI.,10.1016/j.compbiomed.2023.107254,,2023
+20,2,4,epmc,Impact of the baseline temporal selection on the ERD/ERS analysis for Motor Imagery-based BCI.,10.1109/embc40787.2023.10340748,,2023
+21,2,5,epmc,Brain-Computer-Brain system for individualized transcranial alternating current stimulation with concurrent EEG recording: a healthy subject pilot study.,10.1109/embc53108.2024.10782251,,2024
+22,2,6,epmc,Three-Class EEG-Based Motor Imagery Classification Using Phase-Space Reconstruction Technique.,10.3390/brainsci6030036,PMC5039465,2016
+23,2,7,epmc,Temporal frequency joint sparse optimization and fuzzy fusion for motor imagery-based brain-computer interfaces.,10.1016/j.jneumeth.2020.108725,,2020
+24,2,8,epmc,Signal Processing in fNIRS: A Case for the Removal of Systemic Activity for Single Trial Data.,10.3389/fnhum.2019.00331,PMC6769087,2019
+25,2,9,epmc,Neural correlates of learning in an electrocorticographic motor-imagery brain-computer interface.,10.1080/2326263x.2014.954183,PMC4295512,2014
+26,2,10,epmc,Enhancing the Representational Similarity Between Execution and Imagination of Movement Using Network-Based Brain Computer Interfacing,10.1101/166603,,2017
+27,2,11,epmc,EEG-based motor imagery classification using enhanced active segment selection and adaptive classifier.,10.1016/j.compbiomed.2011.05.014,,2011
+28,2,12,epmc,Online extraction and single trial analysis of regions contributing to erroneous feedback detection.,10.1016/j.neuroimage.2015.06.041,,2015
+29,3,1,epmc,Dual-layer hand gestures decoding with wireless epidural braincomputer interface in a tetraplegia.,10.1109/embc58623.2025.11254206,,2025
+30,3,2,epmc,Online continual decoding of streaming EEG signal with a balanced and informative memory buffer.,10.1016/j.neunet.2024.106338,,2024
+31,3,3,epmc,Brain state and dynamic transition patterns of motor imagery revealed by the bayes hidden markov model.,10.1007/s11571-024-10099-9,PMC11564432,2024
+32,3,4,epmc,Spontaneous State Detection Using Time-Frequency and Time-Domain Features Extracted From Stereo-Electroencephalography Traces.,10.3389/fnins.2022.818214,PMC8968069,2022
+33,3,5,epmc,Increasing the learning Capacity of BCI Systems via CNN-HMM models.,10.1109/embc.2018.8512714,,2018
+34,3,6,epmc,Nonlinear and nonstationary framework for feature extraction and classification of motor imagery.,10.1109/icorr.2011.5975488,,2011
+35,3,7,epmc,Conditional random fields as classifiers for three-class motor-imagery brain-computer interfaces.,10.1088/1741-2560/8/2/025013,,2011
+36,3,8,epmc,Integrating language information with a hidden Markov model to improve communication rate in the P300 speller.,10.1109/tnsre.2014.2300091,PMC4205234,2014
+37,3,9,epmc,fNIRS-based brain-computer interfaces: a review.,10.3389/fnhum.2015.00003,PMC4309034,2015
+38,3,10,epmc,Evaluation of Hidden Markov Model for p300 detection in EEG signal.,10.3233/978-1-58603-964-6-265,,2009
+39,3,11,epmc,Classification of multichannel EEG patterns using parallel hidden Markov models.,10.1007/s11517-012-0871-2,,2012
+40,3,12,epmc,Discriminative tandem features for HMM-based EEG classification.,10.1109/embc.2013.6610411,,2013
+41,3,13,epmc,Linear dynamic models for classification of single-trial EEG.,10.1109/embc.2013.6610628,,2013
+42,3,14,epmc,Information transfer rate in a five-classes brain-computer interface.,10.1109/7333.948456,,2001
+43,3,15,epmc,Different classification techniques considering brain computer interface applications.,10.1088/1741-2560/3/2/008,,2006
+44,3,16,epmc,Optimal control-based bayesian detection of clinical and behavioral state transitions.,10.1109/tnsre.2012.2210246,,2012
+45,3,17,epmc,Hidden Markov models used for the offline classification of EEG data.,10.1515/bmte.1999.44.6.158,,1999
+46,4,1,epmc,A hybrid P300-SSVEP brain-computer interface speller with a frequency enhanced row and column paradigm.,10.3389/fnins.2023.1133933,PMC10050351,2023
+47,4,2,epmc,Targeting an efficient target-to-target interval for P300 speller brain-computer interfaces.,10.1007/s11517-012-0868-x,PMC3646326,2012
+48,4,3,epmc,Single-trial classification of neural responses evoked in rapid serial visual presentation: effects of stimulus onset asynchrony and stimulus repetition.,10.1109/embc.2014.6943832,,2014
+49,5,1,epmc,miR-26a-5p and PTEN/PI3K/Akt in PBMCs for severity and prognosis prediction in acute cerebral infarction: a prospective cohort study.,10.3389/fneur.2026.1853608,PMC13864464,2026
+50,5,2,epmc,Assessing allocation bias in stratified clinical trials with multi-component endpoints evaluated using the stratified Wei-Lachin test.,10.1371/journal.pone.0341039,PMC12904587,2026
+51,5,3,epmc,Nurse-Led Large Language Model Chatbot for Predicting and Preventing Complications After Coronary Artery Bypass Grafting: Protocol for a Randomized Controlled Trial.,10.2196/103717,PMC13436796,2026
+52,5,4,epmc,Comparative Efficacy of Ayurveda Treatment Regimen and Letrozole along with Yoga Module in the Management of Unexplained and Anovulatory Female Infertility: Study Protocol for a Randomized Controlled Trial.,10.1159/000542655,,2025
+53,5,5,epmc,"A Retrospective Trial Comparing Prediction Accuracy of Three Biometers in Short, Medium, and Long Eyes.",10.2147/opth.s487889,,2025
+54,5,6,epmc,Characterizing permuted block randomization as a big stick procedure.,10.1016/j.conctc.2016.01.001,PMC5935849,2016
+55,5,7,epmc,Mass weighted urn design--A new randomization algorithm for unequal allocations.,10.1016/j.cct.2015.06.008,PMC4522356,2015
+56,5,8,epmc,A simplified formula for quantification of the probability of deterministic assignments in permuted block randomization.,10.1016/j.jspi.2010.06.023,PMC2968741,2011
+57,5,9,epmc,Generalization of Wei's urn design to unequal allocations in sequential clinical trials.,10.1016/j.conctc.2015.12.007,PMC4747061,2016
+58,5,10,epmc,"Studies with group treatments required special power calculations, allocation methods, and statistical analyses.",10.1016/j.jclinepi.2011.05.007,,2012
+59,5,11,epmc,Wide brick tunnel randomization - an unequal allocation procedure that limits the imbalance in treatment totals.,10.1002/sim.6051,,2014
+60,5,12,epmc,Comparison of the effects of inhalation aromatherapy using Damask Rose aroma and the Benson relaxation technique in burn patients: A randomized clinical trial.,10.1016/j.burns.2019.03.001,,2019
+61,5,13,epmc,Generic-to-generic lamotrigine switches in people with epilepsy: the randomised controlled EQUIGEN trial.,10.1016/s1474-4422(16)00014-4,,2016
+62,5,14,epmc,Predicting event times in clinical trials when randomization is masked and blocked.,10.1177/1740774507083390,,2007
+63,5,15,epmc,Properties of permuted-block randomization in clinical trials.,10.1016/0197-2456(88)90047-5,,1988
+64,6,1,crossref,Efficient EEG frequency band selection techniques for a robust motor imagery based brain-computer interface,10.32657/10356/46231,,None
+65,6,2,crossref,Towards sign language recognition using EEG-based motor imagery brain computer interface,10.1109/iww-bci.2017.7858143,,2017
+66,6,3,crossref,EEG Microstate Sequences as Potential Brain-Computer Interface Triggers Derived from Motor Imagery Classification,10.64898/2026.08.18.745436,,2026
+67,6,4,crossref,Noisy Label-Resilient Motor Imagery Brain-Computer Interface for Diagnosing Developmental Coordination Disorder in Children_supp1-3645622.docx,10.1109/tcds.2025.3645622/mm1,,None
+68,6,5,crossref,Classification of EEG Motor Imagery Using Deep Learning for Brain-Computer Interface Systems,10.20944/preprints202206.0053.v1,,2022
+69,6,6,crossref,Leakage-Free Multi-Model Ensemble Learning for Session-to-Session Motor Imagery EEG Decoding,10.1109/bci69045.2026.11435096,,2026
+70,6,7,crossref,Classification of motor imagery for Ear-EEG based brain-computer interface,10.1109/iww-bci.2018.8311517,,2018
+71,6,8,crossref,Real-time single channel EEG motor imagery based Brain Computer Interface,10.1109/wac.2016.7582973,,2016
+72,6,9,crossref,FBSE-based automated classification of motor imagery EEG signals in brain–computer interface,10.1016/b978-0-323-95439-6.00007-7,,2025
+73,6,10,crossref,Utilization of Mahalanobis Distance on Motor Imagery EEG Channel Selection,10.1109/bci69045.2026.11435043,,2026
+74,6,11,crossref,EEG feature extraction methods in motor imagery brain computer interface,10.1117/12.2667875,,2023
+75,6,12,crossref,Parallel Genetic Algorithm Based Common Spatial Patterns Selection on Time-Frequency Decomposed EEG Signals for Motor Imagery Brain-Computer Interface,10.2139/ssrn.4061453,,2022
+76,6,13,crossref,EEG Foundation Model Improves Online Directional Motor Imagery Brain-computer Interface Control,10.64898/2026.03.24.714020,,2026
+77,6,14,crossref,EEG-TCNTransformer: A Temporal Convolutional Transformer for Motor Imagery Brain-Computer Interfaces,10.20944/preprints202408.0676.v1,,2024
+78,6,15,crossref,A large EEG database with users’ profile information for motor imagery brain-computer interface research,10.1038/s41597-023-02445-z,,2023
+79,6,16,crossref,EEG datasets for motor imagery brain–computer interface,10.1093/gigascience/gix034,,2017
+80,6,17,crossref,Uncovering Low-dimensional Manifolds of Neural Dynamics for Motor-Imagery based Stroke Rehabilitation: An EEG-based Brain-Computer Interface study_supp1-3600824.pdf,10.1109/tnsre.2025.3600824/mm1,,None
+81,6,18,crossref,Formalization and design of a software brain-computer interface for motor imagery EEG signal classification,10.36930/40360504,,2026
+82,6,19,crossref,Incidental Identity Leakage in EEG Motor-Imagery Decoders,10.2139/ssrn.7459682,,2026
+83,6,20,crossref,Creation of a high resolution EEG based Brain Computer Interface for classifying motor imagery of daily life activities,10.1109/iww-bci.2019.8737258,,2019
+84,6,21,crossref,Brain Computer Interfaces for Enhancing Motor Imagery Classification Using EEG Signal,10.1109/icon-bciht63907.2024.10882321,,2024
+85,6,22,crossref,Design of a robotic wheelchair with a motor imagery based brain-computer interface,10.1109/iww-bci.2013.6506625,,2013
+86,6,23,crossref,Towards Enhanced EEG-based Authentication with Motor Imagery Brain-Computer Interface,10.1145/3564625.3564656,,2022
+87,6,24,crossref,Linear Dynamical Systems Modeling for EEG-Based Motor Imagery Brain-Computer Interface,10.1007/978-981-10-5230-9_50,,2017
+88,6,25,crossref,Platform for EEG signal processing for motor imagery - application Brain Computer Interface,10.1109/icabme.2013.6648839,,2013
+89,6,26,crossref,Data Augmentation and Feature Extraction Using Deep Learning for Motor Imagery Eeg-Based Brain-Computer Interface Classification,10.2139/ssrn.4013194,,2022
+90,6,27,crossref,Prediction of Motor Imagery Tasks from Multi-Channel EEG Data for Brain-Computer Interface Applications,10.1101/2020.04.08.032201,,2020
+91,6,28,crossref,Motor Imagery Classification Using Single Channel of EEG in Online Brain-Computer Interface,10.1109/icwr61162.2024.10533373,,2024
+92,6,29,crossref,Leakage-audited subject-independent motor-imagery EEG decoding with label-free test-time alignment: a reproducible nested-LOSO benchmark on BCI-IV-2a and PhysioNet,10.2139/ssrn.7197508,,2026
+93,6,30,crossref,An Unsupervised Deep-Transfer-Learning-Based Motor Imagery EEG Classification Scheme for Brain–Computer Interface,10.3390/s22062241,,2022
+94,7,1,crossref,Learned Population-Level Electrode Reduction for Motor Imagery BCI Decoding,10.21203/rs.3.rs-11745609/v1,,2026
+95,7,2,crossref,Classification of left and right knee extension motor imagery using common spatial pattern for BCI applications,10.1016/j.procs.2019.09.256,,2019
+96,7,3,crossref,Enhancing LDA-based discrimination of left and right hand motor imagery: Outperforming the winner of BCI Competition II,10.1109/kbei.2015.7436077,,2015
+97,7,4,crossref,Decoding human right and left hand motor imagery from EEG single trials using Sample Entropy,10.1109/iceoe.2011.6013503,,2011
+98,7,5,crossref,Generic BCI Classifiers for Discrimination of Motor Imagery of Left/Right Steps and Forward Walking,10.1109/bci51272.2021.9385324,,2021
+99,7,6,crossref,Mu-Beta event-related (de)synchronization and EEG classification of left-right foot dorsiflexion kinaesthetic motor imagery for BCI,10.1371/journal.pone.0230184,,2020
+100,7,7,crossref,Classification of Motor Imagery Right and Left Hand Movement EEG Signals for BCI Application Based on Statistical Analysis,10.29322/ijsrp.9.10.2019.p9441,,2019
+101,7,8,crossref,EEGEncoder: Advancing BCI with Transformer-Based Motor Imagery Classification,10.21203/rs.3.rs-4685549/v1,,2024
+102,7,9,crossref,Motor Imagery Decoding in the Presence of Distraction Using Graph Sequence Neural Networks,10.36227/techrxiv.18268196,,2022
+103,7,10,crossref,Motor Imagery Decoding in the Presence of Distraction Using Graph Sequence Neural Networks,10.36227/techrxiv.18268196.v1,,2022
+104,7,11,crossref,A combined feature extraction method for left-right hand motor imagery in BCI,10.1109/icma.2015.7237900,,2015
+105,7,12,crossref,CovMix: Covariance Mixing Regularization for Motor Imagery Decoding,10.1109/bci53720.2022.9734883,,2022
+106,7,13,crossref,Exploring a Deeper Convolutional Neural Network Architecture with high dropout for Motor Imagery BCI Decoding,10.1109/bci51272.2021.9385323,,2021
+107,7,14,crossref,Improving Motor Imagery Classification in BCI Systems Using EMD and Multi-Layer CNNs,10.1109/iccke65377.2024.10874821,,2024
+108,7,15,crossref,A Multi-Constrained Transfer Learning for Cross-Subject Decoding of Motor Imagery-Based BCI,10.3390/math14081314,,2026
+109,7,16,crossref,A single-trial decoding method by integrating accumulated continuous classification for motor imagery based BCI,10.1109/icinfa.2014.6932652,,2014
+110,7,17,crossref,Towards spatio-temporal representation learning for EEG classification in motor imagery-based BCI system,10.1016/j.knosys.2025.113801,,2025
+111,7,18,crossref,Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training,10.1109/bci60775.2024.10480476,,2024
+112,7,19,crossref,Severity-Adapted Decoding for Neurorehabilitation BCI: Comparing Cascade and Flat Classifiers for Motor Imagery and the Value of Decomposing Activity Into Levels,10.21203/rs.3.rs-10659326/v1,,2026
+113,7,20,crossref,Categorizing imagined right and left motor imagery BCI tasks for low-cost robotic neuroprosthesis,10.1109/iceeot.2016.7755394,,2016
+114,7,21,crossref,A lightweight EEG decoding method for motor imagery classification in brain-computer interfaces,10.21203/rs.3.rs-11346659/v1,,2026
+115,7,22,crossref,EEG-based left-hand/right-hand/rest motor imagery task classification,10.1109/informatics57926.2022.10083491,,2022
+116,7,23,crossref,Phase Transition in previous Motor Imagery affects Efficiency of Motor Imagery based Brain-computer Interface,10.1109/bci51272.2021.9385321,,2021
+117,7,24,crossref,Multiclass motor imagery classification for BCI application,10.1109/iwci.2016.7860335,,2016
+118,7,26,crossref,EEG classification for multiclass motor imagery BCI,10.1109/ccdc.2013.6561736,,2013
+119,7,27,crossref,Preliminary Study on the Effect of Motor Imagery Ability and Vibrotactile Feedback on BCI performance,10.1299/jsmeicam.2015.6.169,,2015
+120,7,28,crossref,Simple Geometric Recentering Rivals Deep Sequence Models for Cross-Session EEG Motor-Imagery Decoding,10.64898/2026.07.07.736991,,2026
+121,7,29,crossref,Analysis and classification of hybrid BCI based on motor imagery and speech imagery,10.1016/j.measurement.2019.07.070,,2019
+122,7,30,crossref,Risk-Aware Offline Reinforcement Learning with Calibrated Off-Policy Evaluation for Motor-Imagery BCI Decoding,10.1109/icist71072.2026.11727815,,2026
+123,8,1,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v1/review1,,2025
+124,8,2,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v2/review2,,2026
+125,8,3,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v1/review2,,2025
+126,8,4,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v2/review1,,2025
+127,8,7,crossref,Classification of EEG Motor Imagery Tasks Utilizing 2D Temporal Patterns with Deep Learning,10.5220/0011069400003209,,2022
+128,8,12,crossref,Neurovisual Mapping: Image-Based EEG Analysis and Classification of Motor Imagery Patterns for BCI Applications,10.53555/ajbr.v27i1s.1797,,2024
+129,8,13,crossref,Sampling without replacement with probabilities proportional to size.,10.22215/etd/1961-00201,,None
+130,8,14,crossref,"Decision letter for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v1/decision1,,2025
+131,8,15,crossref,Predictive Temporal Evidence Accumulation for Robust Motor Imagery EEG Decoding with CDBC-Net,10.2139/ssrn.7163019,,2026
+132,8,16,crossref,"Decision letter for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v2/decision1,,2026
+133,8,17,crossref,Integrating Simultaneous Motor Imagery and Spatial Attention for EEG-BCI Control_supp1-3298957.pdf,10.1109/tbme.2023.3298957/mm1,,None
+134,8,18,crossref,Source analysis in motor imagery EEG BCI applications,10.1049/pbhe016e_ch7,,2019
+135,8,19,crossref,Eeg-Bondnet: An Attention-Based Spatial-Temporal Convolutional Network for Motor Imagery Eeg Classification,10.2139/ssrn.5125993,,2025
+136,8,20,crossref,Spatio-temporal explanation of 3D-EEGNet for motor imagery EEG classification using permutation and saliency_supp1-3330922.docx,10.1109/tnsre.2023.3330922/mm1,,None
+137,8,21,crossref,EISATC-Fusion: Inception Self-Attention Temporal Convolutional Network Fusion for Motor Imagery EEG Decoding,10.36227/techrxiv.24003582.v1,,2023
+138,8,22,crossref,Temporal convolutional transformer for EEG based motor imagery decoding,10.1038/s41598-025-16219-7,,2025
+139,8,23,crossref,EISATC-Fusion: Inception Self-Attention Temporal Convolutional Network Fusion for Motor Imagery EEG Decoding,10.36227/techrxiv.24003582,,2023
+140,8,24,crossref,Temporal Pyramid Pooling for Decoding Motor-Imagery EEG Signals,10.1109/access.2020.3047678,,2021
+141,8,25,crossref,EEG Signals Based Motor Imagery and Movement Classification for BCI Applications,10.1109/dasa54658.2022.9765311,,2022
+142,8,26,crossref,Classification methods in EEG based motor imagery BCI systems,10.1109/ismsit.2019.8932947,,2019
+143,8,27,crossref,Pioneering EEG Motor Imagery Classification Through Counterfactual Analysis,10.1109/bci60775.2024.10480506,,2024
+144,8,28,crossref,CTSSP: A Temporal-Spectral-Spatio Joint Optimization Algorithm for Motor Imagery EEG Decoding,10.36227/techrxiv.174431208.89304915/v1,,2025
+145,8,29,crossref,Motor Imagery EEG Decoding Based on Multi-Branch Separable Temporal Convolutional Network,10.1109/cac63892.2024.10865737,,2024
+146,8,30,crossref,Eeg Data Augmentation to Improve Classification Performance of Motor Imagery Bci Using Conditional Generative Adversarial Networks,10.2139/ssrn.4334019,,2023
+147,9,1,crossref,Text Classification with Noisy Class Labels,10.22215/etd/2020-14143,,None
+148,9,2,crossref,Optimal Bayesian Risk-based Multi-class Classification,10.1117/3.2540669.ch5,,2020
+149,9,3,crossref,Exploiting the value of class labels in topic models for semi-supervised document classification,10.1109/ijcnn.2016.7727723,,2016
+150,9,4,crossref,EM Algorithm for Partially Known Labels,10.1007/978-3-642-59789-3_26,,2000
+151,9,5,crossref,Concatenated Decision Paths Classification for Datasets with Small Number of Class Labels,10.5220/0006190004100417,,2017
+152,9,6,crossref,Figure 8: This confusion matrix compares the true and predicted taxon class labels using our tabular classification model.,10.7717/peerj.11790/fig-8,,None
+153,9,7,crossref,Figure 7: This confusion matrix compares the true and predicted taxon class labels using our tabular classification model.,10.7717/peerj.11790/fig-7,,None
+154,9,8,crossref,Table 2: Description of the samples and their counts against the class labels.,10.7717/peerj-cs.3052/table-2,,None
+155,9,9,crossref,Incremental Implicitly-Refined Classification via Class Knowledge Capacity Constrained Optimal Transport,10.1109/icip61757.2026.11630200,,2026
+156,9,10,crossref,Robust optimal classification trees under noisy labels,10.1007/s11634-021-00467-2,,2021
+157,9,11,crossref,Coronal Plane Alignment of Knee Joint (C.P.A.K.) Classification in Indian Population- Study of A New Classification System in Indian Knees,10.23880/jobd-16000250,,2023
+158,9,12,crossref,Learning Attribute Features Based on Class Labels for SAR Ship Classification,10.1109/itaic54216.2022.9836462,,2022
+159,9,13,crossref,Table 1: Classification labels and their meanings.,10.7717/peerj-cs.1842/table-1,,None
+160,9,14,crossref,Supplemental Information 13: Pixel-Level classification labels.,10.7717/peerj-cs.3761/supp-13,,None
+161,9,15,crossref,Correction to: Robust optimal classification trees under noisy labels,10.1007/s11634-021-00477-0,,2021
+162,9,16,crossref,Bayesian classification results using data containing missing class labels,10.1109/aero.2003.1235136,,None
+163,9,17,crossref,Assignment of Makam Labels by Hand versus Auto-Classification by Machine Learning for 325 'Hicaz Family' Pieces (Final Report of an Inconclusive Project),10.2139/ssrn.4857303,,2024
+164,9,18,crossref,Switching class labels to generate classification ensembles,10.1016/j.patcog.2005.02.020,,2005
+165,9,19,crossref,Joint Embedding of Words and Labels for Sentiment Classification,10.1109/ialp51396.2020.9310472,,2020
+166,9,20,crossref,Impact of Class Assignment on Multinomial Classification Using Multi-Valued Neurons,10.1007/978-3-658-38955-0,,2022
+167,9,21,crossref,Automated Assignment of Proteoform Classification Levels,10.1021/acs.jproteome.1c00417.s001,,None
+168,9,22,crossref,Figure 2: Classification accuracy for the classifiers on species (9 labels) and genus (5 labels).,10.7717/peerj.6101/fig-2,,None
+169,9,23,crossref,Table 1: Classification of amino acids in group labels.,10.7717/peerj.11770/table-1,,None
+170,9,24,crossref,Optimal multi-class classification on the simplex,10.1016/j.neucom.2026.135712,,2027
+171,9,25,crossref,A Novel Framework for Production Planning and Class-Based Storage Location Assignment: Multi-Criteria Classification Approach,10.20944/preprints202306.0229.v1,,2023
+172,9,26,crossref,Table 7: Per-class classification metrics for EfficientNetV2B0 under the Hybrid strategy on PlantDoc test set.,10.7717/peerj-cs.4119/table-7,,None
+173,9,27,crossref,A Novel Framework for Production Planning and Class-Based Storage Location Assignment: Multi-Criteria Classification Approach,10.2139/ssrn.4542219,,2023
+174,9,28,crossref,Breast Cancer Classification and Predicting Class Labels Using ResNet50,10.52783/jes.638,,2024
+175,9,29,crossref,Table 5: The optimal hyperparameters of the ML algorithms used in multi-class misinformation and situational information classification.,10.7717/peerj-cs.1151/table-5,,None
+176,9,30,crossref,Recall and Selectivity Normalized in Class Labels as a Classification Performance Metric,10.1109/icdmw60847.2023.00120,,2023
+177,10,1,crossref,Second-Order Properties of an Extrapolated Bootstrap without Replacement under Weak Assumptions,10.2307/3318585,,1997
+178,10,2,crossref,Boundary adaptive local polynomial conditional density estimators,10.3150/23-bej1711,,2024
+179,10,3,crossref,A Reproducible Framework for Class-Conditional Conformal Prediction in Medical Image Classification,10.2139/ssrn.7305336,,2026
+180,10,4,crossref,Symmetric constraints in classification problems that permit replacement by functional constraints,10.1007/bf01125867,,1994
+181,10,5,crossref,Concentration inequalities for sampling without replacement,10.3150/14-bej605,,2015
+182,10,6,crossref,On the inclusion probabilities in some unequal probability sampling plans without replacement,10.3150/10-bej337,,2012
+183,10,7,crossref,Bootstrap prediction and Bayesian prediction under misspecified models,10.3150/bj/1126126768,,2005
+184,10,8,crossref,Asymptotics of resampling without replacement in robust and logistic regression,10.3150/26-bej1979,,2026
+185,10,9,crossref,Class-Conditional Conformal Prediction for Reliable Anomaly Detection Under Extreme Class Imbalance,10.3390/make8070190,,2026
+186,10,10,crossref,Stable limit theorems for empirical processes under conditional neighborhood dependence,10.3150/17-bej1018,,2019
+187,10,11,crossref,Sampling without replacement from a high-dimensional finite population,10.3150/22-bej1580,,2023
+188,10,12,crossref,On matrix estimation under monotonicity constraints,10.3150/16-bej865,,2018
+189,10,13,crossref,STUDYING FUNCTION EXTREMA UNDER CONDITIONAL NONLINEAR CONSTRAINTS USING AN AUXILIARY PARAMETER,10.46916/08102025-1-978-5-00215-884-3,,2025
+190,10,14,crossref,Random systems of polynomial equations. The expected number of roots under smooth analysis,10.3150/08-bej149,,2009
+191,10,15,crossref,Reliable Uncertainty Under Class Imbalance and Distribution Shift: Class-Conditional Conformal Prediction of Multiple Sclerosis,10.64898/2026.05.12.26353057,,2026
+192,10,16,crossref,Polynomial Approximations with Special Constraints,10.1007/978-1-4899-7983-4_4,,2016
+193,10,17,crossref,A central limit theorem for the Benjamini-Hochberg false discovery proportion under a factor model,10.3150/23-bej1615,,2024
+194,10,18,crossref,Inference for a two-component mixture of symmetric distributions under log-concavity,10.3150/16-bej864,,2018
+195,10,19,crossref,Prediction and estimation consistency of sparse multi-class penalized optimal scoring,10.3150/19-bej1126,,2020
+196,10,20,crossref,SYMMETRIC FUNCTIONS OF THE ROOTS OF A POLYNOMIAL EQUATION,10.1016/b978-0-08-011777-5.50011-3,,1966
+197,10,21,crossref,The class of multivariate max-id copulas with $\ell_{1}$-norm symmetric exponent measure,10.3150/17-bej977,,2018
+198,10,22,crossref,Erratum for Prediction and estimation consistency of sparse multi-class penalized optimal scoring,10.3150/21-bej1359,,2022
+199,10,23,crossref,Minimax semi-supervised set-valued approach to multi-class classification,10.3150/20-bej1313,,2021
+200,10,24,crossref,Optimal rates of aggregation in classification under low noise assumption,10.3150/07-bej6044,,2007
+201,10,25,crossref,Regulating Under Constraints,10.1093/oso/9780190677725.003.0007,,2017
+202,10,26,crossref,Thinking on the Poisson-esque simple differential equations using the elementary symmetric polynomial differential operators,10.31219/osf.io/q4sw3,,2019
+203,10,27,crossref,Sampling without Replacement,10.1201/b11493-5,,2018
+204,10,28,crossref,Bernoulli Polynomial Tricks,10.22541/au.177341830.01978466/v1,,2026
+205,10,29,crossref,Grey Model Prediction Enhancement via Bernoulli Equation with Dynamic Polynomial Terms,10.3390/sym17050713,,2025
+206,10,30,crossref,STUDY OF SECURITY EXTREMA UNDER CONDITIONAL LINEAR CONSTRAINTS USING AUXILIARY PARAMETERS,10.46916/01122025-1-978-5-00215-932-1,,2025
+207,11,3,crossref,"Measuring Evaluation Leakage in EEG Motor Imagery Decoding, with an Application to Stroke Patients",10.65161/ojssc26.recpkqupapqwvbtsw,,2026
+208,11,5,crossref,Real-Time EEG Decoding of Motor Imagery via Nonlinear Dimensionality Reduction (Manifold Learning) and Shallow Classifiers,10.20944/preprints202508.0873.v1,,2025
+209,11,6,crossref,EEG-Based Brain-Computer Interface for Decoding Motor Imagery Tasks within the Same Hand Using Choi-Williams Time-Frequency Distribution,10.3390/s17091937,,2017
+210,11,7,crossref,Time-Distributed Attention Network for EEG-Based Motor Imagery Decoding From the Same Limb,10.1109/tnsre.2022.3154369,,2022
+211,11,10,crossref,Real-Time EEG Decoding of Motor Imagery via Nonlinear Dimensionality Reduction (Manifold Learning) and Shallow Classifiers,10.3390/bios15100692,,2025
+212,11,13,crossref,Across-subject offline decoding of motor imagery from MEG and EEG,10.1101/349225,,2018
+213,11,14,crossref,Causal rest-referenced alignment with bounded updates for cross-subject motor-imagery EEG decoding,10.2139/ssrn.7493370,,2026
+214,11,18,crossref,Deep Learning-Based Decoding and Feature Visualization of Motor Imagery Speeds from EEG Signals_supp1-3645617.pdf,10.1109/ojemb.2025.3645617/mm1,,None
+215,11,19,crossref,A Deep Learning Framework for Decoding Motor Imagery Tasks of the Same Hand Using EEG Signals,10.1109/access.2019.2934018,,2019
+216,11,21,crossref,Dual-Stage Prototype Representation for Robust Cross-Subject Motor Imagery EEG Decoding,10.21203/rs.3.rs-8952124/v1,,2026
+217,11,22,crossref,Deep Learning in Motor Imagery Eeg Signal Decoding: A Systematic Review,10.2139/ssrn.4592138,,2023
+218,11,23,crossref,Artifact-Aware EEG Processing for Participant-Independent Motor-Imagery Decoding,10.31224/8924,,2026
+219,11,24,crossref,A Novel Motor Imagery EEG Decoding Approach via Sparse Latent-Space Regression With Multi-Norm Regularization_supp1-3594399.pdf,10.1109/tce.2025.3594399/mm1,,None
+220,11,25,crossref,Optimized EEG Sensor Electrode Configuration for Motor Imagery Decoding with Minimal Accuracy Loss and Reduced Cost_supp1-3622924.pdf,10.1109/lsens.2025.3622924/mm1,,None
+221,11,26,crossref,A Comparative Study of Different Feature Extraction Methods for Motor Imagery EEG Decoding within the Same Upper Extremity,10.1109/cac.2018.8623624,,2018
+222,11,27,crossref,Decoding Hand Motor Imagery Tasks Within the Same Limb From EEG Signals Using Deep Learning,10.1109/tmrb.2020.3025364,,2020
+223,11,28,crossref,MR-GCN:A Graph Convolutional Neural Network Approach for Decoding EEG Motor Imagery Signals,10.2139/ssrn.5030777,,2024
+224,11,29,crossref,Mr-Gcn:A Graph Convolutional Neural Network Approach for Decoding Eeg Motor Imagery Signals,10.2139/ssrn.4873350,,2024
+225,11,30,crossref,Time-adaptive Unsupervised Auditory Attention Decoding Using EEG-based Stimulus Reconstruction,10.1101/2022.01.07.475386,,2022
+226,12,1,crossref,Comparison of Classification Algorithms for Motor Imagery Brain-Computer Interface,10.1109/icoecs50468.2020.9278425,,2020
+227,12,2,crossref,Deep Learning Solutions for Motor Imagery Classification: A Comparison Study,10.1109/bci48061.2020.9061612,,2020
+228,12,4,crossref,EEG Classification-based Comparison Study of Motor-Imagery Brain-Computer Interface,10.1109/icrami52622.2021.9585902,,2021
+229,12,7,crossref,Classification of motor imagery tasks in brain–computer interface using ensemble learning,10.1016/b978-0-443-33414-6.00006-x,,2025
+230,12,9,crossref,On pattern classification in motor imagery-based brain-computer interfaces,10.70675/f914b302zb35ez4ec9z897azaa5c5d124f9c,,None
+231,12,10,crossref,Effects of Data Including Visual Presentation and Rest Time on Classification of Motor Imagery of Using Brain-Computer Interface Competition Datasets_supp1-3285236.pdf,10.1109/access.2023.3285236/mm1,,None
+232,12,11,crossref,Features Domains and Classification Algorithms in Motor Imagery Brain Computer Interface,10.1109/eiect58010.2022.00081,,2022
+233,12,12,crossref,A Survey on Various Motor Imagery-Based Brain-Computer Interface Techniques,10.23883/ijrter.2017.3243.nwz7t,,2017
+234,12,13,crossref,Federated Motor Imagery Classification for Privacy-Preserving Brain-Computer Interfaces_supp1-3457504.pdf,10.1109/tnsre.2024.3457504/mm1,,None
+235,12,14,crossref,Channel-optimized Local Region Riemannian Approach for Motor Imagery Classification,10.1109/bci60775.2024.10480489,,2024
+236,12,16,crossref,Increase performance of four-class classification for motor-imagery based brain-computer interface,10.1109/cits.2014.6878959,,2014
+237,12,18,crossref,Motor Imagery Classification for Brain Computer Interface Using Deep Metric Learning,10.1109/access.2020.3002459,,2020
+238,12,19,crossref,Vibrotactile feedback to support kinesthetic motor imagery in a brain-computer interface for post-stroke motor rehabilitation,10.70675/3053c2dbz1722z4208zadd5zd005b633e11e,,None
+239,12,21,crossref,Classification of Motor Imagery Tasks Using Inter Trial Variance In The Brain Computer Interface,10.1109/memea.2018.8438648,,2018
+240,12,23,crossref,Robust Motor Imagery–Brain–Computer Interface Classification in Signal Degradation: A Multi-Window Ensemble Approach,10.3390/biomimetics10120832,,2025
+241,12,24,crossref,Interpretable Convolutional Neural Networks for Subject-Independent Motor Imagery Classification,10.1109/bci53720.2022.9734822,,2022
+242,12,25,crossref,A Factorization Approach for Motor Imagery Classification,10.1109/bci53720.2022.9734815,,2022
+243,12,28,crossref,EEG microstate sequences as potential Brain–Computer Interface triggers derived from motor imagery classification,10.3389/fnhum.2026.1971412,,2026
+244,12,29,crossref,A study of kernel CSP-based motor imagery brain computer interface classification,10.1109/spmb.2012.6469465,,2012
+245,12,30,crossref,Motor Imagery Classification using local region CSP features with high-gamma band,10.1109/bci51272.2021.9385290,,2021
+246,13,1,crossref,Study of Hardware Direction of EEG Acquisition Device in BCI,10.5220/0013679300004670,,2025
+247,13,2,crossref,Real-Time Single-Trial Decoding in a Calibration-Free P300-Based BCI Using a Compact Eight-Channel EEG Configuration,10.1109/bci69045.2026.11435095,,2026
+248,13,3,crossref,Characterization of four-class motor imagery EEG data for the BCI-competition 2005,10.1088/1741-2560/2/4/l02,,2005
+249,13,4,crossref,Real-Time EEG Acquisition System for FPGA-based BCI,10.1109/dcis55711.2022.9970028,,2022
+250,13,5,crossref,Portable EEG Data Acquisition System for BCI Applications,10.2139/ssrn.3768310,,2021
+251,13,6,crossref,A Wireless EEG Acquisition System Capable of Real-Time BCI Applications,10.1109/jsen.2026.3651366,,2026
+252,13,7,crossref,Time Segment Selection for Multi-class Motor Imagery EEG-Based BCI System using Bayesian Optimization,10.1109/ri2c67120.2025.11282585,,2025
+253,13,8,crossref,Real-Time EEG Acquisition,10.1016/b978-0-12-814687-3.00003-x,,2019
+254,13,9,crossref,ESSDM: An Enhanced Sparse Swarm Decomposition Method and Its Application in Multi‐class Motor Imagery–Based EEG-BCI System,10.36227/techrxiv.24132564,,2023
+255,13,10,crossref,Power consumption of wireless EEG device for BCI application: Portable EEG system for BCI,10.1109/iww-bci.2013.6506645,,2013
+256,13,11,crossref,BCI Competition 2003—Data Set IV: An Algorithm Based on CSSD and FDA for Classifying Single-Trial EEG,10.1109/tbme.2004.826697,,2004
+257,13,12,crossref,Neural Net-Based Approach to EEG Signal Acquisition and Classification in BCI Applications,10.3390/computers8040087,,2019
+258,13,13,crossref,ESSDM: An Enhanced Sparse Swarm Decomposition Method and Its Application in Multi‐class Motor Imagery–Based EEG-BCI System,10.36227/techrxiv.24132564.v1,,2023
+259,13,14,crossref,ESSDM: An Enhanced Sparse Swarm Decomposition Method and Its Application in Multi-class Motor Imagery&#x2013;based EEG-BCI System_supp1-3585778.pdf,10.1109/tase.2025.3585778/mm1,,None
+260,13,15,crossref,ESSDM: An Enhanced Sparse Swarm Decomposition Method and Its Application in Multi‐class Motor Imagery–Based EEG-BCI System,10.36227/techrxiv.24132564.v2,,2024
+261,13,16,crossref,"Bias or Brains? Risk Aversion, Cognitive Ability, and Information Acquisition Across Real and Hypothetical Settings",10.2139/ssrn.1967646,,2011
+262,13,17,crossref,Neural Network–Based ERP Detection from BCI-Oriented EEG Signals Using Time–Frequency Features and Image Representation,10.2139/ssrn.6292455,,2026
+263,13,18,crossref,Adaptive PP-SVM via Adding Within-Class Scatter for Single Trial EEG Classification in BCI,10.1166/jmihi.2015.1415,,2015
+264,13,19,crossref,Mean Acquisition Time for Noncoherent PN Sequence Sequential Acquisition Schemes,10.21236/ada275497,,1993
+265,13,20,crossref,Head land: The problem of the time-consuming and predictable,10.4324/9780203870532-13,,2009
+266,13,21,crossref,Feature extraction for multi-class BCI using EEG coherence,10.1109/ner.2015.7146568,,2015
+267,13,22,crossref,"Review for ""Spectral smoothing explains the offline gain from cross-order single-trial MEG movement decoding for non-invasive BCI""",10.1088/1741-2552/aebb69/v1/review2,,2026
+268,13,23,crossref,"Review for ""Spectral smoothing explains the offline gain from cross-order single-trial MEG movement decoding for non-invasive BCI""",10.1088/1741-2552/aebb69/v2/review1,,2026
+269,13,24,crossref,Figure 5: The block diagram of the proposed third approach to classifying the multi-class EEG signals.,10.7717/peerj-cs.523/fig-5,,None
+270,13,25,crossref,Figure 3: The block diagram of the proposed first approach to classifying the multi-class EEG signals.,10.7717/peerj-cs.523/fig-3,,None
+271,13,26,crossref,Figure 6: The block diagram of the proposed fourth approach to classifying the multi-class EEG signals.,10.7717/peerj-cs.523/fig-6,,None
+272,13,27,crossref,Figure 4: The block diagram of the proposed second approach to classifying the multi-class EEG signals.,10.7717/peerj-cs.523/fig-4,,None
+273,13,28,crossref,Imagined Speech-EEG Detection Using Multivariate Swarm Sparse Decomposition-Based Joint Time-Frequency Analysis for Intuitive BCI,10.36227/techrxiv.171624101.13954925/v1,,2024
+274,13,29,crossref,Multichannel EEG Signal Acquisition and Multiwavelet Based Emotion Recognition using BCI,10.15224/978-1-63248-077-4-24,,2015
+275,13,30,crossref,"Review for ""Can the occipital alpha‐phase speed up visual detection through a real‐time EEG‐based brain‐computer interface (BCI)?""",10.1111/ejn.14931/v1/review1,,2020
