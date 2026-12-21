@@ -1,0 +1,5 @@
+dataset,records,tails,pairs,violations,pure,used,eligible
+HUST,1000,0,500,0,100,400,5
+Pan,3360,0,1680,32,0,1648,14
+PhysioNet,4918,324,2297,0,42,2255,109
+ZJU,6000,0,3000,0,0,3000,15

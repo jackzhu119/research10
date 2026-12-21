@@ -1,0 +1,16 @@
+{
+  "title": "WBCIC-SHU Motor Imagery Dataset",
+  "authors": [
+    "Banghua Yang",
+    "Fenqi Rong"
+  ],
+  "doi": "10.25452/figshare.plus.22671172.v5",
+  "paper": "10.1038/s41597-025-04826-y",
+  "license_page": "CC BY 4.0",
+  "license_readme": "ODC-BY",
+  "size": 65630556299,
+  "links": {
+    "self": "https://ndownloader.figshare.com/files/51001884"
+  },
+  "reference_md5": "e5384a58ac51b0d0c78a28a500185479"
+}
