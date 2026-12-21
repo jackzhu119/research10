@@ -169,5 +169,6 @@ if __name__=='__main__':
     folder.mkdir(exist_ok=True,parents=True)
     if sys.argv[4]=='finish':finish(base,key,folder,Path(sys.argv[5]))
     else:
-        reader={'Tava':tava}[key]
+        from long_interval import shin,vr
+        reader={'Tava':tava,'ShinA':shin,'Vagaja':vr}[key]
         print(key,sum(reader(base,p,folder) for p in map(int,sys.argv[4:])),'source runs')
