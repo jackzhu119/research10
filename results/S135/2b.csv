@@ -1,0 +1,9 @@
+session,phase,hands,visits
+1,screening,120,8
+1,screening,160,1
+2,screening,120,7
+2,screening,140,2
+3,feedback,160,9
+4,feedback,120,1
+4,feedback,160,8
+5,feedback,160,9
