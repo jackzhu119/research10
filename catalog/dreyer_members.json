@@ -1,0 +1,14 @@
+[
+  {
+    "key": "BCI Database/Signals/DATA A/A13/A13_R6_onlineT.gdf",
+    "bytes": 59000512,
+    "crc": "3af29d3a",
+    "sha256": "aca7ba501a35a67e9160f031be43f5792f6da3e45b0af5d9d3f3447bfa4c0e1b"
+  },
+  {
+    "key": "BCI Database/Signals/DATA A/A14/A14_R3_onlineT.gdf",
+    "bytes": 59000512,
+    "crc": "4a24db5e",
+    "sha256": "e5b3b231e6d3107a64170330d4bd7a7ee4c94dcc332a1e7e8e460722ab12dbc2"
+  }
+]

@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S137",
+ "date_utc":"2026-12-21",
+ "task":"Extend S135 and S136 to an independent resource after freezing S136. Use Wang et al. ZJU MI4 DOI 10.1109/TNSRE.2025.3591254 on the pinned researcher repository, 15 participants in calibration and feedback, two days. Distinct from the sensory-guided dataset of Wang et al. in S72. Review class codes on the release and verify montage. Delivery pinned to content with 60 MATLAB trial containers plus channel, protocol and README files. 256 Hz. Do not treat feedback as blind intent. Retain LR only, use the first 2.5 seconds after the given cue, 3-channel core with no search. Keep calibration before feedback if timestamp ordering is supported. Check per-file trial counts, duplicates, usability and phase. Keep exactly the S136 schedule comparison. Extend only if time and label checks pass.",
+ "control":"External 1 and 2 search is not exhaustive. Establish whether held-person cue-position prediction persists outside R10 archives. Later EEG contrasts will group by schedule and subject where design support exists. Do not report majority or nearest-prompt performance as a classifier using physiology."
+}

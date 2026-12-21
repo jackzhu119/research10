@@ -1,0 +1,38 @@
+{
+  "doi": "10.5281/zenodo.8089820",
+  "license": "cc-by-4.0",
+  "authors": [
+    "Pauline Dreyer",
+    "Aline Roc",
+    "Sébastien Rimbert",
+    "Léa Pillette",
+    "Fabien Lotte"
+  ],
+  "article": "10.1038/s41597-023-02445-z",
+  "zenodo": {
+    "id": "5e700ed2-f420-43d4-8831-a6edd35e8f15",
+    "key": "BCI Database.zip",
+    "size": 27475466178,
+    "checksum": "md5:c8c6f5f09f1882666eec10e29155fdcb",
+    "links": {
+      "self": "https://zenodo.org/api/records/8089820/files/BCI%20Database.zip/content"
+    }
+  },
+  "osf": {
+    "sub-13.zip": {
+      "bytes": 64684322,
+      "archived_osf_url": "https://osf.io/download/67be5ec4b1bcaa4cf1bd65de/",
+      "osf_id": "67be5ec4b1bcaa4cf1bd65de",
+      "osf_sha256": "0d73378824cc9deaa8d08545113d470864af8e805e814c58d9f88b6457446f29",
+      "osf_md5": "97e5e3c6aa9ebf71443d679a4b462537"
+    },
+    "sub-14.zip": {
+      "bytes": 67876969,
+      "archived_osf_url": "https://osf.io/download/67be5ebf12368118a9806682/",
+      "osf_id": "67be5ebf12368118a9806682",
+      "osf_sha256": "ca734b18e635ba722797399a50e35c428c3d6f207cff73c9ad97812d96e473df",
+      "osf_md5": "2756c6d949d480af9a5de4260ac52c13"
+    }
+  },
+  "exclusion": "https://github.com/NeuroTechX/moabb/commit/80e806be3e56ce66b8493cb02d471b5dc85aff01"
+}

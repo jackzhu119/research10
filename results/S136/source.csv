@@ -1,0 +1,2 @@
+channels,samples,gdf_signal_bytes,gdf_header_equal,gdf_signal_equal,events,event_times_equal,cue_pairs,discordant_cues,discordant_events,edf_file_equal,edf_digital_equal,edf_physical_equal,archived14_identical,reproduced_folds,max_score_error,further_per_model_trials,changed_decisions
+32,230432,58990592,1,1,244,1,40,20,20,0,1,1,40,10,6.744604874597826e-14,600,221

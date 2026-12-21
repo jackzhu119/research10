@@ -7,3 +7,4 @@ sympy==1.14.0
 pyedflib==0.1.42
 
 mne==1.11.0
+scikit-learn==1.8.0
