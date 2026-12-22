@@ -125,11 +125,12 @@ def pilot(base,raw,names,sc,file):
 
 def resolve(folder,pid,day,fs,t):
     directory=folder/'sourcedata'/f'sub-{pid:02d}'/f'ses-{day:02d}'/'eeg'
+    observed=t[t.cue.notna()&t.end.notna()]
     matches=[]
     for by in sorted(directory.glob('*_events.tsv')):
         b=parse(by.read_text(encoding='utf-8-sig').splitlines())[0]
-        if len(b)!=len(t):continue
-        gap=max(np.max(np.abs(t[k].to_numpy()-fs*b[k+'_s'].to_numpy())) for k in ['cue','end'])
+        if len(b)!=len(observed):continue
+        gap=max(np.max(np.abs(observed[k].to_numpy()-fs*b[k+'_s'].to_numpy())) for k in ['cue','end'])
         if gap<=1.000001:matches.append(int(re.search(r'run-(\d+)',by.name)[1]))
     if not matches and (pid,day,t.run.iloc[0])==(10,1,1) and t.file_id.eq(10).all():return 10
     if len(matches)!=1:raise ValueError(('Need unambiguous audio times',pid,day,t.run.iloc[0],matches))
@@ -154,6 +155,13 @@ def read_session(base,p,catalog,pins):
         t=t.assign(file_id=file_id)
         ids=[file_id]
         b,fs,names,sc,details,file=read_events(base/'motion/Thapa-Clock',pid,day,r,ids[0])
+        present=(t.cue.notna()&t.end.notna()).to_numpy()
+        if not present.all():
+            # A planned trial may be discarded before a complete pair of cue
+            # boundaries exists. Retain it in the MAT sequence as an explicit gap.
+            assert t.discard.to_numpy()[~present].all()
+            if len(b)!=sum(present):raise ValueError(('slots',p.name,r,len(b),len(t)))
+            b=b.set_axis(np.flatnonzero(present)).reindex(range(len(t)))
         if len(b)!=len(t):raise ValueError(('slots',p.name,r,len(b),len(t)))
         assert s['fs']==fs
         a=raw[r-1]
