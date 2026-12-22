@@ -1,0 +1,5 @@
+{
+ "date_utc":"2026-12-22",
+ "source":"NEMAR nm000290 v1.0.0. DOI 10.82901/nemar.nm000290. Dreyer, Bourdil, Bechon, Kojima, Velut, Rimbert, Roy and Lotte. CC-BY-4.0. PROTEUS Bordeaux, EEG/EMG Foundation Challenge 2026 Track 02.",
+ "plan":"Use S187 pinned event and S199 technical manifest mechanism. Add all 84 cued EDF+ and matching channel tables and EEG headers from 14 sessions (10 people), retaining incomplete records. Exclude eyes-open and eyes-closed rest, private questionnaire or demographic fields. Keep raw training inputs and technical sidecars on private Drive. Use 41-channel 500 Hz cues, compare real and sham sessions and pre-feedback and post-feedback periods under later protocols. A recorded feedback start does not demonstrate that the release includes an output decision. No assumption that a challenge, lab, or session is independent replication of all earlier cohorts."
+}
