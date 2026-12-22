@@ -1,0 +1,3 @@
+task,people,runs,events,padded_time_rows,min_BDF_minus_rows,max_BDF_minus_rows,central_rails,additional_rails,flat_aux
+ME,31,63,2519,4095,-960,0,4,10310,0
+MI,31,63,2520,0,-960,0,5,4494,0
