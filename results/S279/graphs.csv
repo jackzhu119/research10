@@ -1,0 +1,8 @@
+cohort,source,K,people,blocks,distinct,lower,upper,optimal_partitions,single_person_orders,complete_person_orders,no_boundary_repeat,person_distinct_min,person_distinct_max,person_lower_min,person_upper_max,cross_person_words
+BS,short,6,14,420,420,70,144,,0,0,0,30,30,11,17,0
+DL,short,4,14,419,419,419,419,1,0,0,0,29,30,29,30,0
+DL,long,4,14,700,696,696,696,1,0,0,0,49,50,49,50,3
+TV,short,4,30,2299,2255,2255,2255,1,0,0,0,30,80,30,80,42
+AC,long,4,6,300,24,6,6,1,6,6,6,4,4,1,1,0
+EL,short,4,15,447,444,444,444,1,0,0,0,28,30,28,30,3
+EL,long,4,15,749,743,743,743,1,0,0,0,49,50,49,50,6

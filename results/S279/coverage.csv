@@ -1,0 +1,2 @@
+people,train,held,known_min,known_max,compatible,unique,held_seen,held_peer_train,same_number_peer_matches,same_number_checks,same_number_first_slot
+6,25,25,4,4,6,6,150,0,0,750,0.21333333333333335
