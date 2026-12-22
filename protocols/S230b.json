@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S230b",
+ "date_utc":"2026-12-22",
+ "exposure":"S230 finds 40/40 preparation timestamps for participant 5 right run 6 matching right run 5 rather than run 6, first processed epoch correlation .983. Files are not binary duplicates. 119/128 have expected preparation structures, eight carry another 14-onset format and one absent.",
+ "validation":"Check every available preparation array from all 119 against continuous EEG representations from all sessions of the same participant and other preparation derivatives excluding own run. Use common 26 channels, average referenced DCT II 3-25 Hz within two disjoint prespecified intervals [-.91,-.51),[-.45,-.05) s relative to go on 100 Hz grid. Interpolate 200 Hz segment on actual stored times and 64 Hz mean bins at their centers using raw go minus instruction sample index. Do not use labels or timings in ranking candidates. Check dual maxima, mutual maxima for preparation vs preparation and exact go timestamp agreement. Report candidate collisions by session and both alternatives for the affected 40. Treat other-run match without timing and waveform concordance as inconclusive. Metadata identity and high correlation alone do not establish exact copied raw arrays."
+}
