@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S224c",
+ "date_utc":"2026-12-22",
+ "exposure":"First raw left and right lists inspected, article describes 10 or 15 groups of four. Left run 1 suggests four-condition balancing which may be lost on joining derivatives.",
+ "question":"For all 128 raw ball records tabulate four-cell permutations at the published four-trial boundaries using original trial IDs. Track exact agreement of raw behavioral labels and live positions regardless of success. Compare four-cell multiplicities and handedness of the direction mapping in TSV and HDF streams, keeping gaps in place. Do not fit an offset using agreement rates. Uniformity is a separate question. Raw filename hand is a run attribute, not a sensor measurement of hand identity."
+}
