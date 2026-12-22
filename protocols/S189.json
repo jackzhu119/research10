@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S189",
+ "date_utc":"2026-12-22",
+ "question":"Are the source arrays actually repeated or is this confined to a secondary format? Is the event clock defensible?",
+ "exposure":"S188 EDF data and event orders, the independent MAT archive directory and field structure of one sub-10 run. 240 distinct compressed checksums among large members. No array values inspected.",
+ "plan":"Check Figshare 33173546 v4 sourcedata.zip as a single object with MD5 and every member CRC. Inspect all signal and task MATLAB arrays with non-executable numeric readers. Check continuous duration, finite support, exact full signal hashes, distinct same-sized slices and repeated epochs, numerical sign agreement after channel-specific affine calibration of aligned samples with paired and implicated EDFs. Report first versus end time, frequency and task code mismatches vs original TSV. Determine units from source data and code comments only. Do not search a temporal offset by decoding. Derive primary time origin before any accuracy comparisons. Keep converted-record exclusions and audit sensitivity even if original arrays are distinct. Any claim about who caused a mismatch is out of scope.",
+ "storage":"Retain versioned private originals, checksum receipts, signal-recovery inputs and technical public diagnostics. No trial matrices in public repository."
+}
