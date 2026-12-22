@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S181",
+ "date_utc":"2026-12-22",
+ "question":"Is joint log forecasting useful on real EEG when past updates affect both quota and current evidence? Compare to the analytic low-signal approximation at fixed equal score weights.",
+ "exposure":"Use the same frozen held streams and hashes from S179 with no new model training or adjustment. Exposed total and choice scores. Primary previous-mean S155. Secondary training-only calibrated unaries and projected Tavakolan three-class and pre-onset controls. Verify every reconstructed unary and quota probability against the stored values before interpreting any contrast.",
+ "algorithm":"S180 under known quota, block phase, unknown earlier labels. Unaries, exact quota posterior, equal-risk IPF solution, finite-population curvature approximation. No true past in any prediction. Evaluate ordinary log gain log(d_y/pi_y), conditional log gain log(d^a_y/v_y) where a=v/pi from true prior counts for audit only, and their average. Report ordinary accuracy and separate gain/regret. Log scores in natural units equally weighted per held event within participant. Compare predicted joint gains under the model to empirical changes. Include first and last agreement where the posterior and joint decision coincide. No weights optimized.",
+ "tests":"HGD, MI4, Sun, Damm random and Tavakolan four. For each test the exact joint solution's equally weighted score minus unary, quota and curvature. 15 two-sided tests with Holm, 20000 participant bootstrap, exact signs with separate Holm. Include realized loss and leave-one-person-out analysis. If weak competition from curvature cannot be beaten, avoid arguing for complexity and seek strong out-of-source tests with repeated counts and independent schedules."
+}
