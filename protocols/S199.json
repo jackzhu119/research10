@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S199",
+ "date_utc":"2026-12-22",
+ "question":"Can we evaluate measured BCI outputs with independently checkable command, timing and coverage, and add complementary unseen EEG sources?",
+ "dataset":"OpenNeuro ds005342 v1.0.3 via the pinned NEMAR v1.0.0 mirror. CC0, 32 participants with offline and online sit-to-stand and stand-to-sit imagery and idle trials. S187 previously inspected event schedules, not EEG. Retain all 32 EEGLAB assemblies, ephys channel and recording sidecars and the export script. Verify the embedded events against TSV and use recorded markers, not an inferred ideal timeline. Check source article and README for conflicts. No demographic sidecar needed for training.",
+ "audit":"S187 used 201 to index attempts. Evaluate 30 online trials per posture and person. Count emitted, missing, late, mismatched-posture and correct events, cross-check timing against data and 200, 202, 203 marks. Provide unconditional success, emitted-only accuracy and missing-at-half. Missing detections are unresolved, not presumed failures, abstentions or random. Include accuracy bounds and count measurement precision. Contrast correct vs incorrect output delay and missingness by cue, per participant. Examine order-only alternatives. Report counts but no efficacy inference before resolving alignment.",
+ "other_sources":"Use same frozen design pins to add measured Proteus and EyeMI, plus additional designs as justified by contrasts. Admissions require byte, license and object checks, preservation on private Drive, no redistribution of signals via project code. Later scientific analyses use separate prospective protocols. Expose only technical receipts, checksums, aggregate results and code here."
+}
