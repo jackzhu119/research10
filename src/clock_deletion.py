@@ -58,7 +58,7 @@ def stretches(assigned,linked):
     for _,g in v.groupby(cuts.cumsum()):yield g
 
 def profile(x,obs,spans):
-    starts=np.array([k for k in range(len(x)) if k%42<=39])
+    starts=np.array([k for k in range(len(x)-2) if k%42<=39])
     index=ClockIndex(np.stack([x[k:k+3].ravel()for k in starts]))
     reports=[];seqs=[];ends=[]
     for span,g in enumerate(spans):
@@ -83,7 +83,7 @@ def profile(x,obs,spans):
                 w=x[v:v+3].ravel();f=radius(w,t)
                 if f>Fraction(1,2):raise ValueError
                 k=3
-                while k<min(n-i,42-v%42):
+                while k<min(n-i,42-v%42,len(x)-v):
                     if interval(x[v:v+k+1].ravel(),query[2*i:2*i+2*(k+1)])is None:break
                     k+=1
                 wrong.append(dict(span=span,cohort=cohort,location=s,alternative=v,available=n-i,max_wrong=k,
@@ -93,7 +93,7 @@ def profile(x,obs,spans):
             if i==0:full=[s]+[a['alternative']for a in wrong if a['max_wrong']==n]
             keys={'original':rows,'block':rows[rows//42!=s//42],'person':rows[rows//378!=s//378]}
             for key,val in keys.items():
-                decisions[key].append((idx+np.arange(3),[v+np.arange(3)for v in val]))
+                decisions[key].append((idx+2*np.arange(3),[v+np.arange(3)for v in val]))
             reports.append(dict(span=span,cohort=cohort,start=s,row=idx,
                source_radius=float(e),longest_wrong=ext,remaining=n-i,**{k:len(v)for k,v in keys.items()}))
         for key,data in decisions.items():

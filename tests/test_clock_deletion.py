@@ -1,6 +1,6 @@
-import numpy as np,unittest
+import numpy as np,unittest,pandas as pd
 from fractions import Fraction as F
-from clock_deletion import radius,quantized
+from clock_deletion import radius,quantized,profile
 from clock_inverse import interval
 from cmt_clock import affine
 class Deletion(unittest.TestCase):
@@ -18,3 +18,11 @@ class Deletion(unittest.TestCase):
         a,b=quantized(x,y,2,1);c,d=quantized(y,x,1,2)
         self.assertEqual(a*d,b*c);self.assertEqual(b*c,1)
         with self.assertRaises(ValueError):quantized(x,y,9,1)
+
+    def test_witness_stride(self):
+        x=np.array([[20,120],[580,700],[1100,1290],[2700,2812],[3080,3290]])
+        obs=np.c_[x.ravel(),[1,2]*5]
+        g=pd.DataFrame(dict(key=np.arange(5),row=2*np.arange(5),cohort='prior'))
+        q,a,z=profile(x,obs,[g]);h=a[a.model.eq('original')].iloc[0]
+        self.assertEqual(h.accepted,5);self.assertEqual(h.correct,5)
+        self.assertEqual(a[a.model.eq('person')].accepted.sum(),0)
