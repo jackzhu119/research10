@@ -1,0 +1,6 @@
+id	source	check	scope_and_limit
+178	arXiv:2310.01153v5	Theorems 1,2,7,8 and section 5.3 including Example 8	Nick W. Koning explicitly describes taking the lower bound of orbit-wise Doob martingales under group invariance and illustrates it for two observations. Credit this construction. The target here is an exact reduction to latent counts for structured products.
+219	arXiv:2009.03167v3	Sections 7.1-7.2	Ramdas, Ruf, Larsson and Koolen on admissibility and pointwise martingales for composite nulls. The finite terminal constraint is important for the pointwise statement.
+179	arXiv:2102.00630v4	Introduction and sections 5.3-5.4	Exchangeability in an infinite sequence, powerlessness of common test supermartingales, role of the filtration and of initial model choice. An orbit minimum need not itself be a supermartingale.
+182	arXiv:2310.14293v2	Conditional pair and triple comparison	Order tests can already be carried out by revealing unordered subgroups. Separate the information before a decision and the terminal data.
+236	arXiv:2606.06769v2	Abstract and introduction	One-step conditional moment constraints are different from a fixed finite exchangeability hypothesis.

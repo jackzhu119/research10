@@ -1,0 +1,263 @@
+id,index,rank,engine,title,doi,pmc,year,arxiv
+0,0,1,crossref,Game-Theoretic Statistics And Safe Anytime-Valid Inference,10.66669/cineforum.v66is9.2671,,2026,
+1,0,2,crossref,Regularized e-processes: Anytime valid inference with knowledge-based efficiency gains,10.3150/25-bej1939,,2026,
+2,0,3,crossref,Adaptive Real-Time Forecast Selection in Building Energy Management Using Anytime-Valid E-Value Inference,10.2139/ssrn.5579230,,2025,
+3,0,4,crossref,avlm: Safe Anytime Valid Inference for Linear Models,10.32614/cran.package.avlm,,2025,
+4,0,5,crossref,safestats: Safe Anytime-Valid Inference,10.32614/cran.package.safestats,,2022,
+5,0,6,crossref,Anytime-Valid Inference for Multinomial Count Data,10.52202/068431-0204,,2022,
+6,0,7,crossref,Anytime-valid and asymptotically efficient inference driven by predictive recursion,10.1093/biomet/asae066,,2024,
+7,0,8,crossref,Martingales,10.1016/b978-0-12-080250-0.50020-8,,1980,
+8,0,9,crossref,"Selection-Valid and Anytime-Valid Evidence after Adaptive Model Search: Holdout Stratification, Cross-Fitting, E-Value Aggregation, and Sequential E-Processes",10.2139/ssrn.7537470,,2026,
+9,0,10,crossref,"Anytime-valid, Bayes-assisted, Prediction-Powered Inference",10.52202/085713-0033,,2025,
+10,0,11,crossref,Real-time Program Evaluation using Anytime-valid Rank Tests,10.2139/ssrn.5525790,,2025,
+11,0,12,crossref,Backwards Martingales and Exchangeability,10.1007/978-1-84800-048-3_12,,2008,
+12,0,13,crossref,Editorial. Game-Theoretic Statistics and Safe Anytime-Valid Inference,10.51387/24-nejsds22edi,,2024,
+13,0,14,crossref,VALIDICLUST: VALID Inference for Clusters Separation Testing,10.32614/cran.package.validiclust,,2022,
+14,0,15,crossref,Anytime-Valid Tests of Factor Alphas,10.2139/ssrn.7357270,,2026,
+15,0,16,crossref,,10.3030/101043986,,None,
+16,0,17,crossref,Game-Theoretic Statistics and Safe Anytime-Valid Inference,10.1214/23-sts894,,2023,
+17,0,18,crossref,Statistical inference with exchangeability and martingales,10.1098/rsta.2022.0143,,2023,
+18,0,19,crossref,A Tutorial on Safe Anytime-Valid Inference: Practical Maximally Flexible Sampling Designs for Experiments Based on e-Values,10.31234/osf.io/h5vae_v1,,2024,
+19,0,22,crossref,Anytime-Valid Inference in Linear Models with Applications to Regression-Adjusted Causal Inference,10.1080/01621459.2026.2692052,,2026,
+20,0,24,crossref,Reconciling Empirical Bayes with Sequential Testing: Predictability and Anytime-Valid Bayes Factors,10.1214/26-ba1621,,2026,
+21,0,27,crossref,SIRACLE: Scale-Invariant Reference-Assisted Conditional Likelihood E-Processes for Anytime-Valid Spectrum Sensing,10.1016/j.phycom.2026.103539,,2026,
+22,0,29,crossref,Multiple testing with anytime-valid Monte Carlo p-values,10.1214/26-ejs2514,,2026,
+23,0,30,crossref,Anytime-Valid Monitoring Of Ultimate Loss Ratios From Developing Lower Bounds,10.2139/ssrn.7783759,,2026,
+24,1,1,crossref,Measuring evidence against exchangeability and group invariance with E-values,10.1214/26-aos2627,,2026,
+25,1,2,crossref,Calculating P-Values,10.1201/9781420011814-9,,2007,
+26,1,3,crossref,Table 2: Procrustes distances (PD) and p -values from permutation tests (with 1000 permutation rounds).,10.7717/peerj.11535/table-2,,None,
+27,1,4,crossref,Figure 4—source data 1. FDR corrected p-values from permutation tests.,10.7554/elife.21887.011,,None,
+28,1,5,crossref,Randomization Under Permutation Invariance,10.2139/ssrn.3475147,,2019,
+29,1,6,crossref,"Supplemental Information 13: Histogram of AUC values from 1,000 permutation tests for the RF, LGBM, SVM, and Ridge.",10.7717/peerj.21953/supp-13,,None,
+30,1,7,crossref,Randomization Tests or Permutation Tests? A Historical and Terminological Clarification,10.1201/9781315305110-14,,2017,
+31,1,8,crossref,Testing exchangeability in the batch mode with e-values and Markov alternatives,10.1007/s10994-024-06720-x,,2025,
+32,1,9,crossref,PERMUTATION TESTS: PRECISION IN ESTIMATING PROBABILITY VALUES,10.2466/pms.105.7.915-920,,2007,
+33,1,10,crossref,Randomization and Permutation Tests,10.1002/9781118063682.ch6,,2011,
+34,1,11,crossref,pecora: Permutation Conditional Random Tests,10.32614/cran.package.pecora,,2021,
+35,1,12,crossref,Permutation and Randomization Tests,10.1007/978-3-030-70578-7_17,,2022,
+36,1,13,crossref,peramo: Permutation Tests for Randomization Model,10.32614/cran.package.peramo,,2022,
+37,1,14,crossref,fmi: Hierarchical Permutation Tests for Functional Measurement Invariance,10.32614/cran.package.fmi,,2025,
+38,1,15,crossref,Alternate Cutoff Values and DFIT Tests of Measurement Invariance,10.1037/e518572013-170,,2006,
+39,1,16,crossref,Figure 3. Illness Severity and Aberrant Gamma Activity.,10.7554/elife.37799.007,,None,
+40,1,17,crossref,Calculating Critical Values and p-Values for Exact Tests,10.1201/b20224-16,,2017,
+41,1,18,crossref,Testing related samples with missing values: a permutation approach,10.1006/anbe.1999.1246,,1999,
+42,1,19,crossref,Randomization tests for conditional group symmetry,10.1214/25-ejs2473,,2025,
+43,1,20,crossref,Enlarging the Scope of Randomization and Permutation Tests in Neuroimaging and Neuroscience,10.1101/685560,,2019,
+44,1,21,crossref,COMBINING PROBABILITY VALUES FROM INDEPENDENT PERMUTATION TESTS: A DISCRETE ANALOG OF FISHER'S CLASSICAL METHOD,10.2466/pr0.95.6.449-458,,2004,
+45,1,22,crossref,P-values from permutation and F-tests,10.1016/s0167-9473(96)00073-4,,1997,
+46,1,23,crossref,Health Technology Assessment: Evidence Generation Methods For Patient-Driven Values,10.1377/forefront.20220311.897007,,2022,
+47,1,24,crossref,"Assignment of Single Values to Probability Intervals, Evaluation of Conditional Events, and Applications to Combination of Evidence.",10.21236/ada240258,,1991,
+48,1,25,crossref,"Supplementary file 4. Additional table showing statistical tests, N values and p-values.",10.7554/elife.14226.027,,None,
+49,1,26,crossref,"Supplementary file 3. p-values for permutation-based significance tests performed for the strength of genetic factors, both before and after a false discovery rate correction for multiple comparisons over the 21 tests performed in this article.",10.7554/elife.20178.013,,None,
+50,1,27,crossref,Transformations which preserve exchangeability and application to permutation tests,10.1080/1048525031000089310,,2003,
+51,1,28,crossref,New blockwise permutation tests preserving exchangeability in functional neuroimaging,10.1109/iembs.2009.5333853,,2009,
+52,1,29,crossref,Diagnosing Exchangeability Violations in Transient Data Using Permutation Tests,10.13182/t134-10946,,2026,
+53,1,30,crossref,Supplemental Material for Permutation Randomization Methods for Testing Measurement Equivalence and Detecting Differential Item Functioning in Multiple-Group Confirmatory Factor Analysis,10.1037/met0000152.supp,,2017,
+54,2,1,crossref,Log-optimal anytime-valid E-values,10.1016/j.ijar.2021.09.010,,2022,
+55,2,2,crossref,avseqmc: Anytime-Valid Sequential Estimation of Monte-Carlo p-Values,10.32614/cran.package.avseqmc,,2025,
+56,2,4,crossref,VOUCH: Anytime-Valid Certificates for Machine Unlearning via Paired-Canary Hypothesis-Betting,10.1007/s10994-026-07196-7,,2026,
+57,2,8,crossref,Second-Order Optimal Test in Composite Hypothesis Testing,10.23919/isita.2018.8664278,,2018,
+58,2,18,crossref,Using point optimal test of a simple null hypothesis for testing a composite null hypothesis via maximized Monte Carlo approach,10.1080/07474938.2017.1382781,,2017,
+59,2,20,crossref,Anytime-Valid Sequential Testing for Financial Strategy Evaluation: A Monte Carlo Comparison with Classical p-Values,10.54254/2754-1169/2026.39980,,2026,
+60,2,21,crossref,Closing Values of Martingales with Finite Lifetimes,10.1007/978-1-4612-0381-0_14,,1992,
+61,2,22,crossref,Characterization of certain homogeneous polynomials admissible for a set of martingales in stochastic process,10.2139/ssrn.6585030,,2026,
+62,2,26,crossref,seqbench: Anytime-Valid Sequential Benchmarking of Algorithms,10.32614/cran.package.seqbench,,2026,
+63,2,27,crossref,Admissible Hypothesis,10.4135/9781412983907.n30,,2005,
+64,2,28,crossref,A new approximate point optimal test of a composite null hypothesis,10.1016/j.jeconom.2004.08.020,,2006,
+65,2,29,crossref,A Predictable E-Process for Anytime-Valid Overidentification Monitoring in GMM,10.33774/coe-2026-jwm4x,,2026,
+66,2,30,crossref,edetect: Anytime-Valid Control Charts with E-Detectors,10.32614/cran.package.edetect,,2026,
+67,3,3,crossref,"Finite Maturity Optimal Stopping of Levy Processes with Running Cost, Stopping Cost and Terminal Gain",10.2139/ssrn.2124702,,2012,
+68,3,4,crossref,Intersection matrices for finite permutation groups,10.1016/0021-8693(67)90011-7,,1967,
+69,3,6,crossref,Tail approximations for samples from a finite population with applications to permutation tests,10.1051/ps/2010027,,2012,
+70,3,7,crossref,Applying Page-Hinkley Tests to Neural Network Early Stopping,10.31979/etd.apwf-x98g,,None,
+71,3,8,crossref,Sampling without replacement from a high-dimensional finite population,10.3150/22-bej1580,,2023,
+72,3,9,crossref,Early Stopping Without Validation Data in Weakly Supervised Learning_supp1-3712551.pdf,10.1109/tpami.2026.3712551/mm1,,None,
+73,3,10,crossref,Dwyer Functions DU and Their Applications to Sampling Without Replacement from a Finite Population,10.1007/978-1-4612-2856-1_77,,1992,
+74,3,12,crossref,Tests for Permutation Functions,10.1006/ffta.1995.1003,,1995,
+75,3,13,crossref,A Class of Optimal Stopping Problems for Sampling without Replacement,10.2307/2334366,,1974,
+76,3,14,crossref,"Script S1: Script to R for simple bootstrap to estimate means, se and confidence intervals and permutation test based on resampling without replacement",10.7717/peerj.5195/supp-4,,None,
+77,3,15,crossref,Comparison of the efficiency of drawing samples with and without replacement when the variance of the general population is unknown,10.4064/cm-4-2-232-238,,1957,
+78,3,16,crossref,Permutation Tests,10.1007/springerreference_205526,,None,
+79,3,17,crossref,Statistical inference for a finite optimal stopping problem with unknown transition probabilities,10.1007/bf02595820,,2003,
+80,3,18,crossref,Correction: Early Stopping for Sequential Restricted Tests of Binomial Distributions,10.2307/2531379,,1983,
+81,3,19,crossref,Permutation Betting Markets: Singleton Betting with Extra Information,10.1007/s00453-009-9378-0,,2009,
+82,3,20,crossref,Finite-Sample Consistency of Combination-Based Tests in Shape Analysis,10.1007/978-1-4614-8163-8_5,,2013,
+83,3,21,crossref,A class of optimal stopping problems for sampling without replacement,10.1093/biomet/61.2.361,,1974,
+84,3,22,crossref,Permutation betting markets,10.1145/1386790.1386821,,2008,
+85,3,23,crossref,Theory of Permutation Tests,10.1007/978-1-4757-3235-1_14,,2000,
+86,3,25,crossref,Computation of finite population parameters and approximate probability values for multi-response permutation procedures (mrpp),10.1080/03610918308812303,,1983,
+87,3,26,crossref,Decomposable statistics and stopping times in sampling without replacement,10.1515/dma.1997.7.1.47,,1997,
+88,3,27,crossref,"Table 5: CVA with the permutation tests between hip joints with changes ( i.e. Allen’s fossa, Poirier’s facet or femoral plaque) and without changes.",10.7717/peerj.20236/table-5,,None,
+89,3,28,crossref,Replacement Referees and NFL Betting Markets,10.2139/ssrn.2213507,,2013,
+90,3,29,crossref,Local power of panel unit root tests : impact of initial values in finite samples,10.54014/s71a-zdc5,,None,
+91,3,30,crossref,On Comparisons of With and Without Replacement Sampling Strategies for Estimating Finite Population Mean in Randomized Response Surveys,10.1007/s13571-015-0107-1,,2015,
+92,4,1,crossref,A concurrent bist scheme for on-line/off-line testing based on a pre-computed test set,10.1109/test.2005.1584079,,None,
+93,4,2,crossref,Test and evaluation of the in-line plutonium solution K-absorption-edge densitometer at the Savannah River Plant. Phase I. Off-line testing results,10.2172/5291926,,1982,
+94,4,3,crossref,Distributed off-line testing of parallel systems,10.1109/ats.1995.485308,,None,
+95,4,4,crossref,Monitoring off-line and on-line PD under impulsive voltage on induction motors - Part 2: testing*,10.1109/mei.2011.5699443,,2011,
+96,4,5,crossref,On-line and off-line test of airborne digital systems: a reliability study,10.1109/test.2000.894148,,None,
+97,4,6,crossref,A unified test architecture for on-line and off-line delay fault detections,10.1109/vts.2011.5783733,,2011,
+98,4,7,crossref,Intelligent Analysis and Off-Line Debugging of VLSI Device Test Programs,10.1023/a:1008318421537,,1999,
+99,4,8,crossref,3.4 On-line and Off-line Process Analysis,10.1515/9783110809282.373,,None,
+100,4,9,crossref,An off-chip sensor circuit for on-line transient current testing,10.1109/olt.2002.1030215,,None,
+101,4,10,crossref,Studies of change detection : on-line scheme for discrete Poisson models and off-line test for parametric mixtures. Application to insurance problems,10.70675/637803edz2616z45bbzbf40z60e56d33ce03,,None,
+102,4,11,crossref,Paper and board. Automated off-line testing of physical properties for CD (cross direction) profiles,10.3403/30274546,,None,
+103,4,13,crossref,"Motor maintenance testing &#x00026; diagnostics on-line, off-line",10.1109/papcon.2009.5185425,,2009,
+104,4,14,crossref,Versatile BIST: an integrated approach to on-line/off-line BIST,10.1109/test.1998.743283,,None,
+105,4,15,crossref,On-line testing for VLSI,10.1109/test.1997.639731,,None,
+106,4,16,crossref,Analysis and Test of On-Line and Off-Line PD Testing for High Voltage Rotating Machines Stator Windings using Ceramic Coupler,10.4313/jkem.2007.20.10.895,,2007,
+107,4,17,crossref,Test Log Template,10.1017/cbo9780511547041.029,,2001,
+108,4,18,crossref,Test Script Template,10.1017/cbo9780511547041.027,,2001,
+109,4,20,crossref,On-line and off-line testable design of random access memories,10.1109/mt.1993.263154,,None,
+110,4,22,crossref,Test Certificate Template,10.1017/cbo9780511547041.030,,2001,
+111,4,24,crossref,An alternative to DC test equipment for performing off-line diagnostic testing on large rotating machines,10.1109/eeic.1991.162567,,None,
+112,4,25,crossref,Off-Line Eddy Current System,10.1515/mt-1989-311006,,1989,
+113,4,26,crossref,Pragmatic Test Process Adoption – a Real-World Example,10.1017/cbo9780511997310.043,,2010,
+114,4,27,crossref,On-line monitor design of finite-state machines,10.1109/olt.2002.1030187,,None,
+115,4,28,crossref,A Test Generation Method Based on k-Cycle Testing for Finite State Machines,10.1109/iolts.2019.8854426,,2019,
+116,4,29,crossref,On-line current testing for a microprocessor based application with an off-chip sensor,10.1109/olt.2000.856617,,None,
+117,4,30,crossref,Testing Exchangeability With Martingale for Change-Point Detection,10.4018/ijaci.2021040101,,2021,
+118,5,1,crossref,Identity Tracking in Big Data,10.1145/2640087.2644170,,2014,
+119,5,2,crossref,Assessing the Accuracy of Record Matching Algorithms in Data Linkage,10.5204/thesis.eprints.123042,,None,
+120,5,3,crossref,From Probabilistic to Fuzzy Matching Record Linkage: A promising Transition,10.23889/ijpds.v9i5.2624,,2024,
+121,5,4,crossref,Optimal F-score Matching for Bipartite Record Linkage,10.1007/s11222-025-10701-y,,2025,
+122,5,5,crossref,The Data Matching Process,10.1007/978-3-642-31164-2_2,,2012,
+123,5,6,crossref,Privacy Aspects of Data Matching,10.1007/978-3-642-31164-2_8,,2012,
+124,5,7,crossref,fastLink: Fast Probabilistic Record Linkage with Missing Data,10.32614/cran.package.fastlink,,2017,
+125,5,8,crossref,Regression analysis after bipartite Bayesian record linkage,10.1016/j.csda.2026.108461,,2027,
+126,5,9,crossref,Data Matching,10.1007/978-3-642-31164-2,,2012,
+127,5,10,crossref,Data preparation for biomedical knowledge domain visualization,10.17918/etd-2532,,None,
+128,5,11,crossref,Deterministic and probabilistic algorithms for maximum bipartite matching via fast matrix multiplication,10.1016/0020-0190(81)90142-3,,1981,
+129,5,12,crossref,Bayesian Estimation of Bipartite Matchings for Record Linkage,10.1080/01621459.2016.1148612,,2017,
+130,5,13,crossref,Field and Record Comparison,10.1007/978-3-642-31164-2_5,,2012,
+131,5,14,crossref,"PS1-13: Probabilistic Linkage (Also Known as ""Fuzzy Matching""): the Theoretical Foundations of Modern Record Linkage",10.3121/cmr.2014.1250.ps1-13,,2014,
+132,5,15,crossref,Active Learning for Probabilistic Record Linkage,10.2139/ssrn.3257638,,2019,
+133,5,16,crossref,The permanent of the Laplacian matrix of a bipartite graph,10.21136/cmj.1986.102059,,1986,
+134,5,17,crossref,Evaluation of Matching Quality and Complexity,10.1007/978-3-642-31164-2_7,,2012,
+135,5,18,crossref,A Probabilistic Record Linkage Model for Survival Data,10.1080/01621459.2017.1311262,,2017,
+136,5,19,crossref,Record Linkage and Matching Problems in Forensics,10.1109/icdmw.2018.00081,,2018,
+137,5,20,crossref,Introduction,10.1007/978-3-642-31164-2_1,,2012,
+138,5,21,crossref,Classification,10.1007/978-3-642-31164-2_6,,2012,
+139,5,22,crossref,irelink: Fast Probabilistic Record Linkage,10.32614/cran.package.irelink,,2026,
+140,5,23,crossref,Target Tracking Algorithm Based on Improved Probabilistic Data Association,10.22541/au.166904115.59017375/v1,,2022,
+141,5,24,crossref,Results from simulated data sets: probabilistic record linkage outperforms deterministic record linkage,10.1016/j.jclinepi.2010.05.008,,2011,
+142,5,25,crossref,New efficient target tracking based upon hidden Markov model and probabilistic data association,10.1109/acssc.1995.540820,,None,
+143,5,26,crossref,Data-adaptive Fellegi-Sunter Model for Probabilistic Record Linkage: Incorporating Missing Data and Field Selection (Preprint),10.2196/preprints.33775,,2021,
+144,5,27,crossref,Record Linkage using Probabilistic Methods and Data Mining Techniques,10.5901/mjss.2017.v8n3p203,,2017,
+145,5,28,crossref,Multivariate distribution models with prescribed marginals and covariances,10.1016/0266-8920(86)90033-0,,1986,
+146,5,29,crossref,fuzzylink: Probabilistic Record Linkage Using Pretrained Text Embeddings,10.32614/cran.package.fuzzylink,,2025,
+147,5,30,crossref,Parallel Corpus Approach for Name Matching in Record Linkage,10.1109/icdm.2014.76,,2014,
+148,6,1,crossref,"Backward, forward and backward-forward dynamic programming models under commutativity conditions",10.1109/cdc.1984.272179,,1984,
+149,6,2,crossref,A FORWARD-BACKWARD ALGORITHM FOR STOCHASTIC CONTROL PROBLEMS - Using the Stochastic Maximum Principle as an Alternative to Dynamic Programming,10.5220/0003885900830089,,2012,
+150,6,3,crossref,Relationship between maximum principle and dynamic programming for forward-backward stochastic differential game with Poisson jumps,10.1360/n012014-00245,,2016,
+151,6,4,crossref,An Exact Algorithm for the Dynamic Two-Stage Weapon-Target Assignment Problem,10.2139/ssrn.4485993,,2023,
+152,6,5,crossref,The Forward‐backward Algorithm with Matrix Calculus,10.1002/9781394427581.ch5,,2025,
+153,6,6,crossref,On Improving Widyantoro’s Dynamic Programming for Forward-Backward Combination Method,10.1109/icic60109.2023.10382078,,2023,
+154,6,7,crossref,Backward Error Analysis for a Pole Assignment Algorithm,10.1137/0610032,,1989,
+155,6,8,crossref,Supplemental Information 5: Clip presenting visual stimulation in antero-posterior direction (endless tube moving forward/backward),10.7717/peerj.10363/supp-5,,None,
+156,6,9,crossref,A forward-backward algorithm for the DC programming in Hilbert spaces,10.23952/jnva.3.2019.2.06,,2019,
+157,6,10,crossref,Parallel random block-coordinate forward–backward algorithm: a unified convergence analysis,10.1007/s10107-020-01602-1,,2021,
+158,6,11,crossref,Algorithms. 31. PERMUT. Simple algorithm generating all permutations,10.21136/am.1973.103471,,1973,
+159,6,12,crossref,The forward–backward envelope for sampling with the overdamped Langevin algorithm,10.1007/s11222-023-10254-y,,2023,
+160,6,13,crossref,Forward-Backward Algorithm,10.1007/978-0-387-73003-5_591,,2009,
+161,6,14,crossref,A Dynamic-Programming-Styled Algorithm for a Class of Multi-Agent Optimal Task Assignment,10.1115/imece2001/dsc-24536,,2001,
+162,6,15,crossref,Backward Error Analysis for a Pole Assignment Algorithm II: The Complex Case,10.1137/0613071,,1992,
+163,6,16,crossref,Robust System Architecture for DOA Estimation based on Total Forward Backward Matrix Pencil Algorithm,10.5120/ijca2015906033,,2015,
+164,6,17,crossref,Convergence rate of inertial Forward–Backward algorithm beyond Nesterov’s rule,10.1007/s10107-018-1350-9,,2018,
+165,6,18,crossref,The Forward-Backward Splitting Algorithm,10.1201/b16485-8,,2014,
+166,6,19,crossref,Exact controllability of forward-backward stochastic control system,10.1109/chicc.2015.7260024,,2015,
+167,6,20,crossref,A mixed forward-backward dynamic programming method using parallel computation,10.1007/bf00940821,,1985,
+168,6,21,crossref,Moving Forward and Backward,10.1007/978-1-4842-3438-9_3,,2018,
+169,6,22,crossref,A faster dynamic programming algorithm for exact rectilinear Steiner minimal trees,10.1109/glsv.1994.289962,,None,
+170,6,23,crossref,Speech recognition lattice-generating algorithm with forward-backward language model,10.3724/sp.j.1087.2010.02563,,2010,
+171,6,24,crossref,FDSE: Fast Dynamic Searchable Encryption Scheme with Forward and Backward Privacy_supp1-3752633.pdf,10.1109/tmc.2026.3752633/mm1,,None,
+172,6,25,crossref,CONSTRAINED LOAD BALANCING SOLID UNBALANCED ASSIGNMENT PROBLEM: AN EXACT ENUMERATIVE ALGORITHM,10.2139/ssrn.5043617,,2025,
+173,6,26,crossref,The Effectiveness of Forward-Backward Combination Method in Dynamic Programming,10.1109/icic54025.2021.9632910,,2021,
+174,6,27,crossref,AN EXACT PATTERN RECOGNITION BASED LEXI SEARCH ALGORITHM FORRESTRICTEDUNBALANCED ASSIGNMENT PROBLEM,10.2139/ssrn.5043593,,2025,
+175,6,28,crossref,DPSampler: Exact Weighted Sampling Using Dynamic Programming,10.24963/ijcai.2022/250,,2022,
+176,6,29,crossref,Convergence of the forward-backward algorithm: beyond the worst-case with the help of geometry,10.1007/s10107-022-01809-4,,2022,
+177,6,30,crossref,A new forward-backward sweeping parabolized Navier-Stokes algorithm with application to magnetohydrodynamic flows,10.31274/rtd-180813-10992,,None,
+178,7,1,arxiv,Measuring Evidence against Exchangeability and Group Invariance with E-values,,,2023,2310.01153v5
+179,7,2,arxiv,"Testing exchangeability: fork-convexity, supermartingales, and e-processes",,,2021,2102.00630v4
+180,7,4,arxiv,Information-Geometric Blind Spots of Conformal Test Martingales,,,2026,2610.23131v1
+181,7,5,arxiv,Betting against the simulator: Monte Carlo e-processes under adaptive actions,,,2026,2611.37583v1
+182,7,6,arxiv,Testing exchangeability by pairwise betting,,,2023,2310.14293v2
+183,7,7,arxiv,E-Values Expand the Scope of Conformal Prediction,,,2025,2503.13050v3
+184,7,8,arxiv,Besag-Clifford e-values for unnormalized testing,,,2026,2603.15845v2
+185,7,9,arxiv,Betting on Moments: Legendre Jumper Martingales for Online Exchangeability Testing,,,2026,2606.20859v2
+186,7,10,arxiv,Selection from Hierarchical Data with Conformal e-values,,,2025,2501.02514v2
+187,7,11,arxiv,Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability,,,2026,2611.35912v1
+188,7,12,arxiv,Combining exchangeable p-values,10.1073/pnas.2410849122,,2024,2404.03484v5
+189,7,13,arxiv,Unique Graviton Exchange Signatures at Linear Colliders,,,2002,hep-ph/0209065v1
+190,7,14,arxiv,Unique Identification of Graviton Exchange Effects in e^+ e^- Collisions,10.1088/1126-6708/2002/10/013,,2002,hep-ph/0208027v1
+191,7,15,arxiv,"Randomized and Exchangeable Improvements of Markov's, Chebyshev's and Chernoff's Inequalities",,,2023,2304.02611v3
+192,7,16,arxiv,"Analysis of Meson Exchange and Isobar Currents in (e,e'p) Reactions from O-16",10.1103/physrevc.60.014602,,1999,nucl-th/9904030v2
+193,7,17,arxiv,When Should an AI Workflow Release? Always-Valid Inference for Black-Box Generate-Verify Systems,,,2026,2605.12947v1
+194,7,18,arxiv,Conformal Selective Acting: Anytime-Valid Risk Control for RLVR-Trained LLMs,,,2026,2605.20270v1
+195,7,19,arxiv,Conformal e-testing,,,2020,2006.02329v2
+196,7,20,arxiv,Conformal testing: binary case with Markov alternatives,,,2021,2111.01885v1
+197,7,21,arxiv,The Exact Ville Identity with Applications to E-Values,,,2026,2607.04620v2
+198,7,22,arxiv,Retrain or not retrain: Conformal test martingales for change-point detection,,,2021,2102.10439v1
+199,7,23,arxiv,Conformal Selective Prediction with General Risk Control,,,2026,2603.24704v1
+200,7,24,arxiv,Conformal Network Link Prediction with False Discovery Rate Control under Unstructured Missingness,,,2025,2507.07025v2
+201,7,25,arxiv,Sequential Monte-Carlo testing by betting,10.1093/jrsssb/qkaf014,,2024,2401.07365v5
+202,7,26,arxiv,Optimal distribution-free sequential change detection with conformal martingales,,,2026,2609.27179v3
+203,7,27,arxiv,Conformal Blindness: A Note on $A$-Cryptic change-points,,,2026,2601.01147v2
+204,7,28,arxiv,Conformal Selection for Hierarchical Streaming Data,,,2026,2611.26328v2
+205,7,29,arxiv,Two Conformal Constructions for Adaptive Within-Document AI-Text Screening,,,2026,2609.31547v1
+206,7,30,arxiv,Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification under Correlated Reasoning,,,2026,2611.26592v1
+207,7,31,arxiv,Bayes with No Shame: Admissibility Geometries of Predictive Inference,,,2026,2603.05335v4
+208,7,32,arxiv,Coverage-Guaranteed Speech Emotion Recognition via Calibrated Uncertainty-Adaptive Prediction Sets,,,2025,2503.22712v4
+209,7,33,arxiv,WATCH: Adaptive Monitoring for AI Deployments via Weighted-Conformal Martingales,,,2025,2505.04608v6
+210,7,34,arxiv,Finite-Sample Conformal Coverage Recovery via Fusion under Degraded Local Guarantees in Occupancy Map Estimation,,,2026,2607.14906v1
+211,7,35,arxiv,A uniform improvement to conformal risk control via a generalization of e-closure,,,2026,2610.35821v2
+212,7,36,arxiv,More Transverse Polarization Signatures of Extra Dimensions at Linear Colliders,10.1088/1126-6708/2003/08/051,,2003,hep-ph/0306283v1
+213,7,37,arxiv,Conformal Prediction for Privacy-Preserving Machine Learning,,,2025,2507.09678v1
+214,7,38,arxiv,Calibrated Order-Randomized Rosenblatt Tests,,,2026,2609.37477v3
+215,7,39,arxiv,Ab initio calculation of the contact operator contribution in the standard mechanism for neutrinoless double beta decay,10.1103/physrevlett.127.242502,,2021,2105.05415v1
+216,7,40,arxiv,Online Selective Conformal Prediction with Asymmetric Rules: A Permutation Test Approach,,,2026,2602.10018v2
+217,7,41,arxiv,Flavor physics in the multi-Higgs doublet models induced by the left-right symmetry,10.1007/jhep11(2018)046,,2018,1804.07478v3
+218,7,42,arxiv,When the Martingale Never Stops Firing: Anytime-Valid Gating on Real Forecast Streams,,,2026,2608.30502v1
+219,8,1,arxiv,Admissible anytime-valid sequential inference must rely on nonnegative martingales,,,2020,2009.03167v3
+220,8,3,arxiv,Pricing the Risk of Runtime Compression: Anytime-Valid Admission and a Served-Output Law for Compressed Serving State,,,2026,2608.15810v1
+221,8,4,arxiv,Anytime-valid goodness-of-fit test by $e$-spacings,,,2026,2611.23775v3
+222,8,5,arxiv,Anytime-Valid Inference in Linear Models with Clustered Outcomes: Exact Multivariate Tests and Cluster-Robust Confidence Sequences,,,2026,2610.25613v1
+223,8,6,arxiv,"E-Statistics, Group Invariance and Anytime Valid Testing",,,2022,2208.07610v2
+224,8,7,arxiv,Anytime-valid off-policy inference for contextual bandits,,,2022,2210.10768v3
+225,8,8,arxiv,E-processes in a common filtration: a dependence structure for merging p-values,,,2026,2612.26661v1
+226,8,9,arxiv,Combining Evidence Across Filtrations,,,2024,2402.09698v5
+227,8,10,arxiv,Admissible online closed testing must employ e-values,,,2024,2407.15733v4
+228,8,11,arxiv,Reward Maximization for Pure Exploration: Minimax Optimal Good Arm Identification for Nonparametric Multi-Armed Bandits,,,2024,2410.15564v1
+229,8,12,arxiv,"Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries",,,2026,2611.40028v1
+230,8,13,arxiv,Merging sequential e-values via martingales,,,2020,2007.06382v3
+231,8,14,arxiv,Who would invest only in the risk-free asset?,,,2016,1608.02446v1
+232,8,15,arxiv,"Propose, Don't Judge: An Anytime-Valid Referee for LLM Agents That Mine Investment Factors",,,2026,2609.27051v1
+233,8,16,arxiv,Confidence Horizons,,,2026,2608.03889v2
+234,8,17,arxiv,Safe Sequential Testing and Effect Estimation in Stratified Count Data,,,2023,2302.11401v1
+235,8,18,arxiv,On the optimality of coin-betting for mean estimation,,,2024,2412.02640v4
+236,8,19,arxiv,Sequential testing of conditionally constrained hypotheses,,,2026,2606.06769v2
+237,8,20,arxiv,SLICE: Sequential Likelihood-Free Inference via Conformal E-Values,,,2026,2610.13855v2
+238,8,21,arxiv,Information on trajectories: martingales and random times,,,2026,2608.20337v1
+239,8,22,arxiv,"Self-Poisoning in Adaptive Out-of-Distribution Detection: A Counting Bound, a Calibration Pitfall, and a Certified Label-Free Switch",,,2026,2607.21673v2
+240,8,23,arxiv,The extended Ville's inequality for nonintegrable nonnegative supermartingales,,,2023,2304.01163v3
+241,8,24,arxiv,Active Sequential Two-Sample Testing,,,2023,2301.12616v4
+242,8,25,arxiv,The Price of Current-Effect Inference in Nonstationary Multi-Armed Bandits,,,2026,2610.29982v2
+243,8,26,arxiv,Adaptive clinical trials based on design-optimal e-values with automatic curtailment: An application to single-arm trials with binary data,,,2026,2605.28653v1
+244,8,27,arxiv,RecDiff: Diffusion Model for Social Recommendation,,,2024,2406.01629v1
+245,8,28,arxiv,Complex Principle Kurtosis Analysis,,,2024,2405.12053v1
+246,8,29,arxiv,E-Backtesting Expected Shortfall without Value-at-Risk Forecasts under Time-series Models,,,2026,2610.17681v1
+247,9,2,arxiv,Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values,,,2026,2612.14449v1
+248,9,5,arxiv,The Price of Peeking: Anytime-Valid Leakage Detection on ML-KEM EM Traces,,,2026,2609.33597v1
+249,9,6,arxiv,Sequential Randomization Tests Using e-values: Applications for trial monitoring,,,2025,2512.04366v9
+250,9,8,arxiv,Stand-In Effects and Pooling Amplification: Lessons from Biological World Models for Testing Action Effects,,,2026,2611.01666v5
+251,9,9,arxiv,Near-optimal multiple testing in Bayesian linear models with finite-sample FDR control,,,2022,2211.02778v3
+252,9,10,arxiv,Interval Localization for Multiple Change-points with Error Rate Control,,,2026,2610.10271v1
+253,10,1,arxiv,Risk-limiting Financial Audits via Weighted Sampling without Replacement,,,2023,2305.06884v1
+254,11,1,arxiv,Analytic Cancellation of Interference Terms and Closed-Form 1-Mode Marginals in Canonical Boson Sampling,,,2026,2603.02272v1
+255,12,7,arxiv,Compactification of Extensive Game Structures and Backward Dominance Procedure,,,2019,1905.00355v3
+256,12,8,arxiv,Axiomatic Equilibrium Selection: The Case of Generic Extensive Form Games,,,2025,2504.16908v3
+257,12,11,arxiv,Dynamic spectrum sharing game by lease,,,2008,0812.0629v2
+258,12,12,arxiv,Game-based Pricing and Task Offloading in Mobile Edge Computing Enabled Edge-Cloud Systems,,,2021,2101.05628v1
+259,12,13,arxiv,Synthetic Blips: Generalizing Synthetic Controls for Dynamic Treatment Effects,,,2022,2210.11003v3
+260,12,14,arxiv,A Unified Approach to Dynamic Decision Problems with Asymmetric Information - Part I: Non-Strategic Agents,,,2018,1812.01130v1
+261,12,15,arxiv,Mechanism of Instrumental Game Theory in The Legal Process via Stochastic Options Pricing Induction,10.9734/arjom/2020/v16i830215,,2020,2006.11061v1

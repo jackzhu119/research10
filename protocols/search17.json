@@ -1,0 +1,77 @@
+{
+ "date_utc": "2026-12-22",
+ "queries": [
+  {
+   "engine": "crossref",
+   "query": "Anytime valid testing of exchangeability using martingales e processes universal inference",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "testing group invariance exchangeability with e values conditional randomization tests orbit permutation e-values evidence",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "admissibility anytime valid e processes test martingales optimal composite hypothesis maximality admissible e-values",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "early stopping permutation tests without replacement e-values betting unknown finite population running intersection",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "off-line and on-line exchangeability testing backward induction test martingale e-process finite categorical",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "probabilistic record linkage tracking posterior data association permutation permanent bipartite matching marginals matrix distribution",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "dynamic programming matrix permanent all minors adjoints forward backward algorithm assignment exact marginals posterior sampling permutations",
+   "results": 30
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"exchangeability\" OR all:\"group invariance\") AND (all:\"e-process\" OR all:\"e-values\" OR all:\"test martingale\" OR all:\"e-processes\")",
+   "results": 42
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"admissibility\" OR all:\"admissible\" OR all:\"maximal\") AND (all:\"e-process\" OR all:\"always-valid\" OR all:\"anytime-valid\")",
+   "results": 29
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"permutation test\" OR all:\"rank test\" OR all:\"randomization test\") AND (all:\"e-value\" OR all:\"anytime\" OR all:\"optional stopping\")",
+   "results": 10
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"finite population\" OR all:\"without replacement\" OR all:\"martingale closure\") AND (all:\"e-process\" OR all:\"test martingale\")",
+   "results": 1
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"matrix permanent\" OR all:\"computing permanents\") AND (all:\"assignment\" OR all:\"marginals\" OR all:\"permutation inference\")",
+   "results": 1
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"exchangeability\" OR all:\"invariance\") AND (all:\"test supermartingale\" OR all:\"conformal test martingales\" OR all:\"backward induction\")",
+   "results": 15
+  }
+ ],
+ "purpose": "Targeted mathematical precedents. No attribution of priority based on search absence.",
+ "limits": {
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "raw": 308,
+ "unique": 262
+}
