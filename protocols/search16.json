@@ -1,0 +1,170 @@
+{
+ "date_utc": "2026-12-22",
+ "scope": "Targeted prior methods for timing and latency measurement. First relevance page, not exhaustive.",
+ "eligibility": "No date restrictions. Remove empty titles then repeats by lower-case DOI, otherwise normalized title.",
+ "queries": [
+  {
+   "query": 0,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "params": {
+    "query": "TITLE_ABS:(\"lab streaming layer\" AND (timing OR synchronization OR jitter OR clock OR accuracy OR drift))",
+    "format": "json",
+    "pageSize": 65,
+    "resultType": "core"
+   },
+   "page": 1,
+   "server_count": 20,
+   "received": 20,
+   "cumulative": 20,
+   "sha256": "46850496029eaa658568fc2a62879db7ba96c4c2e3eb7a98cb2781660b31d7d5"
+  },
+  {
+   "query": 1,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "params": {
+    "query": "TITLE_ABS:((EEG OR electroencephalography) AND (\"eye tracking\" OR EOG) AND (resynchronization OR \"temporal alignment\" OR \"clock drift\" OR \"time synchronization\" OR \"time synchronisation\"))",
+    "format": "json",
+    "pageSize": 65,
+    "resultType": "core"
+   },
+   "page": 1,
+   "server_count": 7,
+   "received": 7,
+   "cumulative": 27,
+   "sha256": "2800d7ed7231b635545a2445fcce13d80e1a7c390310f660fee312adab7b4e65"
+  },
+  {
+   "query": 2,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "params": {
+    "query": "TITLE_ABS:((EEG OR \"event-related potential\") AND (timing OR latency OR trigger) AND (photodiode OR \"hardware synchronization\") AND (validation OR jitter OR delay))",
+    "format": "json",
+    "pageSize": 65,
+    "resultType": "core"
+   },
+   "page": 1,
+   "server_count": 2,
+   "received": 2,
+   "cumulative": 29,
+   "sha256": "0cbefaeda381737bded880578fc5cc718bbf81b2c31fa90041b840c13a26f0f2"
+  },
+  {
+   "query": 3,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "params": {
+    "query": "TITLE_ABS:((\"ERP\" OR \"event related potential\") AND (\"latency estimation\" OR \"latency measure\" OR \"fractional area latency\") AND (simulation OR accuracy OR reliability))",
+    "format": "json",
+    "pageSize": 65,
+    "resultType": "core"
+   },
+   "page": 1,
+   "server_count": 5,
+   "received": 5,
+   "cumulative": 34,
+   "sha256": "34e47d6715b2852db083d2a5b96415793c967eb94bf75537235769e553b6691d"
+  },
+  {
+   "query": 4,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+   "params": {
+    "query": "TITLE_ABS:((\"hand tracking\" OR \"motion capture\" OR kinematics) AND (EEG OR electroencephalography) AND (\"time alignment\" OR \"time synchronization\" OR \"clock drift\" OR \"temporal synchronization\"))",
+    "format": "json",
+    "pageSize": 65,
+    "resultType": "core"
+   },
+   "page": 1,
+   "server_count": 4,
+   "received": 4,
+   "cumulative": 38,
+   "sha256": "6c7f20645c8fd27f814cb1dfdf0550b1c1ff6670c0c1fb8e067668b57a544963"
+  },
+  {
+   "query": 5,
+   "url": "https://api.crossref.org/works",
+   "params": {
+    "query.bibliographic": "Automatic synchronization clock drift motion data synchronization eye movements EEG recorded signals post hoc alignment LSL time stamp",
+    "rows": 25,
+    "select": "title,DOI,published,abstract"
+   },
+   "page": 1,
+   "server_count": 28323,
+   "received": 25,
+   "cumulative": 63,
+   "sha256": "058b75209fb3c1ac748ce4758bc9846659883d9aaa3423cfaf8a6a3f78d24a6f"
+  },
+  {
+   "query": 6,
+   "url": "https://api.crossref.org/works",
+   "params": {
+    "query.bibliographic": "Time-correlated data streams detect jitter physiological signals without synchronization pulses electrosensor clocks",
+    "rows": 25,
+    "select": "title,DOI,published,abstract"
+   },
+   "page": 1,
+   "server_count": 166148,
+   "received": 25,
+   "cumulative": 88,
+   "sha256": "ea687864964d921b2a428b9ffa9b6b43b91a7acfc5d7467c2e22d0eda9812d58"
+  },
+  {
+   "query": 7,
+   "url": "https://api.crossref.org/works",
+   "params": {
+    "query.bibliographic": "EEG lab streaming layer timestamp interpolation linear regression jitter time correction post hoc synchronization",
+    "rows": 25,
+    "select": "title,DOI,published,abstract"
+   },
+   "page": 1,
+   "server_count": 138909,
+   "received": 25,
+   "cumulative": 113,
+   "sha256": "74e4492ffd07a768e138ad06ffba5cc786c2d7598462b401cc02873e60422d00"
+  },
+  {
+   "query": 8,
+   "url": "https://api.crossref.org/works",
+   "params": {
+    "query.bibliographic": "Estimating latency from step response center of gravity area under step response pure delay first moment system identification",
+    "rows": 25,
+    "select": "title,DOI,published,abstract"
+   },
+   "page": 1,
+   "server_count": 242198,
+   "received": 25,
+   "cumulative": 138,
+   "sha256": "eec9378c84cb3fedb0e5caff4dd3fb844299e2b1b75aaffbe583cab88cc51442"
+  },
+  {
+   "query": 9,
+   "url": "https://api.crossref.org/works",
+   "params": {
+    "query.bibliographic": "Changes in latency of event related potentials estimated from derivative evoked response single trial alignment latency correction",
+    "rows": 25,
+    "select": "title,DOI,published,abstract"
+   },
+   "page": 1,
+   "server_count": 38887,
+   "received": 25,
+   "cumulative": 163,
+   "sha256": "7ca122228129137116b5c7724e808bdcb65999a56efef80773639dd5a642d2da"
+  },
+  {
+   "query": 10,
+   "url": "https://api.crossref.org/works",
+   "params": {
+    "query.bibliographic": "Relative offset between asynchronous time series identical sensor sampling knots piecewise linear interpolation synchronization",
+    "rows": 25,
+    "select": "title,DOI,published,abstract"
+   },
+   "page": 1,
+   "server_count": 329876,
+   "received": 25,
+   "cumulative": 188,
+   "sha256": "4ad4b7dfc6d17cf4959ae8464d265e99d9767a7618dd5e9df04a391b1bcc27aa"
+  }
+ ],
+ "retrieved": 188,
+ "without_title": 0,
+ "duplicate": 4,
+ "kept": 184
+}

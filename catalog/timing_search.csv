@@ -1,0 +1,185 @@
+id,source,rank,title,doi,pmc,year
+0,0,1,The lab streaming layer for synchronized multimodal recording.,10.1162/imag.a.136,PMC12434378,2025
+1,0,2,MERIT: A No-Code Platform for Unifying High-Precision Cognitive Assessment Across Laboratory and Real-World Settings,10.64898/2026.09.13.751236,,2026
+2,0,3,Two common issues in synchronized multimodal recordings with EEG: Jitter and latency.,10.1016/j.neures.2023.12.003,,2024
+3,0,4,Automated integration of spatial location and eye gaze tracking: An extensible multimodal system for developmental data.,10.1016/j.infbeh.2026.102250,,2026
+4,0,5,Open-Source Toolkits for Experiments in Virtual Reality: A Scoping Review.,10.1109/tvcg.2026.3679886,,2026
+5,0,6,The Lab Streaming Layer for Synchronized Multimodal Recording,10.1101/2024.02.13.580071,,2024
+6,0,7,Toward Mobile Neuroimaging: Design of a Multi-Modal EEG/fNIRS Instrument for Real-Time Use.,10.3390/s26041342,PMC12944262,2026
+7,0,8,Synchronization of Neurophysiological and Biomechanical Data in a Real-Time Virtual Gait Analysis System (GRAIL): A Proof-of-Principle Study.,10.3390/s24123779,PMC11207734,2024
+8,0,9,A comparative study to assess synchronisation methods for combined simultaneous EEG and TMS acquisition.,10.1038/s41598-025-97225-7,PMC11997080,2025
+9,0,10,Synchronization of ear-EEG and audio streams in a portable research hearing device.,10.3389/fnins.2022.904003,PMC9475108,2022
+10,0,11,Two common issues in synchronized multimodal recordings with EEG: Jitter and Latency,10.1101/2022.11.30.518625,,2022
+11,0,12,T-Rex: sTandalone Recorder of EXperiments; An easy and versatile neural recording platform,10.1101/2022.10.26.513822,,2022
+12,0,13,The Easy and Versatile Neural Recording Platform (T-REX): Design and Development Study.,10.2196/47881,PMC12671289,2023
+13,0,14,Pocketable Labs for Everyone: Synchronized Multi-Sensor Data Streaming and Recording on Smartphones with the Lab Streaming Layer.,10.3390/s21238135,PMC8662410,2021
+14,0,15,Multimodal-Multisensory Experiments: Design and Implementation,10.1101/2020.12.01.405795,,2020
+15,0,16,Multimodal-Multisensory Experiments,10.20944/preprints202008.0614.v1,,2020
+16,0,17,Streamlining experiment design in cognitive hearing science using OpenSesame.,10.3758/s13428-022-01886-5,PMC10250502,2023
+17,0,18,Effective Synchronization of EEG and EMG for Mobile Brain/Body Imaging in Clinical Settings.,10.3389/fnhum.2017.00652,PMC5770891,2017
+18,0,19,Real-time decoding of 5 finger movements from 2 EMG channels for mixed reality human-computer interaction,10.1101/2021.09.28.462120,,2021
+19,0,20,The performance of a low-cost bio-amplifier on 3D human arm movement reconstruction.,10.1515/bmt-2019-0085,,2020
+20,1,1,"A multimodal dataset of EEG, eye-tracking, and physiological signals during naturalistic smartphone interactions",10.64898/2026.04.21.719334,,2026
+21,1,2,Hybrid Adaptive Segmentation and Morphology-Based Classification of EOG for Automated Detection of Phasic and Tonic REM Sleep.,10.3390/s26041389,PMC12944127,2026
+22,1,3,Atypical audio-visual neural synchrony and speech processing in early autism.,10.1186/s11689-025-09593-w,PMC11837391,2025
+23,1,4,Atypical Audio-Visual Neural Synchrony and Speech Processing in children with Autism Spectrum Disorder,10.1101/2024.04.19.590044,,2024
+24,1,5,Investigating neural correlates of locomotion transition via temporal relation of EEG and EOG-recorded eye movements.,10.1016/j.compbiomed.2021.104350,,2021
+25,1,6,A crucial temporal accuracy test of combining EEG and Tobii eye tracker.,10.1097/md.0000000000006444,PMC5380258,2017
+26,1,7,"Computer analysis of EEG, EOG, and NPT activity during sleep.",10.1016/0020-7101(88)90013-x,,1988
+27,2,1,A high-precision synchronization and centroid-based framework for single-trial decoding of perceived natural speech.,10.3389/fncom.2026.1947069,PMC13642302,2026
+28,2,2,Engineering a Timing-Accurate VR-EEG-Oculomotor Fusion System for Objective Assessment of Executive Function in ADHD.,10.1109/tbme.2026.3725610,,2026
+29,3,1,Improving P300 morphology through single-trial latency realignment: a comparative study of template-matching approaches.,10.1088/1741-2552/ae7766,,2026
+30,3,2,P300 amplitude and response to vagus nerve stimulation in difficult-to-treat depression: an event-related potential study,10.64898/2026.12.18.26370894,,2026
+31,3,3,Interrupting sitting with moderate-intensity physical activity breaks improves cognitive processing speed in adults with overweight and obesity: Findings from the SITLess pilot randomized crossover trial.,10.1016/j.ijpsycho.2025.112519,PMC13225338,2025
+32,3,4,How does noise affect amplitude and latency measurement of event-related potentials (ERPs)? A methodological critique and simulation study.,10.1111/psyp.12001,,2013
+33,3,5,Latency of the P3 event-related potential: normative aspects and within-subject variability.,10.1016/0168-5597(84)90043-1,,1984
+34,4,1,"Design, development, and validation of a multimodal synergy-based intuitive virtual and augmented reality therapy platform for mental health.",10.3389/frobt.2026.1767798,PMC13180931,2026
+35,4,4,Utilizing High-Density Electroencephalography and Motion Capture Technology to Characterize Sensorimotor Integration While Performing Complex Actions.,10.1109/tnsre.2019.2941574,PMC7021210,2020
+36,5,1,Measurement Data Based Time Stamp Synchronization in Power Quality Data Post Processing,10.1109/powertech46648.2021.9494909,,2021
+37,5,2,CLOCK DRIFT ESTIMATION FOR ACHIEVING LONG-TERM SYNCHRONIZATION,10.1017/cbo9780511627194.013,,2009
+38,5,3,"Clock Synchronization of Distributed, Real-Time, Industrial Data Acquisition Systems",10.5772/10458,,2010
+39,5,4,IEEE Standard for Local and Metropolitan Area Networks--Timing and Synchronization for Time‐Sensitive Applications Amendment 3: Hot Standby and Clock Drift Error Reduction,10.1109/ieeestd.2024.10707145,,None
+40,5,5,Motion-Aware Clock Synchronization for Mobile Ad-Hoc Networks,10.1109/vtcfall.2018.8690774,,2018
+41,5,6,Frequency-time and clock synchronization of LoRa-signals,10.18127/j00338486-202507-09,,2025
+42,5,7,Accelerated clock drift estimation for high-precision wireless time-synchronization,10.1109/lcnw.2015.7365907,,2015
+43,5,8,A clock-sampling mutual network time-synchronization algorithm for wireless ad hoc networks,10.1109/wcnc.2005.1424575,,None
+44,5,9,Time Synchronization and Controlled Asynchronization of Remote Analog Signals with sub nanosecond resolution,10.1109/ispcs.2014.6948527,,2014
+45,5,10,Time-Triggered Ethernet and IEEE 1588 Clock Synchronization,10.1109/ispcs.2007.4383771,,2007
+46,5,11,Handling Time and Reactivity for Synchronization and Clock Drift Calculation in Wireless Sensor/Actuator Networks,10.5220/0004680400630072,,2014
+47,5,12,Clock and data signals synchronization for an FPGA-based ASIC testing setup,10.1109/isscs.2019.8801780,,2019
+48,5,13,High-Precision Relative Clock Synchronization Using Time Stamp Counters,10.1109/iceccs.2008.39,,2008
+49,5,14,Time-stamp correction of magnetic observatory data acquired during unavailability of time-synchronization services,10.5194/gi-2017-13,,2017
+50,5,15,Temperature compensated Kalman distributed clock synchronization,10.1016/j.adhoc.2017.04.009,,2017
+51,5,16,Investigation in automatic determination of time synchronization accuracy of PTP networks with the objective of Plug-and-Work,10.1109/ispcs.2014.6948525,,2014
+52,5,17,Clock Discipline Algorithm,10.1201/9781420006155-8,,2006
+53,5,18,TimeStream: Exploiting video streams for clock synchronization,10.1016/j.adhoc.2019.101878,,2019
+54,5,19,Open-Source LiDAR Time Synchronization System by Mimicking GNSS-clock,10.1109/ispcs55791.2022.9918446,,2022
+55,5,20,Semantic Data Alignment and Time Synchronization of Medical Devices,10.1201/b21577-9,,2015
+56,5,21,Time synchronization security using IPsec and MACsec,10.1109/ispcs.2011.6070153,,2011
+57,5,22,New mechanism of realizing time-synchronization in LAN by using CPU time stamp,10.3724/sp.j.1087.2009.02920,,2009
+58,5,23,Time Synchronization Algorithm using the Clock Drift Rate and Reference Signals Between Two Sensor Nodes,10.3745/kipstc.2009.16-c.1.51,,2009
+59,5,24,Synchronization-based fusion of EEG and eye blink signals for enhanced decoding accuracy,10.1038/s41598-024-78542-9,,2024
+60,5,25,Clock Discipline Algorithm,10.1201/9781420006155.ch4,,2006
+61,6,1,Zero Jitter for Deterministic Networks Without Time-Synchronization,10.1109/access.2021.3068515,,2021
+62,6,2,Precise time synchronization of widely separated clocks.,10.6028/nbs.tn.22,,1959
+63,6,3,Data Alignment for Multiple Temporal Data Streams without Synchronized Clocks on IoT Fusion Gateway,10.1109/dsdis.2015.117,,2015
+64,6,4,Primary Servers and Reference Clocks,10.1201/9781420006155-11,,2006
+65,6,5,Modeling and Analysis of Computer Clocks,10.1201/9781420006155-16,,2006
+66,6,6,Primary Servers and Reference Clocks,10.1201/9781420006155.ch7,,2006
+67,6,7,Time-Decayed Correlated Aggregates over Data Streams,10.1137/1.9781611972795.24,,2009
+68,6,8,Modeling and Analysis of Computer Clocks,10.1201/9781420006155.ch12,,2006
+69,6,9,On the efficiency of synchronization of electronic clocks with reference time and frequency signals,10.1007/bf00978844,,1994
+70,6,10,Primary Servers and Reference Clocks,10.1201/b10282-7,,2017
+71,6,11,"Synchronization of Multimodal Physiological Data Streams: State-of-the-Art, Trends, and Future Challenges",10.1109/access.2026.3691002,,2026
+72,6,12,Modeling and Analysis of Computer Clocks,10.1201/b10282-12,,2017
+73,6,13,Evaluation of circuits for synchronization of electronic clocks with standard time and frequency signals,10.1007/bf00990492,,1995
+74,6,14,Reduction of jitter in streak-camera synchronization with picosecond laser pulses,10.1016/0030-4018(80)90136-4,,1980
+75,6,15,Time Series Data Streams,10.1201/ebk1439826119-17,,2010
+76,6,16,Towards jitter-free synchronization of synchroscan streak cameras by noisy periodic laser pulses,10.1016/0030-4018(91)90367-m,,1991
+77,6,17,Time‐decayed correlated aggregates over data streams,10.1002/sam.10053,,2009
+78,6,18,Implementation of a Jitter Bound Guarantee Network Without Time-Synchronization,10.7840/kics.2021.46.12.2270,,2021
+79,6,19,Efficient synchronization of clocks in a distributed system,10.1109/real.1991.160354,,None
+80,6,20,Clocks Controlled by Radio Time Signals,10.1201/9781042015320-14,,2026
+81,6,21,Reduction of clock jitter effect in 1-bit CT delta-sigma modulators by correlated clocks,10.1109/edssc.2017.8126421,,2017
+82,6,22,Clocks Controlled by Network Time Signals,10.1201/9781042015320-15,,2026
+83,6,23,Real Time Data Acquisition Of Physiological Signals For An Instrumentation Course,10.18260/1-2--9718,,None
+84,6,24,Time-Based Data Streams: Fundamental Concepts for a Data Resource for Streams,10.2172/966043,,2009
+85,6,25,Investigation of pulse-to-pulse timing jitter in an ultrafast Cr:LiSAF laser for synchronization of radiation pulses,10.1016/j.ijleo.2022.170504,,2023
+86,7,1,Adaptive time window linear regression algorithm for accurate time synchronization in wireless sensor networks,10.1016/j.adhoc.2014.08.002,,2015
+87,7,2,Using timestamp to realize audio-video synchronization in Real-Time streaming media transmission,10.1109/icalip.2008.4589974,,2008
+88,7,3,The influences of message jitter on linear interpolation for electronic transformer data synchronization,10.1109/tencon.2015.7372897,,2015
+89,7,4,"Peer Review #3 of ""Unfold: an integrated toolbox for overlap correction, non-linear modeling, and regression-based EEG analysis (v0.1)""",10.7287/peerj.7838v0.1/reviews/3,,2019
+90,7,5,"Peer Review #3 of ""Unfold: an integrated toolbox for overlap correction, non-linear modeling, and regression-based EEG analysis (v0.2)""",10.7287/peerj.7838v0.2/reviews/3,,2019
+91,7,6,"Peer Review #2 of ""Unfold: an integrated toolbox for overlap correction, non-linear modeling, and regression-based EEG analysis (v0.2)""",10.7287/peerj.7838v0.2/reviews/2,,2019
+92,7,7,"Peer Review #2 of ""Unfold: an integrated toolbox for overlap correction, non-linear modeling, and regression-based EEG analysis (v0.1)""",10.7287/peerj.7838v0.1/reviews/2,,2019
+93,7,8,"Peer Review #4 of ""Unfold: an integrated toolbox for overlap correction, non-linear modeling, and regression-based EEG analysis (v0.1)""",10.7287/peerj.7838v0.1/reviews/4,,2019
+94,7,9,A new adaptive clock synchronization method based on timestamp and jitter buffer for TDMoIP systems,10.1109/isscs.2017.8034873,,2017
+95,7,10,"Unfold: An integrated toolbox for overlap correction, non-linear modeling, and regression-based EEG analysis",10.1101/360156,,2018
+96,7,11,"Peer Review #1 of ""Unfold: an integrated toolbox for overlap correction, non-linear modeling, and regression-based EEG analysis (v0.1)""",10.7287/peerj.7838v0.1/reviews/1,,2019
+97,7,12,"Parameter Estimation of Linear Sensorimotor Synchronization Models: Phase Correction, Period Correction, and Ensemble Synchronization",10.1163/22134468-00002048,,2015
+98,7,13,"Unfold: an integrated toolbox for overlap correction, non-linear modeling, and regression-based EEG analysis",10.7717/peerj.7838,,2019
+99,7,14,Design and Implementation of A Real-Time Emotion Recognition Interoperability System Based On Lab Streaming Layer Using EEG Dataset Simulation,10.1109/icoris71889.2026.11768391,,2026
+100,7,15,A cross-layer approach for real-time multimedia streaming on wireless peer-to-peer ad hoc network,10.1016/j.adhoc.2012.06.008,,2013
+101,7,16,Local clock-based timestamp synchronization for multihop ad hoc and sensor networks,10.1109/icspcs.2017.8270484,,2017
+102,7,17,Table 7: Post hoc hiss rate regression analysis.,10.7717/peerj.19805/table-7,,None
+103,7,18,En-route arrival time prediction via locally weighted linear regression and interpolation,10.1109/dasc43569.2019.9081637,,2019
+104,7,19,High-Precision Time Synchronization Based on Timestamp Mapping in Datacenter Networks,10.3390/electronics14030610,,2025
+105,7,20,"Effects of Model Choice, Corpus Context, and Post Hoc Correction on Layer-Level Embedding Degradation in Clinical Document Retrieval: Experimental Study (Preprint)",10.2196/preprints.99639,,2026
+106,7,21,Network time synchronization and code-based scheduling for wireless Ad Hoc network,10.22215/etd/2006-06511,,None
+107,7,22,A Weighted Linear Regression Model for Precipitation Spatial Interpolation in Altiplano and Mountain Area,10.3724/sp.j.1047.2008.00014,,2008
+108,7,23,Secure LSL: A Unified Encryption Architecture for the Lab Streaming Layer,10.64898/2026.07.07.737068,,2026
+109,7,24,Real-time interpolation of streaming data,10.7494/csci.2020.21.4.3932,,2020
+110,8,1,Step Response and Frequency Response Methods,10.1016/b978-0-08-027583-3.50006-0,,1981
+111,8,2,Non-parametric system identification of dynamic baroreflex from step response,10.1109/sice.2008.4655212,,2008
+112,8,3,Comparison between asymptotic and non asymptotic identification techniques of a first-order plus time delay model from step response,10.1109/codit.2014.6996919,,2014
+113,8,4,Algebraic identification of a stable first‐order plus time delay model from step response,10.1108/03321641211266994,,2012
+114,8,5,Process Identification from Sinusoidal Test Data by Estimating Step Response,10.3182/20090706-3-fr-2004.00065,,2009
+115,8,6,Estimating data-dependent jitter of a general LTI system from step response,10.1109/mwsym.2005.1517087,,2005
+116,8,7,Figure 6: Input voltage step change system response curve.,10.7717/peerjcs.2175/fig-6,,None
+117,8,8,An analytic optimization procedure to estimate a first-order plus time delay model from step response,10.1109/med.2008.4602071,,2008
+118,8,9,Figure 10: Step response curve of the system with interference.,10.7717/peerj-cs.1765/fig-10,,None
+119,8,10,Supplemental Information 2: Step-by-step procedure for estimating grayscale in a selected area of coral fragment.,10.7717/peerj.12840/supp-2,,None
+120,8,11,Figure 7: System response curve for step change in load resistance.,10.7717/peerjcs.2175/fig-7,,None
+121,8,12,A new method to estimate a first-order plus time delay model from step response,10.1016/j.jfranklin.2008.05.004,,2009
+122,8,13,Second order inverse response process identification from transient step response,10.1016/j.isatra.2010.11.005,,2011
+123,8,14,"On-line delay estimation for stable, unstable and integrating systems under step response",10.1016/j.isatra.2011.11.005,,2012
+124,8,15,Parameter and delay estimation of fractional order models from step response,10.1016/j.ifacol.2015.09.091,,2015
+125,8,16,"Author response: Multi-step vs. single-step resistance evolution under different drugs, pharmacokinetics, and treatment regimens",10.7554/elife.64116.sa2,,2021
+126,8,17,Step Response-Based Identification of Fractional Order Time Delay Models,10.1007/s00034-020-01344-7,,2020
+127,8,18,From FSF Models to Step Response Models,10.1201/9781482273007-7,,2000
+128,8,19,Recent Developments in Identification from Step Response,10.1016/s1876-0147(10)02040-9,,2010
+129,8,20,Identification of first-order plus dead-time model from less step response data,10.1109/iciea.2014.6931389,,2014
+130,8,21,Gradient-based step response identification of low-order model for time delay systems,10.1109/ccdc.2016.7532038,,2016
+131,8,22,Buoy Response Amplitude Operators Obtained From Step Response Tests,10.4043/2467-ms,,1976
+132,8,23,Figure 5: V ref step change system response curve.,10.7717/peerjcs.2175/fig-5,,None
+133,8,24,Molecular mechanisms in the first step of ABA mediated response in Coffea ssp,10.70675/e3ee21d9z03f9z466az990az1d02909a3f20,,None
+134,8,25,Step Response Modeling and Identification,10.1002/9781394333325.ch02,,2026
+135,9,1,Bayesian Hierarchical Decomposition of Amplitude and Latency Variation in Single-Trial Event-Related Potentials,10.2139/ssrn.7000207,,2026
+136,9,2,Correction of latency jitter in single-trial evoked potentials: Bispectral signal reconstruction,10.1016/0093-934x(90)90185-j,,1990
+137,9,3,Age-related changes in human middle latency auditory evoked potentials,10.1016/0168-5597(86)90008-0,,1986
+138,9,4,Age-related latency changes in the brain-stem auditory evoked potentials,10.1016/0168-5597(85)90053-x,,1985
+139,9,5,Single-trial latency variability does not contribute to fast habituation of the long-latency averaged auditory evoked potential in the albino rat,10.1016/s0921-884x(96)95221-2,,1996
+140,9,6,Single-trial latency variability does not contribute to fast habituation of the long-latency averaged auditory evoked potential in the albino rat,10.1016/0168-5597(96)95221-1,,1996
+141,9,7,Response properties of long‐latency event‐related potentials evoked during NREM sleep,10.1111/j.1365-2869.1993.tb00094.x,,1993
+142,9,8,Characterization of short latency respiratory-related evoked potentials (RREPs) recorded using a noncephalic reference.,10.1349/ddlp.1411,,None
+143,9,9,P148: Air puff evoked potentials. Short latency response and long latency vertex response. Normative values,10.1016/s1388-2457(14)50288-x,,2014
+144,9,10,Case histories of short latency and long latency somatosensory evoked potentials,10.1007/978-94-009-2059-0_9,,1990
+145,9,12,Is “memory-scanning” time in the Sternberg paradigm reflected in the latency of event-related potentials?,10.1016/0013-4694(94)00163-f,,1995
+146,9,13,"Latency variability and temporal interrelationships of the auditory event-related potentials (N1, P2, N2, and P3) in normal subjects",10.1016/0168-5597(86)90037-7,,1986
+147,9,14,Pattern reversal evoked potentials: gender differences and age-related changes in amplitude and latency,10.1016/0168-5597(94)90049-3,,1994
+148,9,15,Short Latency Auditory Evoked Potentials,10.1044/policy.rp1987-00024,,1987
+149,9,16,Auditory threshold detection by classifying estimated short latency evoked potentials,10.1109/biyomut.2009.5130257,,2009
+150,9,17,"Latency variability of the components of auditory event-related potentials to infrequent stimuli in aging, Alzheimer-type dementia, and depression",10.1016/0168-5597(88)90049-4,,1988
+151,9,18,Analyses of single-trial N1 amplitude and latency variability and their influence on the average evoked potential,10.1016/0013-4694(89)90009-6,,1989
+152,9,19,Visual evoked potentials and long latency event‐related potentials in chronic renal failure,10.1212/wnl.33.9.1219,,1983
+153,9,20,Critical Analysis of Short-Latency Auditory Evoked Potentials Recording Techniques,10.1007/978-1-4684-9007-7_5,,1989
+154,9,21,Improvement of ERA by speech-specific stimulation and correction of amplitude and latency behaviour,10.1007/978-94-011-6645-4_37,,1980
+155,9,22,Neurophysiological correlates of cognitive development: Changes in long-latency event-related potentials from childhood to adulthood,10.1016/0013-4694(78)90291-2,,1978
+156,9,23,Figure 3: Event-related potentials (ERPs) time-locked to target onset and corresponding component-based amplitude and latency summaries.,10.7717/peerj.21220/fig-3,,None
+157,9,24,Long latency transient evoked potentials to rapid random stimulation: responses to single and multiple concurrent stimuli,10.1016/0168-5597(94)90061-2,,1994
+158,9,25,Single-trial latency variability of auditory evoked potentials may indicate immediate memory in the albino rat,10.1016/s0167-8760(02)00155-1,,2003
+159,10,1,MINIMAL EDGE PIECEWISE LINEAR KNOTS,10.1142/9789812796073_0007,,1998
+160,10,2,A Biologically Motivated Phase-Offset to the Piecewise-Linear Model of Instantaneous Heart-Rate Interpolation,10.1109/coginf.2006.365700,,2006
+161,10,3,Enhanced linear interpolation for low sampling rate asynchronous channels,10.1109/glocom.2001.965982,,None
+162,10,4,Quantitative monitoring of relative clock wander between signal and sampling sources in asynchronous optical under-sampling system,10.3788/col201210.030601,,2012
+163,10,5,Periodicity-aware similarity-weighted linear interpolation for missing-sample reconstruction in environmental sensor time series,10.1016/j.array.2026.101064,,2026
+164,10,6,Figure 20: Time series of remote sensing images after linear interpolation.,10.7717/peerjcs.1292/fig-20,,None
+165,10,7,PI Piecewise Continuous Observer Design for Sampled and Delayed Linear Systems with Variable Sampling Time Period,10.5220/0008865304020407,,2019
+166,10,8,"Good, Better, and Best Meshes in Piecewise Linear Interpolation",10.21236/ada237327,,1991
+167,10,9,Piecewise-linear interpolation between polygonal slices,10.1145/177424.177562,,1994
+168,10,10,Linear Estimation of Clock Frequency Offset for Time Synchronization Based on Overhearing in Wireless Sensor Networks,10.1109/lcomm.2015.2510645,,2016
+169,10,11,Optical OFDM Synchronization With Symbol Timing Offset and Sampling Clock Offset Compensation in Real-Time IMDD Systems,10.1109/jphot.2011.2120602,,2011
+170,10,12,Piecewise linear topology,10.1093/oso/9780198596974.003.0005,,1993
+171,10,13,Time synchronization and temporal ordering of asynchronous sensor measurements of a multi-sensor navigation system,10.1109/plans.2010.5507193,,2010
+172,10,14,The Linear Filter for a Single Time Series,10.7551/mitpress/2946.003.0005,,1949
+173,10,15,The Linear Predictor for a Single Time Series,10.7551/mitpress/2946.003.0004,,1949
+174,10,16,Piecewise-Linear Interpolation between Polygonal Slices,10.1006/cviu.1996.0018,,1996
+175,10,17,Sampling Time Error Correction Method in Synchronized Phasor Measurement Using Akima Piecewise Cubic Hermite Interpolation,10.1088/1742-6596/3012/1/012014,,2025
+176,10,18,The Linear Predictor and Filter for Multiple Time Series,10.7551/mitpress/2946.003.0006,,1949
+177,10,19,Simple blind estimation of sampling frequency offset for real-time asynchronous DDO-OFDM system,10.1016/j.optcom.2021.126890,,2021
+178,10,20,Linearizing thermistor characteristics by piecewise linear interpolation in real time FPGA,10.1109/icacci.2013.6637485,,2013
+179,10,21,Combining Piecewise Linear Regression and a Granular Computing Framework for Financial Time Series Classification,10.5220/0005127402810288,,2014
+180,10,22,Asynchronous control of networked periodic piecewise linear systems under time-varying transmission delay,10.1016/j.isatra.2024.04.011,,2024
+181,10,23,The space of piecewise-linear knots,10.1090/conm/304/05182,,2002
+182,10,24,Resilient Consensus-Based Time Synchronization in Asynchronous Sensor Networks,10.1109/access.2019.2936448,,2019
+183,10,25,Time-offset measurement with dual-comb linear optical sampling and time interval counter,10.1364/cleo_at.2020.jw2b.33,,2020
