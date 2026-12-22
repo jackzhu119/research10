@@ -1,0 +1,3 @@
+dataset,file,url,bytes,identity,reference,sha256
+Yang,task-motor-imagery_events.json,https://ndownloader.figshare.com/files/67297982,734,md5:5aeb0e75c33f877aa5bafe1971851733,10.6084/m9.figshare.33173546.v4,3947b05834f87f3308a29695e847d0a33d513d00d4923884f37635c7952f5727
+Yang,soucedata_events.zip,https://ndownloader.figshare.com/files/67298012,198938,md5:e2d1bc25c0f11a550e061d2dfff488dc,10.6084/m9.figshare.33173546.v4,b12da2fb2f150872bbf1def11669ae2e08f21c707c57e139fd8dcf39a82ba279
