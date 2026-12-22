@@ -1,0 +1,5 @@
+study,split,paths,unique,events,abs_length,mismatches,matches,other_matches
+A,E,9,2,2592,0,0,9,9
+A,T,9,4,2592,0,0,9,7
+B,E,18,18,2840,0,0,1,1
+B,T,27,19,3680,0,0,27,11
