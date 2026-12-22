@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S277c",
+ "date_utc": "2026-12-22",
+ "exposure": "Technical extension of S277. The author summary, two first native examples, all five derivative table sizes, and the first row types have been seen. Release source tree and full metadata archived, source BS DL EL archived, remaining two native groups not yet confirmed. Analyze derivative records on their own merits. No claim that derivative order is true stimulus order without a successful native match.",
+ "question": "How much task structure survives reducing presented identity to target vs other? Audit the complete released table set for all five appliance systems. Separate files with one generic marker, short segments, 10 complete passes of K flashes, and concatenations. No removal of unusual files by disfavoring outcomes.",
+ "audit": "Check label/value consistency, sample and rounded onset order, missing indicators, exact group composition, adjacent and boundary target recurrence, repeated target position paths within and across people. The clean diagnostic subset consists of complete 10*K event tables with explicit Target/NonTarget, one target per consecutive K events, as expected for one presentation of each option. Show other tables and file counts independently. Do not assume 10 trial visits are independent subjects. No training or transfer claims."
+}
