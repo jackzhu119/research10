@@ -10,15 +10,18 @@ u would improve distance while staying feasible. Append q as an equality.
 The resulting effective-size ratio is a sharp deterministic sensitivity,
 not a confidence level.
 
-For the computation C^polar = range(Z) - nonnegative orthant. Eliminate
-the free coefficients by the orthogonal complement P of range(Z). Solve
-min_{v>=0} ||P(1+v)||^2 by nonnegative least squares. Its residual u=P(1+v)
-is nonnegative by stationarity, Z.T u=0 and v.T u=0. Verify directly.
+We solve the primal quadratic program with orthonormalized equalities Q,
+checking feasibility, stationarity and complementary slackness. As a second
+solver, minimize the dual 0.5 ||positive_part(1-Q a)||^2 by BFGS. Its
+gradient is -Q.T positive_part(1-Q a). The original NNLS approach could
+produce large cancelling dual values on cells with no feasible overlap.
 This is classical cone projection and quadratic balancing. Tolerances below
 check only numerical linear algebra, never signal quality or performance.
 """
 import numpy as np
-from scipy.optimize import nnls
+from scipy.optimize import minimize
+import clarabel
+from scipy import sparse
 from scipy.linalg import orth
 
 def project(z):
@@ -30,10 +33,29 @@ def project(z):
     v=scale>0
     q=orth(x[:,v]/scale[v]) if v.any() else np.empty((n,0))
     if q.shape[1]==n:return np.zeros(n)
-    p=np.eye(n)-q@q.T
-    dual,_=nnls(p,-p.sum(1),maxiter=max(100,20*n))
-    w=p@(1+dual)
-    if np.min(w)<-1e-7 or np.max(abs(w*dual))>1e-6:raise ValueError('cone optimality')
+    if not q.shape[1]:return np.ones(n)
+    k=q.shape[1]
+    opt=clarabel.DefaultSettings()
+    opt.verbose=False
+    opt.tol_gap_abs=1.e-11;opt.tol_gap_rel=1.e-11;opt.tol_feas=1.e-11
+    h=sparse.eye(n,format='csc')
+    mat=sparse.vstack((sparse.csc_matrix(q.T),-h),format='csc')
+    cones=[clarabel.ZeroConeT(k),clarabel.NonnegativeConeT(n)]
+    sol=clarabel.DefaultSolver(h,-np.ones(n),mat,np.zeros(n+k),cones,opt).solve()
+    if sol.status not in (clarabel.SolverStatus.Solved,clarabel.SolverStatus.AlmostSolved):
+        raise ArithmeticError(sol.status)
+    w=np.asarray(sol.x);lag=np.asarray(sol.z)
+    if np.min(w)<-1.e-7 or np.min(lag[k:])< -1.e-7:raise ArithmeticError('negative weight or multiplier')
+    np.testing.assert_allclose(w-1+q@lag[:k]-lag[k:],0,rtol=0,atol=1.e-6)
+    np.testing.assert_allclose(w*lag[k:],0,rtol=0,atol=1.e-6)
+    # Dual with the nonnegative orthant minimized out.  Its gradient
+    # follows from the squared positive part being continuously differentiable.
+    def dual(a):
+        u=np.maximum(1-q@a,0)
+        return .5*(u@u),-q.T@u
+    check=minimize(dual,np.zeros(k),method="BFGS",jac=True,options={"gtol":1.e-11,"maxiter":3000})
+    compare=np.maximum(1-q@check.x,0)
+    np.testing.assert_allclose(w,compare,rtol=0,atol=2.e-5)
     if np.max(abs(w))<1e-8:return np.zeros(n)
     w=np.maximum(w,0)
     np.testing.assert_allclose(w.sum(),w@w,rtol=1e-7,atol=1e-7)
