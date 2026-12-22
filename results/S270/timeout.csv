@@ -1,0 +1,7 @@
+cohort,after_timeout,off_center,n,loop,positive,timeout,camera_match,nonzero_net,net_match
+pilot,False,False,478,0,475,2,476,478,478
+pilot,True,True,2,0,1,0,1,2,0
+held,False,False,9080,0,9029,40,9068,9080,9080
+held,True,True,40,2,33,1,33,26,5
+all,False,False,9558,0,9504,42,9544,9558,9558
+all,True,True,42,2,34,1,34,28,5
