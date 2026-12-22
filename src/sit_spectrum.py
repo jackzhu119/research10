@@ -66,12 +66,12 @@ def results(data,dest):
     def long(v):
         return v.groupby(level=agg).mean().T.stack(agg,future_stack=True)
     pd.DataFrame({'change':long(t),'raw':long(raw)}).to_csv(dest/'contrasts.csv')
-    main=z['action','beta'];fn=(main.row_F+main.row_P)/2-main.local_Cz
+    main=z['action']['beta'];fn=(main.row_F+main.row_P)/2-main.local_Cz
     vote=pd.Series(accuracy(data.index.get_level_values('motor').to_numpy(),fn.to_numpy()),index=data.index)
     ba=vote.groupby(level=levels).mean().groupby(level=key).mean()
-    a=t['action','beta']
+    a=t['action']['beta']
     p=pd.DataFrame(dict(central=a.local_Cz,region=a.row_C-(a.row_F+a.row_P)/2,
-               spectral=a.local_Cz-t['action','high'].local_Cz,vote=ba-.5))
+               spectral=a.local_Cz-t['action']['high'].local_Cz,vote=ba-.5))
     p.groupby(level=agg).mean().to_csv(dest/'summary.csv')
     byslot=vote.groupby(level=agg+['person','slot']).mean().groupby(level=agg+['slot']).mean()
     byslot.rename('accuracy').to_csv(dest/'positions.csv')
