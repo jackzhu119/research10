@@ -185,7 +185,7 @@ def main(base):
             if name!='primary' and (cohort not in ['all','median','auto']or roi not in ['L','R','L_local']):continue
             for k in ['pre','peri','relative','area','held_pre','held_peri','held_relative','peak_ms','trough_ms','boundary']:
                 u=g.pivot(index='person',columns='speed',values=k)
-                if u.isna().any():raise ValueError
+                if u.isna().any().any():raise ValueError
                 delta=u[2]-u[0]
                 info=dict(subset=name,cohort=cohort,roi=roi,metric=k)
                 if name=='primary' and k in ['pre','peri','held_peri','area']and roi in ['L','R','L_local']:
