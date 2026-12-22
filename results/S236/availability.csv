@@ -1,0 +1,6 @@
+mode,people,n,sessions,incomplete_training,held_omitted,manual,early_overlap,adjacent
+primary,21,3750,26,0,0,1365,108,3490
+relative,21,3750,26,0,0,1365,108,3490
+nonoverlap,21,3642,26,0,0,1291,0,3322
+automatic,20,2364,24,1,21,0,34,1546
+mat,21,3750,26,0,0,1365,108,3490
