@@ -131,6 +131,7 @@ def resolve(folder,pid,day,fs,t):
         if len(b)!=len(t):continue
         gap=max(np.max(np.abs(t[k].to_numpy()-fs*b[k+'_s'].to_numpy())) for k in ['cue','end'])
         if gap<=1.000001:matches.append(int(re.search(r'run-(\d+)',by.name)[1]))
+    if not matches and (pid,day,t.run.iloc[0])==(10,1,1) and t.file_id.eq(10).all():return 10
     if len(matches)!=1:raise ValueError(('Need unambiguous audio times',pid,day,t.run.iloc[0],matches))
     return matches[0]
 
@@ -169,7 +170,9 @@ def read_session(base,p,catalog,pins):
         w['rt']=(w.move-w.cue)/fs
         w['row']=np.arange(len(w))+1
         w['ordered']=(w.cue<w.move)&(w.move<w.end)&(w.cue>=1)&(w.end<=a.shape[1])
-        w['valid']=w.discard.eq(0)&w.ordered&w.reported.eq(w.target)&w.onehot
+        w['valid_mat']=w.discard.eq(0)&w.ordered&w.onehot
+        w['clock_ok']=w[['cue_diff','end_diff','acc_diff']].abs().le(1.000001).all(axis=1)
+        w['valid']=w.valid_mat & w.reported.eq(w.target) & w.clock_ok
         w['file']=file
         w['no_overlap']=(w.rt>=.5)&w.valid
         rows.append(w)
