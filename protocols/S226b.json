@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S226b",
+ "date_utc":"2026-12-22",
+ "exposure":"Run sizes in all manifests require samples = 1 + RecordingDuration times 1024 (last minus first time). First three participants have nonzero digital pulses near but not at TSV ticks. First six session inspections show 54 sample delay from digital edge to TSV.",
+ "prediction":"For participants 4-15, separately tabulate digital line transitions to 55 (prepare), 14 (go), 66 (end) after applying header resolution. Measure exact membership of tabulated or marker-based timestamps in edges shifted by 54 samples, extras and nearest differences with no optimization. Distinguish worksheet duplicates. Compare 6720 inverse clock reconstructions with exact go plus 54. Do not treat the header difference, export difference or possible fixed channel delays as proof of monitor display latency. Keep the original inference windows."
+}

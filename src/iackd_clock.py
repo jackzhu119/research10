@@ -36,7 +36,8 @@ def header(a):
     assert names==ch.name.tolist() and len(set(names))==len(names)==int(re.search('NumberOfChannels=(\\d+)',s)[1])
     assert names[-3:]==['VEOG','HEOG','Trigger'] and all(x[3]=='µV' for x in r)
     assert meta['SamplingFrequency']==FS and meta['EEGChannelCount']==len(names)-3 and (ch.sampling_frequency==FS).all()
-    return names,np.array([float(x[2]) for x in r]),round(meta['RecordingDuration']*FS)
+    # RecordingDuration is the time of the last sample relative to the first.
+    return names,np.array([float(x[2]) for x in r]),1+round(meta['RecordingDuration']*FS)
 
 def associate(e,p,h):
     """Only adjacent intervals, retain duplicates and absent ticks."""
