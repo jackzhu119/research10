@@ -1,0 +1,15 @@
+dataset,file,url,bytes,identity,reference,license
+GripMat-01,s_1.mat,https://osf.io/download/5bfne/,304036127,sha256:ac9806b0d7f99e812f2c30b2fc142a44aaed28b0a150bddb64753d24d86e9487,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-02,s_2.mat,https://osf.io/download/xjv2s/,291854554,sha256:3e851863da3698a58d6bad86ba5aa8169c34317d7eb928d10c47dd9dc324c1a9,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-03,s_3.mat,https://osf.io/download/t9cwb/,281801330,sha256:be7c02cef392c67c271f83ce1580204eac1aab1df321657ce295ea29f7335f26,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-04,s_4.mat,https://osf.io/download/3dey2/,230925594,sha256:106a4a12816e58f77de093a22f6b01bb64237e4bc26f13b7b6e6bc4b60901305,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-05,s_5.mat,https://osf.io/download/fg3sb/,236137519,sha256:b53b92289a85649362555ac17693917a70259b3a55cdff670adfbe62b24521cf,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-06,s_6.mat,https://osf.io/download/wkghu/,228581357,sha256:6c6db8343ca049c0a585249eb7507a294dc2f9b9fb09553d03bdceb183beda52,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-07,s_7.mat,https://osf.io/download/kw8dq/,204914783,sha256:5304b9f86b3a72e6c31ded94a8af854e3130547402f2ce8836f0fe5cd8e524c6,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-08,s_8.mat,https://osf.io/download/k9eyr/,261995941,sha256:057050dc5c9863b0ba79b062a2f871c16ff574155117d70fc705af7e32be57ae,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-09,s_9.mat,https://osf.io/download/6z5th/,249675519,sha256:02e6b1adf4127ddd4b4961ecb003d10de85718a452a91a5748e19caf204ec96c,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-10,s_10.mat,https://osf.io/download/gp8jy/,285413295,sha256:6382eea6d963ba48a112f03e45ef9e08da4a3adc63efd2be71fc260e47358d0d,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-11,s_11.mat,https://osf.io/download/r34wv/,286011644,sha256:972394f903c476c6e173417856a9c4297f0b2dced28d0281e9a72ee23a64239f,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-12,s_12.mat,https://osf.io/download/c3pzq/,285804184,sha256:a14d5bc05b04a17dd268d0159da82abc640966de441952a337dde3c2a9eb69f4,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-13,s_13.mat,https://osf.io/download/f52dp/,288319160,sha256:e060a7d4ffb05166fdf58fe5c7f1aed124a2caa8fe92de59b8862cfbc9b5dff3,10.17605/OSF.IO/RSV4Z,CC0-1.0
+GripMat-14,s_14.mat,https://osf.io/download/h7u2d/,235301377,sha256:1436e79e3d166ced6eef9f60c09a95276773b0175b60ff9d83810a23ee680517,10.17605/OSF.IO/RSV4Z,CC0-1.0
