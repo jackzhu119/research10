@@ -1,0 +1,7 @@
+glove,gesture,triplets,eeg,both_lower_positive
+False,open,8,8,0
+False,tap,7,7,0
+False,wrist,8,8,0
+True,open,80,80,79
+True,tap,79,73,78
+True,wrist,80,80,79
