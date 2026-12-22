@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S213",
+ "date_utc":"2026-12-22",
+ "question":"Does the alternative of half as many transpositions as total events, indistinguishable from m swaps in two classes, explain the full contingency law in the three-class Graz records? Is that identifiable from marginals?",
+ "exposure":"S212 means, 3 by 3 counts and association tails inspected for all complete records. Public repository listing located the PROTEUS release metadata and a separate 2026 challenge repository with sequence studies, not read those studies yet. No three-task script has been verified. This is descriptive structural model criticism, not a confirmatory experiment.",
+ "specification":"Begin from repeating word,sub,mi. Full transpositions with two uniform draws with replacement. Compare S212 m against length/2 with no optimization or further swap counts. Propagate the exact integer distribution of 3x3 counts; verify small enumerations and the analytic match probability. Compare full conditional log likelihoods against uniform balanced order and an exponential tilt of uniform balanced order constrained to exactly the same expected matches as length/2. Check match counts, dispersion, antisymmetric cycles, rare/unsupported tables. Give per-role means and paired per-person contrasts. Do not imply a program from an indistinguishable likelihood or a non-significant discrepancy.",
+ "source":"Look for a publicly attributable script, explicit protocol and related earlier observations. Preserve attribution and priority uncertainty. No access to unreleased or hidden challenge labels. Leave the timing and schedule priors out of classifier training for an initial signal validation."
+}
