@@ -11,6 +11,7 @@ def part(study,path):
     if path in ('README','README.md','CHANGES','dataset_description.json','task-ihc_events.json',
           'sourcedata/README.md','sourcedata/sourcedata_provenance.json'):return 'Meta'
     if study=='IACKD':
+        if '/sourcedata/beh/' in path and path.endswith(('.tsv','.json')):return 'Behavior'
         if path.startswith('derivatives/movement-execution/'):
             if path.endswith('.mat'):return 'Motion'
             if path.endswith(('dataset_description.json','fields.json')):return 'Meta'
@@ -33,8 +34,15 @@ def plan(root,study):
         assert sum(t.file.str.endswith('.eeg'))==sum(t.file.str.endswith('.mat'))==128
         assert not t[t.file.str.endswith(('.eeg','.mat'))].identity.duplicated().any()
     dst=ROOT/'catalog'/('source_'+study+'_phase.csv')
+    if study=='IACKD':
+        b=t[t.dataset=='IACKD-Behavior']
+        assert len(b)==512
+        plus=ROOT/'catalog/source_IACKD_behavior.csv'
+        if plus.exists():pd.testing.assert_frame_equal(b.reset_index(drop=True),pd.read_csv(plus))
+        else:save(plus,b.to_dict('records'))
+        t=t[t.dataset!='IACKD-Behavior'].reset_index(drop=True)
     if dst.exists():pd.testing.assert_frame_equal(t,pd.read_csv(dst))
-    else:save(dst,rows)
+    else:save(dst,t.to_dict('records'))
     return rows
 
 def acquire(root,folder,study,groups,n=6):

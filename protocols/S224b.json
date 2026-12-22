@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S224b",
+ "date_utc":"2026-12-22",
+ "reason":"The first TSV event has a different colour and target than the first synchronized segment despite a consistent duration. The release includes unprocessed behavioral streams, independent of interpreting the EEG. Resolve the discrepancy before using any directional EEG.",
+ "design":"Add all 128 pairs of raw ball and Leap Motion records under sourcedata/beh and their sidecars to S224. Inspect exact keys, velocity and endpoint signs and timebase agreement without aligning by direction. Compare simultaneous displacements, positions, timestamps, official IDs and labels. Do not alter publisher files. No inference of movement from timestamps alone. Pre-movement derivatives remain separate from trial identity validation."
+}
