@@ -1,0 +1,2 @@
+dataset,reference,license,file,url,bytes,identity,sha256
+Moving-Glove,10.5281/zenodo.12804784,CC-BY-4.0,virtual_glove.rar,https://zenodo.org/api/records/12804784/files/virtual_glove.rar/content,2348701074,md5:5b8de152cc17ea6068f4d8deda2870e9,0c5567dc1f3bce018622a31fbd4c47f1d21c2fe9326e536f2430aa1199df330a
