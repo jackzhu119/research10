@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S234b",
+ "date_utc":"2026-12-22",
+ "question":"Resolve an exact cross-participant duplication of two event tables with different raw recordings. Does this explain the two missing target annotations? Do not assume that the choice labels can be verified by a cue pulse.",
+ "prior":"S234 reconciliation stopped on p10 day 1 run 1. Original file number readable. 30 valid in MAT vs 28 valid markers in the other format. P09 day 1 run 4 file is identical in source event table AND in reissued table. Continuous file SHA256 values differ. No raw trigger values, forecasts or label scores inspected for affected pair.",
+ "validation":"Fetch those two complete original EEG binaries, check against NEMAR SHA256 and Figshare archive CRC. Compare integer sensor inputs reconstructed from original .mat to BrainVision, by region. For each recording measure change of mean squared first difference of TRIG signal in the quarter second after vs before each trial start/end in each of the two candidate clocks. Retain signed contrasts and counts in the complete table. Compare hand acceleration at those two sets of annotated movement times in the same way. Do not use this to tune onset times.",
+ "handling":"The primary analysis for that run requires public event support and exact time agreement up to a native sample, which will exclude it even if class labels accidentally agree. Keep derivative trial identity where unambiguous in a sensitivity analysis. Validate any other runs by timing independently. Treat different marker counts as an outcome and preserve trials. No new bad-trial labels imputed."
+}
