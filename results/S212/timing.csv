@@ -1,0 +1,5 @@
+interface,phase,events,cues,samples,padding,poor,non_good,extra,missing_fb,missing_end,records,pre_min,pre_median,pre_max,delay_min,delay_median,delay_max,after_min,after_median,after_max
+BH,online,4288,852,5012672,8328,0,0,0,0,0,28,0.844,0.952,1.064,2.892,3.0,3.11,4.89,5.0,5.108
+BH,sham,2292,459,3000712,3788,0,0,2,2,7,14,0.858,0.93,1.272,2.626,3.0,3.11,4.89,5.0,74.81
+Graz,online,5152,840,5460224,13776,1,0,0,0,0,28,1.5,1.5,1.5,3.0,3.0,3.0,5.0,5.0,5.0
+Graz,sham,3080,504,3255136,6864,0,0,0,0,0,14,1.5,1.5,1.5,3.0,3.0,3.0,5.0,5.0,5.0

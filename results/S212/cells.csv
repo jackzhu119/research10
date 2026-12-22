@@ -1,0 +1,13 @@
+interface,phase,position,mi,sub,word
+BH,online,1,98,89,97
+BH,online,2,95,96,93
+BH,online,3,91,99,94
+BH,sham,1,2,4,6
+BH,sham,2,5,4,3
+BH,sham,3,5,4,3
+Graz,online,1,64,60,156
+Graz,online,2,62,154,64
+Graz,online,3,154,66,60
+Graz,sham,1,41,37,90
+Graz,sham,2,27,101,40
+Graz,sham,3,100,30,38
