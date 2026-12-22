@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S254-a",
+ "date_utc":"2026-12-22",
+ "reason":"Pilot 01 contains extra events in the first time-keeping TAL of some records. Include them, independently cross-check every annotation. Digital min/max 0 and 10 on 64 EEG channels encode a 0.1 uV conversion; stored signed samples often exceed this declared range. pyedflib and native readout agree. Count declared-range mismatches at fixed audit samples, use signed 16-bit storage limits only to diagnose clipping. This verifies conversion, not physical calibration.",
+ "extra":"Retain signed frontal F8 minus F7 and Fp2 minus Fp1 filtered 1..40 Hz and voltage diagnostics for side-only historical sensor controls, as well as S255 planned powers. Unknown EMG electrode locations mean these channels can only be auxiliary diagnostics. Reject any subject-specific reference or label remapping until explicitly audited."
+}
