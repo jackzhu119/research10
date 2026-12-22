@@ -1,0 +1,17 @@
+cohort,old_vs_rare,raw_rank,trials
+held,False,0,87
+held,False,1,244
+held,False,2,618
+held,False,3,1043
+held,True,0,50
+held,True,1,86
+held,True,2,179
+held,True,3,274
+training,False,0,102
+training,False,1,228
+training,False,2,459
+training,False,3,688
+training,True,0,47
+training,True,1,84
+training,True,2,183
+training,True,3,265

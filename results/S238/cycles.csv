@@ -1,0 +1,7 @@
+cohort,start,slot1,size,sum,mean
+held,False,False,2794,1147,0.4105225483178239
+held,True,False,102,44,0.43137254901960786
+held,True,True,117,45,0.38461538461538464
+train,False,False,2272,766,0.3371478873239437
+train,True,False,83,30,0.3614457831325301
+train,True,True,91,31,0.34065934065934067
