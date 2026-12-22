@@ -1,0 +1,109 @@
+{
+ "date_utc": "2026-12-22",
+ "purpose": "Focused prior evidence and counterexamples, without priority or completeness claims",
+ "queries": [
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"free choice\" OR \"freely chosen\" OR \"free will\") AND (choice OR movement) AND (prediction OR decoding) AND (history OR repetition OR sequence OR confound OR bias))",
+   "returned": 100
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"self-selected\" OR \"self-paced\" OR \"free choice\" OR \"random generation\") AND (\"previous choices\" OR \"repetition avoidance\" OR \"recency\" OR \"choice history\" OR \"Markov chain\"))",
+   "returned": 20
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"human random number generation\" OR \"random sequence generation\" OR \"random number generation task\") AND (\"memory\" OR \"model\" OR \"repeat\" OR \"lag\"))",
+   "returned": 100
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"Markov surrogates\" OR \"Whittle\" OR \"Eulerian trails\") AND (surrogate OR \"Markov chains\" OR \"neural data\" OR \"permutation test\"))",
+   "returned": 0
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"reaching and grasping\" OR \"target selection\" OR \"reaching movement\") AND (EEG OR EOG) AND (\"self-selected\" OR \"freely chosen\" OR \"self-paced\" OR \"free choice\"))",
+   "returned": 8
+  },
+  {
+   "engine": "crossref",
+   "text": "Markov chains exact significance test for Markov order Pethel Hahs transition counts Whittle formula",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "Whittle frequency totals Markov chains Euler paths transition matrix counts Diaconis Freedman exchangeability",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "Markov type class enumeration exact counting sampling Eulerian graphs higher order constraints Kandel shuffle sequences",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "sequential independence test transition matrix nuisance martingale discrete Markov exchangeability e-values predictable covariate betting conditional randomization",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "finite sample directed information sequential independence test martingale side information Markov permutations transition counts EEG history",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "predict voluntary decisions free will choice history decoding biases fMRI serial dependence previous choice confound",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "prediction of human random generation symbolic sequences turn choices recency last use rank inhibition working memory",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "move to front transform data compression rank recency stack distance permutation random sequence model choices",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "Markovian permutation tests exact conditional randomization inference temporal observations time series adaptive carryover sequential",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "randomized trials betting test martingale partial exchangeability Markov order heldout scores e-process transition probabilities",
+   "returned": 30
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"Markov exchangeability\" OR all:\"Markov type\" OR all:\"Markov order\") AND (all:\"test martingale\" OR all:\"e-process\" OR all:\"conditional test\" OR all:\"exact test\" OR all:\"Whittle\")",
+   "returned": 1
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"e-process\" OR all:\"test martingales\" OR all:\"e-values\") AND (all:\"side information\" OR all:\"Markovian\" OR all:\"Markov chains\" OR all:\"partial exchangeability\")",
+   "returned": 6
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"testing\" AND (all:\"Markov order\" OR all:\"Markov exchangeability\" OR all:\"Markov surrogates\"))",
+   "returned": 8
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"free will\" OR all:\"voluntary decisions\") AND (all:\"choice history\" OR all:\"previous choice\" OR all:\"decoding\")",
+   "returned": 55
+  }
+ ],
+ "limits": {
+  "arxiv": 55,
+  "epmc": 100,
+  "crossref": 30
+ },
+ "key": "first exact title, then lowercase DOI when available",
+ "raw": 595,
+ "unique": 554
+}
