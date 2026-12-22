@@ -1,0 +1,84 @@
+{
+ "date_utc": "2026-12-22",
+ "purpose": "Focused prior evidence and counterexamples, without priority or completeness claims",
+ "queries": [
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((EEG OR electroencephalography OR MEG) AND (\"spectral leakage\" OR \"finite window\" OR \"spectral smearing\" OR \"edge effects\") AND (artifact OR movement OR transient OR saccade OR blink OR EMG))",
+   "returned": 1
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"saccadic spike potential\" OR \"saccade-related spike\" OR \"microsaccade\" OR \"extraocular muscle\") AND (EEG OR MEG) AND (gamma OR broadband OR artifact OR beta))",
+   "returned": 14
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"motor preparation\" OR \"movement onset\" OR \"reaching movements\") AND (EEG OR MEG) AND (\"time locking\" OR \"onset alignment\" OR \"onset estimation\" OR \"movement artifacts\" OR \"movement artefacts\"))",
+   "returned": 2
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((nonstationary OR \"phase-locked\" OR \"phase resetting\") AND (\"temporal smearing\" OR \"transient power\" OR \"frequency leakage\" OR \"edge discontinuities\") AND (EEG OR MEG))",
+   "returned": 1
+  },
+  {
+   "engine": "crossref",
+   "text": "Fourier analysis time series endpoint discontinuity spectral leakage linear trend end matching bridge detrending ramp projection",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "boundary discontinuity Fourier transform transient decomposition periodic step ramp subtraction frequency analysis discontinuous endpoints",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "periodic plus smooth image decomposition Moisan Fourier boundary effects extension difference",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "phase coherent projection of nonstationary signal jump Fourier coefficients Gibbs phenomenon concentration factors edge detection",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "DFT spectral power low frequency brain signal step jump broadband burst transient evoked potential EEG phase locked projections",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "Time series power law bridge detrending end matching Brownian motion FFT leakage periodogram",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "saccades extraocular muscle broadband EEG decoding hand movement direction electromyography head eye calibration corrected",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "EEG functional brain computer interface motor decoding movement onset artifact sensor fusion contamination eye motor pre-movement kinematics",
+   "returned": 30
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"spectral leakage\" OR all:\"end matching\" OR all:\"periodic plus smooth\") AND (all:\"discontinuity\" OR all:\"endpoints\" OR all:\"periodogram\")",
+   "returned": 7
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"EEG\" AND (all:\"spectral leakage\" OR all:\"motion artefact\" OR all:\"spike potential\") AND (all:\"decoding\" OR all:\"power\"))",
+   "returned": 0
+  }
+ ],
+ "limits": {
+  "arxiv": 55,
+  "epmc": 100,
+  "crossref": 30
+ },
+ "key": "first exact title, then lowercase DOI when available",
+ "raw": 265,
+ "unique": 254
+}
