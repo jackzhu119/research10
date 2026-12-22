@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S231b",
+ "date_utc":"2026-12-22",
+ "prior":"Before any HEOG or central beta association scores, S231 detected a single disagreement of raw pulse-to-behavior versus derivative trial index in a run with only one derivative. Delayed behavioral acquisition first frames affect seven runs. Most sessions use repeated cycles.",
+ "analysis":"Retain S225 timing-only as frozen primary in S227-S229. Add S226 dual match, S231 independent raw relinking of all listed events, and runs satisfying one-display-frame fit in raw relinking. Use the same measures. Report separate cases with variable list and repeated lists in addition to the originally planned summary. For S229 compute transport on the empirical design and uniform-order discrepancy, even though the latter is inapplicable as an explanation. Include originally specified inferential outputs as descriptive diagnostics only, no inference of independent randomization. For S228 use raw interpolated hand position at first contact and one and two seconds later when supported to check stationary interpretation."
+}
