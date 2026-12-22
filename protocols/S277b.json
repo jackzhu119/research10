@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S277b",
+ "date_utc":"2026-12-22",
+ "exposure":"BS 01 and DL 01 first test trigger vectors seen. DL example includes a digit earlier than the block-start marker. One linked training recording contains an intervening digit between blocks. This could be an output code, unrelated event or a fragment of another recording. No overlapping waveforms observed or presumed. No AC, TV or EL signal inspected.",
+ "extension":"For every pair of numerically consecutive test files within each study and person report exact suffix-prefix overlap of all channels in original native sample order. Also check training when individually stored. Use bit-identical candidate rows and independently verify the complete shared interval, count constant vs changing and mismatched trigger IDs. Include adjacent different persons and reversed order controls. Retain distinguishable duplicate entire arrays, and distinguish numerical order from physical chronology. Restrict labels to the designated command frame. Audit codes outside, without inferring meanings or behavioral feedback accuracy from undocumented digits."
+}

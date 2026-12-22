@@ -102,9 +102,10 @@ def retrieve(job):
     if not dest.exists():
         if not hasattr(LOCAL,'client'):LOCAL.client=requests.Session()
         dest.parent.mkdir(parents=True,exist_ok=True)
-        for i in range(6):
+        urls=[row['url'],'https://raw.githubusercontent.com/jml226/Home-Appliance-Control-Dataset/main/'+row['repository']]
+        for i in range(8):
             try:
-                with LOCAL.client.get(row['url'],headers={'Accept-Encoding':'identity'},timeout=(18,120))as r:
+                with LOCAL.client.get(urls[i%2],headers={'Accept-Encoding':'identity'},timeout=(18,120))as r:
                     r.raise_for_status()
                     b=r.content
                 if len(b)!=row['bytes'] or 'sha256:'+hashlib.sha256(b).hexdigest()!=row['identity']:
@@ -113,8 +114,8 @@ def retrieve(job):
                 tmp=dest.with_suffix('.part');tmp.write_bytes(b);tmp.replace(dest)
                 break
             except (ValueError,requests.RequestException):
-                if i==5:raise
-                time.sleep(2**(i+1))
+                if i==7:raise IOError('unavailable or wrong digest '+row['file'])from None
+                time.sleep(min(2**(i+1),60))
     assert gitid(dest.read_bytes())==row['author_blob']
     assert 'sha256:'+checked(dest,row)==row['identity']
     return row['bytes']
