@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S168b",
+ "date_utc":"2026-12-22",
+ "exposure":"The weak global tilt beats the signed previous raw drive in S168. But on the vertical axis both lateral powers are negated and added. Raw sign is degenerate. Do not use the S168 improvement as evidence of practical value without fairer comparisons.",
+ "design":"Exactly the S168 streams. Before opening any comparison, lock three signed forecasts for the current second cue using only the previous first trial. (i) Previous packet mean minus the mean of all earlier packet means (ii) mean standardized by the literal S120 balanced marginal over all sign orders, evaluated just before that first packet (iii) direction of its last observed cursor relative to center, no endpoint label. Each predicts the opposite, zero gives half. Also audit previous raw sign range, and repeat hard primary and tilt on each stream. Compare the unnamed tilt to all three, plus named S168 primary versus previous cursor. Holm across four contrasts by three streams on the same per-person scores. Real feedback can encode subject and task information. No new performance generalization claim.",
+ "limitations":"Additional comparisons motivated by exposed estimates. No tuning of a threshold. A no-name vote using older EEG is asymmetric and can be worse than a direct baseline. Loss will close this practical alignment line."
+}
