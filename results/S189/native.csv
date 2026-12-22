@@ -1,0 +1,2 @@
+records,unique_raw,epochs,unique_epochs,seconds,unique_seconds,people,lead_min,tail_min,sample_rate,nonfinite,action_mismatch,time_error_s,sample_mismatch,overlaps,unsupported,frequency_patterns
+240,240,4800,4800,34737,34737,30,2407,13,500,0,32,2.306393700000001,160,0,0,1

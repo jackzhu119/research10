@@ -1,0 +1,4 @@
+dataset,file,bytes,url,identity,reference,sha256
+Fine-code,task-motor-imagery_channels.tsv,727,https://ndownloader.figshare.com/files/67297994,md5:23cfb4c634426a23d00def904a9e40d9,10.6084/m9.figshare.33173546.v4,8969461e4c4714116cdd1c92cb6289d9a451d8d6acf805e5a7da5e7f0fd266ed
+Fine-code,task-motor-imagery_eeg.json,643,https://ndownloader.figshare.com/files/67298000,md5:dee7483f33df812f2b6746692c3d398b,10.6084/m9.figshare.33173546.v4,c546fe0143ccc1c05707a3fbae1314310689e285b4b776ff2a4cc48a78570127
+Fine-code,code.zip,25130,https://ndownloader.figshare.com/files/67298009,md5:9e1ce3b20ebe6f3ae1ea2b89dc5601e5,10.6084/m9.figshare.33173546.v4,a2af902c80e4cdf3e256dd86a7e3eaa5894cc26082b614c4c8a68749e8b367e3
