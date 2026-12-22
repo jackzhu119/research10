@@ -1,0 +1,5 @@
+subset,raw_trials,pulses,tsv,labels,same_trial,same_conditions,accidental,wrong_direction,wrong_color,wrong_action,physical_derivative,inverse_same,inverse_conflict,unique_new,new_tsv,hits
+all,7040,7038,7032,7019,4987,5069,82,1079,1771,1050,6719,6718,1,319,316,7030
+first_person,320,320,320,320,58,79,21,159,175,148,311,311,0,9,9,319
+others,6720,6718,6712,6699,4929,4990,61,920,1596,902,6408,6407,1,310,307,6711
+one_frame,6618,6618,6612,6600,4650,4732,82,1031,1689,1016,6327,6326,1,291,288,6610
