@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S252-a",
+ "date_utc":"2026-12-22",
+ "exposure":"After S252 freeze, viewed first sample log header and selected first-trial rows. RightX=32767 and RightY=-32767 co-occur with missing right pupil on multiple rows. API origin and validity are undocumented. Primary remains original raw parsed votes. No aggregate sensor scores seen.",
+ "sensitivity":"Add a second view treating exact signed 32767 in either calibrated coordinate as unavailable for that eye. Count coincidence with missing pupil. Report EyeTimeTag minus hardware timestamp at logged markers without assuming clocks are synchronous. Software/hand distances to kinematic endpoints are diagnostic. No new fitted thresholds, no trial removal."
+}
