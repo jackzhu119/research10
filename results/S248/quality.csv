@@ -1,0 +1,9 @@
+window,n,dimensions,flat_windows,repeated_channels,flat_channels,zero_14_32,zero_14_100
+hold,1558,434,3,0,0,3,3
+led_post,1558,434,1,0,0,1,1
+led_pre,1558,434,1,0,0,1,1
+lift_pre,1394,434,1,0,0,1,1
+release,1558,434,3,0,0,3,3
+rest,1558,252,0,0,0,0,0
+touch_post,1394,434,1,0,0,1,1
+touch_pre,1394,434,1,0,0,1,1
