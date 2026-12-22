@@ -1,0 +1,17 @@
+study,k,signal,method,log_e,p_bound
+Damm-R,5,task,cal,-0.49163267684124534,1.0
+Damm-R,5,task,previous,-0.9180708650261651,1.0
+HGD,4,task,cal,-1.1749065054172991,1.0
+HGD,4,task,previous,-1.133401680789643,1.0
+MI4,4,task,cal,-1.0210706718528226,1.0
+MI4,4,task,previous,-0.8600223389499733,1.0
+Sun,4,task,cal,-0.2689704324529636,1.0
+Sun,4,task,previous,-0.43293808660756117,1.0
+Tava3,3,pre,cal,-0.45450597025911943,1.0
+Tava3,3,pre,previous,-0.3914720971792476,1.0
+Tava3,3,task,cal,-0.36759832084429567,1.0
+Tava3,3,task,previous,-0.5494877403694334,1.0
+Tava4,4,pre,cal,-0.31075758815909493,1.0
+Tava4,4,pre,previous,-0.5438090540170566,1.0
+Tava4,4,task,cal,-0.8783188344358919,1.0
+Tava4,4,task,previous,-1.0510543866939719,1.0
