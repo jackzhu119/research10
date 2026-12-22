@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S249b",
+ "date_utc":"2026-12-22",
+ "exposure":"S247 verified 839 training, 719 held commands, 643 held with mechanical timestamps. Two blocks have incomplete grip support among captured contacts, one with only WH in block 2 for one person. No held grip score or S248 result viewed yet.",
+ "rule":"Apply S244 constant rule to every deficient three-class LDA (neutral tied rank) and report the number. Do not impute individual contact times. Preserve all fixed LED recordings. Standardized outcomes use exactly the same grading indexes in both comparison arms. The 3x3 prior with consumed options exhausted is applied in log space with exact zero mass, no smoothing. Previous-sensor negative control requires the immediately preceding trial within the same block to have the same signal support, no effect on chronology or historical prior."
+}
