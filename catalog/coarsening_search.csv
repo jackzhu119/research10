@@ -1,0 +1,352 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,crossref,Equivalent Comparisons of Experiments,10.1214/aoms/1177729032,,1953
+1,0,2,crossref,Conditional independence in a binary choice experiment,10.1007/s11166-024-09431-9,,2024
+2,0,3,crossref,"Figure 6: Comparisons of the ROC curves for the adopted deep learning models in the binary classification task: (A) Inception-V3, (B) ResNet50, and (C) Hybrid model.",10.7717/peerj-cs.992/fig-6,,None
+3,0,4,crossref,Kolmogorov-Smirnov and ROC curve metrics for binary classification performance assessment are equivalent,10.1109/icpr56361.2022.9956449,,2022
+4,0,5,crossref,Figure 7: Comparison of loan behavior decision model ROC performance for high-risk populations.,10.7717/peerj-cs.3191/fig-7,,None
+5,0,6,crossref,Table 3: Risk factors for microvascular complications in binary logistic regression (forward conditional).,10.7717/peerj.13089/table-3,,None
+6,0,7,crossref,Stochastic models for binary discrete choice under risk: a critical primer and econometric comparison,10.1016/s0193-2306(08)00004-5,,None
+7,0,8,crossref,Non-Equivalent Comparisons of Experiments and Their Use for Experiments Involving Location Parameters,10.1214/aoms/1177705161,,1961
+8,0,9,crossref,Figure 7: BCD with Gaussian Naive Bayes classifier: ROC curve and confusion matrix.,10.7717/peerj-cs.390/fig-7,,None
+9,0,10,crossref,Bayes' Theorem and Conditional Probability,10.1201/b21982-6,,2018
+10,0,11,crossref,Figure 7: ROC for NLI binary classification.,10.7717/peerj-cs.508/fig-7,,None
+11,0,12,crossref,On Vulnerability Conditional Risk Measures: Comparisons and Applications in Cryptocurrency Market,10.2139/ssrn.5021429,,2025
+12,0,13,crossref,Figure 10: ROC curve AUC in binary classification.,10.7717/peerj-cs.2414/fig-10,,None
+13,0,14,crossref,Comparison of Binary Medical Tests and ROC Curves with Clustered Data,10.1201/9781003221951-18,,2024
+14,0,15,crossref,Individual Comparisons of Means,10.4324/9781410609243-10,,2003
+15,0,16,crossref,Generalizing Conditional Naive Bayes Model,10.5220/0012524000003690,,2024
+16,0,17,crossref,Use of likelihood ratios for comparisons of binary diagnostic tests: Underlying ROC curves,10.1118/1.3503849,,2010
+17,0,18,crossref,Figure 4: ROC comparison.,10.7717/peerjcs.2177/fig-4,,None
+18,0,19,crossref,- Sequential Designs of ROC Experiments,10.1201/b11031-9,,2016
+19,0,20,crossref,"Figure 4: The conditional value-at-risk for this experiment: our method demonstrates the lowest conditional value-at-risk (CVaR), followed by our method without Kullback-Leibler-GMM, and then our method without MLE-Jeffreys.",10.7717/peerj-cs.1875/fig-4,,None
+20,0,21,crossref,Figure 18: ROC curve of LSTM-CNN for binary classification.,10.7717/peerj-cs.2669/fig-18,,None
+21,0,22,crossref,Comparison of Experiments,10.1525/9780520411586-009,,1951
+22,0,23,crossref,Conditional probability and Bayes,10.1017/cbo9781139206990.010,,2012
+23,0,24,crossref,Figure 10: Comparison with ROC.,10.7717/peerjcs.311/fig-10,,None
+24,0,25,crossref,Structure-Conditional Minimum Bayes Risk Decoding,10.18653/v1/2025.emnlp-main.1616,,2025
+25,0,26,crossref,Figure 8: ROC value comparison.,10.7717/peerj-cs.953/fig-8,,None
+26,0,27,crossref,Figure 4: ROC curve comparison.,10.7717/peerjcs.1690/fig-4,,None
+27,0,28,crossref,Figure 7: Model ROC comparison.,10.7717/peerj-cs.3088/fig-7,,None
+28,0,29,crossref,RESAMPLED FRONTIERS VERSUS DIFFUSE BAYES: AN EXPERIMENT,10.1142/9789812700865_0009,,2005
+29,0,30,crossref,Figure 5: The corresponding ROC characteristic curve of a comparative experiment.,10.7717/peerj-cs.3109/fig-5,,None
+30,1,1,crossref,Measure transformed quasi likelihood ratio test for Bayesian binary hypothesis testing,10.1109/ssp.2016.7551707,,2016
+31,1,2,crossref,Likelihood ratio order of sample minimum from heterogeneous Weibull random variables,10.1016/j.spl.2014.10.019,,2015
+32,1,3,crossref,When are maximum likelihood and minimum distance decoding equivalent for binary contagion channels?,10.1109/cwit.2013.6621584,,2013
+33,1,4,crossref,ROC convex hull and nonparametric maximum likelihood estimation,10.1007/s10994-012-5290-y,,2012
+34,1,5,crossref,Mutual Information as a Performance Measure for Binary Predictors Characterized by Both ROC Curve and PROC Curve Analysis,10.3390/e22090938,,2020
+35,1,6,crossref,"Supplemental Information 1: Receiver Operating Curve (ROC) plots, per positive:negative sequences ratio",10.7717/peerj.11683/supp-1,,None
+36,1,7,crossref,Binary Hypothesis Testing via Measure Transformed Quasi-Likelihood Ratio Test,10.1109/tsp.2017.2752692,,2017
+37,1,8,crossref,A one-pass keyword spotting algorithm using a log likelihood ratio confidence measure,10.14711/thesis-b691554,,None
+38,1,9,crossref,Properties of the Toeplitz Covariance Matrix Numerical Likelihood Ratio Maximization: Convex-Like Optimization Behavior,10.33140/jeci.03.02.01,,2026
+39,1,10,crossref,Likelihood Ratio Method and Algorithmic Differentiation: Fast Second Order Greeks,10.2139/ssrn.2508905,,2014
+40,1,11,crossref,Supplemental Information 4: Curve ROC for Stacking method in the binary plus multiclass classification problem.,10.7717/peerj.11456/supp-4,,None
+41,1,12,crossref,The Likelihood Ratio Test for Order Restricted Hypotheses in Non-Inferiority Trials,10.53846/goediss-3670,,None
+42,1,13,crossref,Bootstrapping likelihood-ratio-type tests based on convex M-estimation,10.1093/ectj/utag031,,2026
+43,1,14,crossref,A Maximum Likelihood Ratio Information Retrieval Model,10.21236/ada456243,,2006
+44,1,16,crossref,Supplemental Information 8: ROC curves for various binary classification algorithms with different balancing and weighting techniques,10.7717/peerj-cs.2367/supp-8,,None
+45,1,18,crossref,Nonparametric Maximum Likelihood Estimation Under a Likelihood Ratio Order,10.5705/ss.202020.0207,,2023
+46,1,19,crossref,Solving the fixed rank convex quadratic maximization in binary variables by a parallel zonotope construction algorithm,10.1016/j.ejor.2003.04.011,,2005
+47,1,20,crossref,On Second Order Sufficient Conditions for a Minimum,10.68381/jca31056,,2024
+48,1,21,crossref,Supplemental Information 9: Likelihood ratio test (LRT) of the variable ω ratio under different models,10.7717/peerj.10051/supp-9,,None
+49,1,22,crossref,Complementation in the Lattice of Locally Convex Topologies,10.1007/s11083-012-9257-1,,2012
+50,1,23,crossref,Estimating Divergence Functionals and the Likelihood Ratio by Convex Risk Minimization,10.1109/tit.2010.2068870,,2010
+51,1,24,crossref,Equivalence of binormal likelihood‐ratio and bi‐chi‐squared ROC curve models,10.1002/sim.6816,,2015
+52,1,25,crossref,Using the ROC Curve to Measure Association and Evaluate Prediction Accuracy for a Binary Outcome,10.15406/bbij.2017.05.00134,,2017
+53,1,26,crossref,Estimation of odds ratio using the profile likelihood,10.1201/9781420011333.ch8,,2008
+54,1,27,crossref,Lattice-ordered groups whose lattices of convex l-subgroups guarantee noncommutativity,10.1007/bf00400294,,1986
+55,1,29,crossref,Advantages to transforming the receiver operating characteristic (ROC) curve into likelihood ratio co‐ordinates,10.1002/sim.1835,,2004
+56,1,30,crossref,An argument for the likelihood-ratio measure of confirmation,10.1093/analys/anp103,,2009
+57,2,1,crossref,Lexicographically Optimal Base of a Polymatroid with Respect to a Weight Vector,10.1287/moor.5.2.186,,1980
+58,2,2,crossref,Time-Domain Decomposition Methods for Solving Optimal Flow Control Problems Problems,10.2514/6.2002-3281,,2002
+59,2,3,crossref,On the equivalence of the maximum balanced flow problem and the weighted minimax flow problem,10.1016/0167-6377(86)90079-9,,1986
+60,2,4,crossref,Complexity reduction in parametric flow problems via Nonintrusive Proper Generalised Decomposition in OpenFOAM,10.5821/dissertation-2117-178339,,None
+61,2,5,crossref,Flow Matching for Optimal Reaction Coordinates of Biomolecular Systems,10.1021/acs.jctc.4c01139.s001,,None
+62,2,6,crossref,Benders decomposition applied to OPF problems,10.1049/ic:19970571,,1997
+63,2,7,crossref,İki Parçalı Eşleştirme ile Maksimum Akış,10.53070/bbd.1386446,,2023
+64,2,8,crossref,Flow matching with gappy proper orthogonal decomposition guidance for balanced global field reconstruction,10.1063/5.0313422,,2026
+65,2,9,crossref,Improved balanced flow computation using parametric flow,10.1016/j.ipl.2016.04.008,,2016
+66,2,10,crossref,RETRACTED: Max-Flow Min-Cut Matroids,10.1016/b978-0-12-701225-4.50016-1,,1992
+67,2,11,crossref,Edge cover and polymatroid flow problems,10.1214/ejp.v15-846,,2010
+68,2,12,crossref,A simple matching algorithm for regular bipartite graphs,10.1016/s0020-0190(02)00273-9,,2002
+69,2,13,crossref,Solving the parametric bipartite maximum flow problem in unbalanced and closure bipartite graphs,10.1007/s10479-015-1807-7,,2015
+70,2,14,crossref,A Margin based Decomposition Framework via Intensity Flow Matching for Precipitation Nowcasting_supp1-3704556.pdf,10.1109/tgrs.2026.3704556/mm1,,None
+71,2,15,crossref,Minimum Cost Source Location Problems with Flow Requirements,10.1007/s00453-007-9012-y,,2007
+72,2,16,crossref,Parametric max flow problems in a class of networks with series-parallel structure,10.1016/0305-0548(94)90006-x,,1994
+73,2,17,crossref,An Approximate Max-Flow Min-Cut Theorem for Uniform Multicommodity Flow Problems with Applications to Approximation Algorithms,10.21236/ada211908,,1989
+74,2,18,crossref,3. Bipartite Matching Algorithms,10.1137/1.9780898717754.ch3,,2009
+75,2,19,crossref,8. Numerical Approximation of Optimal Flow Control Problems by SQP Method,10.1137/1.9781611971415.ch8,,1998
+76,2,20,crossref,D-Flow SGLD: Source-Space Posterior Sampling for Scientific Inverse Problems with Flow Matching,10.2139/ssrn.6415177,,2026
+77,2,21,crossref,RcppHungarian: Solves Minimum Cost Bipartite Matching Problems,10.32614/cran.package.rcpphungarian,,2019
+78,2,22,crossref,Many-objective optimal power flow problems based on distributed power flow calculations for hierarchical partition-managed power systems,10.1016/j.ijepes.2023.108945,,2023
+79,2,23,crossref,Three-partition flow cover inequalities for constant capacity fixed-charge network flow problems,10.1002/net.21677,,2016
+80,2,25,crossref,Feedback Control of Transitional Channel Flow using Balanced Proper Orthogonal Decomposition,10.2514/6.2008-4230,,2008
+81,2,26,crossref,Base Flow/Groundwater Flow,10.1007/springerreference_225860,,None
+82,2,27,crossref,RNAbpFlow: Base pair-augmented SE(3)-flow matching for conditional RNA 3D structure generation,10.1101/2025.01.24.634669,,2025
+83,2,28,crossref,Bipartite Graph Partition Problems into Cycles,10.1109/icic.2010.53,,2010
+84,2,29,crossref,Tandem concavity with application to matching problems,10.1016/j.orl.2025.107380,,2026
+85,2,30,crossref,nbpMatching: Functions for Optimal Non-Bipartite Matching,10.32614/cran.package.nbpmatching,,2009
+86,3,1,crossref,Balanced Butterfly Counting in Bipartite-Network,10.21203/rs.3.rs-3910091/v1,,2024
+87,3,2,crossref,&nbsp;Network Flow Simulation using Ford-Fulkerson Algorithm,10.2139/ssrn.5709163,,2025
+88,3,3,crossref,FLOW USING FEW EDGES IN A BIPARTITE NETWORK,10.31219/osf.io/ntfu7,,2018
+89,3,4,crossref,Cost-balanced Adaptive Replica Server Cache Management under Time-Varying User Request Density in CCDNs,10.1109/csnt64827.2025.10968993,,2025
+90,3,5,crossref,Maximal Flow Through a Network,10.1007/978-0-8176-4842-8_15,,2009
+91,3,6,crossref,Improving Transaction Server Performance under Heavy Loads with Differentiated Service and Active Network Interfaces,10.1109/nca.2005.26,,2005
+92,3,7,crossref,"Circuit Partitioning: A Network-Flow-Based Balanced Min-Cut Approach, 1994; Yang, Wong",10.1007/springerreference_57587,,None
+93,3,8,crossref,Network Calculus Basics: a Server Crossed by a Single Flow,10.1002/9781119440284.ch5,,2018
+94,3,9,crossref,The optimal circuit decompositions using network flow formulations,10.1109/iscas.1990.112553,,None
+95,3,10,crossref,"{Ck,Pk,Sk}-decompositions of balanced complete bipartite graphs",10.12988/ijcms.2016.6527,,2016
+96,3,11,crossref,Density Effects on the Thermal Decomposition of LLM-105 Explored by Neural Network Potential,10.1021/acs.jpcc.5c06140.s003,,None
+97,3,12,crossref,network server,10.1007/springerreference_19672,,None
+98,3,13,crossref,"Review for ""How circular is a directed network? A flow decomposition approach""",10.1098/rsos.251228/v1/review2,,2025
+99,3,14,crossref,A Network Flow Computation for Project Cost Curves,10.1287/mnsc.7.2.167,,1961
+100,3,16,crossref,Body mass ratio modulates the effects of temperature on biodiversity and bipartite network structure,10.1038/s41598-025-25942-0,,2025
+101,3,17,crossref,Figure 1: The bipartite species–habitat network.,10.7717/peerj.10563/fig-1,,None
+102,3,18,crossref,Figure 1: Adjacency matrices and network structure for a network with bipartite nested modules.,10.7717/peerj.7566/fig-1,,None
+103,3,19,crossref,Supplemental Information 3: Detailed bipartite network analyses.,10.7717/peerj.10487/supp-3,,None
+104,3,20,crossref,The Spatially Equitable Multicommodity Capacitated Network Flow Problem,10.1007/978-3-642-21527-8_25,,2011
+105,3,21,crossref,Network Structure and Auditor Compensation: Evidence from a Bipartite Network,10.26226/morressier.5f11aa861df9a502f50e6c44,,2020
+106,3,22,crossref,area network server,10.1007/springerreference_8214,,None
+107,3,23,crossref,Single-server network,10.1007/springerreference_6162,,None
+108,3,25,crossref,Decomposition of balanced complete bipartite multigraphs into multistars,10.1016/j.disc.2009.10.022,,2010
+109,3,26,crossref,Supplemental Information 6: Bipartite network of protein interactions.,10.7717/peerj.11770/supp-6,,None
+110,3,27,crossref,Decompositions of balanced complete bipartite graphs into suns and stars,10.12988/ijcms.2018.8515,,2018
+111,3,28,crossref,Algorithm 1: Extended bipartite graph convolutional network algorithm.,10.7717/peerj-cs.1858/table-9,,None
+112,3,29,crossref,Parallel Decompositions for Network-Structured Problems,10.21236/ada278714,,1994
+113,3,30,crossref,Edge-focus Network: Balanced Density Regression Networkfor Cell Localization,10.2139/ssrn.6138943,,2026
+114,4,1,crossref,New 2-Edge-Balanced Graphs from Bipartite Graphs,10.1002/jcd.21433,,2015
+115,4,2,crossref,Envy-free matchings in bipartite graphs and their applications to fair division,10.1016/j.ins.2021.11.059,,2022
+116,4,3,crossref,Balanced graphs and network flows,10.1002/(sici)1097-0037(199703)29:2<77::aid-net1>3.0.co;2-8,,1997
+117,4,4,crossref,The hamiltonicity of balanced bipartite graphs involving balanced independent set,10.12988/imf.2013.3480,,2013
+118,4,5,crossref,The k-Restricted Edge Connectivity of Balanced Bipartite Graphs,10.1007/s00373-010-0966-1,,2010
+119,4,6,crossref,Unified Spectral Hamiltonian Results of Balanced Bipartite Graphs and Complementary Graphs,10.1007/s00373-020-02200-w,,2020
+120,4,7,crossref,A Sufficient Condition for Vertex Bipancyclicity in Balanced Bipartite Graphs,10.1007/s00373-023-02668-2,,2023
+121,4,8,crossref,A Meyniel-Type Condition for Bipancyclicity in Balanced Bipartite Digraphs,10.1007/s00373-018-1907-7,,2018
+122,4,9,crossref,A Degree Sum Condition for Hamiltonicity in Balanced Bipartite Digraphs,10.1007/s00373-016-1751-6,,2016
+123,4,10,crossref,Balanced degree-magic complements of bipartite graphs,10.1016/j.disc.2013.05.002,,2013
+124,4,11,crossref,A Note on Dominating Pair Degree Condition for Hamiltonian Cycles in Balanced Bipartite Digraphs,10.1007/s00373-021-02404-8,,2021
+125,4,12,crossref,Representing and decomposing genomic structural variants as balanced integer flows on sequence graphs,10.1186/s12859-016-1258-4,,2016
+126,4,14,crossref,Almost fair perfect matchings in complete bipartite graphs,10.1016/j.disc.2023.113865,,2024
+127,4,15,crossref,Homomorphisms of infinite bipartite graphs onto complete bipartite graphs,10.21136/cmj.1983.101911,,1983
+128,4,16,crossref,Cycles in 2-Factors of Balanced Bipartite Graphs,10.1007/s003730050004,,2000
+129,4,17,crossref,2-Factors with a Few Components in Balanced Bipartite Graphs,10.4236/eng.2024.1611027,,2024
+130,4,18,crossref,The Strong Equitable Vertex 1-Arboricity of Complete Bipartite Graphs and Balanced Complete k-Partite Graphs,10.3390/sym14020287,,2022
+131,4,19,crossref,Introduction to bipartite graphs,10.1017/cbo9780511984068.004,,1998
+132,4,20,crossref,On maximum induced forests of the balanced bipartite graphs,10.1016/j.dam.2025.05.029,,2025
+133,4,21,crossref,Balanced cycles and holes in bipartite graphs,10.1016/s0012-365x(98)00283-0,,1999
+134,4,22,crossref,Bipartite subgraphs of arbitrary graphs,10.1017/cbo9780511984068.014,,1998
+135,4,23,crossref,The independent set sequence of regular bipartite graphs,10.1016/j.disc.2012.06.011,,2012
+136,4,24,crossref,Packing large balanced trees into bipartite graphs,10.1016/j.disc.2025.114641,,2025
+137,4,25,crossref,Biholes in balanced bipartite graphs,10.7151/dmgt.2423,,2023
+138,4,26,crossref,Balanced bipartite graphs may be completely star‐factored,10.1002/(sici)1520-6610(1997)5:6<407::aid-jcd2>3.3.co;2-u,,1997
+139,4,27,crossref,Optimal Balanced Semi-Matchings for Weighted Bipartite Graphs,10.2197/ipsjdc.3.693,,2007
+140,4,28,crossref,Balanced bipartite graphs may be completely star-factored,10.1002/(sici)1520-6610(1997)5:6<407::aid-jcd2>3.0.co;2-j,,1997
+141,4,29,crossref,Balanced coloring of bipartite graphs,10.1002/jgt.20456,,2010
+142,4,30,crossref,Doubly stochastic matrices and bipartite graphs,10.1017/cbo9780511984068.011,,1998
+143,5,1,crossref,The Adversarial Consistency of Surrogate Risks for Binary Classification,10.52202/075280-1792,,2023
+144,5,2,crossref,Strategy classification in adversarial game modeling,10.31274/cc-20261111-176,,2026
+145,5,3,crossref,Symbolic Log Shield - an adversarial resistant neurosymbolic framework for network log classification,10.21203/rs.3.rs-10217924/v1,,2026
+146,5,4,crossref,Stackelberg game based theoretical analysis for adversarial classification,10.3724/sp.j.1187.2011.00096,,2011
+147,5,5,crossref,Least Squares Generative Adversarial Network (LSGAN),10.1201/9781003281344-12,,2023
+148,5,6,crossref,Adversarial Risk via Optimal Transport and Optimal Couplings,10.1109/tit.2021.3100107,,2021
+149,5,7,crossref,Dimension-free log-Sobolev inequalities for mixture distributions,10.1016/j.jfa.2021.109236,,2021
+150,5,8,crossref,Optimal Transport,10.1007/978-3-031-85160-5_1,,2025
+151,5,9,crossref,Entropic Optimal Transport,10.1007/978-3-031-85160-5_4,,2025
+152,5,10,crossref,Optimal transport-guided framework for adversarial robust deepfake detection,10.1007/s10791-026-09904-2,,2026
+153,5,11,crossref,Least Favorable Distributions,10.1002/9781118445112.stat01638,,2014
+154,5,12,crossref,Progressively Growing of Least Squares Generative Adversarial Networks,10.32920/24050769,,2023
+155,5,16,crossref,Adversarial classification: An adversarial risk analysis approach,10.1016/j.ijar.2019.07.003,,2019
+156,5,17,crossref,3-party game: A practical clean-label backdoor attack via adversarial game for image classification,10.1016/j.neucom.2026.134936,,2026
+157,5,18,crossref,How Well Generative Adversarial Networks Learn Distributions,10.2139/ssrn.3714011,,2020
+158,5,19,crossref,Learning distributions by generative adversarial networks : approximation and generalization,10.14711/thesis-991013100058803412,,None
+159,5,20,crossref,Progressive Entropic Optimal Transport Solvers,10.52202/079017-0618,,2024
+160,5,21,crossref,Legal Argumentation Game: A Game-Theoretic Framework for Modeling Adversarial Legal Reasoning,10.36227/techrxiv.176617606.60874234/v1,,2025
+161,5,22,crossref,Image enhancement algorithm based on generative adversarial network in combination of improved game adversarial loss mechanism,10.1007/s11042-019-07776-x,,2019
+162,5,23,crossref,Adversarial attacks beyond image classification,10.1016/b978-0-12-824020-5.00015-6,,2023
+163,5,24,crossref,Improving the Robustness and Convergence via Tripartite Adversarial Game Tripartite Adversarial Game,10.1145/3672758.3672818,,2024
+164,5,25,crossref,Statistical Optimal Transport,10.1007/978-3-031-85160-5,,2025
+165,5,26,crossref,Figure 1: Adversarial examples effect on image classification models.,10.7717/peerj-cs.1475/fig-1,,None
+166,5,27,crossref,Optimal transport map estimation in general function spaces,10.1214/24-aos2482,,2025
+167,5,28,crossref,Plugin estimation of smooth optimal transport maps,10.1214/24-aos2379,,2024
+168,5,29,crossref,Multi-Domain Text Classification with Adversarial Training,10.22215/etd/2022-15023,,None
+169,5,30,crossref,6. Applying game theory for adversarial risk analysis in chemical plants,10.1515/9783110499087-006,,2017
+170,6,1,crossref,Multilabel Classification with Partial Abstention: Bayes-Optimal Prediction under Label Independence,10.1613/jair.1.12610,,2021
+171,6,2,crossref,"Beyond Cross-Entropy: Aligning Probabilistic,Classification with Operational Regret via Optimal Transport",10.2139/ssrn.6964523,,2026
+172,6,3,crossref,Optimal Experiment Campaigns under Uncertainty Minimizing Bayes Risk,10.1016/j.ifacol.2025.07.196,,2025
+173,6,4,crossref,Optimal design of reactor-exchangers by minimizing entropy creation,10.70675/da2ec62bzd279z467fz9811zcee3effbfe20,,None
+174,6,5,crossref,EXPANSION OF BAYES RISK FOR ENTROPY LOSS AND REFERENCE PRIOR IN NONREGULAR CASES,10.1524/strm.1997.15.2.129,,1997
+175,6,6,crossref,Sentiment Classification of MyPertamina Reviews Using Naïve Bayes and Logistic Regression,10.30871/jaic.v9i4.9723,,2025
+176,6,7,crossref,FedDroidMeter: A Privacy Risk Evaluator for FL-Based Android Malware Classification Systems,10.3390/e25071053,,2023
+177,6,8,crossref,Loss-optimal classification trees: a generalized framework and the logistic case,10.1007/s11750-024-00674-y,,2024
+178,6,9,crossref,A Na¨Ive Bayes Regularized Logistic Regression Model for Classification,10.2139/ssrn.4694333,,2024
+179,6,10,crossref,Context-Aware Generative Adversarial Privacy,10.3390/e19120656,,2017
+180,6,11,crossref,Twenty Questions with Noise: Bayes Optimal Policies for Entropy Loss,10.1017/s0021900200008895,,2012
+181,6,12,crossref,AIOTB: Benefiting Graph Contrastive Learning from Adversarial Information Optimal Transport Bottlenecks,10.1109/cacml68972.2026.11506886,,2026
+182,6,13,crossref,Asymptotically Optimal Adversarial Strategies for the Probability Estimation Framework,10.3390/e25091291,,2023
+183,6,15,crossref,Figure 24: Graph of categorical cross entropy loss on test dataset.,10.7717/peerj-cs.1779/fig-24,,None
+184,6,17,crossref,Sentiment Classification of Health Education YouTube Comments Using IndoBERT Embeddings with Logistic Regression and Naïve Bayes,10.30871/jaic.v10i3.13016,,2026
+185,6,18,crossref,Task Graph Generation for Heterogeneous UAV Swarms in Partially Observable Adversarial Environments,10.3390/e28060708,,2026
+186,6,19,crossref,Privacy amplification with asymptotically optimal entropy loss,10.1145/1806689.1806796,,2010
+187,6,20,crossref,Approaching Adversarial Example Classification with Chaos Theory,10.3390/e22111201,,2020
+188,6,21,crossref,Figure 7: Graph of training classification loss function.,10.7717/peerj-cs.2943/fig-7,,None
+189,6,22,crossref,"Ricci curvature, entropy, and optimal transport",10.1017/cbo9781107297296.008,,2014
+190,6,24,crossref,Entropy-regularized Optimal Transport for Machine Learning,10.70675/7d827484za613z4414zbdc0z8bfdf4deace1,,None
+191,6,25,crossref,A Unifying Generator Loss Function for Generative Adversarial Networks,10.3390/e26040290,,2024
+192,6,26,crossref,"A Text-Based Project Risk Classification System Using Multi-Model AI: Comparing SVM, Logistic Regression, Random Forests, Naive Bayes, and XGBoost",10.3390/systems13121078,,2025
+193,6,27,crossref,ELAA: An Ensemble-Learning-Based Adversarial Attack Targeting Image-Classification Model,10.3390/e25020215,,2023
+194,6,28,crossref,Optimal Transport for Particle Classification in LArTPC Neutrino Experiments,10.2172/1996956,,2023
+195,6,29,crossref,Classification: Logistic Regression to Naïve Bayes,10.1007/978-3-032-04399-3_3,,2026
+196,6,30,crossref,Meta-Tree Random Forest: Probabilistic Data-Generative Model and Bayes Optimal Prediction,10.3390/e23060768,,2021
+197,7,1,crossref,Using Graph and Vertex Entropy to Compare Empirical Graphs with Theoretical Graph Models,10.3390/e18090320,,2016
+198,7,2,crossref,Minimum weighted clique cover on claw‐free perfect graphs,10.1002/jgt.22611,,2020
+199,7,3,crossref,Modularity properties of graph entropy,10.1109/isit.1997.612928,,None
+200,7,4,crossref,Relating Vertex and Global Graph Entropy in Randomly Generated Graphs,10.3390/e20070481,,2018
+201,7,5,crossref,Using Kolmogorov Complexity with Graph and Vertex Entropy to Measure Similarity of Empirical Graphs with Theoretical Graph Models,10.3390/ecea-2-c003,,2015
+202,7,6,crossref,Graph Energies of Egocentric Networks and Their Correlation with Vertex Centrality Measures,10.3390/e20120916,,2018
+203,7,7,crossref,Graph Coloring and Conditional Graph Entropy,10.1109/acssc.2006.355146,,2006
+204,7,8,crossref,Partitioning the vertex set of a bipartite graph into complete bipartite subgraphs,10.46298/dmtcs.2090,,2014
+205,7,9,crossref,Distributed Approximate Maximum Matching and Minimum Vertex Cover via Generalized Graph Decomposition,10.1145/3796701.3815909,,2026
+206,7,10,crossref,Properties of a Random Bipartite Geometric Associator Graph Inspired by Vehicular Networks,10.3390/e25121619,,2023
+207,7,11,crossref,Conditional Information-Bottleneck Graph Clustering for Structured Representation Learning in Dynamic Vehicular ISAC Networks,10.3390/e28080884,,2026
+208,7,12,crossref,Figure 16: Uncertainty entropy comparison graph.,10.7717/peerj-cs.3652/fig-16,,None
+209,7,13,crossref,"Volume entropy, weighted girths and stable balls on graphs",10.1002/jgt.20236,,2007
+210,7,14,crossref,Graph Entropy: Recent Results and Perspectives,10.1002/9783527693245.ch5,,2016
+211,7,15,crossref,Relative Entropy of Distance Distribution Based Similarity Measure of Nodes in Weighted Graph Data,10.3390/e24081154,,2022
+212,7,16,crossref,Auxiliary Graph for Attribute Graph Clustering,10.3390/e24101409,,2022
+213,7,17,crossref,An improved graph-entropy bound for perfect hashing,10.1109/isit.1994.394704,,None
+214,7,18,crossref,Minimum degree thresholds for bipartite graph tiling,10.1002/jgt.20605,,2011
+215,7,19,crossref,Public Opinion Propagation Prediction Model Based on Dynamic Time-Weighted Rényi Entropy and Graph Neural Network,10.3390/e27050516,,2025
+216,7,20,crossref,A decomposition for digraphs with minimum outdegree 3 having no vertex disjoint cycles of different lengths,10.7151/dmgt.2381,,2020
+217,7,21,crossref,Graph Adaptive Attention Network with Cross-Entropy,10.3390/e26070576,,2024
+218,7,22,crossref,Graph entropy and related topics,10.3990/1.9789036556675,,None
+219,7,24,crossref,On the fixed-parameter tractability of the partial vertex cover problem with a matching constraint in edge-weighted bipartite graphs,10.7155/jgaa.00584,,2022
+220,7,25,crossref,Vertex-dominating cycles in 2-connected bipartite graphs,10.7151/dmgt.1364,,2007
+221,7,26,crossref,Random access communication and graph entropy,10.1109/18.2639,,1988
+222,7,27,crossref,Graph-Based Minimum Error Entropy Kalman Filtering,10.2139/ssrn.4665754,,2023
+223,7,28,crossref,A real polynomial for bipartite graph minimum weight perfect matchings,10.1016/j.ipl.2022.106286,,2023
+224,7,29,crossref,On the Consensus Performance of Multi-Layered MASs with Various Graph Parameters—From the Perspective of Cardinalities of Vertex Sets,10.3390/e25010040,,2022
+225,7,30,crossref,"Graph properties, graph limits, and entropy",10.1002/jgt.22152,,2017
+226,8,2,crossref,Graph entropy and the sandglass conjecture,10.1109/isit.1998.708966,,None
+227,8,4,crossref,"Perfection, Imperfection, and Graph Entropy",10.1016/s1571-0653(05)80185-4,,2000
+228,8,9,crossref,Recovering Set Systems and Graph Entropy,10.1017/s0963548397003271,,1997
+229,8,10,crossref,TAGL: Tuning-Light Adaptive Graph Learning with Local Calibration and Quadratic Entropy Analysis for Multi-View Clustering,10.3390/e28121349,,2026
+230,8,11,crossref,Graph entropy: A survey,10.1090/dimacs/020/08,,1995
+231,8,14,crossref,Robust Unsupervised Feature Selection Algorithm Based on Fuzzy Anchor Graph,10.3390/e27080827,,2025
+232,8,16,crossref,Spectral Clustering Community Detection Algorithm Based on Point-Wise Mutual Information Graph Kernel,10.3390/e25121617,,2023
+233,8,17,crossref,DeinfoAttack: A heuristic graph adversarial attack algorithm leveraging graph topological information entropy,10.1016/j.neucom.2025.131904,,2026
+234,8,18,crossref,Information ratio of graph based and bipartite access structures,10.15476/elte.2022.227,,None
+235,8,20,crossref,Graph Pairs and their Entropies: Modularity Problems,10.1007/s004930070022,,2000
+236,8,21,crossref,The Hosoya Entropy of a Graph,10.3390/e17031054,,2015
+237,8,22,crossref,Enhancing Basketball Game Outcome Prediction through Fused Graph Convolutional Networks and Random Forest Algorithm,10.3390/e25050765,,2023
+238,8,23,crossref,"Entropy, Graph Homomorphisms, and Dissociation Sets",10.3390/e25010163,,2023
+239,8,24,crossref,Multi-Graph Multi-Label Learning Based on Entropy,10.3390/e20040245,,2018
+240,8,25,crossref,A New Surrogating Algorithm by the Complex Graph Fourier Transform (CGFT),10.3390/e21080759,,2019
+241,8,27,crossref,Degree-Based Graph Entropy in Structure–Property Modeling,10.3390/e25071092,,2023
+242,8,28,crossref,Graph Partitions in Chemistry,10.3390/e25111504,,2023
+243,8,29,crossref,Estimation of Dynamic Bivariate Correlation Using a Weighted Graph Algorithm,10.3390/e22060617,,2020
+244,8,30,crossref,EspEn Graph for the Spatial Analysis of Entropy in Images,10.3390/e25010159,,2023
+245,9,1,crossref,Quantifying Data Dependencies with Rényi Mutual Information and Minimum Spanning Trees,10.3390/e21020100,,2019
+246,9,2,crossref,A Conditional Mutual Information Estimator for Mixed Data and an Associated Conditional Independence Test,10.3390/e24091234,,2022
+247,9,3,crossref,Information Bottleneck Analysis by a Conditional Mutual Information Bound,10.3390/e23080974,,2021
+248,9,4,crossref,"Belavkin–Staszewski Relative Entropy, Conditional Entropy, and Mutual Information",10.3390/e24060837,,2022
+249,9,5,crossref,Conditional Entropy and Mutual Information of Locomotor Affordances in Screw-Structured Haptic Flow,10.3390/e28111274,,2026
+250,9,6,crossref,Feature selection based on conditional mutual information: minimum conditional relevance and minimum conditional redundancy,10.1007/s10489-018-1305-0,,2018
+251,9,8,crossref,Conditional Rényi Divergence Saddlepoint and the Maximization of α-Mutual Information,10.3390/e21100969,,2019
+252,9,9,crossref,A novel method to information fusion in multi-source incomplete interval-valued data via conditional information entropy: Application to mutual information entropy based attribute reduction,10.1016/j.ins.2023.120011,,2024
+253,9,10,crossref,Granular-conditional-entropy-based attribute reduction for partially labeled data with proxy labels,10.1016/j.ins.2021.08.067,,2021
+254,9,11,crossref,Minimum Mutual Information and Non-Gaussianity through the Maximum Entropy Method: Estimation from Finite Samples,10.3390/e15030721,,2013
+255,9,12,crossref,Mutual Information and Quantum Coherence in Minimum Error Discrimination of N Pure Equidistant Quantum States,10.3390/e27080863,,2025
+256,9,13,crossref,Estimating Conditional Transfer Entropy in Time Series Using Mutual Information and Nonlinear Prediction,10.3390/e22101124,,2020
+257,9,14,crossref,Joint-Conditional Entropy and Mutual Information Estimation Involving Three Random Variables and asymptotic Normality,10.9734/bpi/tpmcs/v11/8228d,,2021
+258,9,15,crossref,Remarks on Rényi versions of conditional entropy and mutual information,10.1109/isit.2019.8849809,,2019
+259,9,16,crossref,Estimation of Mutual Information and Conditional Entropy for Surveillance Optimization,10.2118/163638-ms,,2013
+260,9,17,crossref,Edgeworth Theoretic Characterization of Mutual Information Underneath Joint and Conditional Probability Distribution in Algorithmic Information Theory,10.14445/22315373/ijmtt-v70i6p101,,2024
+261,9,18,crossref,Minimum Mutual Information and Non-Gaussianity Through the Maximum Entropy Method: Theory and Properties,10.3390/e14061103,,2012
+262,9,19,crossref,A minimum-entropy estimator for regression problems with unknown distribution of observation errors,10.1063/1.1381882,,2001
+263,9,20,crossref,conMItion: Conditional Mutual Information Estimation for Multi-Omics Data,10.32614/cran.package.conmition,,2025
+264,9,21,crossref,Minimum conditional entropy context quantization,10.1109/isit.2000.866333,,None
+265,9,22,crossref,Gene Regulatory Network Inference Using Predictive Minimum Description Length Principle and Conditional Mutual Information,10.1109/ijcbs.2009.133,,2009
+266,9,23,crossref,Learned Practical Guidelines for Evaluating Conditional Entropy and Mutual Information in Discovering Major Factors of Response-vs.-Covariate Dynamics,10.3390/e24101382,,2022
+267,9,24,crossref,Fast robust adaptation of predictor weights from min/max neighboring pixels for minimum conditional entropy,10.1109/acssc.1995.540547,,None
+268,9,25,crossref,How to find a joint probability distribution of minimum entropy (almost) given the marginals,10.1109/isit.2017.8006914,,2017
+269,9,26,crossref,Review 2: Offset estimator of differential entropy and mutual information with multivariate data,10.1017/exp.2022.14.pr2,,2022
+270,9,27,crossref,Review 1: Offset estimator of differential entropy and mutual information with multivariate data,10.1017/exp.2022.14.pr1,,2022
+271,9,28,crossref,Assessing causal interaction in human brain using conditional mutual information and transfer entropy,10.3389/conf.fnins.2010.06.00062,,2010
+272,9,29,crossref,conditional information entropy,10.1007/springerreference_10882,,None
+273,9,30,crossref,Conditional entropy and mutual information in random cascading processes,10.1103/physrevd.43.3077,,1991
+274,10,1,crossref,Least favorable distributions for robust quickest change detection,10.1109/isit.2009.5205661,,2009
+275,10,4,crossref,"Marginal Distributions, Joint Distributions, Independence, and Bayes’ Theorem",10.1201/b14398-11,,2013
+276,10,7,crossref,Predictive minimum Bayes risk classification for robust speech recognition,10.21437/interspeech.2007-104,,2007
+277,10,8,crossref,OPTIMAL RATES OF CONVERGENCE OF MONOTONE EMPIRICAL BAYES TESTS FOR UNIFORM DISTRIBUTIONS,10.1524/strm.1999.17.1.63,,1999
+278,10,9,crossref,Discrete analogs of Fisher information and least favorable distributions in robust estimation of location parameters,10.1007/bf02368731,,1995
+279,10,10,crossref,Bayes' Theorem for Distributions,10.1002/9781119246909.ch12,,2018
+280,10,11,crossref,On the Existence of Least Favorable Distributions,10.1007/978-1-4614-1412-4_7,,2011
+281,10,12,crossref,Optimal Binary Classification,10.54932/tuza3484,,2025
+282,10,13,crossref,Optimal B-robust posterior distributions for operational risk,10.21314/jop.2016.182,,2016
+283,10,14,crossref,Robust Optimal Classification Trees against Adversarial Examples,10.1609/aaai.v36i8.20829,,2022
+284,10,17,crossref,Robust noise-correction recursive least square method for parameter identification of equivalent circuit model in battery management system using Bayes’ theorem-based preprocessing technique,10.1007/s00202-024-02371-2,,2024
+285,10,18,crossref,Bayes’ Theorem,10.1061/9780784414637.ch08,,2017
+286,10,19,crossref,"Fundamentals I: Bayes' Theorem, Knowledge Distributions, Prediction",10.1201/9781439800102-2,,2021
+287,10,20,crossref,Binary Damage Classification in SHM Using Possibility Distributions,10.1061/9780784413609.018,,2014
+288,10,22,crossref,Bayes' Theorem,10.1007/springerreference_81597,,None
+289,10,23,crossref,The optimal eigenvalue count in Aubry's spectral sphere theorem for dimensions at least four,10.33774/coe-2026-cbqgw-v2,,2026
+290,10,25,crossref,Reconciling risk-based and storyline attribution with Bayes theorem,10.5194/egusphere-egu24-11126,,2025
+291,10,30,crossref,"Leveraging regularization, projections and elliptical distributions in optimal transport",10.70675/f44aa0c7z9d28z40ecz9ee4z7fbb8d6ab58e,,None
+292,11,1,crossref,Non-Negative Decomposition of Multivariate Information: From Minimum to Blackwell-Specific Information,10.3390/e26050424,,2024
+293,11,2,crossref,The minimum entropy $$\mathcal{H}_\infty$$ control problem,10.1007/bfb0008864,,None
+294,11,3,crossref,AN ADAPTIVE INFORMATION TRANSMISSION SYSTEM EMPLOYING MINIMUM REDUNDANCY WORD CODES,10.21236/ad0404463,,1963
+295,11,4,crossref,The minimum entropy $$\mathcal{H}_\infty$$ distance problem,10.1007/bfb0008865,,None
+296,11,5,crossref,Greedy additive approximation algorithms for minimum-entropy coupling problem,10.1109/isit.2019.8849717,,2019
+297,11,6,crossref,Minimum Entropy Coupling with Bottleneck,10.52202/079017-1906,,2024
+298,11,7,crossref,A Tighter Approximation Guarantee for Greedy Minimum Entropy Coupling,10.1109/isit50566.2022.9834675,,2022
+299,11,8,crossref,Earth-moving machinery and interchangeable equipment - Minimum technical information for coupling,10.3403/30512742,,None
+300,11,10,crossref,Short Term Electrical Load Forecasting Using Mutual Information Based Feature Selection with Generalized Minimum-Redundancy and Maximum-Relevance Criteria,10.3390/e18090330,,2016
+301,11,11,crossref,Non-Negative Decomposition of Multivariate Information: from Minimum to Blackwell Specific Information,10.20944/preprints202403.0285.v2,,2024
+302,11,12,crossref,Non-Negative Decomposition of Multivariate Information: From Minimum to Blackwell Specific Information,10.20944/preprints202403.0285.v1,,2024
+303,11,13,crossref,Efficient Algorithms for Searching the Minimum Information Partition in Integrated Information Theory,10.3390/e20030173,,2018
+304,11,14,crossref,"Reporting standards 1. Minimum Information About a Proteomics Experiment guidlines and parameters (GIL160, GIL167).",10.7554/elife.18312.022,,None
+305,11,15,crossref,Introduction,10.1007/bfb0008862,,None
+306,11,16,crossref,The complexity of minimum redundancy coding,10.1109/isit.2000.866671,,None
+307,11,17,crossref,From Minimum Entropy Production Principle To Minimum Information Loss With Elliptic Type Quasilinear PDEs,10.1063/1.1751370,,2004
+308,11,18,crossref,The entropy of a system,10.1007/bfb0008863,,None
+309,11,19,crossref,"Reporting standards 2. Minimum Information About a Proteomics Experiment guidlines and parameters (GIL1467, GIL1649, GIL1651).",10.7554/elife.18312.023,,None
+310,11,20,crossref,Entropic Causality and Greedy Minimum Entropy Coupling,10.1109/isit.2017.8006772,,2017
+311,11,21,crossref,Graphs with minimum degree-entropy,10.1016/j.ins.2024.120629,,2024
+312,11,22,crossref,Tight bounds on minimum maximum pointwise redundancy,10.1109/isit.2008.4595328,,2008
+313,11,23,crossref,Principle of Minimum Discrimination Information and Replica Dynamics,10.3390/e12071673,,2010
+314,11,24,crossref,Partitions with minimum entropy of regions in 2,10.1016/s0020-0190(97)00103-8,,1997
+315,11,25,crossref,Sequential fusion filtering based on minimum error entropy criterion,10.1016/j.inffus.2023.102193,,2024
+316,11,26,crossref,Minimum redundancy zero-error source coding with side information,10.1109/isit.2001.936145,,None
+317,11,27,crossref,Derivation of regression formulae using the minimum cross-entropy principle,10.1016/0020-0255(82)90018-4,,1982
+318,11,28,crossref,Minimum-Information-Entropy-Based Control Performance Assessment,10.3390/e15030943,,2013
+319,11,29,crossref,Minimum Entropy H∞ Control,10.1007/bfb0008861,,1990
+320,11,30,crossref,Partial Information Decomposition: Redundancy as Information Bottleneck,10.3390/e26070546,,2024
+321,12,1,crossref,Privacy-Utility Tradeoff for Hypothesis Testing Over a Noisy Channel,10.1109/tifs.2021.3087357,,2021
+322,12,2,crossref,Measured Hockey-Stick Divergence and Its Applications to Quantum Pufferfish Privacy,10.1109/isit63088.2025.11195501,,2025
+323,12,3,crossref,The Team ROC Curve In A Binary Hypothesis Testing Environment,10.23919/acc.1992.4792519,,1992
+324,12,4,crossref,"Ready to ROC? A Tutorial on Simulation-Based Power Analyses for Null Hypothesis Significance, Minimum-Effect, and Equivalence Testing for ROC Curve Analyses",10.31234/osf.io/sq7m3,,2024
+325,12,5,crossref,"An (ε, δ)-Differential Privacy Analysis of Adaptive Noise Calibration via Hockey-Stick Divergence",10.65520/erciyesfen.1968098,,2026
+326,12,6,crossref,Decision Making and the Statistical Properties of the ROC Curve,10.2139/ssrn.3173905,,2018
+327,12,7,crossref,"Figure 3: XGBoost’s ROC curve, DCA curve and calibration curve in the testing set.",10.7717/peerj.16867/fig-3,,None
+328,12,8,crossref,ROC curve estimation and hypothesis testing: applications to breast cancer detection,10.1016/0031-3203(82)90077-2,,1982
+329,12,9,crossref,Figure 20: ROC curve of the testing set.,10.7717/peerjcs.2052/fig-20,,None
+330,12,10,crossref,Privacy-utility tradeoff under statistical uncertainty,10.1109/allerton.2013.6736724,,2013
+331,12,11,crossref,The Hockey Stick Phillips Curve and the Effective Lower Bound,10.2139/ssrn.4025686,,2022
+332,12,12,crossref,Non-Stochastic Hypothesis Testing with Application to Privacy Against Hypothesis-Testing Adversaries,10.1109/cdc40024.2019.9029652,,2019
+333,12,13,crossref,Research a New Tradeoff Method Between Privacy and Utility in Differential privacy,10.21203/rs.3.rs-579007/v1,,2021
+334,12,14,crossref,"Ready to ROC? A tutorial on simulation-based power analyses for null hypothesis significance, minimum-effect, and equivalence testing for ROC curve analyses",10.3758/s13428-025-02646-x,,2025
+335,12,15,crossref,Figure 3: ROC curve for the training and testing datasets.,10.7717/peerj.7990/fig-3,,None
+336,12,16,crossref,No hockey stick curve for biometrics,10.1016/s0969-4765(09)70105-5,,2009
+337,12,17,crossref,Weighted ROC Curve in Cost Space: Extending AUC to Cost-Sensitive Learning,10.52202/075280-0760,,2023
+338,12,18,crossref,Using Treatment-tradeoff Preferences to Select Diagnostic Strategies,10.1177/0272989x9301300206,,1993
+339,12,19,crossref,Statistical hypothesis testing,10.1002/9781118762585.ch1,,2014
+340,12,20,crossref,Quantum Privacy and Hypothesis-Testing,10.1109/cdc49753.2023.10384192,,2023
+341,12,21,crossref,Figure 10: BCD with decision tree classifier: ROC curve and confusion matrix.,10.7717/peerj-cs.390/fig-10,,None
+342,12,22,crossref,Cost-sensitive Approach for improving AUC-ROC Curve of Software Defect Prediction,10.1109/isitia63062.2024.10668184,,2024
+343,12,23,crossref,Differential Privacy and the Risk-Utility Tradeoff for Multi-dimensional Contingency Tables,10.1007/978-3-642-15838-4_17,,2010
+344,12,24,crossref,Optimizing Federated Learning with Local Differential Privacy: A Game-Theoretic Approach for Privacy-Utility Tradeoff,10.2139/ssrn.4862090,,2024
+345,12,25,crossref,The team ROC curve in a binary hypothesis testing environment,10.1109/7.366296,,1995
+346,12,26,crossref,Receiver Operating Characteristic (ROC) Curve,10.4135/9781412971980.n278,,2009
+347,12,27,crossref,A semiparametric hypothesis testing procedure for the ROC curve area under a density ratio model,10.1016/j.csda.2005.02.001,,2006
+348,12,28,crossref,Figure 9: ROC curve analysis for infected and non-infected samples in the testing graph.,10.7717/peerj-cs.1333/fig-9,,None
+349,12,29,crossref,Points of the Local Optimal Privacy Utility Tradeoff,10.2139/ssrn.5164568,,2025
+350,12,30,crossref,Figure 7: Receiver operating characteristic (ROC) curve comparing the three models on the testing dataset.,10.7717/peerj-cs.1147/fig-7,,None

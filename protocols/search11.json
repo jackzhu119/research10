@@ -1,0 +1,77 @@
+{
+ "date_utc": "2026-12-22",
+ "queries": [
+  {
+   "engine": "crossref",
+   "query": "Comparison of experiments Blackwell equivalent comparisons binary experiment conditional Bayes risk ROC",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Blackwell minimum experiment convex order binary likelihood ratio ROC Zonotope lattice information measure",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Principal partition decomposition of bipartite matching problems ratios balanced flow parametric max flow lexicographic optimal base polymatroid Fujishige",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Fulkerson equitable bipartite network decompositions ratio network flow balanced server loads decomposition density",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "ratio balanced flows fair division bipartite graphs market clearing Darboux principal sequence network",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "log loss adversarial classification optimal transport least favorable distributions adversarial surrogate risk game Frank Niles Weed",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "adversarial classification optimal transport minimizing Bayes risk logistic loss abstention privacy graph entropy",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "graph entropy conditional entropy bipartite graph perfect graph minimum vertex cover Korner weighted decomposition",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "conditional graph entropy bipartite graph algorithm K\u00f6rner Simonyi merging local ratio entropy",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "minimum mutual information max entropy conditional unknown joint distribution labels coarsened data transportation polytope",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Strassen theorem adversarial risk optimal transport robust classification binary least favorable distributions Bayes",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "minimum entropy coupling minimum information experiment shared information redundancy union information Blackwell",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "statistical decision garbling cost sensitive privacy utility tradeoff ROC curve hypothesis testing hockey stick divergence",
+   "results": 30
+  }
+ ],
+ "purpose": "Targeted mathematical precedents. No attribution of priority based on search absence.",
+ "limits": {
+  "crossref": 30,
+  "epmc": 100
+ },
+ "raw": 390,
+ "unique": 351
+}
