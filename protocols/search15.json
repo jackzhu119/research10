@@ -1,0 +1,109 @@
+{
+ "date_utc": "2026-12-22",
+ "purpose": "Focused prior evidence and counterexamples, without priority or completeness claims",
+ "queries": [
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"spectral leakage\" OR \"nonperiodic signals\" OR \"leakage bias\") AND (\"Brownian motion\" OR \"random walk\" OR \"aperiodic\" OR EEG))",
+   "returned": 7
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((EEG OR MEG) AND (\"temporal leakage\" OR \"prior information\" OR \"stimulus order\") AND (decoding OR trial OR classifier))",
+   "returned": 27
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((EEG OR MEG) AND (clock OR synchronization) AND (triggers OR \"event markers\") AND (drift OR hardware))",
+   "returned": 4
+  },
+  {
+   "engine": "crossref",
+   "text": "optimal recovery linear functionals Hilbert space ellipsoid partial observations uncertainty set spectral approximation minimum norm interpolants",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "discrete Fourier transform random walk rank one Fourier coefficients Brownian bridge exact periodogram spectral densities Welch",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "Brownian single trajectory power spectrum time series DFT exact finite sample Fourier coefficient correlations rank one bias",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "time series power spectrum Fourier leakage correction red noise end matching bridge detrending nonstationary fBm",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "finite duration short time signal filter ideal bandpass minimum mean square error extrapolation Karhunen Loeve Slepian discrete prolate",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "Fourier series spectral leakage trend correction phase wrapping periodic plus smooth signals periodic extension derivative mismatch",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "periodogram estimation first differencing prewhitening postcoloring nonstationary random walk taper bias low frequency leakage",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "interval matching independent timestamp streams alignment cross clocks affine timestamps quantization bounds unknown labels",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "geometric pattern matching one dimensional point sets affine independent unknown clock drift data log time synchronization",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "linear programming clock synchronization offset skew deterministic worst case bounded timestamps round-trip error",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "brain-computer interface information leakage randomized stimuli sequence prediction decoding EEG trial order without replacement",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "minimum norm interpolation discrete Fourier samples periodic spline optimal recovery Fourier image deblurring Sobolev spaces",
+   "returned": 30
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"optimal recovery\" AND all:\"Hilbert\" AND (all:\"linear\" OR all:\"ellipsoid\"))",
+   "returned": 16
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"spectral leakage\" AND (all:\"Brownian motion\" OR all:\"periodogram\" OR all:\"trend\" OR all:\"aperiodic\"))",
+   "returned": 9
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"spectral density\" AND all:\"Brownian motion\" AND all:\"trajectory\" AND (all:\"Fourier\" OR all:\"single\"))",
+   "returned": 7
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"synchronization\" AND (all:\"clock drift\" OR all:\"clock skew\") AND (all:\"timestamp\" OR all:\"event data\"))",
+   "returned": 14
+  }
+ ],
+ "limits": {
+  "arxiv": 55,
+  "epmc": 100,
+  "crossref": 30
+ },
+ "key": "first exact title, then lowercase DOI when available",
+ "raw": 444,
+ "unique": 423
+}
