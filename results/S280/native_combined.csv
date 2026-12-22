@@ -1,0 +1,7 @@
+study,g,K,files,people,triggers,marker11,marker12,marker13,framed,strict,ten_permutations,usable,other,extra15,extra_digit,different,constant_persons,all_commands,within,across,equalPairs,crossPairs,adjacent,boundaries,first_target,previous_in_1,previous_in_2,previous_in_3,previous_in_4
+all_valid,DL,4,15,15,33785,750,750,750,750,700,750,750,735,0,735,750,0,15,0,0,0,0,0,6750,750,0,3339,1701,1710
+strict,DL,4,15,15,33785,750,750,750,750,700,750,700,735,0,735,700,0,14,0,0,0,0,0,6300,700,0,3111,1599,1590
+all_valid,EL,4,15,15,32999,749,750,750,749,749,749,749,43,0,41,749,0,15,0,0,0,0,0,6741,749,0,3334,1722,1685
+strict,EL,4,15,15,32999,749,750,750,749,749,749,749,43,0,41,749,0,15,0,0,0,0,0,6741,749,0,3334,1722,1685
+all_valid,TV,4,1,1,2200,50,50,50,50,50,50,50,0,0,0,50,0,1,0,0,0,0,0,450,50,0,224,121,105
+strict,TV,4,1,1,2200,50,50,50,50,50,50,50,0,0,0,50,0,1,0,0,0,0,0,450,50,0,224,121,105
