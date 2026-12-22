@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S190",
+ "date_utc":"2026-12-22",
+ "question":"Can passband correspondence reconcile very low whole-spectrum correlations of MATLAB vs EDF? Do the shared payloads link to a particular native array?",
+ "pilot":"S189 exposed aggregate raw correlations. Inspected the first eight spaced channels on records 1,41,49,52,71,72,73,80,118,195,240. High median 4-30 Hz magnitude-squared coherence on nine, low on the two sub-10 records. Low at 40-100 Hz. Pilot indices are descriptive, no signal classifier has been tested.",
+ "frozen":"All 240 records and all 32 channels, Welch magnitude-squared coherence at fs 500, 1000-sample periodic Hann, 50% overlap, segment constant detrend. Remove first 4 s and last 1 s of unpadded material, no temporal shift. Report medians and means 4 to 30 Hz and 40 to 100 Hz inclusive. Compare each native run to its namesake EDF and to the following native run's EDF within the same person, wrapping at eight. Countercheck the known repeated EDF against all nine native files and all eight files of the event-conflict person. Report with and without pilot records. Distinguish correspondence from unknown filtering or physiological validity. No EDF enters any subsequent scientific model."
+}
