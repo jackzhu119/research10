@@ -1,0 +1,22 @@
+{
+ "date_utc": "2026-12-22",
+ "service": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+ "request": {
+  "queryString": "(REF:\"27849545\" OR \"doc.ml.tu-berlin.de/hBCI\" OR \"Open Access Dataset for EEG+NIRS Single-Trial Classification\") AND (\"cue\" OR \"arrow\") AND OPEN_ACCESS:Y",
+  "resultType": "lite",
+  "cursorMark": "*",
+  "pageSize": 80,
+  "sort": "",
+  "synonym": false
+ },
+ "hits": 26,
+ "returned": 26,
+ "reviewed": [
+  "PMC9869134",
+  "PMC5829061",
+  "PMC7080269",
+  "PMC12526594",
+  "PMC12938437"
+ ],
+ "scope": "Targeted full text check for the provenance of Shin task timing, not a systematic search."
+}

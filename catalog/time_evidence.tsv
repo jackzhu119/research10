@@ -1,0 +1,7 @@
+access_utc	source	scope	verification	limit
+2026-12-22	10.1109/TNSRE.2016.2628057	Europe PMC DOI single record PMID 27849545, OpenAlex W2552578398, Crossref DOI	Verified identity and journal metadata	Publisher full text inaccessible via attempted routes, metadata alone gives no sample-zero reference
+2026-12-22	https://doc.ml.tu-berlin.de/hBCI/	Author site identifies 29 and two tasks	Matches archive, individual license assent page not submitted	No presentation-log proof
+2026-12-22	https://api.github.com/repos/NeuroTechX/moabb/git/blobs/0fd3ef58bd67a4eb630a760077971b1fac7cafb5	GitHub contents file blob 0fd3ef58bd67a4eb630a760077971b1fac7cafb5	Source lines 207-222 on samples, 307-346 on ordered pairs and cue sequence, 649-676 on arithmetic	Blob is a file id, not a commit. Description is a protocol account, not the physical display clock
+2026-12-22	PMC9869134	Europe PMC fullTextXML	Arrow two seconds before cross, then ten-second interval	Secondary study
+2026-12-22	PMC12938437	Europe PMC fullTextXML	First dataset uses 2 s cue, 10 s task and 15-17 s rest	Secondary study
+2026-12-22	PMC5829061,PMC7080269,PMC12526594	Europe PMC fullTextXML	Related paradigms checked	No matching direct timestamp definition used
