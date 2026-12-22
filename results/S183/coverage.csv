@@ -1,0 +1,9 @@
+library,mode,signal,covered,people,templates_min,templates_max,earliest_failure
+first,empirical,pre,9,9,4,4,
+first,empirical,task,9,9,4,4,
+first,unique,pre,9,9,4,4,
+first,unique,task,9,9,4,4,
+others,empirical,pre,9,9,3,4,
+others,empirical,task,9,9,3,4,
+others,unique,pre,9,9,3,4,
+others,unique,task,9,9,3,4,
