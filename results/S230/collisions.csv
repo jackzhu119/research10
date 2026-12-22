@@ -1,0 +1,7 @@
+target,group,epochs,people,sessions,both,own_same_tick,different_exact_tick,mutual_other,same_row,median_cos0,median_cos1,links_to_reference,links_to_questioned
+native_any,questioned,40,1,1,5,0,5,1,5,0.3303299724488324,0.25911737540861834,5,0
+native_any,reference,40,1,1,3,3,0,0,0,,,0,0
+native_any,remaining,6436,14,117,4952,4949,0,0,0,,,0,0
+preparation_other,questioned,40,1,1,40,0,40,40,40,0.8641557286938428,0.8432207805282794,40,0
+preparation_other,reference,40,1,1,40,0,40,40,40,0.8641557286938428,0.8432207805282794,0,40
+preparation_other,remaining,6436,14,117,35,0,0,0,0,,,0,0
