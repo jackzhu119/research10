@@ -1,0 +1,4 @@
+source	identifier	evidence	scope
+Dreyer et al.	10.1038/s41597-023-02445-z	PMC10480224 methods define acquisition and feedback runs and OpenViBE 2.1.0 or 2.2.0	Study context
+Dreyer et al.	10.5281/zenodo.8089820	2-acquisition.xml 455-476 and 7-online.xml 519-540 set 20, left then right. mi-bci-graz-stimulator.lua 20-34 prepends both classes then performs 20 independent index-pair swap calls with self-swaps allowed	Deposited configuration, not a certification of every historical software run or random source
+Farabbi et al.	10.5281/zenodo.5882500	Publisher metadata describes 20 of each hand in randomized order. S135 event markers 769 and 770	A separate set of observed sequences. Exact generator not verified

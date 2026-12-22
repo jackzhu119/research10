@@ -1,0 +1,20 @@
+[
+  {
+    "name": "BCI Database/OV_Scenarios/2-acquisition.xml",
+    "bytes": 34735,
+    "crc": "b71b63b2",
+    "sha256": "e1f62571307f1bbc132d5b41e1656f6684e9ed705ceaa1044acd1133cec8188e"
+  },
+  {
+    "name": "BCI Database/OV_Scenarios/7-online.xml",
+    "bytes": 75444,
+    "crc": "597aac15",
+    "sha256": "917f5011554e17e57acea1a2f19ce65bc510723a069c932325c04e30ebca6379"
+  },
+  {
+    "name": "BCI Database/OV_Scenarios/scripts/mi-bci-graz-stimulator.lua",
+    "bytes": 2483,
+    "crc": "a49eaaaa",
+    "sha256": "1b9439816869b861aaefe0ab18b4c1e540194f68b50795c5f53e32b649163414"
+  }
+]
