@@ -1,0 +1,19 @@
+node,file,version,modified,license,size,sha256,url
+xwzup,data.csv,1,2023-12-11T18:28:31.598703,CC-By Attribution 4.0 International,1287799,c61323e45317dae4b262e28ed83d922b87b66203650aacd9755dfe95706be257,https://osf.io/download/75wre/
+xwzup,compare_randomness_measures.Rproj,1,2023-12-11T18:30:12.027095,CC-By Attribution 4.0 International,258,912c07a2d7fa9b868ae8773026fa3cb17168cc25989bee8b44a8fd83a2e4057c,https://osf.io/download/ft6xn/
+xwzup,codebook.txt,1,2023-12-11T18:30:12.700271,CC-By Attribution 4.0 International,4069,877eb466fbaff7d404c551aa18578db476495bd77ba22b10b9cbaaf401856549,https://osf.io/download/qy3j6/
+xwzup,compute_all_rand_measures.R,1,2023-12-11T18:30:17.121245,CC-By Attribution 4.0 International,11638,2d86e32c65acd8eb378257968b6b5de713a81d3c4b90646d92b375f9028359c9,https://osf.io/download/bycth/
+xwzup,publication_randomness_measures.Rmd,2,2024-04-30T08:50:50.439768,CC-By Attribution 4.0 International,36525,f7b7620d504f8e1ca04b07b2b7eb23d9753489c07ef1dd3c952efd7729a7ff19,https://osf.io/download/m4b2e/
+xwzup,true_random_sequences.csv,1,2023-12-11T18:30:20.113215,CC-By Attribution 4.0 International,333292,10ece1ef5865b5bd8ba3554e94c33265ff1493e8d2e2b1c71cd6232466e05eca,https://osf.io/download/abrp5/
+xwzup,Readme.txt,1,2023-12-11T18:30:21.604106,CC-By Attribution 4.0 International,1193,1fac1986f9505259742362a329024c00b9ec654542a2861ae17a72ef6bfebc79,https://osf.io/download/6dhg9/
+xwzup,2024 09 02 supplementary material randomness measures corrected.pdf,1,2024-09-03T08:15:19.688270,CC-By Attribution 4.0 International,146246,c447c0abd87a623cfdc98994a9e5f77d8f02f64a1683960b7e13e12d1d5a7d1d,https://osf.io/download/5j23a/
+xwzup,publication_randomness_measures_corrected.Rmd,1,2024-09-03T08:17:50.905754,CC-By Attribution 4.0 International,36752,2b09c7e43cacf85cb8de113579cffd15035d83c56546c20a1a7429918dc3c207,https://osf.io/download/t9647/
+xwzup,2024 09 02 randomness measures corrigendum.pdf,1,2024-09-18T08:13:15.827022,CC-By Attribution 4.0 International,234467,6bd1c53239556e79292e90e4cbb4e7c92c6b3a79f068655deaa92fce96c55425,https://osf.io/download/wvymc/
+sygdu,randomness_modeling.Rproj,1,2023-12-11T18:33:08.949708,CC-By Attribution 4.0 International,258,912c07a2d7fa9b868ae8773026fa3cb17168cc25989bee8b44a8fd83a2e4057c,https://osf.io/download/me38u/
+sygdu,Readme.txt,1,2023-12-11T18:33:11.519958,CC-By Attribution 4.0 International,1488,8e811d1f0abe02bf7e34aa780298c4c0712fa55f6569a69387238ffd822ce036,https://osf.io/download/npm4b/
+sygdu,stan/full_model.stan,2,2024-12-17T12:59:38.185064,CC-By Attribution 4.0 International,4946,e244e7ae6b852f446986d7a96b7956abd38984f1a8adf316dac96988eda77f9b,https://osf.io/download/zp2dg/
+sygdu,stan/repetition_distance_bias.stan,2,2024-12-17T12:59:31.625970,CC-By Attribution 4.0 International,3573,0c647dc5be0fee546efdd242a2a0d2b0edb2701abd73fe92928f93f130d52fb4,https://osf.io/download/vkchd/
+sygdu,stan/simulate_data.stan,1,2023-12-11T18:33:53.997866,CC-By Attribution 4.0 International,2024,7594e4950d55af5cc84b95d38ca754e45ffe00801b428def331511608b51f7c9,https://osf.io/download/u4ycx/
+sygdu,stan/repetition_side_switch_bias.stan,2,2024-12-17T12:59:34.386780,CC-By Attribution 4.0 International,3766,fb5e27d57af368874baa8e3ba8c3cc8c7e5e8a98cdc58d21ab85acb0ee126a69,https://osf.io/download/k9r65/
+sygdu,publication_randomness_modeling.Rmd,4,2025-01-07T11:44:26.664623,CC-By Attribution 4.0 International,50008,adf31870d8b6681c3bf8fef0700a6f8c10752dffb24b673b5aacffdda8bea8a9,https://osf.io/download/gywtz/
+sygdu,Preprint Randomness Modeling.pdf,3,2025-01-15T10:14:37.654457,CC-By Attribution 4.0 International,281086,abfa99587224a3b0ce42e7b9619303996b243f46b68299b9c73bde6f1a3711c0,https://osf.io/download/muw8c/
