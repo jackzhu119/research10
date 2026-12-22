@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S188",
+ "date_utc":"2026-12-22",
+ "question":"Does the Yang v4 source have duplicate EEG across run and participant labels? Can the original time axis support correspondence checks?",
+ "exposure":"NEMAR nm001650 v1.0.0 describes a single omission in sub-10, 239 converted EDF paths but manifest shows 232 distinct signal hashes (sub-09 run 08 and the 7 retained sub-10 rows share a hash). S187 matched 240 original event tables across which 31 distinct orders occur. The event levels JSON is malformed, the numeric action columns are well-defined and agree within each triple. Raw source versions not yet opened. Study unrelated to SHU Yang dataset.",
+ "plan":"Retrieve and verify the original Figshare 33173546 v4 edffile.zip by publisher MD5 and ZIP CRC, no public redistribution. Compare each EDF header, channel layout, whole member, and signal bytes stripped of EDF headers with the NEMAR manifest after only documented date replacement. Retrieve independent mirrored witnesses where this does not match. Check signal consistency across different event tables, participant boundaries, temporal coverage, instruction and class conflicts for all duplicate families. Look for independent source variants first, retain original files privately and report any ambiguity. Avoid identifying any person or attributing an error to an individual.",
+ "outcome":"If verified across participant identifiers, remove every implicated person before any primary training irrespective of which record came first. If the date field is the only difference and data are unique, retain. Use only verified complete chronological windows. No gait or fine-hand EEG result here."
+}
