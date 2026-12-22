@@ -1,0 +1,5 @@
+{
+ "experiment_id":"R10-S270-audit",
+ "exposure":"After primary matching. Two failed matches in people 10 and 17 were found in blocks with nonconstant coordinate excursions to the same stable grid point, both after an outward timeout. This supplement is explicitly post hoc, not the original registration. The main waveform/anticipation tests keep the original extraction and missing markers.",
+ "revision":"Independently retain every move away from any exact grid point followed by settlement on any grid point, including the same point. Compare the full ordinal mapping with all previous accepted starts and stops before including the two loop endpoints in a secondary direction audit. Do not change primary windows. Check link between noncenter starts and previous timeout. Report endpoint and first-to-last change separately. Raw coordinate signs do not establish cardinal direction conventions."
+}
