@@ -9,13 +9,13 @@ from transfer_audit import extract,jobs
 from stats_common import describe,holm
 from paired_feedback import Reader,native,votes
 
-def streams(root,ds,p):
+def trajectories(root,ds,p):
     if ds=='Stieger':
         for b in stieger(root/'Stieger-Direct/s119',p):
             a=b.active
             if a.dim>1:continue
             assert np.array_equal(np.nonzero(a.run==1)[0],np.arange(25))
-            yield b.axis,[w[:,0] for w in a.x[:25]],np.array([v[0,0] for v in b.positions[:25]]),750,54.6,a.command[:25]-1
+            yield b.axis,[w[:,0] for w in a.x[:25]],[v[:,0] for v in b.positions[:25]],750,54.6,a.command[:25]-1
     else:
         path,=list((root/'Shin-Original/shin').glob('*.zip'))
         seen=set()
@@ -24,7 +24,11 @@ def streams(root,ds,p):
             seen.add(job[3])
             _,_,_,d,x,L,T,start,_=extract(job)
             if start[1]:continue
-            yield 'Shin',x,np.array([v[0] for v in d.positions]),L,2047.5*.128/T,d.command-1
+            yield 'Shin',x,d.positions,L,2047.5*.128/T,d.command-1
+
+def streams(root,ds,p):
+    for a,x,v,L,s,y in trajectories(root,ds,p):
+        yield a,x,np.array([q[0] for q in v]),L,s,y
 
 def generate(x,d,L,step,anchor):
     r=Reader(x[:2],L,step)
