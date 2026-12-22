@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S233",
+ "date_utc":"2026-12-22",
+ "prior":"Existing S232 hand speed vs bilateral log beta in H (0..1 s after first hit) negative in 15/15. All S232 speed results known. This is post hoc, and does not establish motor origin, velocity sensing, cortical specificity, or causality. The movement derivative and S228 single-site powers are from the same dataset.",
+ "question":"Does the signed bilateral effect generalize to a drift-resistant ordinal prediction and exceed simultaneous spatial, frequency, time-shift and high-band controls?",
+ "method":"Within the S232 primary cohort order trials by raw trial number within run and exact condition. Use consecutive non-overlapping trial pairs (1,2),(3,4)... with no outcome-based exclusion. Given the two bilateral mean log powers, predict smaller horizontal speed in the trial with higher power. Half credit ties. Participant average is the estimator. Same pairs for all methods. Test lateral channels only descriptively. Record both rank and direction. Analyze velocity during hold alone, other speed metrics and all raw runs secondary. Profile potential slow drift and contamination by transition to return in the actual palm path, without changing windows.",
+ "contrasts":"Central beta H accuracy vs .5, vs matched beta frontal H, parietal H, central 8..12 H and 35..45 H, same central beta from A and R. Seven paired two-sided t and exact sign with separate Holm families. 20000 participant resamples. A mere common sign across participants is insufficient to localize. Apply only frozen effects to new participants in new datasets using actual synchronized movement or independent muscle observations."
+}
