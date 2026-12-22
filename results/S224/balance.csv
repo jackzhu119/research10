@@ -1,0 +1,4 @@
+stream,slots,possible_groups,represented,four_rows,complete_labels,permutations,trial_cell_pairs,min_nonempty_cell,max_cell
+raw,7040,1760,1760,1760,1760,1760,512,10,15
+tsv_ordinal,7032,1760,1760,1752,1744,1568,512,4,24
+derivative_by_raw_trial,6720,1760,1735,1569,1569,1569,509,1,15
