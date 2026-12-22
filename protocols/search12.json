@@ -1,0 +1,72 @@
+{
+ "date_utc": "2026-12-22",
+ "queries": [
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(\"beta rebound\" OR \"beta synchronization\" OR \"postmovement beta\" OR \"post-movement beta\") AND TITLE_ABS:(\"motor imagery\" OR \"brain computer interface\") AND TITLE_ABS:(classification OR decoding OR discrimination OR classifier OR BCI)",
+   "results": 8
+  },
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(\"beta rebound\" OR \"beta desynchronization\" OR \"postmovement beta\") AND TITLE_ABS:(\"motor imagery\" AND \"motor execution\")",
+   "results": 5
+  },
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(\"motor imagery\" AND (EEG OR BCI)) AND TITLE_ABS:(\"eye tracking\" OR \"gaze\" OR oculomotor) AND TITLE_ABS:(decoding OR classification OR dataset OR confounds OR artifacts)",
+   "results": 10
+  },
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(\"motor imagery\" OR \"motor execution\") AND TITLE_ABS:(dataset OR database) AND TITLE_ABS:(electroencephalography OR EEG) AND TITLE_ABS:(\"self-paced\" OR \"eye tracking\" OR \"both hands\" OR \"auditory cues\" OR \"cue modality\")",
+   "results": 5
+  },
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(\"beta rebound\" OR \"beta synchronization\") AND TITLE_ABS:(ocular OR \"eye movements\" OR saccades OR \"muscle activity\" OR \"movement artifacts\")",
+   "results": 2
+  },
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(randomization AND (\"permuted blocks\" OR \"block randomization\") AND (predictability OR guessing OR prediction OR leakage))",
+   "results": 39
+  },
+  {
+   "engine": "crossref",
+   "query": "EEG motor imagery beta rebound post movement classification ERD and ERS combined ratio laterality features hand brain-computer interface",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "BCI EEG time contrast spatial asymmetry bilateral beta rebound classification combining imagery desynchronization synchronization training free decoding",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "motor imagery EEG gaze eye tracking confounds BCI task cue left right datasets eye movements decoding class bias",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "causal effects sequential randomization repeated within subject lag effects randomized treatments blocks treatment carryover impulse response inference EEG",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "EEG decoding temporal confounds previous trials stimulus order balanced blocks leakage counterbalancing carryover bias brain computer interface",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "sequentially predicting randomized treatment allocations finite balanced blocks with noisy prior assignments blinding selection bias",
+   "results": 30
+  }
+ ],
+ "purpose": "Targeted prior-art and open data search. No attribution of priority from absent hits.",
+ "limits": {
+  "crossref": 30,
+  "epmc": 100
+ },
+ "raw": 249,
+ "unique": 242
+}

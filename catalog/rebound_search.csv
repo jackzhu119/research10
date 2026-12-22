@@ -1,0 +1,243 @@
+n,index,rank,engine,title,doi,pmc,year
+0,0,1,epmc,BCI-Based Control for Ankle Exoskeleton T-FLEX: Comparison of Visual and Haptic Stimuli with Stroke Survivors.,10.3390/s21196431,PMC8512904,2021
+1,0,2,epmc,Intelligent Classification Technique of Hand Motor Imagery Using EEG Beta Rebound Follow-Up Pattern.,10.3390/bios12060384,PMC9221354,2022
+2,0,3,epmc,EEG-based classification of imaginary left and right foot movements using beta rebound.,10.1016/j.clinph.2013.05.006,,2013
+3,0,4,epmc,Fast set-up asynchronous brain-switch based on detection of foot motor imagery in 1-channel EEG.,10.1007/s11517-009-0572-7,,2010
+4,0,5,epmc,Combining ERD and ERS features to create a system-paced BCI.,10.1016/j.jneumeth.2013.03.026,,2013
+5,0,6,epmc,Combined motor imagery and SSVEP based BCI control of a 2 DoF artificial upper limb.,10.1007/s11517-011-0750-2,,2011
+6,0,7,epmc,"Could the beta rebound in the EEG be suitable to realize a ""brain switch""?",10.1016/j.clinph.2008.09.027,,2009
+7,0,8,epmc,Factors of Influence on the Performance of a Short-Latency Non-Invasive Brain Switch: Evidence in Healthy Individuals and Implication for Motor Function Rehabilitation.,10.3389/fnins.2015.00527,PMC4720791,2015
+8,1,1,epmc,Neural basis of lower-limb visual feedback therapy: an EEG study in healthy subjects.,10.1186/s12984-024-01408-8,PMC11229246,2024
+9,1,3,epmc,Motor neuroplasticity: A MEG-fMRI study of motor imagery and execution in healthy ageing.,10.1016/j.neuropsychologia.2020.107539,,2020
+10,1,4,epmc,Cue-induced beta rebound during withholding of overt and covert foot movement.,10.1016/j.clinph.2012.01.013,,2012
+11,1,5,epmc,Adaptive Motor Imagery: A Multimodal Study of Immobilization-Induced Brain Plasticity.,10.1093/cercor/bhu287,,2016
+12,2,1,epmc,Bridging cognition and control through passive eye movement integration in motor imagery brain-computer interfaces.,10.3389/fnhum.2026.1849674,PMC13269405,2026
+13,2,2,epmc,"Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms.",10.1038/s41597-025-04861-9,PMC11978869,2025
+14,2,3,epmc,Multimodal brain-computer interface for robotic control: integration of real-time gaze tracking and EEG-based motor imagery.,10.1007/s11517-025-03489-6,,2026
+15,2,4,epmc,Jogging imagery congruent with avatar gait is associated with enhanced avatar ownership during multimodal BCI control.,10.1088/1741-2552/aea4f5,,2026
+16,2,5,epmc,A shared robot control system combining augmented reality and motor imagery brain-computer interfaces with eye tracking.,10.1088/1741-2552/ad7f8d,,2024
+17,2,6,epmc,A high-performance general computer cursor control scheme based on a hybrid BCI combining motor imagery and eye-tracking.,10.1016/j.isci.2024.110164,PMC11225862,2024
+18,2,7,epmc,Vibration stimulation enhances robustness in teleoperation robot system with EEG and eye-tracking hybrid control.,10.3389/fbioe.2025.1591316,PMC12127733,2025
+19,2,8,epmc,Motion Imagery-BCI Based on EEG and Eye Movement Data Fusion.,10.1109/tnsre.2020.3048422,,2020
+20,2,9,epmc,Towards increasing the number of commands in a hybrid brain-computer interface with combination of gaze and motor imagery.,10.1109/embc.2015.7318410,,2015
+21,2,10,epmc,Improving the performance of an EEG-based motor imagery brain computer interface using task evoked changes in pupil diameter.,10.1371/journal.pone.0121262,PMC4376947,2015
+22,3,1,epmc,Understanding to what extent machine learning models for motor imagery decoding base their predictions on trustworthy neurophysiological markers,10.64898/2026.12.08.770144,,2026
+23,3,3,epmc,Identifying EEG biomarkers of sense of embodiment in virtual reality: insights from spatio-spectral features.,10.3389/fnrgo.2025.1572851,PMC12104197,2025
+24,3,4,epmc,AutoEncoder Filter Bank Common Spatial Patterns to Decode Motor Imagery From EEG.,10.1109/jbhi.2023.3243698,,2023
+25,3,5,epmc,BCI Competition IV - Data Set I: Learning Discriminative Patterns for Self-Paced EEG-Based Motor Imagery Detection.,10.3389/fnins.2012.00007,PMC3272647,2012
+26,4,1,epmc,Phase-specific cortical dynamics and corticomuscular coupling during voluntary cough and deep breathing: an EEG-EMG study.,10.3389/fphys.2026.1955446,PMC13831876,2026
+27,4,2,epmc,"Group Analysis in FieldTrip of Time-Frequency Responses: A Pipeline for Reproducibility at Every Step of Processing, Going From Individual Sensor Space Representations to an Across-Group Source Space Representation.",10.3389/fnins.2018.00261,PMC5938406,2018
+28,5,1,epmc,Impact of reducing aligners' wear schedule from 7-days to 3-days on the predictability of tooth movement and treatment efficiency: a randomized controlled trial.,10.1007/s00784-026-07088-z,,2026
+29,5,2,epmc,"Assessing a biomarker platform for stratifying indeterminate pulmonary nodules, protocol for the SPOT IT randomized trial.",10.1186/s13063-026-09727-y,PMC13334903,2026
+30,5,3,epmc,Assessing allocation bias in stratified clinical trials with multi-component endpoints evaluated using the stratified Wei-Lachin test.,10.1371/journal.pone.0341039,PMC12904587,2026
+31,5,4,epmc,Comparative evaluation of pulpectomy success using 810-nm diode laser and 2.5% sodium hypochlorite for root canal disinfection in primary molars.,10.4103/jisppd.jisppd_384_26,,2026
+32,5,5,epmc,miR-26a-5p and PTEN/PI3K/Akt in PBMCs for severity and prognosis prediction in acute cerebral infarction: a prospective cohort study.,10.3389/fneur.2026.1853608,PMC13864464,2026
+33,5,6,epmc,The impact of block size on treatment imbalance and blinding integrity in randomized clinical trials,10.22541/au.164864872.21024541/v1,,2022
+34,5,7,epmc,Nurse-Led Large Language Model Chatbot for Predicting and Preventing Complications After Coronary Artery Bypass Grafting: Protocol for a Randomized Controlled Trial.,10.2196/103717,PMC13436796,2026
+35,5,8,epmc,"Impact of minimal sufficient balance, minimization, and stratified permuted blocks on bias and power in the estimation of treatment effect in sequential clinical trials with a binary endpoint.",10.1177/09622802211055856,PMC9026574,2022
+36,5,9,epmc,Exploring the Mechanism of Canmei Formula in Preventing and Treating Recurrence of Colorectal Adenoma Based on Data Mining and Algorithm Prediction.,10.1186/s12575-025-00266-5,PMC11786495,2025
+37,5,10,epmc,Characterizing permuted block randomization as a big stick procedure.,10.1016/j.conctc.2016.01.001,PMC5935849,2016
+38,5,11,epmc,Early closure compared to late closure of temporary ileostomy in rectal cancer: a randomized controlled trial study.,10.1007/s00423-023-02934-0,,2023
+39,5,12,epmc,The effect of listening to music during continuous positive airway pressure on agitation levels and compliance of intensive care patients with COVID-19: A randomized controlled trial.,10.1111/nicc.12952,,2024
+40,5,13,epmc,The effectiveness of immediate versus delayed tubal flushing with oil-based contrast in women with unexplained infertility (H2Oil-timing study): study protocol of a randomized controlled trial.,10.1186/s12905-023-02385-1,PMC10164300,2023
+41,5,14,epmc,Evaluation of quality and educational effect of microsurgery videos on YouTube: a randomized controlled trial.,10.1080/2000656x.2021.1990936,,2022
+42,5,15,epmc,Prediction of clinical outcomes of single- and double- bundle anterior cruciate ligament reconstruction techniques using magnetic resonance imaging.,10.14744/tjtes.2020.06565,,2021
+43,5,16,epmc,"Comparative evaluation of an innovative deflectable percutaneous kyphoplasty versus conventional bilateral percutaneous kyphoplasty for osteoporotic vertebral compression fractures: a prospective, randomized and controlled trial.",10.1016/j.spinee.2022.12.012,,2023
+44,5,17,epmc,Mass weighted urn design--A new randomization algorithm for unequal allocations.,10.1016/j.cct.2015.06.008,PMC4522356,2015
+45,5,18,epmc,Impact of Kidney Failure Risk Prediction Clinical Decision Support on Monitoring and Referral in Primary Care Management of CKD: A Randomized Pragmatic Clinical Trial.,10.1016/j.xkme.2022.100493,PMC9293940,2022
+46,5,19,epmc,Generalization of Wei's urn design to unequal allocations in sequential clinical trials.,10.1016/j.conctc.2015.12.007,PMC4747061,2016
+47,5,20,epmc,Wide brick tunnel randomization - an unequal allocation procedure that limits the imbalance in treatment totals.,10.1002/sim.6051,,2014
+48,5,21,epmc,A simplified formula for quantification of the probability of deterministic assignments in permuted block randomization.,10.1016/j.jspi.2010.06.023,PMC2968741,2011
+49,5,22,epmc,The Utility of Diaphragm Ultrasound in Reducing Time to Extubation.,10.1007/s00408-020-00352-3,PMC7222069,2020
+50,5,23,epmc,Evaluating the efficacy and safety of human anti-SARS-CoV-2 convalescent plasma in severely ill adults with COVID-19: A structured summary of a study protocol for a randomized controlled trial.,10.1186/s13063-020-04422-y,PMC7276974,2020
+51,5,24,epmc,"Studies with group treatments required special power calculations, allocation methods, and statistical analyses.",10.1016/j.jclinepi.2011.05.007,,2012
+52,5,25,epmc,Standing Vs Supine; Does it Matter in Cough Stress Testing?,10.1097/spv.0000000000000377,,2017
+53,5,26,epmc,Dismembered Pyeloplasty in Infants 6 Months Old or Younger With and Without External Trans-anastomotic Nephrostent: A Prospective Randomized Study.,10.1016/j.urology.2016.09.024,,2017
+54,5,27,epmc,Effects of weather and climate on the dynamics of animal population time series.,10.1098/rspb.2010.1333,PMC3049023,2011
+55,5,28,epmc,"Efficacy, safety and acceptability of the new pen needle 33G × 4 mm. AGO 01 study.",10.1185/03007995.2014.993025,,2015
+56,5,29,epmc,Quantification methods were developed for selection bias by predictability of allocations with unequal block randomization.,10.1016/j.jclinepi.2005.04.008,,2005
+57,5,30,epmc,Comparison of the effects of inhalation aromatherapy using Damask Rose aroma and the Benson relaxation technique in burn patients: A randomized clinical trial.,10.1016/j.burns.2019.03.001,,2019
+58,5,31,epmc,Balancing treatment allocations by clinician or center in randomized trials allows unacceptable levels of treatment prediction.,10.1111/j.1756-5391.2009.01023.x,,2009
+59,5,32,epmc,"Medication regimen complexity and readmissions after hospitalization for heart failure, acute myocardial infarction, pneumonia, and chronic obstructive pulmonary disease.",10.1177/2050312116632426,PMC4778087,2016
+60,5,33,epmc,Spectrum of microbial etiology of community-acquired pneumonia in hospitalized patients: implications for selection of the population for enrollment in clinical trials.,10.1086/591403,,2008
+61,5,34,epmc,Wrapping of the omental pedicle flap around esophagogastric anastomosis after esophagectomy for esophageal cancer.,10.1016/j.surg.2010.08.005,,2011
+62,5,35,epmc,Use of pedicled omentum in esophagogastric anastomosis for prevention of anastomotic leak.,10.1016/j.athoracsur.2006.05.101,,2006
+63,5,36,epmc,Predicting event times in clinical trials when randomization is masked and blocked.,10.1177/1740774507083390,,2007
+64,5,37,epmc,Five percent albumin for adult burn shock resuscitation: lack of effect on daily multiple organ dysfunction score.,10.1111/j.1537-2995.2005.00667.x,,2006
+65,5,38,epmc,Sequential treatment assignment with balancing for prognostic factors in the controlled clinical trial.,10.2307/2529712,,1975
+66,5,39,epmc,Properties of permuted-block randomization in clinical trials.,10.1016/0197-2456(88)90047-5,,1988
+67,6,1,crossref,Classification of Hand Movement in EEG using ERD/ERS and Multilayer Perceptron,10.5220/0009167007130717,,2020
+68,6,2,crossref,Classification of Motor Imagery Hand Movement Directions from EEG extracted Phase Locking Value features for Brain Computer Interfaces,10.1109/tencon.2019.8929678,,2019
+69,6,4,crossref,EEG Microstate Sequences as Potential Brain-Computer Interface Triggers Derived from Motor Imagery Classification,10.64898/2026.08.18.745436,,2026
+70,6,5,crossref,Mixing hand-crafted and learned features for EEG-based motor imagery classification,10.11606/t.55.2024.tde-10012025-160708,,None
+71,6,6,crossref,Classification of EEG Motor Imagery Using Deep Learning for Brain-Computer Interface Systems,10.20944/preprints202206.0053.v1,,2022
+72,6,7,crossref,Lateralization in Scalp EEG Brain Connectivity During Hand Motor Imagery Can Improve Task Classification for Brain-Computer Interfaces,10.21203/rs.3.rs-8214730/v1,,2025
+73,6,8,crossref,Hand (Motor) Movement Imagery Classification of EEG Using Takagi-Sugeno-Kang Fuzzy-Inference Neural Network,10.15368/theses.2017.62,,None
+74,6,9,crossref,Importance of the Quantitative Change of EEG Theta/Beta Ratio Between Preparation and Motor Imagery: Correlation with the Performance of Classification,10.1109/bci53720.2022.9734884,,2022
+75,6,10,crossref,Subject 8: ERD/ERS organization during Motor Imagery,10.4016/17867.01,,2010
+76,6,11,crossref,Classification of motor imagery for Ear-EEG based brain-computer interface,10.1109/iww-bci.2018.8311517,,2018
+77,6,12,crossref,Subject 7: ERD/ERS organization during Motor Imagery,10.4016/17866.01,,2010
+78,6,13,crossref,Subject 6: ERD/ERS organization during Motor Imagery,10.4016/17864.01,,2010
+79,6,14,crossref,Subject 8: ERD/ERS organization during Motor Imagery,10.4016/17886.01,,2010
+80,6,15,crossref,EEG Signal Processing For Motor Imagery Direction of Hand Movement Using the Brain Computer Interface,10.1109/apwimob59963.2023.10365615,,2023
+81,6,16,crossref,EEG Features Extraction and Classification Methods in Motor Imagery Based Brain Computer Interface,10.1109/icabme47164.2019.8940251,,2019
+82,6,17,crossref,134 ERD/ERS based brain computer interface (BCI): Effects of motor imagery on sensorimotor rhythms,10.1016/s0167-8760(98)90134-9,,1998
+83,6,18,crossref,FBSE-based automated classification of motor imagery EEG signals in brain–computer interface,10.1016/b978-0-323-95439-6.00007-7,,2025
+84,6,19,crossref,Convolutional neural network based features for motor imagery EEG signals classification in brain–computer interface system,10.1007/s42452-020-2378-z,,2020
+85,6,20,crossref,Efficient EEG frequency band selection techniques for a robust motor imagery based brain-computer interface,10.32657/10356/46231,,None
+86,6,21,crossref,Motor Imagery Classification Using Single Channel of EEG in Online Brain-Computer Interface,10.1109/icwr61162.2024.10533373,,2024
+87,6,22,crossref,Features Domains and Classification Algorithms in Motor Imagery Brain Computer Interface,10.1109/eiect58010.2022.00081,,2022
+88,6,23,crossref,Data Augmentation and Feature Extraction Using Deep Learning for Motor Imagery Eeg-Based Brain-Computer Interface Classification,10.2139/ssrn.4013194,,2022
+89,6,24,crossref,Brain Computer Interfaces for Enhancing Motor Imagery Classification Using EEG Signal,10.1109/icon-bciht63907.2024.10882321,,2024
+90,6,25,crossref,Increasing accessibility to a large brain–computer interface dataset: Curation of physionet EEG motor movement/imagery dataset for decoding and classification,10.1016/j.dib.2024.110181,,2024
+91,6,26,crossref,A lightweight EEG decoding method for motor imagery classification in brain-computer interfaces,10.21203/rs.3.rs-11346659/v1,,2026
+92,6,27,crossref,An Unsupervised Deep-Transfer-Learning-Based Motor Imagery EEG Classification Scheme for Brain–Computer Interface,10.3390/s22062241,,2022
+93,6,28,crossref,Object Movement Motor Imagery for EEG based BCI System using Convolutional Neural Networks,10.1109/bci51272.2021.9385319,,2021
+94,6,29,crossref,Pioneering EEG Motor Imagery Classification Through Counterfactual Analysis,10.1109/bci60775.2024.10480506,,2024
+95,6,30,crossref,EEG microstate sequences as potential Brain–Computer Interface triggers derived from motor imagery classification,10.3389/fnhum.2026.1971412,,2026
+96,7,1,crossref,Leakage-audited subject-independent motor-imagery EEG decoding with label-free test-time alignment: a reproducible nested-LOSO benchmark on BCI-IV-2a and PhysioNet,10.2139/ssrn.7197508,,2026
+97,7,2,crossref,Mu-Beta event-related (de)synchronization and EEG classification of left-right foot dorsiflexion kinaesthetic motor imagery for BCI,10.1371/journal.pone.0230184,,2020
+98,7,3,crossref,TSPNet: a time-spatial parallel network for classification of EEG-based multiclass upper limb motor imagery BCI,10.3389/fnins.2023.1303242,,2023
+99,7,4,crossref,Integrating Simultaneous Motor Imagery and Spatial Attention for EEG-BCI Control_supp1-3298957.pdf,10.1109/tbme.2023.3298957/mm1,,None
+100,7,5,crossref,"EEG event-related desynchronization/synchronization during motor imagery, withholding and execution",10.1016/s0013-4694(97)88721-8,,1997
+101,7,7,crossref,Leakage-Free Multi-Model Ensemble Learning for Session-to-Session Motor Imagery EEG Decoding,10.1109/bci69045.2026.11435096,,2026
+102,7,8,crossref,Calibration-free online test-time adaptation for electroencephalography motor imagery decoding,10.1109/bci60775.2024.10480468,,2024
+103,7,9,crossref,Data-efficient hand motor imagery decoding in EEG-BCI by using Morlet wavelets &amp; Common Spatial Pattern algorithms,10.1109/ner.2015.7146782,,2015
+104,7,10,crossref,Real-Time Single-Trial Decoding in a Calibration-Free P300-Based BCI Using a Compact Eight-Channel EEG Configuration,10.1109/bci69045.2026.11435095,,2026
+105,7,11,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v1/review1,,2025
+106,7,12,crossref,Decoding Visual Imagery from EEG Signals using Visual Perception Guided Network Training Method,10.1109/bci53720.2022.9735014,,2022
+107,7,13,crossref,Optimized Time Window Segmentation for Motor Imagery EEG Classification: An Ant Colony Optimization-Based Approach,10.1109/bci65088.2025.10931335,,2025
+108,7,14,crossref,Real-Time BCI Scheme to Assisting Disabled Persons Using Motor Imagery EEG Signal Classification,10.53808/kus.2025.22.01.1204-se,,2025
+109,7,15,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v2/review2,,2026
+110,7,16,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v1/review2,,2025
+111,7,18,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v2/review1,,2025
+112,7,19,crossref,EEG classification for multiclass motor imagery BCI,10.1109/ccdc.2013.6561736,,2013
+113,7,20,crossref,Spatial and spectral features fusion for EEG classification during motor imagery in BCI,10.1109/bhi.2017.7897267,,2017
+114,7,21,crossref,Exploring Multi-Scale Time Group for Common Spatial Pattern Feature Based Motor Imagery Eeg Classification,10.2139/ssrn.4994479,,2024
+115,7,22,crossref,Motor imagery-based EEG signals classification by combining temporal and spatial deep characteristics,10.1108/ijicc-07-2020-0077,,2020
+116,7,23,crossref,Integrating simultaneous motor imagery and spatial attention for EEG-BCI control,10.1101/2023.02.20.529307,,2023
+117,7,24,crossref,Source analysis in motor imagery EEG BCI applications,10.1049/pbhe016e_ch7,,2019
+118,7,25,crossref,Lite-EEGTrans: An Interpretable Real-Time Motor Imagery EEG Denoising and Classification for Embedded Robotic BCI,10.1109/icetci71772.2026.11710695,,2026
+119,7,26,crossref,Classification of Stroke Patients’ Motor Imagery EEG with Autoencoders in BCI-FES Rehabilitation Training System,10.1007/978-3-319-12643-2_25,,2014
+120,7,27,crossref,Neurovisual Mapping: Image-Based EEG Analysis and Classification of Motor Imagery Patterns for BCI Applications,10.53555/ajbr.v27i1s.1797,,2024
+121,7,28,crossref,Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training,10.1109/bci60775.2024.10480476,,2024
+122,7,29,crossref,Classification of Three-Class Motor Imagery EEG Data by Combining Wavelet Packet Decomposition and Common Spatial Pattern,10.1109/ihmsc.2009.55,,2009
+123,8,1,crossref,Combining eye tracking with EEG: Effects of filter settings on EEG for trials containing task relevant eye-movements,10.1101/2020.04.22.054882,,2020
+124,8,2,crossref,Combining Intuitive Gaze-Based Control with EEG-Based Detection of Motor Imagery and Quasi-Movements,10.1145/3715669.3726798,,2025
+125,8,3,crossref,Hybrid approach of SSVEP and EEG-based eye-gaze tracking for enhancing BCI performance,10.1109/bci57258.2023.10078517,,2023
+126,8,4,crossref,"Eye Anatomy, Eye Movements and Vision",10.4018/978-1-61350-098-9.ch002,,None
+127,8,5,crossref,Effect of a Click-Like Feedback on Motor Imagery in EEG-BCI and Eye-Tracking Hybrid Control for Telepresence,10.1109/aim.2018.8452292,,2018
+128,8,6,crossref,"Review for ""Tracking gaze position from EEG: Exploring the possibility of an EEG‐based virtual eye‐tracker""",10.1002/brb3.3205/v2/review1,,2023
+129,8,7,crossref,"Review for ""Tracking gaze position from EEG: Exploring the possibility of an EEG‐based virtual eye‐tracker""",10.1002/brb3.3205/v1/review2,,2022
+130,8,8,crossref,Eye Movements and Attention,10.4018/978-1-61350-098-9.ch011,,None
+131,8,9,crossref,"Review for ""Tracking gaze position from EEG: Exploring the possibility of an EEG‐based virtual eye‐tracker""",10.1002/brb3.3205/v1/review1,,2022
+132,8,10,crossref,"Saccadic Dyskinesia, Other Involuntary Eye Movements, and Gaze Deviations",10.1093/oso/9780195324266.003.0015,,2008
+133,8,11,crossref,Eye gaze as a cue for recognizing intention and coordinating joint action,10.1075/ais.10.02ama,,2018
+134,8,12,crossref,Gaze Decoding with Sensory and Motor Cortical Activity,10.1145/3649902.3655655,,2024
+135,8,13,crossref,"Decision letter for ""Tracking gaze position from EEG: Exploring the possibility of an EEG‐based virtual eye‐tracker""",10.1002/brb3.3205/v2/decision1,,2023
+136,8,14,crossref,"Decision letter for ""Tracking gaze position from EEG: Exploring the possibility of an EEG‐based virtual eye‐tracker""",10.1002/brb3.3205/v1/decision1,,2022
+137,8,15,crossref,Decoding Multi-Class Motor Imagery and Motor Execution Tasks Using Riemannian Geometry Algorithms on Large EEG Datasets,10.3390/s23115051,,2023
+138,8,16,crossref,"Decision letter for ""Tracking gaze position from EEG: Exploring the possibility of an EEG‐based virtual eye‐tracker""",10.1002/brb3.3205/v3/decision1,,2023
+139,8,17,crossref,EEG Signals for Motor Imagery Left and Right Hand Movements Recognition,10.1007/978-981-95-0401-5_8,,2025
+140,8,18,crossref,Indirect gaze estimation from body movements based on relationship between gaze and body movements,10.1145/3588015.3590131,,2023
+141,8,19,crossref,"Triangulating the Reading Brain: Eye Movements, Computational Models, and EEG",10.1007/978-3-319-02868-2_9,,2013
+142,8,20,crossref,Implicit User Calibration for Gaze-tracking Systems Using Saliency Maps Filtered by Eye Movements,10.1145/3588015.3589204,,2023
+143,8,21,crossref,Understanding Eye Movements and Micro-Expressions,10.2174/9798898810153125010004,,2025
+144,8,22,crossref,EEG-based left-hand/right-hand/rest motor imagery task classification,10.1109/informatics57926.2022.10083491,,2022
+145,8,23,crossref,GIMIS: Gaze Input with Motor Imagery Selection,10.1145/3379157.3388932,,2020
+146,8,24,crossref,Bird’s-eye views,10.33612/diss.1473725354,,None
+147,8,25,crossref,The Detection Superiority of Perceived Direct Gaze in Visual Search Task: Evidence from Eye Movements,10.3724/sp.j.1041.2012.00435,,2013
+148,8,26,crossref,Eye movements and motor programming in a Time-To-Contact task,10.1145/1117309.1117339,,2006
+149,8,27,crossref,Eye-Gaze Augmentation in Eye-Tracking Data,10.31219/osf.io/wtpvj,,2024
+150,8,28,crossref,Decoding Engagement in Live Lectures with EEG and Eye-Tracking,10.21428/8e6ba8ef.ae4c8a56,,2026
+151,8,29,crossref,Task-Oriented Semantic Feature Transmission for Robust EEG Motor Imagery Decoding Under Additive White Gaussian Noise,10.20944/preprints202608.1339.v1,,2026
+152,8,30,crossref,Spatio-Temporal Event Selection in Basic Surveillance Tasks using Eye Tracking and EEG,10.1145/2666642.2666645,,2014
+153,9,1,crossref,Regression-Based Causal Inference for Person-Specific Effects in Within-Subject Randomization Designs,10.21203/rs.3.rs-11390517/v1,,2026
+154,9,2,crossref,"Randomization-based, Bayesian inference of causal effects",10.1515/jci-2022-0025,,2023
+155,9,3,crossref,The Effects Caused by Treatments,10.7551/mitpress/14244.003.0005,,2023
+156,9,4,crossref,Identifying and estimating net effects of treatments in sequential causal inference,10.1214/15-ejs1046,,2015
+157,9,5,crossref,Homogeneous Treatment Effects,10.12987/9780300255881-026,,2021
+158,9,6,crossref,Heterogeneous Treatment Effects,10.12987/9780300255881-029,,2021
+159,9,7,crossref,Repeated Observations and the Estimation of Causal Effects,10.1017/cbo9780511804564.009,,2007
+160,9,8,crossref,Repeated Observations and the Estimation of Causal Effects,10.1017/cbo9781107587991.012,,2014
+161,9,9,crossref,Estimating Causal Effects of New Treatments Despite Self-Selection: The Case of Experimental Medical Treatments,10.1515/jci-2018-0019,,2018
+162,9,10,crossref,Bayesian Inference of Causal Effects for an Ordinal Outcome in Randomized Trials,10.1515/jci-2017-0019,,2018
+163,9,11,crossref,Within-Person Variability Score-Based Causal Inference: A Two-Step Estimation for Joint Effects of Time-Varying Treatments,10.1007/s11336-022-09879-1,,2023
+164,9,12,crossref,Neymanian Repeated Sampling Inference in Completely Randomized Experiments,10.1201/9781003484080-4,,2024
+165,9,13,crossref,Randomized experiments with J ( > 2 ) treatment arms,10.1201/9781003048794-5,,2026
+166,9,14,crossref,Randomized graph cluster randomization,10.1515/jci-2022-0014,,2023
+167,9,15,crossref,Erratum to: Within-Person Variability Score-Based Causal Inference: A Two-Step Estimation for Joint Effects of Time-Varying Treatments,10.1007/s11336-022-09890-6,,2023
+168,9,16,crossref,Recovery and inference of causal effects with sequential adjustment for confounding and attrition,10.1515/jci-2024-0009,,2025
+169,9,17,crossref,Repeated measurements designs for a model with self and simple mixed carryover effects,10.1016/s0378-3758(02)00227-6,,2002
+170,9,18,crossref,Causal inference with binary treatments from randomization versus binary treatments from categorization.,10.1037/met0000617,,2026
+171,9,19,crossref,Randomization Inference,10.12987/9780300255881-013,,2021
+172,9,20,crossref,Causal Inference on the Engagement Effects of Athletic Participation from Within-Student Variation,10.2139/ssrn.3803992,,2021
+173,9,21,crossref,RI2by2: Randomization Inference for Treatment Effects on a Binary Outcome,10.32614/cran.package.ri2by2,,2014
+174,9,22,crossref,Estimating Average Treatment Effects Utilizing Fractional Imputation when Confounders are Subject to Missingness,10.1515/jci-2019-0024,,2020
+175,9,23,crossref,The Completely Randomized Experiment and the Fisher Randomization Test,10.1201/9781003484080-3,,2024
+176,9,24,crossref,Completely Randomized Designs with a Single Treatment Factor at Two Levels,10.1201/9781003048794-2,,2026
+177,9,25,crossref,Repeated-sampling inference,10.1007/978-1-4419-7225-5_7,,2010
+178,9,26,crossref,Distal causal excursion effects: modeling long-term effects of time-varying treatments in micro-randomized trials,10.1093/biomtc/ujaf134,,2025
+179,9,27,crossref,Bayesian Inference for Causal Effects: The Role of Randomization,10.1214/aos/1176344064,,1978
+180,9,28,crossref,Crossover designs for comparing test treatments to a control treatment when subject effects are random,10.1016/j.jspi.2009.11.008,,2010
+181,9,29,crossref,Joint evaluation of placebo and treatment effects in cluster randomized trials by causal inference models,10.1016/j.cct.2023.107308,,2023
+182,9,30,crossref,Separating Biological and Choice Effects in Randomized Trials: Completing Causal Inference with β-Identification,10.21203/rs.3.rs-10011930/v1,,2026
+183,10,2,crossref,Decoding EEG–based Workload Levels Using Spatio–temporal Features Under Flight Environment,10.1109/bci60775.2024.10480492,,2024
+184,10,3,crossref,Decoding EEG Signals Both During and After Offset of Small and Short-Time Visual Target Stimulus,10.1109/bci60775.2024.10480496,,2024
+185,10,4,crossref,Position bias in matching-to-sample tasks,10.17760/d20000988,,None
+186,10,5,crossref,Systematic review: progress in EEG-based speech imagery brain-computer interface decoding and encoding research,10.7717/peerj-cs.2938,,2025
+187,10,6,crossref,Visual Decoding Using a Learnable Wavelet-Based Spatial-Spectral-Temporal EEG Embedding,10.1109/bci65088.2025.10931751,,2025
+188,10,7,crossref,EEG-Transformer: Self-attention from Transformer Architecture for Decoding EEG of Imagined Speech,10.1109/bci53720.2022.9735124,,2022
+189,10,8,crossref,Confidence-Aware Neural Decoding of Overt Speech from EEG: Toward Robust Brain–Computer Interfaces,10.1109/bci69045.2026.11435059,,2026
+190,10,9,crossref,Supplemental Material for Counterbalancing for Serial Order Carryover Effects in Experimental Condition Orders,10.1037/a0029310.supp,,2012
+191,10,10,crossref,Counterbalancing for serial order carryover effects in experimental condition orders.,10.1037/a0029310,,2012
+192,10,11,crossref,Decoding learning strategies from EEG signals provides generalizable features for decoding decision,10.1109/bci51272.2021.9385334,,2021
+193,10,12,crossref,Randomizing and counterbalancing blocks of trials: A bilingual Stroop task,10.4135/9781036231378.n10,,2022
+194,10,13,crossref,A Leakage-controlled Subject-independent Framework for Decoding Hand Motor Imagery from Low-cost EEG for Brain–computer Interface Neurorehabilitation,10.22266/ijies2026.0630.41,,2026
+195,10,14,crossref,Decoding both intention and learning strategies from EEG signals,10.1109/iww-bci.2019.8737346,,2019
+196,10,15,crossref,Personalized Continual EEG Decoding: Retaining and Transferring Knowledge,10.1109/bci65088.2025.10931666,,2025
+197,10,16,crossref,Post-Stimulus Encoding of Decision Confidence in EEG: Toward a Brain-Computer Interface for Decision Making,10.1101/2022.11.01.514790,,2022
+198,10,17,crossref,Adaptive LDA classifier enhances real-time control of an EEG Brain-computer interface for imagined-speech decoding,10.1101/2023.12.12.571206,,2023
+199,10,18,crossref,EEG-based decoding of declarative memory formation,10.1109/iww-bci.2016.7457460,,2016
+200,10,19,crossref,A protocol for stimulus presentation and EEG recording in an auditory ERP-based brain–computer interface using OpenBCI Cyton,10.1016/j.mex.2026.104285,,2027
+201,10,20,crossref,Neural Oscillations for Encoding and Decoding Declarative Memory using EEG Signals,10.1109/bci48061.2020.9061650,,2020
+202,10,21,crossref,Brain Computer Interface Using P300,10.1201/9781003241386-9,,2022
+203,10,22,crossref,Adaptive LDA Classifier Enhances Real-Time Control of an EEG Brain–Computer Interface for Decoding Imagined Syllables,10.3390/brainsci14030196,,2024
+204,10,23,crossref,EEG-based neural decoding of Intelligence Questions,10.1109/iww-bci.2015.7073025,,2015
+205,10,24,crossref,Spatial Decoding for Gaze Independent Brain–Computer Interface Based on Covert Visual Attention Shift Using Electroencephalography,10.1177/15500594241229187,,2024
+206,10,25,crossref,Decoding Visual Responses based on Deep Neural Networks with Ear-EEG Signals,10.1109/bci48061.2020.9061644,,2020
+207,10,26,crossref,Human-Robot Interaction Using Brain-Computer Interface Based on EEG Signal Decoding,10.1007/978-3-319-43955-6_13,,2016
+208,10,27,crossref,Interpretable Brain-computer Interface for Emotion-aware Thought-to-speech using Eeg Signal Decoding,10.36948/ijfmr.2026.v08i04.86020,,2026
+209,10,28,crossref,Brain-Computer Interface Based on Ear-EEG,10.1109/bci51272.2021.9385299,,2021
+210,10,29,crossref,Real-time Decoding of EEG Gait Intention for Controlling a Lower-limb Exoskeleton System,10.1109/iww-bci.2019.8737311,,2019
+211,10,30,crossref,Decoding of human memory formation with EEG signals using convolutional networks,10.1109/iww-bci.2018.8311487,,2018
+212,11,1,crossref,Disclosure Discretion and Selection Bias in Blinding of Experts,10.1016/b978-0-12-802460-7.00014-0,,2016
+213,11,2,crossref,Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond,10.1093/jrsssa/qnag040,,2026
+214,11,3,crossref,"Fredrik Sävje’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris and Zubizarreta",10.1093/jrsssa/qnag030,,2026
+215,11,4,crossref,"Paul Rosenbaum’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag023,,2026
+216,11,5,crossref,"Tirthankar Dasgupta’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag024,,2026
+217,11,6,crossref,"Joseph Newhouse’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag017,,2026
+218,11,7,crossref,"Maozai Tian’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag021,,2026
+219,11,8,crossref,"Peng Ding’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag018,,2026
+220,11,9,crossref,"Lawrence H. Moulton’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag022,,2026
+221,11,10,crossref,Balanced Allocations,10.1017/cbo9780511813603.015,,2005
+222,11,11,crossref,"Safaa K. Kadhem’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag041,,2026
+223,11,12,crossref,"R. A. Bailey’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris and Zubizarreta",10.1093/jrsssa/qnag025,,2026
+224,11,13,crossref,"Dr Arun Peter Chind’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag015,,2026
+225,11,14,crossref,"Garib Nath Singh’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag020,,2026
+226,11,15,crossref,"Authors’ reply to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag091,,2026
+227,11,16,crossref,"Proposer of the vote of thanks to Chattopadhyay, Morris, and Zubizarreta and contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’",10.1093/jrsssa/qnag029,,2026
+228,11,17,crossref,"Seconder of the vote of thanks to Chattopadhyay, Morris, and Zubizarreta and contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’",10.1093/jrsssa/qnag019,,2026
+229,11,18,crossref,"Donald P. Green and Jonas M. Mikhaeil’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris and Zubizarreta",10.1093/jrsssa/qnag027,,2026
+230,11,19,crossref,"Xiang Li, Yangxinyu Xie, and Weng-Kee Wong’s contribution to the Discussion of ‘Balanced and robust randomized treatment assignments: the finite selection model for the health insurance experiment and beyond’ by Chattopadhyay, Morris, and Zubizarreta",10.1093/jrsssa/qnag016,,2026
+231,11,20,crossref,Preventing Selection Bias in Randomized Trials,10.1002/0470863641.ch5,,2005
+232,11,21,crossref,Detecting Selection Bias in Randomized Trials,10.1002/0470863641.ch6,,2005
+233,11,22,crossref,Managing Selection Bias in Randomized Trials,10.1002/0470863641.ch8,,2005
+234,11,23,crossref,Impact of Selection Bias in Randomized Trials,10.1002/0470863641.ch4,,2005
+235,11,24,crossref,Adjusting for Selection Bias in Randomized Trials,10.1002/0470863641.ch7,,2005
+236,11,25,crossref,Evidence of Selection Bias in Randomized Trials,10.1002/0470863641.ch3,,2005
+237,11,26,crossref,Susceptibility of Randomized Trials to Subversion and Selection Bias,10.1002/0470863641.ch2,,2005
+238,11,27,crossref,Minimizing Bias in Randomized Trials,10.1001/jama.2010.1161,,2010
+239,11,28,crossref,Why Blinding? How Blinding? A Theory of Blinding and Its Application to Institutional Corruption,10.1016/b978-0-12-802460-7.00002-4,,2016
+240,11,29,crossref,Blinding in Biomedical Research,10.1016/b978-0-12-802460-7.00004-8,,2016
+241,11,30,crossref,Incorporating prior beliefs about selection bias into the analysis of randomized trials with missing outcomes,10.1093/biostatistics/4.4.495,,2003
