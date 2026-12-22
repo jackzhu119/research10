@@ -1,0 +1,10 @@
+id	source	checked	relevance_and_boundaries
+267	10.1073/pnas.72.1.20	abstract	Tsiatis on nonidentifiability of latent times from competing risks. A related warning. S200 observes a requested time, not the minimum with its winning cause.
+337	10.1007/bf00569989	title	Kolmogorov and best-possible bounds on sums. Fixed margins and optimal dependence are established problems. Do not infer original probability theory here.
+7	10.1081/sta-120018549	title	Bounds and absolute differences. Title-level lead only, relation of the mathematical claim not verified.
+54	10.1007/978-94-011-5532-8_32	title	Coupling in one dimension. S200 provides the full finite construction for the timed exclusion model.
+323	10.1088/1741-2560/10/2/026014	title	Prior work on problems in reported online BCI rates.
+378	10.1023/a:1024685214655	abstract	BCI control speed, accuracy and nonuniform hit probabilities depend on the controller.
+397	10.1186/1475-925x-12-43	abstract	Performance should be reported both at the BCI control layer and after selection enhancement.
+398	10.1088/1741-2560/11/2/026018	abstract	Direct and simulated alternatives isolate BCI performance limitations.
+404	10.1016/j.cmpb.2024.108332	abstract	False activation risk in lower limb control. The SitStand archive alone cannot quantify all such events.

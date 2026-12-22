@@ -1,0 +1,3 @@
+posture,attempts,complete,min_unrestricted,max_first,min_at_3plus1,min_tv_1,refit_lower,refit_upper,deficit,common,min_latent_ba,motor_upper_s,idle_upper_s,critical_s,held_certificate,person_first_upper_under_half,person_first_lower_above_half
+0,960,909,0,0.946875,0.659375,0.39375,0.2875000000000001,0.5,189,291,0.696875,4.4,4.464,0.144,0.6947916666666666,0,26
+1,960,927,0,0.965625,0.653125,0.375,0.24583333333333335,0.5062500000000001,180,300,0.6875,4.452,4.384,0.176,0.6833333333333333,0,23
