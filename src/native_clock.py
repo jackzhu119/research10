@@ -81,7 +81,9 @@ def extract(base,path,src):
             center[i],signal[i],r=native(x,row.cue,row.move,fs)
             err=np.maximum(err,r)
     assert err[1]<=np.finfo(np.float32).eps
-    use=rows.valid_mat.values
+    accepted=rows.discard.eq(0)&rows.ordered&rows.onehot
+    if "valid_mat" in rows:np.testing.assert_equal(accepted.values,rows.valid_mat.values)
+    use=accepted.values
     assert np.isfinite(pp[use]).all() and np.isfinite(mu[use]).all()
     assert np.isfinite(signal[use]).all()
     time=indices(PHASE,['before','pre','move','reach'])
