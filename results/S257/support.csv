@@ -1,0 +1,4 @@
+pairs_per_witness,queries,words,brute,retained,unique,ambiguous,incompatible,pairs,assigned,uncovered,conflicting,reverse_conflicts,behavior_missing,participant_ok,digit_target,digit_go,covered,previous_confirmed,same,new,disagree,unrecovered_confirmed
+1,12826,12852,164839752,164839752,0,12826,0,12826,0,12826,0,0,12852,0,0,0,0,0,0,0,0,12712
+2,12786,12546,160413156,755962,909,11609,268,12826,1588,11230,0,8,11264,1586,1586,1586,1588,1588,1586,0,2,11124
+3,12746,12240,156011040,734218,12152,16,578,12826,12780,46,0,0,72,12780,12780,12780,12712,12712,12712,68,0,0
