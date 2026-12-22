@@ -84,10 +84,9 @@ def table(mat):
     for k in ['run','trial','discard']:
         assert np.equal(rows[k],np.rint(rows[k])).all()
         rows[k]=rows[k].astype(int)
-    # MAT contains some nearly integral double onsets. Verify discreteness.
+    # Snap only numerical roundoff. A manual onset can be fractional.
     for k in ['cue','move','end']:
-        np.testing.assert_allclose(rows[k],np.rint(rows[k]),rtol=0,atol=1e-7)
-        rows[k]=np.rint(rows[k])
+        rows[k]=np.where(np.abs(rows[k]-np.rint(rows[k]))<1e-7,np.rint(rows[k]),rows[k])
     assert rows.discard.isin([0,1]).all()
     return rows
 
@@ -103,7 +102,9 @@ def summaries(x,t,fs):
 def signals(x,fs,t):
     mean=np.full((len(t),5,len(CH),5),np.nan);power=np.full(mean.shape[:-1],np.nan)
     for i,q in enumerate(t.itertuples()):
-        cue=q.cue-1;move=q.move-1
+        # First sample at or after the possibly fractional one-based onset.
+        # The previous half-second slice ends strictly before that sample.
+        cue=np.ceil(q.cue)-1;move=np.ceil(q.move)-1
         for j,a in enumerate([cue-fs//2,cue,move-fs//2,move,move+fs//2]):
             if not np.isfinite(a) or a<0 or a+fs//2>x.shape[1]:continue
             assert a==int(a)

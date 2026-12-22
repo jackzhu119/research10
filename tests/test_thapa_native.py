@@ -18,5 +18,10 @@ class ThapaTest(unittest.TestCase):
         np.testing.assert_equal(m[0,2,0],np.zeros(5))
         np.testing.assert_equal(m[0,3,0],np.full(5,2))
         self.assertEqual(m[0,1,0,-1],2)
+        y=x.copy()
+        y[0,300]=1
+        w,_=signals(y,250,pd.DataFrame([dict(cue=201,move=301.25)]))
+        self.assertAlmostEqual(w[0,2,0,-1],1/25)
+        self.assertEqual(w[0,3,0,0],2)
         x[CHANNELS.index('EOGR')]=2
         self.assertEqual(summaries(x,0,250)[0][CH.index('HEOG'),1],2)
