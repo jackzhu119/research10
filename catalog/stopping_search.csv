@@ -1,0 +1,419 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,crossref,Partial Identification of Treatment-Effect Distributions with Count-Valued Outcomes,10.3386/w31005,,2023
+1,0,3,crossref,Contaminated Outcomes,10.1007/0-387-21786-x_5,,None
+2,0,4,crossref,Missing Outcomes,10.1007/0-387-21786-x_2,,None
+3,0,5,crossref,Estimates for the Distribution Function of a Sum of Two Random Variables When the Marginal Distributions are Fixed,10.1137/1126086,,1982
+4,0,6,crossref,FréChet-Bounds and Their Applications,10.1007/978-94-011-3466-8_9,,1991
+5,0,7,crossref,A Family of Partial Orderings for Positive Dependence Among Fixed Marginal Bivariate Distributions.,10.1007/978-94-011-3466-8_7,,1991
+6,0,8,crossref,Mnotone Treatment Response,10.1007/0-387-21786-x_9,,None
+7,0,9,crossref,Bounds on the Tail Probability and Absolute Difference Between Two Distributions,10.1081/sta-120018549,,2003
+8,0,10,crossref,Analysis of Treatment Response,10.1007/0-387-21786-x_8,,None
+9,0,11,crossref,Introduction: Partial Identification and Credible Inference,10.1007/0-387-21786-x_1,,None
+10,0,12,crossref,On Fréchet Bounds of Biyariate Distributions,10.1007/978-94-009-4786-3_13,,1987
+11,0,13,crossref,Sharp Bounds on the Largest of some Linear Combinations of Random Variables with Given Marginal Distributions,10.1017/s0269964800001856,,1991
+12,0,14,crossref,Developments on Fréchet-bounds,10.1214/lnms/1215452625,,1996
+13,0,15,crossref,Partial Identification of Probability Distributions,10.1007/b97478,,2003
+14,0,16,crossref,Two New Indices for Measuring the Difference Between Two Probability Distributions,10.32388/abgi6d.2,,2024
+15,0,17,crossref,Sharp bounds for complier average potential outcomes in experiments with noncompliance and incomplete reporting,10.1016/j.spl.2012.11.012,,2013
+16,0,18,crossref,Sharp Bounds on the Absolute Moments of a Sum of Two I.I.D. Random Variables,10.1214/aop/1176993521,,1983
+17,0,19,crossref,Instrumental Variables,10.1007/0-387-21786-x_3,,None
+18,0,20,crossref,"Review of: ""Two New Indices for Measuring the Difference Between Two Probability Distributions""",10.32388/vagfyb,,2024
+19,0,22,crossref,Monotone Instrumental Variables,10.1007/0-387-21786-x_10,,None
+20,0,23,crossref,Response-Based Sampling,10.1007/0-387-21786-x_7,,None
+21,0,24,crossref,The Mixing Problem,10.1007/0-387-21786-x_11,,None
+22,0,25,crossref,A New Index for Measuring the Difference Between Two Probability Distributions,10.32388/abgi6d,,2024
+23,0,26,crossref,Sharp and simple bounds for the raw moments of the binomial and Poisson distributions,10.1016/j.spl.2021.109306,,2022
+24,0,28,crossref,Sharp bounds on DMRL and IMRL classes of life distributions with specified mean,10.1016/j.spl.2016.07.013,,2016
+25,0,29,crossref,"Regressions, Short and Long",10.1007/0-387-21786-x_6,,None
+26,0,30,crossref,SHARP TWO-SIDED BOUNDS FOR DISTRIBUTIONS UNDER A HAZARD RATE CONSTRAINT,10.1017/s0269964809000035,,2008
+27,1,1,crossref,Bounds for optimal stopping values of dependent random variables with given marginals,10.1016/s0167-7152(00)00220-0,,2001
+28,1,3,crossref,Convolutions for Dependent Random Variables,10.1007/978-94-011-3466-8_4,,1991
+29,1,4,crossref,Lower bound estimates for discrete approximations to sums of weakly dependent random variables,10.37190/0208-4147.40.1.2,,2020
+30,1,5,crossref,Probability: Two Random Variables,10.1117/3.898495.ch21,,None
+31,1,6,crossref,WITHDRAWN: Two refinements of the Chernoff bound for the sum of non-identical Bernoulli random variables,10.1016/j.spl.2005.10.037,,2005
+32,1,7,crossref,A note on optimal probability lower bounds for centered random variables,10.4064/cm113-2-5,,2008
+33,1,8,crossref,An Optimal Upper Bound on the Tail Probability for Sums of Random Variables,10.1137/s0040585x97t989635,,2019
+34,1,9,crossref,Measure concentration for Euclidean distance in the case of dependent random variables,10.1214/009117904000000702,,2004
+35,1,11,crossref,Two refinements of the Chernoff bound for the sum of nonidentical Bernoulli random variables,10.1016/j.spl.2008.01.048,,2008
+36,1,12,crossref,The Existence of Probability Measures with Given Marginals,10.1214/aoms/1177700153,,1965
+37,1,13,crossref,A lower bound for the tail probability of partial maxima of dependent random variables and applications,10.1007/s12044-021-00607-w,,2021
+38,1,14,crossref,Maximal inequalities for associated random variables and demimartingales,10.1016/j.spl.2003.10.021,,2004
+39,1,15,crossref,Maximal Inequalities for Dependent Random Variables,10.1007/978-3-319-40519-3_4,,2016
+40,1,16,crossref,A moment maximal inequality for dependent random variables,10.1016/j.spl.2015.07.010,,2015
+41,1,17,crossref,Coupling Random Variables,10.1007/978-3-030-93635-8_21,,2021
+42,1,18,crossref,Optimal Joint Distributions of Several Random Variables with Given Marginals,10.1002/sapm1979612179,,1979
+43,1,19,crossref,The Best Lower Bound Depended on Two Fixed Variables for Jensen's Inequality with Ordered Variables,10.1155/2010/128258,,2010
+44,1,20,crossref,Comparison of portfolios which depend on multivariate Bernoulli random variables with fixed marginals,10.1016/s0167-6687(01)00092-0,,2001
+45,1,21,crossref,On descents after maximal values in samples of discrete random variables,10.1016/j.spl.2015.06.020,,2015
+46,1,22,crossref,Recovering Joint Probability of Discrete Random Variables From Pairwise Marginals,10.1109/tsp.2021.3090960,,2021
+47,1,23,crossref,A Lower Bound for Distributions of Quadratic Forms of Normally Distributed Random Variables,10.1137/1132115,,1988
+48,1,24,crossref,Two and More Random Variables,10.1201/9781315115160-9,,2018
+49,1,25,crossref,Upper Bound Error of Estimated Probability Density Function of the Product of Two Normal Random Variables,10.3390/math13193162,,2025
+50,1,26,crossref,Erratum: Optimal Joint Distributions of Several Random Variables with Given Marginals,10.1002/sapm198062193,,1980
+51,1,27,crossref,Doob's estimate for coherent random variables and maximal operators on trees,10.37190/0208-4147.00132,,2023
+52,1,28,crossref,Maximal Inequalities for Multi-Indexed Sums of Independent Random Variables,10.1007/978-3-662-44388-0_2,,2014
+53,1,29,crossref,Maximal inequalities for averages of i.i.d. and 2-exchangeable random variables,10.1016/s0167-7152(99)00009-7,,1999
+54,2,1,crossref,Optimal Couplings between Onedimensional Distributions,10.1007/978-94-011-5532-8_32,,1997
+55,2,2,crossref,On Optimal Multivariate Couplings,10.1007/978-94-011-5532-8_31,,1997
+56,2,3,crossref,Boundary Distributions with Fixed Marginals,10.1007/978-94-011-5532-8_12,,1997
+57,2,4,crossref,"Copulas, marginals, and joint distributions",10.1214/lnms/1215452620,,1996
+58,2,5,crossref,Proximity of probability measures with common marginals in a finite number of directions,10.1214/lnms/1215452616,,1996
+59,2,6,crossref,Mixtures of multivariate quasi-extremal distributions having given marginals,10.1214/lnms/1215452630,,1996
+60,2,7,crossref,Distributions with logistic marginals and/or conditionals,10.1214/lnms/1215452607,,1996
+61,2,8,crossref,Multivariate Distributions with Fixed Marginals and Correlations,10.1239/jap/1437658619,,2015
+62,2,9,crossref,Bivariate distributions with given marginals and fixed measures of dependence,10.2172/6226743,,1979
+63,2,10,crossref,Distributions with fixed marginals and related topics,10.1214/lnms/1215452598,,1996
+64,2,11,crossref,Extremal Solutions in the Marginal Problem,10.1007/978-94-011-3466-8_10,,1991
+65,2,12,crossref,Stochastic Optimal Transportation Problem,10.1007/978-981-16-1754-6_2,,2021
+66,2,14,crossref,Marginal Problem,10.1007/978-981-16-1754-6_3,,2021
+67,2,15,crossref,On the existence of probability distributions with given marginals,10.4213/tvp277,,2003
+68,2,17,crossref,Existence of Multivariate Distributions with Given Marginals,10.1007/978-94-017-0061-0_24,,2002
+69,2,18,crossref,Advances in Probability Distributions with Given Marginals,10.1007/978-94-011-3466-8,,1991
+70,2,19,crossref,Probabilistic Constrained Programming and Distributions with Given Marginals,10.1007/978-94-011-5532-8_24,,1997
+71,2,20,crossref,Order statistics of variables with given marginal distributions,10.1214/lnms/1215452626,,1996
+72,2,21,crossref,Frechet Classes: The Beginnings,10.1007/978-94-011-3466-8_1,,1991
+73,2,22,crossref,A distribution with given marginals and given regression curve,10.1214/lnms/1215452611,,1996
+74,2,23,crossref,On Bivariate Distributions with Polya-Aeppli or Lüders-Delaporte Marginals,10.1007/978-94-011-5532-8_11,,1997
+75,2,24,crossref,An order-statistics-based method for constructing multivariate distributions with fixed marginals,10.1016/j.jmva.2008.02.019,,2008
+76,2,25,crossref,Extreme points of the convex set of joint probability distributions with fixed marginals,10.1007/s12044-007-0042-9,,2007
+77,2,26,crossref,Thirty Years of Copulas,10.1007/978-94-011-3466-8_2,,1991
+78,2,28,crossref,Indecomposable Marginal Problems,10.1007/978-94-011-3466-8_8,,1991
+79,2,29,crossref,Copulas and Association,10.1007/978-94-011-3466-8_3,,1991
+80,2,30,crossref,Maximum Entropy Distributions with Prescribed Marginals and Normal Score Correlations,10.1007/978-94-011-5532-8_10,,1997
+81,3,1,crossref,Comparison Between Two Partial Likelihood Approaches for the Competing Risks Model with Missing Cause of Failure,10.1007/s10985-004-5638-0,,2005
+82,3,2,crossref,Competing Risks,10.1002/0470011815.b2a03035,,2005
+83,3,3,crossref,"tdROC: Nonparametric Estimation of Time-Dependent ROC, Brier Score, and Survival Difference from Right Censored Time-to-Event Data with or without Competing Risks",10.32614/cran.package.tdroc,,2016
+84,3,4,crossref,Competing Risks: Theory,10.1002/9781118445112.stat05131,,2014
+85,3,5,crossref,MSR48 Estimating Event-Specific Probabilities and Conditional Time-to-Event Distributions from Censored Competing Risks Data,10.1016/j.jval.2022.04.1255,,2022
+86,3,6,crossref,Analyzing semi-competing risks data with missing cause of informative terminal event,10.1002/sim.7161,,2016
+87,3,7,crossref,On the estimation of average treatment effects with right‐censored time to event outcome and competing risks,10.1002/bimj.201800298,,2020
+88,3,8,crossref,Multiple Imputation Methods for Estimating Regression Coefficients in the Competing Risks Model with Missing Cause of Failure,10.1111/j.0006-341x.2001.01191.x,,2001
+89,3,9,crossref,Quantifying and estimating the predictive accuracy for censored time‐to‐event data with competing risks,10.1002/sim.7806,,2018
+90,3,10,crossref,Semiparametric estimators for the regression coefficients in the linear transformation competing risks model with missing cause of failure,10.1093/biomet/92.4.875,,2005
+91,3,11,crossref,Regimes Based on Time-to-Event Outcomes,10.1201/9780429192692-8,,2019
+92,3,12,crossref,Identification of Lagged Duration Dependence in Multiple-Spell Competing Risks Models,10.2139/ssrn.1630254,,2010
+93,3,13,crossref,Comparing cause-specific hazard rates of a competing risks model with censored data,10.1214/lnms/1215452224,,1995
+94,3,14,crossref,Utilizing Propensity Scores to Estimate Causal Treatment Effects with Censored Time-Lagged Data,10.1111/j.0006-341x.2001.01207.x,,2001
+95,3,15,crossref,Estimation of Competing Risks Duration Models with Unobserved Heterogeneity Using hsmlogit,10.2139/ssrn.3114159,,2018
+96,3,16,crossref,OPTIMUM TIME-CENSORED STEP-STRESS FULLY ALT WITH COMPETING RISKS FOR FAILURE,10.1142/9789813141261_0006,,2017
+97,3,17,crossref,Estimating and comparing time‐dependent areas under receiver operating characteristic curves for censored event times with competing risks,10.1002/sim.5958,,2013
+98,3,18,crossref,Nonparametric identification of accelerated failure time competing risks models,10.1920/wp.cem.2010.1410,,2010
+99,3,19,crossref,"tLagPropOdds: Proportional Odds Model with Censored, Time-Lagged Categorical Outcome",10.32614/cran.package.tlagpropodds,,2021
+100,3,20,crossref,Component Reliability Estimation From Partially Masked and Censored System Life Data Under Competing Risks.,10.31390/gradschool_disstheses.7334,,None
+101,3,21,crossref,Dependence Rayleigh competing risks model with generalized censored data,10.23919/jsee.2020.000058,,2020
+102,3,22,crossref,Estimating Subject-Specific Dependent Competing Risk Profile with Censored Event Time Observations,10.1111/j.1541-0420.2010.01456.x,,2010
+103,3,23,crossref,An example of nonldeutifiability in competing risks,10.1080/03461238.1978.10414325,,1978
+104,3,25,crossref,Bias and Its Remedy in Interval-Censored Time-to-Event Applications,10.1201/b12290-20,,2012
+105,3,26,crossref,Composite partial likelihood estimation for length-biased and right-censored data with competing risks,10.1016/j.jmva.2016.04.002,,2016
+106,3,27,crossref,Semiparametric regression on cumulative incidence function with interval-censored competing risks data and missing event types,10.1093/biostatistics/kxaa052,,2021
+107,3,28,crossref,Exact Beta-P Margins for Dependent Competing Risks: Partial Identification and Sensitivity Bounds,10.3390/appliedmath6110196,,2026
+108,3,29,crossref,Estimation of the bivariate cause-specific distribution function with doubly censored competing risks data,10.1016/j.jspi.2011.02.013,,2011
+109,3,30,crossref,Interim Analysis of Censored Data,10.1002/9781118445112.stat04978,,2014
+110,4,1,crossref,Dynamic online target control of SSVEP-based brain–computer interface with multiple commands,10.1016/j.neures.2007.06.410,,2007
+111,4,2,crossref,Hitting the Target,10.1163/2210-7975_hrd-9824-20190016,,None
+112,4,3,crossref,Figure 1. Closed-loop control of a brain-machine interface (BMI) cursor.,10.7554/elife.10015.003,,None
+113,4,4,crossref,Constraints on the spatiotemporal accuracy of interceptive action: effects of target size on hitting a moving target,10.1007/s00221-003-1793-x,,2004
+114,4,5,crossref,Hitting the Target: Determining Appropriate Distance,10.5040/9781718218956.ch-002,,2002
+115,4,6,crossref,Target words selection for a Persian brain-computer-interface-based speller using language model,10.1109/ikt.2016.7777770,,2016
+116,4,7,crossref,Brain Control of a Computer Cursor for Online Target Selection - A Non-Invasive BCI for Continuous Movement Decoding,10.64898/2026.06.23.733968,,2026
+117,4,8,crossref,Target Detection System Based on P300 Brain-Machine Interface: Effect of Frame Rate on Brain Wave and Classification System,10.1109/imcec.2018.8469390,,2018
+118,4,9,crossref,Human control of a flexible object,10.17760/d20385583,,None
+119,4,10,crossref,Image Segmentation-P300 Selector: A Brain–Computer Interface System for Target Selection,10.32604/cmc.2024.049898,,2024
+120,4,11,crossref,Supplemental Information 7: Amplification and target-priming thermal-bias.,10.7717/peerj.20241/supp-7,,None
+121,4,12,crossref,Evaluating Performance of EEG-based Brain-Computer Interface Speller with Dynamic Stopping Criterion,10.1109/orss66051.2025.11121624,,2025
+122,4,13,crossref,Information technology. Small computer system interface (SCSI),10.3403/30479066,,None
+123,4,14,crossref,Hybrid Brain–Computer Interface Techniques for Improved Classification Accuracy and Increased Number of Commands: A Review,10.3389/fnbot.2017.00035,,2017
+124,4,17,crossref,Table 7: Success rate on MNIST (the target protected by FGSM adversarial training).,10.7717/peerj-cs.702/table-7,,None
+125,4,18,crossref,Table 8: Success rate on MNIST (the target protected by PGD adversarial training).,10.7717/peerj-cs.702/table-8,,None
+126,4,19,crossref,A study on information transfer rate by brain-computer interface (BCI) using functional near-infrared spectroscopy (fNIRS),10.1109/iww-bci.2013.6506620,,2013
+127,4,21,crossref,Target-centered Subject Transfer Framework for EEG Data Augmentation,10.1109/bci57258.2023.10078578,,2023
+128,4,22,crossref,Bayesian touch,10.1145/2501988.2502058,,2013
+129,4,23,crossref,A novel paradigm for multiple target selection using a two class brain computer interface,10.1049/cp.2009.1690,,2009
+130,4,24,crossref,Table 10: Success rate on CIFAR-10 (the target protected by PGD adversarial training).,10.7717/peerj-cs.702/table-10,,None
+131,4,25,crossref,Feature selection for brain-computer interface using nearest neighbor information,10.1109/iww-bci.2014.6782553,,2014
+132,4,26,crossref,Table 9: Success rate on CIFAR-10 (the target protected by FGSM adversarial training).,10.7717/peerj-cs.702/table-9,,None
+133,4,27,crossref,Novel Hybrid Brain-Computer Interface for Virtual Reality Applications Using Steady-State Visual-Evoked Potential-Based Brain–Computer Interface and Electrooculogram-Based Eye Tracking for Increased Information Transfer Rate,10.3389/fninf.2022.758537,,2022
+134,4,28,crossref,Advancing Target Account Selection for Enhanced Account-Based Marketing (ABM) Success,10.2139/ssrn.6656518,,2026
+135,4,29,crossref,Hitting Times to a Target for the Baker’s Map,10.1007/978-1-4612-2446-4_16,,1997
+136,4,30,crossref,Hitting a moving target: therapeutic delivery in the injured brain,10.4155/fseb2013.13.47,,2015
+137,5,1,crossref,On the Performance Evaluation of Variable-Dwell Time PN Acquisition Systems,10.1109/milcom.1984.4794846,,1984
+138,5,2,crossref,Evaluation of Pima County’s Bureau of Justice Assistance Fiscal Year 2021 Second Chance Act Pay for Success Initiative,10.7249/rra4745-1,,2026
+139,5,3,crossref,Study of Hardware Direction of EEG Acquisition Device in BCI,10.5220/0013679300004670,,2025
+140,5,4,crossref,"Assistive Feedback: Assistance, Interaction, and Behavior Metrics for BCI and VR Rehabilitation Games and Beyond",10.54337/aau808410348,,None
+141,5,5,crossref,Probability of target acquisition by seeker in circular scan considering dwell time requirement,10.1117/12.352877,,1999
+142,5,6,crossref,A framework for evaluation and prediction of metrics program success,10.1109/metric.1993.263803,,None
+143,5,7,crossref,Table 18: Performance evaluation metrics for real time testing.,10.7717/peerj-cs.3338/table-18,,None
+144,5,8,crossref,The Pre-Acquisition Evaluation of Target Firms and Cross Border Acquisition Performance,10.2139/ssrn.1549830,,2010
+145,5,9,crossref,Dry electrode design and performance evaluation for EEG based BCI systems,10.1109/iww-bci.2013.6506627,,2013
+146,5,10,crossref,Figure 4: Dwell time of target keys under different conditions.,10.7717/peerj.16764/fig-4,,None
+147,5,11,crossref,Figure 5: Variability of target key dwell time under different conditions.,10.7717/peerj.16764/fig-5,,None
+148,5,12,crossref,Stochastic modeling and first-passage-time analysis of oncological time metrics with dynamic tumor barriers,10.1038/s41598-025-95475-z,,2025
+149,5,13,crossref,Advanced methods for BCI-EEG processing for improved classification performance and reproducibility,10.70675/081a3235z524cz4cb1za85bz85f8a53b3049,,None
+150,5,14,crossref,Real-Time EEG Acquisition System for FPGA-based BCI,10.1109/dcis55711.2022.9970028,,2022
+151,5,15,crossref,Figure 6: Quality of signal exchange for different conditions of target key dwell time.,10.7717/peerj.16764/fig-6,,None
+152,5,16,crossref,Effectiveness Evaluation of Search and Target Acquisition Training Prototype Using Performance Metrics With Eye-Tracking Data,10.1037/mil0000037,,2014
+153,5,17,crossref,Table 4: Summary of ablation study results demonstrating evaluation time and performance metrics.,10.7717/peerj-cs.1125/table-4,,None
+154,5,18,crossref,Portable EEG Data Acquisition System for BCI Applications,10.2139/ssrn.3768310,,2021
+155,5,19,crossref,Development and evaluation of a BCI-neurofeedback system with real-time EEG detection and electrical stimulation assistance during motor attempt for neurorehabilitation of children with cerebral palsy,10.3389/fnhum.2024.1346050,,2024
+156,5,20,crossref,Approximating passage time distributions in queueing models by Bayesian expansion,10.1016/j.peva.2010.08.003,,2010
+157,5,21,crossref,Distance-based temporal similarity metrics for adaptive channel selection in multi-modal EEG-fNIRS BCI frameworks,10.1038/s41598-026-44052-z,,2026
+158,5,22,crossref,Dwell time reduction technique using Fitts' law for gaze-based target acquisition,10.1145/3204493.3204532,,2018
+159,5,23,crossref,Using First-Passage-Time Density to Assess Realignment Risk of a Target Zone,10.2139/ssrn.1006974,,2007
+160,5,24,crossref,Fish passage assessment in stepped fishways: Passage success and transit time as standardized metrics,10.1016/j.ecoleng.2021.106172,,2021
+161,5,25,crossref,A Wireless EEG Acquisition System Capable of Real-Time BCI Applications,10.1109/jsen.2026.3651366,,2026
+162,5,26,crossref,Iterative convergence of passage-time densities in semi-Markov performance models,10.1016/j.peva.2004.10.007,,2005
+163,5,27,crossref,Table 2: System constraints and target performance metrics.,10.7717/peerj-cs.3599/table-2,,None
+164,5,28,crossref,Challenging Nostalgia and Performance Metrics in Baseball,10.1080/09332480.2020.1726114,,2020
+165,5,29,crossref,"When will it happen? On the evaluation of time-to-event, survival time and first-time passage forecasts",10.36334/modsim2025.k02.taggartr,,2026
+166,5,30,crossref,Evaluation of target acquisition performance in photosimulation test,10.1117/12.2532807,,2019
+167,6,1,crossref,Soliciting BCI user experience feedback from people with severe speech and physical impairments,10.1080/2326263x.2015.1138056,,2016
+168,6,2,crossref,Improving motor imagery BCI with user response to feedback,10.1080/2326263x.2017.1303253,,2017
+169,6,3,crossref,Real-Time BCI System for Target Detection,10.1109/bci60775.2024.10480516,,2024
+170,6,4,crossref,BCI intelligence: Neuromorphic computing and brain-computer interfaces characteristics and challenges,10.1016/b978-0-443-41594-4.00003-4,,2027
+171,6,5,crossref,Project “Online adaptive BCI with attention variations” at Aalborg University won the 1st Place of the BCI Award 2017,10.1080/2326263x.2017.1384597,,2017
+172,6,6,crossref,EEG-Based Brain-Computer Interfacing (BCI),10.1016/b978-0-12-814687-3.00002-8,,2019
+173,6,7,crossref,Invasive Brain-Computer Interface (BCI) for Communication,10.1007/978-3-031-78991-5_5,,2025
+174,6,8,crossref,What Is Brain-Computer Interface (BCI)?,10.1007/978-3-031-78991-5_1,,2025
+175,6,9,crossref,SSVEP stimuli design for object-centric BCI,10.1080/2326263x.2015.1051432,,2015
+176,6,10,crossref,Parameter-Efficient Neural ODEs for Brain-Computer Interfaces,10.1109/bci69045.2026.11435060,,2026
+177,6,11,crossref,Investigating music tempo as a feedback mechanism for closed-loop BCI control,10.1080/2326263x.2014.979728,,2014
+178,6,12,crossref,Modified pattern-reversal visual checkerboard stimuli with dual alternating frequencies for multi-class ssvep-based brain-computer interfaces,10.1109/iww-bci.2013.6506640,,2013
+179,6,13,crossref,"Immobilis in mobili: performing arts, BCI, and locked-in syndrome",10.1080/2326263x.2015.1100366,,2015
+180,6,14,crossref,The BCI endeavor and the mission of this new journal,10.1080/2326263x.2014.884740,,2014
+181,6,15,crossref,BCI glossary and functional model by the IEEE P2731 working group,10.1080/2326263x.2021.1967659,,2021
+182,6,16,crossref,"BCI and Games: Playful, Experience-Oriented Learning by Vivid Feedback?",10.1201/9781351231954-11,,2018
+183,6,17,crossref,Evaluation of Different Visual Feedback Methods for Brain—Computer Interfaces (BCI) Based on Code-Modulated Visual Evoked Potentials (cVEP),10.3390/brainsci14080846,,2024
+184,6,18,crossref,Optimizing channel selection using multi-objective FODPSO for BCI applications,10.1080/2326263x.2021.1966985,,2021
+185,6,19,crossref,An analysis of the accuracy of the P300 BCI,10.1080/2326263x.2018.1552357,,2018
+186,6,20,crossref,B. Brain-Computer Interfaces (BCI),10.5771/9783748971832-27,,2026
+187,6,22,crossref,Proceedings of the 1st International Workshop on Brain-Computer Interfaces (BCI) for Multimedia Understanding,10.1145/3688862,,2024
+188,6,23,crossref,A high-ITR SSVEP-based BCI speller,10.1080/2326263x.2014.944469,,2014
+189,6,24,crossref,Therapeutic applications of BCI technologies,10.1080/2326263x.2017.1307625,,2017
+190,6,25,crossref,Enhancing P300-BCI performance using latency estimation,10.1080/2326263x.2017.1338010,,2017
+191,6,26,crossref,BCI Software,10.1201/9781351231954-17,,2018
+192,6,27,crossref,Using noninvasive methods to drive brain–computer interface (BCI): the role of electroencephalography and functional near-infrared spectroscopy in BCI,10.1016/b978-0-12-812892-3.00003-0,,2018
+193,6,28,crossref,Python in Brain-Computer Interfaces (BCI): Development of a BCI based on Motor imagery,10.1109/ceec.2011.5995829,,2011
+194,6,29,crossref,"Understanding & Improving Mental-Imagery Based Brain-Computer Interface (Mi-Bci) User-Training : towards A New Generation Of Reliable, Efficient & Accessible Brain- Computer Interfaces",10.70675/cedf6a67z8813z4799z9904zcc1b0d69c9f7,,None
+195,7,1,crossref,Self-paced training on motor imagery-based BCI for minimal calibration time,10.1109/smc.2017.8122963,,2017
+196,7,2,crossref,Calibration-free online test-time adaptation for electroencephalography motor imagery decoding,10.1109/bci60775.2024.10480468,,2024
+197,7,3,crossref,Learned Population-Level Electrode Reduction for Motor Imagery BCI Decoding,10.21203/rs.3.rs-11745609/v1,,2026
+198,7,4,crossref,Real-Time EEG-Based BCI for Self-Paced Motor Imagery and Motor Execution Using Functional Neural Networks,10.1109/access.2025.3569932,,2025
+199,7,5,crossref,Learning discriminative patterns for self-paced EEG-based motor imagery detection,10.3389/fnins.2012.00007,,2012
+200,7,6,crossref,Investigating the cortical effect of false positive feedback on motor learning in motor imagery based rehabilitative BCI training,10.1186/s12984-025-01597-w,,2025
+201,7,7,crossref,Zero-Shot Motor Imagery BCI via Self-Supervised Contrastive Learning,10.21203/rs.3.rs-8011168/v1,,2025
+202,7,8,crossref,Leakage-audited subject-independent motor-imagery EEG decoding with label-free test-time alignment: a reproducible nested-LOSO benchmark on BCI-IV-2a and PhysioNet,10.2139/ssrn.7197508,,2026
+203,7,9,crossref,Comparison between covert sound-production task (sound-imagery) vs. motor-imagery for onset detection in real-life online self-paced BCIs,10.1186/s12984-020-0651-4,,2020
+204,7,10,crossref,CovMix: Covariance Mixing Regularization for Motor Imagery Decoding,10.1109/bci53720.2022.9734883,,2022
+205,7,11,crossref,Enhancing Real-Time Online Motor Imagery Bci Performance: A Co-Adaptive Meta-Learning Approach,10.2139/ssrn.4719917,,2024
+206,7,12,crossref,A Multi-Constrained Transfer Learning for Cross-Subject Decoding of Motor Imagery-Based BCI,10.3390/math14081314,,2026
+207,7,13,crossref,Exploring a Deeper Convolutional Neural Network Architecture with high dropout for Motor Imagery BCI Decoding,10.1109/bci51272.2021.9385323,,2021
+208,7,14,crossref,Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training,10.1109/bci60775.2024.10480476,,2024
+209,7,15,crossref,Severity-Adapted Decoding for Neurorehabilitation BCI: Comparing Cascade and Flat Classifiers for Motor Imagery and the Value of Decomposing Activity Into Levels,10.21203/rs.3.rs-10659326/v1,,2026
+210,7,16,crossref,Classification of motor imagery tasks with LS-SVM in EEG-based self-paced BCI,10.1109/icdipc.2015.7323036,,2015
+211,7,17,crossref,Effects of tDCS on Real-Time BCI Detection of Pedaling Motor Imagery,10.3390/s18041136,,2018
+212,7,18,crossref,An online self-paced brain-computer interface onset detection based on sound-production imagery applied to real-life scenarios,10.1109/iww-bci.2017.7858155,,2017
+213,7,19,crossref,Multi-Task EEGNet-TCN Decoder of Motor Imagery and Cognitive State in Motor Imagery BCI,10.1109/bci69045.2026.11435078,,2026
+214,7,20,crossref,Cross-Session Motor Imagery Classification using Very Short EEG Windows and Unsupervised Domain Adaptation for Real-Time BCI,10.1109/icassp55912.2026.11461454,,2026
+215,7,21,crossref,Task-Informed Low-Rank Correction for Online Riemannian Alignment in Motor-Imagery BCI,10.3390/signals7060123,,2026
+216,7,22,crossref,Discriminant-Preserving Causal Riemannian Alignment for Zero-Calibration Online Motor Imagery Decoding,10.21203/rs.3.rs-11912618/v1,,2026
+217,7,23,crossref,Motor imagery measurement and cognitive effort in real-world self-paced brain-computer interfaces,10.2139/ssrn.6732264,,2026
+218,7,24,crossref,Risk-Aware Offline Reinforcement Learning with Calibrated Off-Policy Evaluation for Motor-Imagery BCI Decoding,10.1109/icist71072.2026.11727815,,2026
+219,7,25,crossref,Unsupervised Adaptive Deep Learning Method for BCI Motor Imagery Decoding,10.23919/eusipco63174.2024.10715003,,2024
+220,7,26,crossref,Table 1: Mean ± SE for motor execution time and motor imagery time.,10.7717/peerj.4687/table-1,,None
+221,7,27,crossref,Integrating Simultaneous Motor Imagery and Spatial Attention for EEG-BCI Control_supp1-3298957.pdf,10.1109/tbme.2023.3298957/mm1,,None
+222,7,28,crossref,Data-efficient Motor Imagery Decoding in Real-time for the Cybathlon Brain-Computer Interface Race,10.5220/0006962400210032,,2018
+223,7,29,crossref,Online BCI systems: cross-subject motor imagery classification based on weighted time-domain feature extraction methods,10.21203/rs.3.rs-3811304/v1,,2024
+224,7,30,crossref,Distinct optimization of motor control and learning: Motor learning achieves different motor patterns from overtrained self-paced movements,10.1101/2024.10.23.619779,,2024
+225,8,3,crossref,On the existence of probability measures with given marginals,10.5802/aif.717,,1978
+226,8,4,crossref,ON THE EXISTENCE OF PROBABILITY MEASURES WITH GIVEN MARGINALS,10.1524/strm.1984.2.12.163,,1984
+227,8,6,crossref,Existence of Probability Measures with Given Marginals,10.1214/aop/1176990236,,1991
+228,8,7,crossref,The Support of Extremal Probability Measures with Given Marginals,10.1007/978-94-009-3963-9_4,,1987
+229,8,9,crossref,ON THE EXISTENCE OF VECTOR MEASURES WITH GIVEN MARGINALS,10.2307/44153089,,1999
+230,8,10,crossref,On the Existence of Probability Distributions with Given Marginals,10.1137/s0040585x97980634,,2004
+231,8,11,crossref,Equivalent or absolutely continuous probability measures with given marginals,10.1515/demo-2015-0004,,2015
+232,8,12,crossref,PROBABILITY MEASURES WITH GIVEN MARGINALS AND CONDITIONALS: I-PROJECTIONS AND CONDITIONAL ITERATIVE PROPORTIONAL FITTING,10.1524/strm.2000.18.3.311,,2000
+233,8,15,crossref,On the support of extremal martingale measures with given marginals: the countable case,10.1017/apr.2019.16,,2019
+234,8,16,crossref,Lipschitz continuous processes for given marginals,10.1016/s0167-7152(02)00423-6,,2003
+235,8,22,crossref,"The existence of measures of a given cocycle, II: probability measures",10.1017/s0143385707001125,,2008
+236,8,23,crossref,Probability distributions with given multivariate marginals and given dependence structure,10.1016/0047-259x(92)90078-t,,1992
+237,8,24,crossref,Conditional Versions of the Strassen-Dudley Theorem,10.1007/978-1-4612-0367-4_8,,1992
+238,8,25,crossref,Probability distributions with given multivariate marginals,10.1063/1.526462,,1984
+239,8,27,crossref,A New Proof of Sklar’s Theorem,10.1007/978-94-017-0061-0_4,,2002
+240,8,28,crossref,On Eyraud-Farlie-Gumbel-Morgenstern Random Processes,10.1007/978-94-011-3466-8_11,,1991
+241,8,29,crossref,Strassen’s Theorem for Group-Valued Charges,10.1007/978-94-011-5532-8_20,,1997
+242,8,30,crossref,Probability Densities with Given Marginals,10.1214/aoms/1177698249,,1968
+243,9,2,crossref,Joint Distribution of Two Uniform Random Variables When the Sum and the Difference are Independent,10.1007/978-94-011-5532-8_14,,1997
+244,9,3,crossref,Range of Correlation Matrices for Dependent Random Variables with Given Marginal Distributions,10.1007/0-8176-4487-3_8,,None
+245,9,4,crossref,Exact Distributions of the Sum of Two Standard Bivariate Normal Dependent Random Variables,10.1109/icbbe.2010.5516211,,2010
+246,9,5,crossref,Bounds for sums of random variables when the marginal distributions and the variance of the sum are given,10.1080/03461238.2011.558186,,2013
+247,9,6,crossref,Sum of Chi-Square Random Variables,10.1007/978-0-387-47694-0_6,,None
+248,9,7,crossref,Variance Minimization and Random Variables with Constant Sum,10.1007/978-94-017-0061-0_22,,2002
+249,9,8,crossref,On approximation accuracy for distribution functions of the sum of independent random variables using infinitely divisible distributions,10.1515/9783112313985-043,,1987
+250,9,9,crossref,Limiting Distribution of the Maximum Sum of a Function of Random Variables,10.2139/ssrn.4828235,,2024
+251,9,10,crossref,An Algorithm for the Conditional Distribution of Independent Binomial Random Variables Given the Sum,10.3390/math13132155,,2025
+252,9,11,crossref,An efficient series for the computation of the distribution function of a sum of random variables and its application to the sum of Rayleigh random variables,10.1109/glocom.1990.116640,,None
+253,9,12,crossref,"Acceptance–Rejection Sampling from the Conditional Distribution of Independent Discrete Random Variables, given their Sum",10.1080/02331880008802716,,2000
+254,9,13,crossref,2Ailamujia distribution for sum two independent random variables,10.5269/bspm.77514,,2025
+255,9,14,crossref,An infinite series for the computation of the complementary probability distribution function of a sum of independent random variables and its application to the sum of Rayleigh random variables,10.1109/26.61387,,1990
+256,9,15,crossref,Generation of some First-Order Autoregressive Markovian Sequences of Positive Random Variables with Given Marginal Distributions,10.1007/978-1-4612-5791-2_15,,1982
+257,9,16,crossref,Generation of Some First-Order Autoregressive Markovian Sequences of Positive Random Variables with Given Marginal Distributions,10.1007/978-1-4899-4975-2_15,,1982
+258,9,17,crossref,Chapter V. Estimates of the Distance Between the Distribution of a Sum of Independent Random Variables and the Normal Distribution,10.1515/9783112573006-007,,1975
+259,9,18,crossref,The Distribution of a Sum of Binomial Random Variables,10.21236/ada266969,,1993
+260,9,19,crossref,Cumulative distribution function of the sum of correlated chi— squared random variables,10.1080/00949658308810633,,1983
+261,9,20,crossref,A Bound for the Error in the Normal Approximation to the Distribution of a Sum of Dependent Random Variables,10.1525/9780520423671-036,,1972
+262,9,21,crossref,The exact distribution of the sum of stable random variables,10.1016/j.cam.2018.09.044,,2019
+263,9,23,crossref,Conditional Distribution Functions and a Special Case: The Sum of Two Random Variables,10.1201/9781315219158-5,,2018
+264,9,25,crossref,Estimates of the Distance Between the Distribution of a Sum of Independent Random Variables and the Normal Distribution,10.1007/978-3-642-65809-9_5,,1975
+265,9,28,crossref,Exact Distributions of Products of Certain Random Variables,10.1515/eqc.2008.15,,2008
+266,9,30,crossref,The probability distribution function for the sum of squares of independent random variables,10.1063/1.4959629,,2016
+267,10,1,crossref,A nonidentifiability aspect of the problem of competing risks.,10.1073/pnas.72.1.20,,1975
+268,10,2,crossref,Discrete failure times in Competing Risks,10.1201/9781420035902.ch5,,2001
+269,10,5,crossref,Latent failure times,10.1201/9781420035902.ch7,,2001
+270,10,7,crossref,Continuous failure times and their causes,10.1201/9781420035902.ch1,,2001
+271,10,8,crossref,Nonidentifiability of competing risks,10.1016/0160-4120(78)90012-0,,1978
+272,10,9,crossref,Hazard-based methods for continuous failure times,10.1201/9781420035902.ch6,,2001
+273,10,11,crossref,Continuous Failure Times and Their Causes,10.1201/b11893-18,,2012
+274,10,13,crossref,Identification of a competing risks model with unknown transformations of latent failure times,10.1920/wp.cem.2005.1705,,2005
+275,10,15,crossref,Bayesian Analysis of Competing Risks Models with Masked Causes of Failure and Incomplete Failure Times,10.20944/preprints201710.0142.v1,,2017
+276,10,17,crossref,Case-Control Methods in the Presence of Multiple Failure Times and Competing Risks,10.2307/2530642,,1985
+277,10,19,crossref,Competing approaches to analysis of failure times with competing risks,10.1002/sim.1135,,2001
+278,10,20,crossref,A Competing Risks Model for Degradation and Traumatic Failure Times,10.1007/978-0-8176-4619-6_7,,2008
+279,10,21,crossref,On assessing independence of Competing Risks when failure times are discrete,10.1007/bf00128575,,1996
+280,10,22,crossref,A Test for Independence of Competing Risks with Discrete Failure Times,10.1023/a:1009696830515,,1997
+281,10,23,crossref,Why the Present Approach to Competing Risks Should be Abandoned,10.1007/978-3-642-93118-5_19,,1979
+282,10,24,crossref,Masked Failure Data: Competing Risks,10.1002/9781118445112.stat04174,,2014
+283,10,26,crossref,A Competing Risks Model with Time-varying Heterogeneity and Simultaneous Failure,10.2139/ssrn.3456382,,2019
+284,10,27,crossref,Inference for cumulative incidence on discrete failure times with competing risks,10.1080/00949655.2017.1306745,,2017
+285,10,28,crossref,Two-level lognormal frailty model and competing risks model with missing cause of failure,10.17077/etd.5szwv66z,,None
+286,10,29,crossref,On asymptotic failure rates in bivariate frailty competing risks models,10.4054/mpidr-wp-2006-023,,2006
+287,10,30,crossref,A Bayesian Approach to Competing Risks Model with Masked Causes of Failure and Incomplete Failure Times,10.1155/2020/8248640,,2020
+288,11,1,crossref,Distinct representatives of subsets,10.1090/s0002-9904-1948-09098-x,,1948
+289,11,2,crossref,On Representatives of Subsets,10.1007/978-0-8176-4842-8_4,,2009
+290,11,3,crossref,"Transversals, systems of distinct representatives, mechanism design, and matching",10.1007/978-3-540-24784-5_10,,2003
+291,11,4,crossref,Search for a system of distinct representatives subsets of a finite set,10.34229/1028-0979-2026-2-7,,2026
+292,11,6,crossref,Systems of distinct representatives,10.1017/cbo9780511987045.007,,2001
+293,11,7,crossref,Systems of Distinct Representatives,10.1007/978-1-4757-2564-3_13,,1997
+294,11,9,crossref,An Algorithm for Distinct Representatives,10.2307/2309562,,1956
+295,11,10,crossref,STRONG SYSTEMS OF REPRESENTATIVES,10.1016/b978-0-444-86893-0.50026-7,,1984
+296,11,13,crossref,Distinct Representatives,10.1002/9781118032862.ch5,,1988
+297,11,14,crossref,Matching and Distinct Representatives,10.1007/978-3-030-71250-1_9,,2021
+298,11,15,crossref,Extending partial systems of distinct representatives,10.1016/0012-365x(91)90167-z,,1991
+299,11,16,crossref,10. On Systems of Distinct Representatives,10.1515/9781400881987-011,,1957
+300,11,17,crossref,On existence of sets of distinct representatives for families of subsets of a multiset,10.1007/bf02113168,,1992
+301,11,18,crossref,Search Algorithms for a System of Different Representatives of Subsets of a Finite Set,10.30560/jems.v6n2p11,,2023
+302,11,19,crossref,OSDR: Finds an Optimal System of Distinct Representatives,10.32614/cran.package.osdr,,2018
+303,11,20,crossref,A problem connected with systems of distinct representatives,10.1007/bf01077168,,1968
+304,11,23,crossref,Representatives of subsets,10.1016/s0021-9800(67)80078-4,,1967
+305,11,24,crossref,SYSTEMS OF DISTINCT REPRESENTATIVES FOR RANDOM SETS,10.1070/sm1975v026n03abeh002486,,1975
+306,11,25,crossref,Systems of distinct representatives for k families of sets,10.1016/0020-0190(79)90067-x,,1979
+307,11,26,crossref,Council of representatives report,10.1037/e621812011-004,,2011
+308,11,27,crossref,APA council of representatives report,10.1037/e555022011-006,,2010
+309,11,29,crossref,"Systems of distinct representatives, II",10.1016/0022-247x(70)90314-8,,1970
+310,12,1,crossref,Toward Personalized SSVEP-Based Brain–Computer Interfaces: A Human Factor-Aware Framework for Visual Stimulation and Information Transfer Rate Evaluation,10.1109/access.2026.3744402,,2026
+311,12,2,crossref,Accurate estimation of information transfer rate based on symbol occurrence probability in brain-computer interfaces,10.1016/j.bspc.2019.101607,,2019
+312,12,3,crossref,Information Technology. Brain-computer Interfaces. Use Cases,10.3403/30485947,,None
+313,12,4,crossref,Information technology. Brain-computer interfaces. Reference architecture,10.3403/30492663,,None
+314,12,7,crossref,A Trusted Bluetooth Performance Evaluation Model for Brain Computer Interfaces,10.1109/iri.2019.00021,,2019
+315,12,8,crossref,A deep neural network-based transfer learning to enhance the performance and learning speed of BCI systems,10.1080/2326263x.2021.1943955,,2021
+316,12,9,crossref,Evaluation and Performance Assessment of the Brain–Computer Interface System,10.1201/9781351231954-33,,2018
+317,12,10,crossref,Pitfalls in the Assessment of Brain-Machine Interfaces Using Information Transfer Rate,10.1101/205013,,2017
+318,12,11,crossref,Optimal modality selection using information transfer rate for event related potential driven brain computer interfaces,10.1145/3389189.3389197,,2020
+319,12,12,crossref,An analytic spatial filter and a hidden Markov model for enhanced information transfer rate in EEG-based brain computer interfaces,10.1109/icassp.2010.5495544,,2010
+320,12,13,crossref,Transfer Learning in Brain-Computer Interfaces Abstract\uFFFDThe performance of brain-computer interfaces (BCIs) improves with the amount of avail,10.1109/mci.2015.2501545,,2016
+321,12,14,crossref,Brain connectivity evaluation during selective attention using EEG-based brain-computer interface,10.1080/2326263x.2019.1651186,,2019
+322,12,15,crossref,Effects of text generation on P300 brain-computer interface performance,10.1080/2326263x.2016.1203629,,2016
+323,12,16,crossref,A study of the existing problems of estimating the information transfer rate in online brain–computer interfaces,10.1088/1741-2560/10/2/026014,,2013
+324,12,17,crossref,Tensor decomposition of EEG signals for transfer learning applications,10.1080/2326263x.2024.2401663,,2024
+325,12,18,crossref,Critical Information Selection for Affective Brain-computer Interfaces Based on Brain Function Networks,10.1109/robio54168.2021.9739247,,2021
+326,12,19,crossref,Improving bit rate in an auditory BCI: Exploiting error-related potentials,10.1080/2326263x.2016.1169723,,2016
+327,12,20,crossref,Human performance and mental workload in augmented reality: brain computer interface advantages over gestures,10.1080/2326263x.2022.2068324,,2022
+328,12,21,crossref,Vigilance state fluctuations and performance using brain–computer interface for communication,10.1080/2326263x.2019.1571356,,2018
+329,12,22,crossref,Toward Usability Evaluation for Brain–Computer Interfaces,10.1201/9781351231954-29,,2018
+330,12,23,crossref,Transfer Learning for SSVEP Electroencephalography Based Brain–Computer Interfaces Using Learn++.NSE and Mutual Information,10.3390/e19010041,,2017
+331,12,24,crossref,Enhancing Spiking Rate Control in Brain-Computer Interfaces through Functional Connectivity-Based Grouping,10.21203/rs.3.rs-4709637/v1,,2024
+332,12,25,crossref,“Brain art: Brain-computer interfaces for artistic expression”,10.1080/2326263x.2020.1756573,,2020
+333,12,26,crossref,Brain Painting V2: evaluation of P300-based brain-computer interface for creative expression by an end-user following the user-centered design,10.1080/2326263x.2015.1100038,,2015
+334,12,27,crossref,Improving P300 spelling rate using language models and predictive spelling,10.1080/2326263x.2017.1410418,,2017
+335,12,29,crossref,Neuroethics and brain-computer interfaces (BCIs),10.1080/2326263x.2016.1210989,,2016
+336,12,30,crossref,Intracortical Brain-Machine Interfaces with High-Performance Neural Decoding through Efficient Transfer Meta-learning_supp1-3586870.docx,10.1109/tbme.2025.3586870/mm1,,None
+337,13,1,crossref,Best-possible bounds for the distribution of a sum — a problem of Kolmogorov,10.1007/bf00569989,,1987
+338,13,2,crossref,Marginal-frechet-bounds for multidimensional distribution functions,10.1080/02331888808802100,,1988
+339,13,3,crossref,Sensor térmico de umidade para solos,10.11606/d.18.1983.tde-20250220-140325,,None
+340,13,4,crossref,Best-Possible Bounds on Sets of Multivariate Distribution Functions,10.1081/sta-120028727,,2005
+341,13,5,crossref,Best-possible bounds on sets of bivariate distribution functions,10.1016/j.jmva.2003.09.002,,2004
+342,13,7,crossref,Best possible asymptotic bounds on the depth of monotone functions in multivalued logic,10.1016/0020-0190(82)90112-0,,1982
+343,13,8,crossref,Advances in Offshore Pipelaying - State of the Art,10.2118/84-35-120,,1984
+344,13,9,crossref,Simple bounds with best possible accuracy for ratios of modified Bessel functions,10.1016/j.jmaa.2023.127211,,2023
+345,13,10,crossref,A contribution to kolmogorov problem of relationships among upper bounds of derivatives of real functions given on entire axis,10.1007/bf01086215,,1975
+346,13,11,crossref,“Best possible” upper bounds for the first positive zeros of Bessel functions — the finite part,10.1016/s0377-0427(96)00065-9,,1996
+347,13,12,crossref,"Savonarola and Savonarolism, by Stefano Dall’ Aglio.",10.3138/cjh.46.2.375,,2011
+348,13,13,crossref,Some results on best possible error bounds for finite element methods and approximation with piecewise polynomial functions,10.1007/bfb0069459,,1971
+349,13,14,crossref,Computing best-possible bounds for the distribution of a sum of several variables is NP-hard,10.1016/j.ijar.2005.06.009,,2006
+350,13,15,crossref,On the Best Approximation of Functions of a Given Class,10.1007/978-94-011-3030-1_28,,1991
+351,13,16,crossref,Best bounds for the Lambert W functions,10.7153/jmi-2020-14-80,,2020
+352,13,17,crossref,Prazosin Lowers Plasma Triglyceride Concentration in Rats,10.1097/00005344-198200042-00014,,1982
+353,13,18,crossref,Confidence Bounds for Fatigue Distribution Functions,10.1115/pvp2017-65416,,2017
+354,13,19,crossref,Size distribution functions of submicron aerosol and approximation based on the direct Kolmogorov equation,10.5194/egusphere-egu2020-19928,,2020
+355,13,21,crossref,Bounds for the distribution of a multivariate sum,10.1214/lnms/1215452619,,1996
+356,13,22,crossref,Kolmogorov-Smirnov isometries and affine automorphisms of spaces of distribution functions,10.2478/s11533-011-0034-y,,2011
+357,13,23,crossref,Bounds for Stochastic Programs — Nonconvex Case,10.1007/978-94-011-5532-8_26,,1997
+358,13,24,crossref,A nonparametric approach toward upper bounds to transit time distribution functions,10.5194/hess-2017-404,,2017
+359,13,25,crossref,BAYESIAN ESTIMATION OF THE SCALE PARAMETER OF FRECHET DISTRIBUTION UNDER SYMMETRIC AND ASYMMETRIC LOSS FUNCTIONS,10.17654/0972361721004,,2021
+360,13,26,crossref,New Tightness Lower and Upper Bounds for the Standard Normal Distribution Function and Related Functions,10.22541/au.165777665.50705634/v1,,2022
+361,13,27,crossref,Best possible global bounds for Jensen’s inequality,10.1016/j.amc.2009.08.062,,2009
+362,13,28,crossref,Bivariate distribution system with specified marginals,10.2172/7103063,,1977
+363,13,29,crossref,Kolmogorov-Smirnov isometries of the space of generalized distribution functions,10.2478/s12175-014-0216-8,,2014
+364,13,30,crossref,On Landau-Kolmogorov problem on the interval for absolutely monotonic functions,10.15421/240918,,2021
+365,14,1,epmc,Comparison of Point-and-Click Performance Between the Brainfingers BCI and the Mouse.,10.3390/s26092777,PMC13165996,2026
+366,14,2,epmc,Comparison of Point-and-Click Performance Between the Brainfingers BCI and the Mouse,10.20944/preprints202604.0242.v1,,2026
+367,14,4,epmc,Brain-Controlled Electrical Stimulation Restores Continuous Finger Function,10.1101/2022.06.15.496349,,2022
+368,14,5,epmc,A Noninvasive Brain-Computer Interface for Real-Time Speech Synthesis: The Importance of Multimodal Feedback.,10.1109/tnsre.2018.2808425,PMC5906041,2018
+369,14,6,epmc,Closed-loop EEG study on visual recognition during driving.,10.1088/1741-2552/abdfb2,,2021
+370,14,7,epmc,DC-tCNN: A Deep Model for EEG-Based Detection of Dim Targets.,10.1109/tnsre.2022.3184725,,2022
+371,14,8,epmc,Comparison of Four Control Methods for a Five-Choice Assistive Technology.,10.3389/fnhum.2018.00228,PMC5997833,2018
+372,14,9,epmc,Neural control of finger movement via intracortical brain-machine interface.,10.1088/1741-2552/aa80bd,PMC5737665,2017
+373,14,10,epmc,Automatic artefact removal in a self-paced hybrid brain- computer interface system.,10.1186/1743-0003-9-50,PMC3480939,2012
+374,14,11,epmc,Evaluation of a modified Fitts law brain-computer interface target acquisition task in able and motor disabled individuals.,10.1088/1741-2560/6/5/056002,PMC4075430,2009
+375,14,12,epmc,Mental workload during brain-computer interface training.,10.1080/00140139.2012.662526,PMC3344383,2012
+376,14,13,epmc,Quantitative evaluation of a low-cost noninvasive hybrid interface based on EEG and eye movement.,10.1109/tnsre.2014.2365834,,2015
+377,14,14,epmc,Point-and-click cursor control with an intracortical neural interface system by humans with tetraplegia.,10.1109/tnsre.2011.2107750,PMC3294291,2011
+378,14,15,epmc,EEG-based communication and control: speed-accuracy relationships.,10.1023/a:1024685214655,,2003
+379,14,16,epmc,Cognitive signals for brain-machine interfaces in posterior parietal cortex include continuous 3D trajectory commands.,10.1073/pnas.1215092109,PMC3479517,2012
+380,15,1,epmc,An Immersive P300 Brain-Computer Interface Based on 3D Morphological Stimuli and Self-Adaptive Bayesian Linear Discriminant Analysis.,10.3390/biomimetics11060381,PMC13297002,2026
+381,15,2,epmc,A User-Friendly Ear-EEG-Based Brain-Computer Interface Using Text Sequence Stimulation,10.64898/2026.05.15.721815,,2026
+382,15,3,epmc,Enhanced Brain-Controlled Mobile Robot Based on SE-VEP Paradigm With Single Stimulus.,10.1109/tnsre.2025.3579373,,2025
+383,15,4,epmc,Streamlining cVEP Paradigms: Effects of a Minimized Electrode Montage on Brain-Computer Interface Performance.,10.3390/brainsci15060549,PMC12190882,2025
+384,15,5,epmc,Auditory Perception as a Surrogate for Auditory Imagery in EEG-Based BCI Training: Neural Evidence and a Feasibility Study.,10.1109/tnsre.2026.3703988,,2026
+385,15,6,epmc,Effective 2-D cursor control system using hybrid SSVEP + P300 visual brain computer interface.,10.1007/s11517-022-02675-0,,2022
+386,15,7,epmc,Visual tracking brain-computer interface.,10.1016/j.isci.2024.109376,PMC10951983,2024
+387,15,8,epmc,A passive brain-computer interface for operator mental fatigue estimation in monotonous surveillance operations: time-on-task and performance labeling issues.,10.1088/1741-2552/ad9bed,,2024
+388,15,9,epmc,Persistent tactile P3 in long-term brain-computer interface home use by a patient in locked-in state,10.31234/osf.io/abjyw,,2024
+389,15,10,epmc,Almost free of calibration for SSVEP-based brain-computer interfaces.,10.1088/1741-2552/ad0b8f,,2023
+390,15,11,epmc,Functional Complex Networks Based on Operational Architectonics: Application on EEG-based Brain-computer Interface for Imagined Speech.,10.1016/j.neuroscience.2021.11.045,,2022
+391,15,12,epmc,Evaluation of emotional and neutral pictures as flashing stimuli using a P300 brain-computer interface speller.,10.1088/1741-2552/ab386d,,2019
+392,15,13,epmc,Burst c-VEP Based BCI: Optimizing Stimulus Design for Enhanced Classification with Minimal Calibration Data and Improved User Experience,10.1101/2023.08.18.553900,,2023
+393,15,14,epmc,Wheelchair Control in a Virtual Environment by Healthy Participants Using a P300-BCI Based on Tactile Stimulation: Training Effects and Usability.,10.3389/fnhum.2020.00265,PMC7366506,2020
+394,15,15,epmc,Artificial Intelligence Algorithms in Visual Evoked Potential-Based Brain-Computer Interfaces for Motor Rehabilitation Applications: Systematic Review and Future Directions.,10.3389/fnhum.2021.772837,PMC8656949,2021
+395,15,16,epmc,Training -Free Steady-State Visual Evoked Potential Brain-Computer Interface Based on Filter Bank Canonical Correlation Analysis and Spatiotemporal Beamforming Decoding.,10.1109/tnsre.2019.2934496,,2019
+396,15,17,epmc,Online asynchronous detection of error-related potentials in participants with a spinal cord injury using a generic classifier.,10.1088/1741-2552/abd1eb,,2021
+397,15,18,epmc,Performance assessment in brain-computer interface-based augmentative and alternative communication.,10.1186/1475-925x-12-43,PMC3662584,2013
+398,15,19,epmc,A general method for assessing brain-computer interface performance and its limitations.,10.1088/1741-2560/11/2/026018,PMC4113089,2014
+399,15,20,epmc,Towards optimal visual presentation design for hybrid EEG-fTCD brain-computer interfaces.,10.1088/1741-2552/aad46f,,2018
+400,15,21,epmc,A novel stimulation method for multi-class SSVEP-BCI using intermodulation frequencies.,10.1088/1741-2552/aa5989,,2017
+401,15,22,epmc,Evaluation of the performances of different P300 based brain-computer interfaces by means of the efficiency metric.,10.1016/j.jneumeth.2011.10.010,,2012
+402,15,23,epmc,Improvement of Information Transfer Rates Using a Hybrid EEG-NIRS Brain-Computer Interface with a Short Trial Length: Offline and Pseudo-Online Analyses.,10.3390/s18061827,PMC6021956,2018
+403,16,1,epmc,Advancing Brain-Computer Interface Systems: Asynchronous Classification of Error Potentials.,10.1109/embc53108.2024.10782785,,2024
+404,16,2,epmc,Design of a brain-machine interface for reducing false activations of a lower-limb exoskeleton based on error related potential.,10.1016/j.cmpb.2024.108332,,2024
+405,16,3,epmc,An EEG-based asynchronous MI-BCI system to reduce false positives with a small number of channels for neurorehabilitation: A pilot study.,10.3389/fnbot.2022.971547,PMC9510756,2022
+406,16,4,epmc,A self-paced BCI prototype system based on the incorporation of an intelligent environment-understanding approach for rehabilitation hospital environmental control.,10.1016/j.compbiomed.2020.103618,,2020
+407,16,5,epmc,Associative cued asynchronous BCI induces cortical plasticity in stroke patients.,10.1002/acn3.51551,PMC9082379,2022
+408,16,6,epmc,Online detection of class-imbalanced error-related potentials evoked by motor imagery.,10.1088/1741-2552/abf522,,2021
+409,16,7,epmc,A Long-Term BCI Study With ECoG Recordings in Freely Moving Rats.,10.1111/ner.12628,,2018
+410,16,8,epmc,Asynchronous gaze-independent event-related potential-based brain-computer interface.,10.1016/j.artmed.2013.07.006,,2013
+411,16,9,epmc,Adaptive classification in a self-paced hybrid brain-computer interface system.,10.1109/embc.2012.6346664,,2012
+412,16,10,epmc,Towards development of a 3-state self-paced brain-computer interface.,10.1155/2007/84386,PMC2234253,2007
+413,16,11,epmc,Using a brain-machine interface to control a hybrid upper limb exoskeleton during rehabilitation of patients with neurological conditions.,10.1186/s12984-015-0082-9,PMC4609472,2015
+414,16,13,epmc,Asynchronous P300-based brain-computer interface to control a virtual environment: initial tests on end users.,10.1177/155005941104200406,,2011
+415,16,14,epmc,Design and Optimization of an EEG-Based Brain Machine Interface (BMI) to an Upper-Limb Exoskeleton for Stroke Survivors.,10.3389/fnins.2016.00122,PMC4815250,2016
+416,16,15,epmc,Control of an Ambulatory Exoskeleton with a Brain-Machine Interface for Spinal Cord Injury Gait Rehabilitation.,10.3389/fnins.2016.00359,PMC4971110,2016
+417,16,16,epmc,Detection of the onset of upper-limb movements based on the combined analysis of changes in the sensorimotor rhythms and slow cortical potentials.,10.1088/1741-2560/11/5/056009,,2014

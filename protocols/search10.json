@@ -1,0 +1,97 @@
+{
+ "date_utc": "2026-12-22",
+ "queries": [
+  {
+   "engine": "crossref",
+   "query": "partial identification sharp bounds probability absolute difference two potential outcomes fixed marginal distributions symmetric treatment effect Fr\u00e9chet Makarov",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "optimal coupling maximal probability separation two random variables fixed marginals distance lower bound Strassen Makarov anti concentration",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Kolmogorov problem distributions functions marginals optimal transport fixed marginals two-sided band sharp lower probability order couplings",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "partial identification competing risks time to event unobserved cause censored treatment outcomes dependence Tsiatis",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "brain computer interface online control stopping criterion target selection success timeouts first target hitting accuracy uncontrolled commands information transfer rate bias",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "EEG BCI success target acquisition evaluation metrics dwell time first passage assistance controller chance performance",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "brain computer interfaces statistical significance feedback time to target censoring BCI literacy detected required class repeated",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "decoding motor imagery BCI self paced stop until correct detection consecutive time windows stand up motor online false positive",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Strassen existence probability measures given marginals coupling theorem",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "the exact bound on the distribution function of a sum of two random variables with given marginal distributions Makarov",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "nonidentifiability competing risks failure times Tsiatis",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Hall representatives finite subsets matching systems distinct representatives",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "On the performance of brain computer interfaces information transfer rate critical evaluation measurement",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Dall Aglio Frechet marginals best possible bounds distribution functions Kolmogorov problem",
+   "results": 30
+  },
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(\"brain-computer interface\" OR \"brain control\") AND TITLE_ABS:(\"target acquisition\" OR \"time to target\" OR \"target hitting\" OR \"dwell time\") AND TITLE_ABS:(performance OR success OR throughput)",
+   "results": 16
+  },
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(\"brain-computer interface\" OR \"brain-machine interface\") AND TITLE_ABS:(\"information transfer rate\" OR \"chance level\") AND TITLE_ABS:(bias OR limitations OR metrics OR \"performance assessment\" OR \"performance measurement\")",
+   "results": 23
+  },
+  {
+   "engine": "epmc",
+   "query": "TITLE_ABS:(\"brain-computer interface\" OR \"brain-machine interface\") AND TITLE_ABS:(\"false activations\" OR \"false positives\") AND TITLE_ABS:(asynchronous OR continuous OR \"self-paced\" OR \"motor imagery\")",
+   "results": 16
+  }
+ ],
+ "purpose": "Targeted mathematical precedents. No attribution of priority based on search absence.",
+ "limits": {
+  "crossref": 30,
+  "epmc": 100
+ },
+ "raw": 475,
+ "unique": 418
+}
