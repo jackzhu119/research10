@@ -33,8 +33,8 @@ def intervals(q):
     if q.lift>=0:out['lift_pre']=interval(q.lift-500,q.lift)
     return out
 
-def headers(base,pid,name,labels,frames,epochs):
-    p=base/'ms/Prehension-Meta'
+def headers(base,pid,name,labels,frames,epochs,metadata=None):
+    p=base/'ms/Prehension-Meta' if metadata is None else metadata
     prefix='sub-%02d'%pid
     stem=prefix+'_task-'+name
     d=p/prefix/'eeg'
@@ -64,11 +64,11 @@ def headers(base,pid,name,labels,frames,epochs):
 def signal_bytes(x):
     return x.T.astype('<f4').tobytes(order='C')
 
-def load_subject(base,pid):
+def load_subject(base,pid,source=None,metadata=None):
     tag=f'GripMat-{pid:02}'
     ref=pd.read_csv(ROOT/'catalog/source_GripMat.csv')
     row=ref[ref.dataset==tag].iloc[0].to_dict()
-    path=base/'ms'/tag/row['file'];digest=checked(path,row)
+    path=(base/'ms' if source is None else source)/tag/row['file'];digest=checked(path,row)
     z=loadmat(path,simplify_cells=True);d=z['data']
     assert d['subject']['id']==pid and d['info']['fs']==1000
     ch=[e['labels']for e in d['info']['eeg_channels']]
@@ -78,8 +78,8 @@ def load_subject(base,pid):
     assert ''.join(EMG)in text and ''.join(GRIPS)in text
     t=d['trials'];n=len(t);rest=d['baseline']['eeg']
     assert rest.shape[0]==64 and np.isfinite(rest).all()
-    e=headers(base,pid,'prehension',ch+EMG,n*9000,True)
-    headers(base,pid,'rest',ch,rest.shape[1],False)
+    e=headers(base,pid,'prehension',ch+EMG,n*9000,True,metadata)
+    headers(base,pid,'rest',ch,rest.shape[1],False,metadata)
     sha=hashlib.sha256();records=[];witness=[]
     marker=e['sample'].values%9000
     for i,a in enumerate(t):
