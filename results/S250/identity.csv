@@ -1,0 +1,5 @@
+kind,n,whole_file_identical,size
+beh.tsv,306,306,1835822
+eeg.edf,40,0,16374606320
+metadata,5,5,21735
+samples.csv,306,306,1366473524

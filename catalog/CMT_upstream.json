@@ -1,0 +1,14 @@
+{
+ "dataset": "OpenNeuro ds009152",
+ "release": "1.0.0",
+ "tag_sha": "1ff098658215d2fcd16e290b45e6eab8e3c74e9c",
+ "archive_sha256": "eed2cd1e47d1eedf3e207ba156995d024e3c09e4b03f649b02416ee5a1926032",
+ "participants_sha256": "02628ecb4a0b58412ed76a3d74d19a0c058622ae92d05134ff81bdc99d7cfa79",
+ "study_doi": "10.64898/2026.12.09.772596",
+ "source_doi": "10.18112/openneuro.ds009152.v1.0.0",
+ "correction_log": "https://data.nemar.org/on009152/v1.0.0/.nemar/corrections.jsonl",
+ "provider_claim": "scanner-clean+payload-identical",
+ "analysis_flag": "Notes",
+ "people": 34,
+ "primary": 33
+}
