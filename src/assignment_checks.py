@@ -14,7 +14,7 @@ def cases():
                            ((1,1,1),(0,2,1),((7,1,2),(2,5,3),(1,2,7))),
                            ((2,1,1),(1,2,0,0),((8,1,1),(2,7,1),(1,4,5))),
                            ((2,1),(0,1,0),((1,3,6),(8,1,1))),
-                           ((2,2),(0,1,1,0),((1,2),(2,4)))]:
+                           ((2,2),(0,1,1,0),((1,2),(1,2)))]:
         a=tuple(tuple(5 if j==k else 1 for j in range(len(mult)))for k in target)
         yield mult,a,w
 
@@ -92,6 +92,18 @@ def run():
     h=pd.DataFrame(audit)
     h.to_csv(d/'checks.csv',index=False)
     q=pd.concat(items);q.to_csv(d/'orbits.csv',index=False)
+    # Constant observed letters, but misrepresented by two position-specific
+    # channels. Reversing just the second channel destroys exchangeability
+    # of score vectors even under an exchangeable letter stream.
+    from assignment_evidence import monitor
+    x=np.array([[[.9,.1],[.1,.9]],[[.9,.1],[.9,.1]]])
+    w=np.array([[[5.,1.],[1.,5.]]]*2)
+    end=np.exp(monitor((1,1),w,x)['wide'][:,-1])
+    bad=F(2*(25*81+1),26*82)
+    np.testing.assert_allclose(end,[float(bad),1.])
+    assert bad>1
+    pd.DataFrame(dict(letters=['AA','AA'],encoding=['slot-dependent','constant'],terminal=end,
+                      exact=[str(bad),'1'])).to_csv(d/'counterexample.csv',index=False)
     print(h.to_string(index=False))
     print(q.nlargest(4,'naive_stop').to_string(index=False))
 if __name__=='__main__':run()
