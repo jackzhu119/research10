@@ -1,0 +1,3 @@
+task,runs,active,selected,native_pairs,odd_runs,bad_native,bad_retained,bad_concat,bad_selected,bad36,transitions36,native_ok,retained_ok,concat_ok,selected_ok,36_ok
+ME,327,4927,4927,2302,323,0,0,454,454,449,107,109,109,2,2,3
+MI,327,4918,4917,2297,324,0,0,438,442,437,109,109,109,2,2,2

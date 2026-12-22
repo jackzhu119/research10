@@ -56,7 +56,7 @@ def summarize(t,a,dest):
     e=pd.DataFrame(out);e['holm']=holm(e.p);e['sign_holm']=holm(e.sign_p)
     e.to_csv(dest/'effects.csv',index=False)
     for k in list(a):
-        if k.startswith('bad'):a[k[3:]+'_ok']=(a[k]==0).astype(int)
+        if k.startswith('bad'):a[k[3:].lstrip('_')+'_ok']=(a[k]==0).astype(int)
     g2=a.drop(columns='person').groupby('task').sum()
     g2.to_csv(dest/'clock.csv')
     print(g.round(7).to_string());print(e.round(7).to_string(index=False));print(g2.to_string())
