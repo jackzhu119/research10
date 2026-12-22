@@ -1,0 +1,7 @@
+cohort,model,queries,absent,unique,ambiguous,trials,accepted,correct,wrong,spans,full,full_wrong,max_radius
+additional,original,58,0,57,1,64,64,64,0,3,3,0,0.4554303323225077
+additional,block,58,57,1,0,64,3,0,3,3,0,0,0.4554303323225077
+additional,person,58,57,1,0,64,3,0,3,3,0,0,0.4554303323225077
+prior,original,12102,0,12087,15,12712,12712,12712,0,305,305,0,0.4935111270854142
+prior,block,12102,12087,15,0,12712,45,0,45,305,0,0,0.4935111270854142
+prior,person,12102,12087,15,0,12712,45,0,45,305,0,0,0.4935111270854142
