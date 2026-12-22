@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S184",
+ "date_utc":"2026-12-22",
+ "question":"Could the day path matches be due to reordering during conversion? Are they universal within Graz?",
+ "independent_source":"Pin all organizer true-label MATLAB members linked by BCI Competition IV results for 2a and 2b. No filename-based event sorting inside a member. Compare ordered classlabel vectors to S152 Graz four-action arrays and S135 Graz2b. Check sizes, SHA256 and ZIP CRC. Report mismatches and unique path count and support under training library baseline directly from the organizer vectors. Include every training and evaluation record. Audit duplicates only as to schedules. This does not test causal acquisition randomization or competing submissions.",
+ "exposure":"Organizer archive headers, dimensions of one member per release, S135,S152,S183 exposed. S135 compared earlier independently processed GDF waveforms for the hand subset."
+}
