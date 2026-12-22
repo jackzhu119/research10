@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S268-sources",
+ "date_utc":"2026-12-22",
+ "timing":"After first-person inspection. Count and onset match by subject observed before full comparison. Still no signal samples inspected.",
+ "prior":"The 7 auxiliary-channel error was already reported in NeuroTechX/moabb PR 1161, merged eb8e59d824e7e0e2ea0924cbe989d0abf72f2fd3. Issue 1445 mentions a channel mismatch in v2 work. At commit 5b9fa1eb9a2eea0015ab7a39136c39ecbebaed40, moabb/datasets/bnci/bnci_2025.py (blob 730d3babcfc120959332de7f6bc163a8811c70ef) assigns these seven channels to misc and maps final digits 1/2/3/4 to up/down/left/right. Do not ascribe this older channel typing to corrected loaders. Check the older v1.0.3 BIDS tables by content.",
+ "publication":"https://iopscience.iop.org/article/10.1088/1741-2552/ada0ea/pdf sha256 c698cbcf886c036f0df84736f77f25b49d2103c016909e3d7c428567604107d5 Fig 1 and methods. Outward then opposite return, three runs in each of ten sub-blocks. The paper reclassifies speed and distance using participant medians of observed movement statistics. Its labels need not match commands. Physical units and coordinate conventions require independent validation.",
+ "provenance":"https://data.nemar.org/nm000162/v1.0.3/sourcedata/sourcedata_provenance.json sha256 f7d6481eb2c0fa0312890ac1101aca3949df3c4e88d1067d6eaeaf074129ff43. BNCI lists 60 EEG, 4 EOG and movement under CC BY 4.0. Original Graz redirect initially 503. NEMAR's archive comparison is a provider statement unless independently repeated."
+}
