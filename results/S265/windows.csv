@@ -1,0 +1,11 @@
+release,kind,task,channel_windows,constant,whole_record,new_constant,constant_changed,FC1_changed,C3_constant,C3_car_changed,excluded,retained_active,active_unchanged,segments
+derivative,bids,finger_tapping,2752,880,809,71,880,86,13,13,880,1872,0,86
+derivative,bids,open_close,2816,909,832,77,909,88,14,14,909,1907,0,88
+derivative,bids,rest,8416,2713,2485,228,2713,263,41,41,2713,5703,0,263
+derivative,bids,wrist_rotation,2816,906,832,74,906,88,14,14,906,1910,0,88
+derivative,grid,all,81664,26311,24128,2183,26311,2552,395,395,26311,55353,0,2552
+source,bids,finger_tapping,2752,880,809,71,880,86,13,13,880,1872,0,86
+source,bids,open_close,2816,909,832,77,909,88,14,14,909,1907,0,88
+source,bids,rest,8416,2713,2485,228,2713,263,41,41,2713,5703,0,263
+source,bids,wrist_rotation,2816,906,832,74,906,88,14,14,906,1910,0,88
+source,grid,all,81664,26310,24128,2182,26310,2552,395,395,26310,55354,0,2552
