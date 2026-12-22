@@ -1,0 +1,4 @@
+stat,blocks,pnts,events,native,bids,exact,native_EEG,native_EOG,native_aux,bids_EEG,bids_EOG,scalp_as_EEG,aux_as_EEG,bids_other
+sum,200,80007380,144835,19157,19157,19157,1200,80,140,1340,0,1200,140,0
+min,10,3545770,7160,949,949,949,60,4,7,67,0,60,7,0
+max,10,4406670,7337,960,960,960,60,4,7,67,0,60,7,0

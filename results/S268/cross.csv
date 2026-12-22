@@ -1,0 +1,17 @@
+dir_out,dir_in,bids_out,bids_in,n
+1,3,up_fast_far,left_fast_far,596
+1,3,up_fast_near,left_fast_near,600
+1,3,up_slow_far,left_slow_far,599
+1,3,up_slow_near,left_slow_near,600
+2,4,down_fast_far,right_fast_far,600
+2,4,down_fast_near,right_fast_near,600
+2,4,down_slow_far,right_slow_far,600
+2,4,down_slow_near,right_slow_near,600
+3,1,left_fast_far,up_fast_far,576
+3,1,left_fast_near,up_fast_near,600
+3,1,left_slow_far,up_slow_far,588
+3,1,left_slow_near,up_slow_near,599
+4,2,right_fast_far,down_fast_far,600
+4,2,right_fast_near,down_fast_near,599
+4,2,right_slow_far,down_slow_far,600
+4,2,right_slow_near,down_slow_near,600

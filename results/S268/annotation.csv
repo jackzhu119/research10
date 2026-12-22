@@ -1,0 +1,17 @@
+code,bids,bids_code,n
+111,up_slow_near,16,1199
+112,down_slow_near,4,1200
+113,left_slow_near,8,1200
+114,right_slow_near,12,1200
+121,up_slow_far,15,1188
+122,down_slow_far,3,1200
+123,left_slow_far,7,1199
+124,right_slow_far,11,1200
+211,up_fast_near,14,1200
+212,down_fast_near,2,1199
+213,left_fast_near,6,1200
+214,right_fast_near,10,1200
+221,up_fast_far,13,1176
+222,down_fast_far,1,1200
+223,left_fast_far,5,1196
+224,right_fast_far,9,1200
