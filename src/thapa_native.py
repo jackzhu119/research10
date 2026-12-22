@@ -68,7 +68,10 @@ def table(mat):
     f=pd.DataFrame(raw[1:-1],columns=raw[0].tolist())
     def field(k):
         def coerce(x):
-            if isinstance(x,np.ndarray) and not x.size:return np.nan
+            if isinstance(x,np.ndarray):
+                if not x.size:return np.nan
+                if k=='EEGFileNumber' and type(x).__name__=='MatlabOpaque':return np.nan
+                if x.size==1:x=x.item()
             return pd.to_numeric(x,errors='coerce')
         return f[k].map(coerce)
     names=dict(run='Run',trial='TrialNumber',file_id='EEGFileNumber',discard='TrialDiscardIndex',
@@ -78,7 +81,7 @@ def table(mat):
     rows=pd.DataFrame({k:field(key)for k,key in names.items()})
     onehot=np.column_stack([field('Tgt'+str(i))for i in range(1,5)])
     rows['onehot']=(onehot.sum(axis=1)==1)&((onehot.argmax(1)+1)==rows.reported)
-    for k in ['run','trial','file_id','discard']:
+    for k in ['run','trial','discard']:
         assert np.equal(rows[k],np.rint(rows[k])).all()
         rows[k]=rows[k].astype(int)
     # MAT contains some nearly integral double onsets. Verify discreteness.
@@ -119,6 +122,17 @@ def pilot(base,raw,names,sc,file):
             largest_scaled=np.max(np.abs(raw.T[:,ix]-x[:,ix]*sc[list(ix)]))))
     pd.DataFrame(out).to_csv(base/'s234/pilot.csv',index=False)
 
+def resolve(folder,pid,day,fs,t):
+    directory=folder/'sourcedata'/f'sub-{pid:02d}'/f'ses-{day:02d}'/'eeg'
+    matches=[]
+    for by in sorted(directory.glob('*_events.tsv')):
+        b=parse(by.read_text(encoding='utf-8-sig').splitlines())[0]
+        if len(b)!=len(t):continue
+        gap=max(np.max(np.abs(t[k].to_numpy()-fs*b[k+'_s'].to_numpy())) for k in ['cue','end'])
+        if gap<=1.000001:matches.append(int(re.search(r'run-(\d+)',by.name)[1]))
+    if len(matches)!=1:raise ValueError(('Need unambiguous audio times',pid,day,t.run.iloc[0],matches))
+    return matches[0]
+
 def read_session(base,p,catalog,pins):
     meta=verify(p,catalog)
     key=re.match(r'sub-(\d+)_ses-(\d+)_task-',p.name)
@@ -130,7 +144,13 @@ def read_session(base,p,catalog,pins):
     raw=s['rawEEG']
     scores=[];powers=[];rows=[];audit=[]
     for r,t in tr.groupby('run'):
-        ids=t.file_id.unique();assert len(ids)==1
+        # Some EEGFileNumber values use MATLAB MCOS strings, opaque to scipy.
+        # Recover by complete start/end timing, never the target sequence.
+        file_id=resolve(base/'motion/Thapa-Clock',pid,day,s['fs'],t)
+        assert t.file_id.dropna().eq(file_id).all()
+        opaque=t.file_id.isna().sum()
+        t=t.assign(file_id=file_id)
+        ids=[file_id]
         b,fs,names,sc,details,file=read_events(base/'motion/Thapa-Clock',pid,day,r,ids[0])
         if len(b)!=len(t):raise ValueError(('slots',p.name,r,len(b),len(t)))
         assert s['fs']==fs
@@ -154,7 +174,7 @@ def read_session(base,p,catalog,pins):
         rows.append(w)
         mu,powr=signals(y,fs,w)
         scores.append(mu);powers.append(powr)
-        audit.append(dict(person=pid,day=day,run=r,file_id=ids[0],frames=a.shape[1],same_len=same_len,fs=fs,
+        audit.append(dict(person=pid,day=day,run=r,file_id=ids[0],opaque=opaque,frames=a.shape[1],same_len=same_len,fs=fs,
                     header_channels=len(names),stored_channels=len(ch),source_id=meta['sha256'],**details))
     x=pd.concat(rows,ignore_index=True)
     name=base/'s234'/('p%02dd%02d'%(pid,day))
