@@ -1,0 +1,119 @@
+{
+ "date_utc": "2026-12-22",
+ "purpose": "Focused prior evidence and counterexamples, without priority or completeness claims",
+ "queries": [
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(\"OpenViBE\" AND (\"motor imagery\" OR \"Graz\")) AND (\"randomized order\" OR \"class order\" OR \"order effects\" OR \"stimulation order\")",
+   "returned": 0
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"brain-computer interface\" OR \"motor imagery\") AND (\"information transfer rate\" OR \"mutual information\" OR \"information rate\") AND (assumptions OR dependence OR bias OR sequential OR validity OR metrics OR conditional))",
+   "returned": 25
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"BCI Competition\" OR \"MOABB\" OR \"EEG benchmark\") AND (\"label leakage\" OR \"data leakage\" OR \"trial order\" OR \"confounding\" OR \"sequence\" OR \"temporal dependency\"))",
+   "returned": 11
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(EEG AND (\"time confound\" OR \"design confound\" OR \"fixed order\" OR \"temporal leakage\" OR \"temporal confound\" OR \"sequence effects\") AND (classifier OR decoding OR stimuli OR classification))",
+   "returned": 6
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:((\"directed information\" OR \"information decomposition\" OR \"information dynamics\" OR \"causal conditioning\") AND (\"feedback\" OR \"history\" OR \"neural decoding\" OR \"brain-computer interface\"))",
+   "returned": 60
+  },
+  {
+   "engine": "epmc",
+   "text": "TITLE_ABS:(\"permuted block\" OR \"restricted randomization\" OR \"randomization inference\") AND TITLE_ABS:(\"imbalance\" OR \"predictability\" OR \"selection bias\" OR \"guessing\")",
+   "returned": 68
+  },
+  {
+   "engine": "crossref",
+   "text": "BCI competition IV dataset 2a fixed sequence class order motor imagery labels EEG leakage identical trial order cue order",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "OpenViBE Graz MI BCI motor imagery randomization trial sequence bias left right alternating cue script",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "brain computer interface EEG information transfer rate independence assumption Markov source dependence consecutive selections language prediction",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "brain computer interface evaluation mutual information transfer rates stimulus class prior distribution word prediction language sequential",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "brain computer interface motor imagery dataset trial sequence confound stimulus randomization block EEG labels time leakage benchmark",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "directed information chain rule causal conditioning feedback communication Bayesian prediction Massey log loss mutual information",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "conditional mutual information value of side information log loss prediction Kelly directed information causal sequential data",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "permutation mixing Bernoulli Laplace model random transpositions finite number of swaps colors urns",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "BCI Graz motor imagery pre-stimulus decoding history trial-to-trial dependence temporal bias pseudo-random sequence",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "brain computer interface user intent prediction prior probabilities expected mutual information gain evaluation statistical dependencies",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "randomization tests matched blocks carryover sequence design sequential betting e-values treatment propensity adaptive",
+   "returned": 30
+  },
+  {
+   "engine": "crossref",
+   "text": "brain computer interface decoded movement cursor target information rate performance measures target probability information throughput closed loop",
+   "returned": 30
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"brain computer interface\" OR all:\"motor imagery\") AND (all:\"trial order\" OR all:\"data leakage\" OR all:\"sequence bias\" OR all:\"temporal confounds\" OR all:\"randomization\")",
+   "returned": 55
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"directed information\" AND (all:\"log loss\" OR all:\"sequential prediction\" OR all:\"causal conditioning\"))",
+   "returned": 22
+  },
+  {
+   "engine": "arxiv",
+   "text": "(all:\"brain computer interface\" AND (all:\"information rate\" OR all:\"information transfer rate\") AND (all:\"language model\" OR all:\"assumptions\" OR all:\"dependencies\"))",
+   "returned": 6
+  }
+ ],
+ "limits": {
+  "arxiv": 55,
+  "epmc": 100,
+  "crossref": 30
+ },
+ "key": "first exact title, then lowercase DOI when available",
+ "raw": 612,
+ "unique": 553
+}

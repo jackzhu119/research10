@@ -1,0 +1,11 @@
+search_row	access	identifier	measurement_implication
+16	Europe PMC abstract	10.1088/1741-2552/ab6cb7	Extension to asymmetric memoryless BCI channels. An accuracy-derived rate does not establish independent input evidence
+19	Europe PMC abstract	10.1109/TNSRE.2019.2903840	Temporal EEG responses and rapid stimulation are modeled explicitly in earlier work. The new comparisons address command order and recorded feedback state
+20	full text	PMC3662584	Separate control and selection enhancement were already recommended. Preserve physical control, nominal command agreement and prior-driven prediction as distinct measured endpoints
+22	Europe PMC abstract	10.1088/1741-2560/11/2/026018	Quantitative assessment of performance limits predates this work. Avoid claiming an empirical capacity from a fitted likelihood
+69	Europe PMC abstract	10.1007/s10827-010-0231-x	Causal conditioning has a substantial neuroscience literature. S192 requires the temporal information set to be explicit
+170	Crossref abstract	10.2139/ssrn.7197508	Subject isolation, test-time alignment and pipeline leakage are distinct from a shared label sequence. No inference about this benchmark using ordering
+296	title	10.1109/ISIT.1998.708787	Directed information and causal conditioning for feedback already established
+358	title	10.1007/BF00535487	Random transposition shuffling is an established process. The new evidence is its exact configuration in recorded scenarios
+532	arXiv abstract and DOI	10.3390/e15010113	Decomposition into transfer entropy and instantaneous coupling is established. The S192 history and conditional-choice expectations follow this chain rule under a correct model
+535	arXiv abstract	2602.09711v1	Feedback and memory make directed information relevant. A score on an assumed design is not the channel capacity
