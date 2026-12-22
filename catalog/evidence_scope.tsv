@@ -1,0 +1,8 @@
+id	source	checked	scope_and_limit
+0	10.4064/sm-88-1-69-84	Crossref metadata	Ball 1988 on logarithmically concave functions and sections of convex sets. Credit the radial convexity precedent. No reliance on a full-text reading of this item.
+139	arXiv:2603.14134v5	introduction and Theorem 1	Radial integral bodies. The stated version has origin and support assumptions. S197 provides a direct p=1 interval argument allowing the integrand to rise from the origin. No priority claim for the convexity argument.
+152	arXiv:2512.04366v9	Theorem 1	Predictable wagers with valid conditional means under randomization, including monitoring. This is prior machinery for sequential evidence.
+181	arXiv:2009.05892v6	Remark 1 and Theorem 1	Interactive testing by betting, including assignment conditional on strata and previous assignments. The ranks used here are score payoffs, without a uniform-score assumption.
+199	arXiv:2006.04347v4	Theorem 2.1 and following discussion	Binary and multivariate without-replacement confidence sequences and mixtures for finite populations. A precedent for count-conditioned sampling.
+177	arXiv:2310.01153v5	Theorems 1 and 2	Exchangeability and group invariance e-values. Uniform conditional orbit laws are substantive assumptions. Fixed repeated schedules can invalidate them.
+196	arXiv:2609.00536v1	Theorem 2.1	Predictive ranks as inputs to sequential shift detection. Here random allocation of the cue is the source of null validity and the score sequence itself may be nonstationary.

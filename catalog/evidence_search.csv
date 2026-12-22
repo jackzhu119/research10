@@ -1,0 +1,224 @@
+id,index,rank,engine,title,doi,pmc,year,arxiv
+0,0,1,crossref,Logarithmically concave functions and sections of convex sets in $R^{n}$,10.4064/sm-88-1-69-84,,1988,
+1,0,2,crossref,Convex Sets and Concave Functions,10.1017/cbo9780511810756.007,,2000,
+2,0,3,crossref,Dual Sets of Convex-Concave Functions,10.1142/9789814277280_0003,,2009,
+3,0,4,crossref,INTEGRAL REPRESENTATIONS OF CONVEX AND CONCAVE SET-VALUED FUNCTIONS,10.1515/dema-2002-0404,,2002,
+4,0,5,crossref,On Integral Inequalities Concerning Convex and Concave Functions,10.1063/1.2990974,,2008,
+5,0,6,crossref,On new integral inequalities for m-logarithmically-convex functions,10.20852/ntmsci.2018.309,,2018,
+6,0,7,crossref,Hardy‐Hilbert’s Integral Inequalities for Convex and Concave Functions,10.1063/1.2990975,,2008,
+7,0,8,crossref,"Milne-type integral inequalities for modified (h, m)-convex functions on fractal sets",10.15393/j3.art.2024.15450,,2024,
+8,0,9,crossref,Some integral inequalities for logarithmically convex functions,10.1016/j.joems.2013.07.004,,2014,
+9,0,10,crossref,Generalizations of Ostrowski-like type integral inequalities for s-logarithmically convex functions in the first sense,10.12988/ijma.2013.311265,,2013,
+10,0,11,crossref,Sets with convex sections and a minimax theorem,10.1017/cbo9780511625756.017,,1985,
+11,0,12,crossref,Convex Conjugates of Analytic Functions of Logarithmically Convex Functionals,10.68381/jca20015,,2013,
+12,0,13,crossref,Moduli of holomorphic functions and logarithmically convex radial weights,10.1112/blms/bdv026,,2015,
+13,0,14,crossref,Applications of a theorem concerning sets with convex sections,10.1007/bf02052284,,1966,
+14,0,15,crossref,Some new integral inequalities via generalized proportional fractional integral operators for the classes of m-logarithmically convex functions,10.1016/b978-0-32-390953-2.00017-7,,2023,
+15,0,16,crossref,A method for globally minimizing concave functions over convex sets,10.1007/bf01589330,,1981,
+16,0,17,crossref,Concave and Convex Functions,10.1201/9781315202259-3,,2018,
+17,0,18,crossref,Multiplicity results for the generalized extensible beam equations with concave–convex nonlinearities,10.1080/10652469.2025.2576551,,2025,
+18,0,19,crossref,Some new general integral inequalities for h-convex and h-concave functions,10.1515/apam-2013-0029,,2014,
+19,0,20,crossref,"On Hermite-Hadamard type integral inequalities for n-times differentiable m- and (α,m)-logarithmically convex functions",10.2298/fil1611101l,,2016,
+20,0,21,crossref,Properties of extremal families of MN-convex (MN-concave) functions,10.1016/j.fss.2016.12.003,,2017,
+21,0,22,crossref,A Family of Logarithmically Concave Functions Defined by an Integral over the Modified Bessel Function of Order 1,10.1006/jmaa.1995.1305,,1995,
+22,0,23,crossref,Three classes of logarithmically completely monotonic functions involving gamma and psi functions,10.1080/10652460701358976,,2007,
+23,0,24,crossref,"Hermite-Hadamard type inequalities for (β, α; n, m)-logarithmically and (β, α; n, m)-Godunova-Levin-logarithmically convex functions",10.1063/1.4945884,,2016,
+24,0,25,crossref,Norm inequalities involving convex and concave functions of operators,10.1080/03081087.2018.1470601,,2018,
+25,0,26,crossref,4 Affine functions on compact convex sets,10.1515/9783110203219.107,,2009,
+26,0,27,crossref,Subgradients of algebraically convex functions: a Galois connection relating convex sets and subgradients of convex functions,10.31274/rtd-180813-11252,,None,
+27,0,28,crossref,Integral inequalities of Ostrowski type for two kinds of s-logarithmically convex functions,10.1515/gmj-2024-2018,,2024,
+28,0,29,crossref,Wavelet packet approximation theorem forHrtype norm,10.1080/10652469.2018.1555585,,2018,
+29,0,30,crossref,Integral inequalities for generalized concave or convex functions,10.1016/0022-247x(73)90083-8,,1973,
+30,1,1,crossref,Santaló Region of a Log-Concave Function,10.68381/jca20027,,2013,
+31,1,2,crossref,Log‐Concave and Log‐Convex Distributions,10.1002/9781118445112.stat01051,,2014,
+32,1,5,crossref,Convex bodies and Convexity On Grassman Cones XI Sublinear Functions,10.1007/978-3-319-65624-3_41,,2018,
+33,1,6,crossref,DOUBLE CHORD-POWER INTEGRALS OF A CONVEX BODY AND THEIR APPLICATIONS,10.1142/9789812774644_0013,,2006,
+34,1,7,crossref,Convex Bodies and Convexity on Grassmann Cones,10.1007/978-3-319-65624-3_36,,2018,
+35,1,8,crossref,Note on a theorem on convex sets.,10.1007/978-3-319-65624-3_21,,2018,
+36,1,9,crossref,Convex Bodies and Convexity on Grassmann Cones XI. Sublinear Functions.,10.7146/math.scand.a-10922,,1969,
+37,1,10,crossref,The Brunn–Minkowski inequalities and log concave functions,10.1017/cbo9780511910135.014,,2011,
+38,1,11,crossref,A NOTE ON INTEGRAL INEQUALITIES OF HADAMARD TYPE FOR LOG-CONVEX AND LOG-CONCAVE FUNCTIONS,10.11650/twjm/1500406596,,2012,
+39,1,12,crossref,10 Deeper results on function spaces and compact convex sets,10.1515/9783110203219.310,,2009,
+40,1,13,crossref,APPROXIMATIONS TO CONVEX SETS. THE BLASCHKE SELECTION THEOREM,10.1017/cbo9780511566172.005,,1958,
+41,1,14,crossref,On a multi-integral norm defined by weighted sums of log-concave random vectors,10.1090/proc/16437,,2023,
+42,1,15,crossref,A Theorem on Convex Bodies of the Brunn-Minkowski Type,10.1007/978-3-319-65624-3_24,,2018,
+43,1,16,crossref,Complex dynamic properties of Cournot duopoly games with convex and log-concave demand function,10.1016/j.orl.2013.12.006,,2014,
+44,1,17,crossref,Loewner's theorem: a first proof,10.1017/cbo9780511910135.008,,2011,
+45,1,18,crossref,An Overview of the Proof,10.23943/princeton/9780691191041.003.0001,,2019,
+46,1,19,crossref,Convex Bodies and Convexity on Grassmann Cones (X): Projection Functions of Parallel Convix Bodies.,10.1007/978-3-319-65624-3_39,,2018,
+47,1,20,crossref,Convexity of the radial sum of a star body and a ball,10.4153/s0008439523000681,,2023,
+48,1,21,crossref,Ball and spindle convexity with respect to a convex body,10.1007/s00010-012-0160-z,,2012,
+49,1,22,crossref,Generalized Mean-Value Theorem,10.1016/s0304-0208(03)80023-3,,2003,
+50,1,23,crossref,Convex bodies and convexity on Grassmann cones,10.1007/bf01650101,,1962,
+51,1,24,crossref,APPLICATIONS OF INFORMATION THEORY TO CONVEX GEOMETRY,10.1142/9789812774644_0010,,2006,
+52,1,25,crossref,RANDOM METHODS IN APPROXIMATION OF CONVEX BODIES,10.1142/9789812774644_0007,,2006,
+53,1,26,crossref,Integral Inequalities for Strongly Generalized Convex Functions,10.1201/9781003408284-2,,2023,
+54,1,27,crossref,The Busemann-Petty problem on entropy of log-concave functions,10.1007/s11425-021-1907-6,,2022,
+55,1,28,crossref,Convex bodies and convexity on grassmann cones (X): Projection functions of parallel convex bodies,10.1007/bf02410094,,1965,
+56,1,29,crossref,Convexity of the Integral Arithmetic Mean of a Convex Function,10.1216/rmj-2010-40-3-1061,,2010,
+57,1,30,crossref,A functional Orlicz Busemann-Petty centroid inequality for log-concave functions,10.1007/s10473-025-0105-y,,2025,
+58,2,1,crossref,Randomization procedures that depend on the covariates,10.1201/b18306-12,,2015,
+59,2,2,crossref,"Efron’s Biased Coin Design Revisited: Statistical Properties, Randomization-Based Inference and Sequential Monitoring",10.1201/b18640-7,,2015,
+60,2,3,crossref,Statistical Inference Following Response–Adaptive Randomization,10.1201/b18640-18,,2015,
+61,2,4,crossref,Covariate–Adaptive Randomization with Unequal Allocation,10.1201/b18640-14,,2015,
+62,2,5,crossref,Statistical Inference Following Covariate–Adaptive Randomization: Recent Advances,10.1201/b18640-13,,2015,
+63,2,6,crossref,Randomization procedures that depend on the responses,10.1201/b18306-9,,2015,
+64,2,7,crossref,Randomization procedures that are functions of the past allocations,10.1201/b18306-8,,2015,
+65,2,8,crossref,Group Sequential Testing for Cluster Randomized Trials with Time-to-Event Endpoint,10.1201/9781003221951-13,,2024,
+66,2,9,crossref,"Randomization, Stratification, and Outcome-Adaptive Allocation",10.1201/9781315119694-11,,2021,
+67,2,10,crossref,Randomised Balanced Sequential Treatment Allocation,10.1201/b16101-5,,2013,
+68,2,11,crossref,Efficient Adaptive Randomization and Stopping Rules in Multi-arm Clinical Trials for Testing a New Treatment,10.1080/07474946.2012.719433,,2012,
+69,2,12,crossref,Adaptive Randomization and Allocation,10.1201/b11099-6,,2011,
+70,2,13,crossref,Testing for Second-Order Selection Bias Effect in Randomised Controlled Trials Using Reverse Propensity Score (RPS),10.1201/9781315305110-10,,2017,
+71,2,14,crossref,Brick Tunnel and Wide Brick Tunnel Randomization for Studies with Unequal Allocation,10.1201/b18640-9,,2015,
+72,2,15,crossref,Optimized Response-Adaptive Clinical Trials,10.1007/978-3-658-08344-1,,2015,
+73,2,16,crossref,Sequential causal inference: Application to randomized trials of adaptive treatment strategies,10.1002/sim.3039,,2007,
+74,2,17,crossref,Adaptive randomization methods for sequential multiple assignment randomized trials (smarts) via thompson sampling,10.1093/biomtc/ujae152,,2024,
+75,2,18,crossref,Adaptive Inference,10.1257/rct.19596-1.0,,2026,
+76,2,19,crossref,Optimizing Treatment Allocation in Randomized Clinical Trials by Leveraging Baseline Covariates,10.1111/biom.13914,,2023,
+77,2,21,crossref,Markov Decision Problems and Clinical Trials,10.1007/978-3-658-08344-1_4,,2014,
+78,2,22,crossref,Statistical inference of covariate-adaptive randomized clinical trials,10.18130/v3bj7k,,None,
+79,2,23,crossref,Testing hypotheses under adaptive randomization with continuous covariates in clinical trials,10.1177/0962280218770231,,2018,
+80,2,24,crossref,Some Caveats for Outcome Adaptive Randomization in Clinical Trials,10.1201/b18640-20,,2015,
+81,2,25,crossref,Inference for Response‐Adaptive Randomization,10.1002/9781118742112.ch11,,2015,
+82,2,26,crossref,An Overview of Adaptive Randomization Designs in Clinical Trials,10.1201/b18640-5,,2015,
+83,2,27,crossref,Ricrt: Randomization Inference of Clustered Randomized Trials,10.32614/cran.package.ricrt,,2023,
+84,2,28,crossref,ESTIMATING THE AVERAGE TREATMENT EFFECT IN RANDOMIZED CONTROLLED TRIALS WITH INCOMPLETE COVARIATES,10.23860/diss-4544,,None,
+85,2,29,crossref,Treatment Selection and Testing: Seamless Phase II/III Trials,10.1201/9781584888482-26,,2025,
+86,2,30,crossref,Incorporating Covariates,10.1002/047005588x.ch9,,2006,
+87,3,1,crossref,Sequential Ranks,10.1007/springerreference_205593,,None,
+88,3,2,crossref,Generalized sequential ranks and tests of randomness,10.1080/02331887908801485,,1979,
+89,3,3,crossref,NONPARAMETRIC TESTS FOR INDEPENDENCE BASED ON INTRACLASS RANKS,10.5109/13344,,1983,
+90,3,4,crossref,Table 3: The combined rank values of the ranks in terms of the median p -values and the median ranks of target pathways of eight methods.,10.7717/peerj.9695/table-3,,None,
+91,3,5,crossref,A nonparametric cumulative sum scheme based on sequential ranks and adaptive control limits,10.1109/eusipco.2015.7362731,,2015,
+92,3,6,crossref,On Nonparametric Sequential Tests for Independence,10.2307/1266868,,1973,
+93,3,8,crossref,Sequential Nonparametric Tests,10.1201/9781420010022-10,,2008,
+94,3,9,crossref,On the strong independence of sequential ranks,10.1515/9783112319321-031,,1994,
+95,3,11,crossref,Multivariate tests of independence,10.1007/978-1-4419-0468-3_10,,2010,
+96,3,12,crossref,Nonparametric Regression Based on Ranks,10.1007/springerreference_205500,,None,
+97,3,14,crossref,A class of sequential grouped signed rank tests,10.1080/07474948508836077,,1985,
+98,3,15,crossref,"Figure S2: Model predicted values of reverse aggression layer ranks relative to rank, age and dominance certainty",10.7717/peerj.8712/supp-3,,None,
+99,3,17,crossref,A Permutation Test for a Modified Spearman’s Rank Correlation Using Martingale-Residual Ranks Under Right Censoring,10.21203/rs.3.rs-10168027/v1,,2026,
+100,3,18,crossref,Figure 6: Model predicted values of reverse grooming layer ranks relative to dominance rank and matriline size.,10.7717/peerj.8712/fig-6,,None,
+101,3,19,crossref,Mimicking Properties of Nonparametric Rank Tests Using Scores that are not Ranks,10.1080/00221309.1993.9711164,,1993,
+102,3,20,crossref,On the power of two-sample nonparametric partial sequential exceedance tests against location alternatives,10.1080/07474949908836426,,1999,
+103,3,21,crossref,Change-Point Analysis Based on Empirical Characteristic Functions of Ranks,10.1080/07474940600934888,,2006,
+104,3,22,crossref,"Figure 4: Model predicted values of reverse Borda ranks relative to rank, sex and dominance certainty, based upon Model 1.",10.7717/peerj.8712/fig-4,,None,
+105,3,23,crossref,On the Use of a Statistic Based on Sequential Ranks to Prove Limit Theorems for Simple Linear Rank Statistics,10.1214/aos/1176345408,,1981,
+106,3,24,crossref,"Ranks, Standardized Ranks and Standardized Aligned Ranks in the Analysis of Friedman’s Block Design",10.1007/978-94-009-6528-7_16,,1984,
+107,3,25,crossref,Center-Outward Ranks and Signs for Testing Conditional Quantile Independence,10.5705/ss.202024.0266,,2027,
+108,3,26,crossref,Tests based on minimum ranks,10.1007/978-1-4612-3456-2_5,,1990,
+109,3,27,crossref,On locally most powerful sequential rank tests,10.1080/07474946.2016.1275501,,2017,
+110,3,28,crossref,ASYMPTOTIC RESULTS FOR WEIGHTED PARTIAL SUMS OF SEQUENTIAL RANKS,10.1524/strm.1996.14.1.53,,1996,
+111,3,29,crossref,Sequential tests based on rank regression scores,10.1080/07474949808836401,,1998,
+112,3,30,crossref,Sequential tests,10.1142/9789814531757_0008,,2013,
+113,4,1,crossref,Game-Theoretic Statistics And Safe Anytime-Valid Inference,10.66669/cineforum.v66is9.2671,,2026,
+114,4,2,crossref,Betting on Bets: Anytime-Valid Tests for Stochastic Dominance,10.2139/ssrn.7299241,,2026,
+115,4,3,crossref,avlm: Safe Anytime Valid Inference for Linear Models,10.32614/cran.package.avlm,,2025,
+116,4,4,crossref,safestats: Safe Anytime-Valid Inference,10.32614/cran.package.safestats,,2022,
+117,4,5,crossref,VOUCH: Anytime-Valid Certificates for Machine Unlearning via Paired-Canary Hypothesis-Betting,10.1007/s10994-026-07196-7,,2026,
+118,4,6,crossref,"Script S1: Script to R for simple bootstrap to estimate means, se and confidence intervals and permutation test based on resampling without replacement",10.7717/peerj.5195/supp-4,,None,
+119,4,7,crossref,Editorial. Game-Theoretic Statistics and Safe Anytime-Valid Inference,10.51387/24-nejsds22edi,,2024,
+120,4,8,crossref,Anytime-Valid Tests of Factor Alphas,10.2139/ssrn.7357270,,2026,
+121,4,9,crossref,Game-Theoretic Statistics and Safe Anytime-Valid Inference,10.1214/23-sts894,,2023,
+122,4,10,crossref,A Tutorial on Safe Anytime-Valid Inference: Practical Maximally Flexible Sampling Designs for Experiments Based on e-Values,10.31234/osf.io/h5vae_v1,,2024,
+123,4,14,crossref,Anytime-valid t -tests and confidence sequences for Gaussian means with unknown variance,10.1080/07474946.2024.2428245,,2025,
+124,4,16,crossref,Reconciling Empirical Bayes with Sequential Testing: Predictability and Anytime-Valid Bayes Factors,10.1214/26-ba1621,,2026,
+125,4,18,crossref,Testing Valid Characters,10.5555/abc:123,,2023,
+126,4,19,crossref,Multiple testing with anytime-valid Monte Carlo p-values,10.1214/26-ejs2514,,2026,
+127,4,20,crossref,Anytime-Valid Monitoring Of Ultimate Loss Ratios From Developing Lower Bounds,10.2139/ssrn.7783759,,2026,
+128,4,21,crossref,Federated Bounded-Memory Anytime-Valid Kernel Independence Testing for Structural Equation Models in Non-Stationary IoT Anomaly Detection,10.64388/irev10i4-1724286,,2026,
+129,4,22,crossref,"Selection-Valid and Anytime-Valid Evidence after Adaptive Model Search: Holdout Stratification, Cross-Fitting, E-Value Aggregation, and Sequential E-Processes",10.2139/ssrn.7537470,,2026,
+130,4,23,crossref,MDCcure: Martingale Dependence Tools and Testing for Mixture Cure Models,10.32614/cran.package.mdccure,,2025,
+131,4,24,crossref,Real-time Program Evaluation using Anytime-valid Rank Tests,10.2139/ssrn.5525790,,2025,
+132,4,25,crossref,The Nearest Mixture to Sampling Without Replacement Is a Single Coin,10.2139/ssrn.7360621,,2026,
+133,4,26,crossref,The Balance Permutation Test: A Machine Learning Replacement for Balance Tables,10.31219/osf.io/xcwt9,,2024,
+134,4,27,crossref,Anytime-Valid Sequential Testing for Financial Strategy Evaluation: A Monte Carlo Comparison with Classical p-Values,10.54254/2754-1169/2026.39980,,2026,
+135,4,28,crossref,seqbench: Anytime-Valid Sequential Benchmarking of Algorithms,10.32614/cran.package.seqbench,,2026,
+136,4,29,crossref,LiftTest: A Bootstrap Proportion Test for Brand Lift Testing,10.32614/cran.package.lifttest,,2024,
+137,4,30,crossref,A Predictable E-Process for Anytime-Valid Overidentification Monitoring in GMM,10.33774/coe-2026-jwm4x,,2026,
+138,5,1,arxiv,Higher-Order Reverse Isoperimetric Inequalities for Log-concave Functions,,,2024,2403.05712v5
+139,5,2,arxiv,Convexity of Radial Mean Bodies via an Extension of Ball's Bodies,,,2026,2603.14134v5
+140,5,3,arxiv,Remarks on the KLS conjecture and Hardy-type inequalities,,,2014,1405.0617v2
+141,5,4,arxiv,A discrete approach to the functional Zhang's projection inequality,,,2026,2607.20018v1
+142,6,1,arxiv,E-values for Adaptive Clinical Trials: Anytime-Valid Monitoring in Practice,,,2026,2602.06379v1
+143,6,2,arxiv,Prequential E-Values for Selected-GP Near-Optimality Certificates,,,2026,2609.39123v1
+144,6,3,arxiv,Robust Monitoring of Changes in Sequential Bayesian Experimental Design with E-Values,,,2026,2612.14449v1
+145,6,4,arxiv,"A note on data splitting with e-values: online appendix to my comment on Glenn Shafer's ""Testing by betting""",,,2020,2008.11474v1
+146,6,5,arxiv,Parimutuel Betting on Permutations,,,2008,0804.2288v1
+147,6,6,arxiv,Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification under Correlated Reasoning,,,2026,2611.26592v1
+148,6,7,arxiv,E-Values Expand the Scope of Conformal Prediction,,,2025,2503.13050v3
+149,6,8,arxiv,Sequential Monte-Carlo testing by betting,10.1093/jrsssb/qkaf014,,2024,2401.07365v5
+150,6,9,arxiv,Competitive optimality in testing by betting via Bell-Cover randomization,,,2026,2609.35714v1
+151,6,10,arxiv,Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference,,,2026,2605.31239v1
+152,6,11,arxiv,Sequential Randomization Tests Using e-values: Applications for trial monitoring,,,2025,2512.04366v9
+153,6,13,arxiv,False discovery rate control with e-values,,,2020,2009.02824v5
+154,6,14,arxiv,Anytime-Valid Linear Models and Regression Adjusted Causal Inference in Randomized Experiments,10.1080/01621459.2026.2692052,,2022,2210.08589v5
+155,6,15,arxiv,Random Permutations in Computational Complexity,,,2025,2511.08786v1
+156,6,16,arxiv,Kolmogorov-Loveland betting strategies lose the Betting game on open sets,,,2024,2403.19817v2
+157,6,17,arxiv,CAQ: Clustered Asymptotically Anytime-Valid Quantile Treatment Effects for Online Experiments,,,2026,2610.30019v2
+158,6,18,arxiv,Certified Adaptive Refresh: Anytime-Valid Monitoring for Federated Conformal RAG,,,2026,2605.29139v3
+159,6,19,arxiv,Gaussian-efficient testing by betting on the mean of bounded data,,,2026,2608.21694v2
+160,6,20,arxiv,Almost sure null bankruptcy of testing-by-betting strategies,,,2026,2602.08888v2
+161,6,21,arxiv,Betting strategies with bounded splits,,,2022,2212.14279v1
+162,6,22,arxiv,Anytime-Valid Answer Sufficiency Certificates for LLM Generation via Sequential Information Lift,,,2025,2510.06478v2
+163,6,23,arxiv,The Price of Peeking: Anytime-Valid Leakage Detection on ML-KEM EM Traces,,,2026,2609.33597v1
+164,6,24,arxiv,Anytime-Valid Inference in Linear Models with Clustered Outcomes: Exact Multivariate Tests and Cluster-Robust Confidence Sequences,,,2026,2610.25613v1
+165,6,25,arxiv,Closure of resource-bounded randomness notions under polynomial time permutations,,,2017,1709.08792v1
+166,6,26,arxiv,Anytime Valid Tests of Conditional Independence Under Model-X,,,2022,2209.12637v3
+167,6,27,arxiv,A pair of universal sequence-set betting strategies,,,2012,1210.5968v9
+168,6,28,arxiv,Integer Valued Betting strategies and Turing Degrees,,,2015,1505.05298v1
+169,6,29,arxiv,STaR-Bets: Sequential Target-Recalculating Bets for Tighter Confidence Intervals,,,2025,2505.22422v2
+170,6,30,arxiv,Testing exchangeability in the batch mode with e-values and Markov alternatives,,,2023,2305.05284v1
+171,6,31,arxiv,Kelly Betting Can Be Too Conservative,10.1109/cdc.2016.7798825,,2017,1710.01786v1
+172,6,32,arxiv,Optimal e-values for testing the mean of a bounded random variable against a composite alternative,,,2026,2601.11347v2
+173,6,33,arxiv,Testing exchangeability by pairwise betting,,,2023,2310.14293v2
+174,6,34,arxiv,Anytime-Valid Inference in Adaptive Experiments: Covariate Adjustment and Balanced Power,,,2025,2506.20523v4
+175,6,35,arxiv,Anytime-Valid PAC-Bayes Certificates for Adaptive Test-Time Scaling,,,2026,2611.21241v2
+176,6,36,arxiv,Multivariate Betting: Leveraging the Covariance for Sequential Mean Testing,,,2026,2612.14533v1
+177,6,37,arxiv,Measuring Evidence against Exchangeability and Group Invariance with E-values,,,2023,2310.01153v5
+178,6,38,arxiv,Optimal Certified Multiple Testing with E-values,,,2026,2611.01333v1
+179,6,39,arxiv,Monotonous betting strategies in warped casinos,,,2018,1807.04635v2
+180,6,40,arxiv,Irreducibility of enumerable betting strategies,,,2021,2112.14416v2
+181,6,41,arxiv,Interactive rank testing by betting,,,2020,2009.05892v6
+182,6,42,arxiv,Selection from Hierarchical Data with Conformal e-values,,,2025,2501.02514v2
+183,6,43,arxiv,Set-Preserving Calibration from Conformal P-Values to E-Values,,,2026,2606.03600v1
+184,6,44,arxiv,Aspects of Muchnik's paradox in restricted betting,,,2022,2201.07007v2
+185,6,45,arxiv,"""Two betting strategies that predict all compressible sequences"" presentation",,,2012,1207.4715v1
+186,6,46,arxiv,Kelly Betting with Quantum Payoff: a continuous variable approach,10.22331/q-2021-09-21-545,,2020,2001.11395v6
+187,6,47,arxiv,Empirical Bernstein and betting confidence intervals for randomized quasi-Monte Carlo,,,2025,2504.18677v2
+188,6,48,arxiv,More powerful multiple testing under dependence via randomization,,,2023,2305.11126v4
+189,6,49,arxiv,Multivariate Rényi divergences characterise betting games with multiple lotteries,,,2026,2601.17850v1
+190,6,50,arxiv,E-values and sequential power-one tests for monotonicity and unimodality,,,2026,2604.20612v2
+191,6,51,arxiv,Derandomized Novelty Detection with FDR Control via Conformal E-values,,,2023,2302.07294v3
+192,6,52,arxiv,COBRA: Comparison-Optimal Betting for Risk-limiting Audits,,,2023,2304.01010v2
+193,6,53,arxiv,"A Systematic Review of Machine Learning in Sports Betting: Techniques, Challenges, and Future Directions",,,2024,2410.21484v1
+194,6,54,arxiv,Betting the system: Using lineups to predict football scores,,,2022,2210.06327v3
+195,6,55,arxiv,Lower bounds on the redundancy in computations from random oracles via betting strategies with restricted wagers,,,2016,1602.07113v4
+196,7,1,arxiv,Anytime-Valid Distribution Shift Detection via Predictive Rank Martingales,,,2026,2609.00536v1
+197,7,2,arxiv,What I Disbelieve: Quantifying Belief With Negative Ranking Functions,,,2026,2610.28357v1
+198,7,3,arxiv,Asymptotically Optimal Sequential Design for Rank Aggregation,,,2017,1710.06056v1
+199,7,4,arxiv,Confidence sequences for sampling without replacement,,,2020,2006.04347v4
+200,7,5,arxiv,TARA Test-by-Adaptive-Ranks for Quantum Anomaly Detection with Conformal Prediction Guarantees,,,2025,2512.04016v1
+201,7,6,arxiv,Practical Boundary Degeneracy and Reverse-Martingale Limits in Sequential Binary Models,,,2026,2605.02274v1
+202,7,7,arxiv,Inference on the maximal rank of time-varying covariance matrices using high-frequency data,,,2021,2110.00363v1
+203,7,8,arxiv,Sample Efficient Ranking of Language Models Using Pairwise Comparisons,,,2026,2611.36603v1
+204,7,9,arxiv,Improving Wald's (approximate) sequential probability ratio test by avoiding overshoot,,,2024,2410.16076v4
+205,7,10,arxiv,ALPHA: Audit that Learns from Previously Hand-Audited Ballots,,,2022,2201.02707v9
+206,7,11,arxiv,Bayes with No Shame: Admissibility Geometries of Predictive Inference,,,2026,2603.05335v4
+207,7,12,arxiv,I Bet You Did Not Mean That: Testing Semantic Importance via Betting,,,2024,2405.19146v2
+208,7,13,arxiv,Anytime-Valid Model Evaluation with Selective Queries: Top-K Identification and Target Qualification,,,2026,2611.37108v1
+209,7,14,arxiv,Adapted Wasserstein Barycenters of Gaussian Processes,,,2026,2604.22453v2
+210,7,15,arxiv,Information-Geometric First-Passage Monitoring of Distributional Stability in Stochastic Systems,,,2026,2604.24083v2
+211,7,16,arxiv,Online Tensor Inference,,,2023,2312.17111v2
+212,7,17,arxiv,Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback,,,2026,2612.26143v1
+213,7,18,arxiv,Identification of Diffusion and Reaction Functions from Stochastic Diffusion-Reaction PDEs,,,2026,2612.29595v1
+214,8,1,arxiv,Mitigating the Winner's Curse While Controlling Multiplicity: e-Process Methods for Anytime-Valid Inference in Dose-Ranging Trials,,,2026,2607.07699v1
+215,8,2,arxiv,Optimal Anytime-Valid Tests for Composite Nulls,,,2025,2512.20039v1
+216,8,3,arxiv,No prior over nuisance parameters is required for credible intervals and Bayes factors,,,2026,2601.17621v4
+217,8,4,arxiv,Combining Evidence Across Filtrations,,,2024,2402.09698v5
+218,8,6,arxiv,The optimal rates of sequential testing and bandit identification,,,2026,2612.05673v1
+219,8,7,arxiv,"Design-Driven Inference for Online Experiments: Jointly Optimal Evidence Collection, Testing, and Estimation",,,2026,2610.07831v1
+220,8,8,arxiv,Anytime-Valid Continuous-Time Confidence Processes for Inhomogeneous Poisson Processes,,,2024,2410.09282v1
+221,8,10,arxiv,Power one sequential tests exist for weakly compact $\mathscr P$ against $\mathscr P^c$,,,2026,2604.03218v2
+222,8,12,arxiv,A unified framework for bandit multiple testing,,,2021,2107.07322v2

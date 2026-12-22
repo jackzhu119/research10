@@ -1,0 +1,57 @@
+{
+ "date_utc": "2026-12-22",
+ "queries": [
+  {
+   "engine": "crossref",
+   "query": "Keith Ball logarithmically concave functions sections convex sets radial integral norm theorem",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Ball theorem convex body radial integral log concave function p norm convexity proof Busemann",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "sequential randomization inference testing betting e-values randomized trials treatment allocation adaptive conditional covariates propensity without replacement",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "sequential nonparametric martingale rank tests conditional independence e-values betting ranks sequential ranks",
+   "results": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "test martingale uniform mixture betting without replacement unknown proportion permutation testing safe anytime valid",
+   "results": 30
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"Ball\" AND (all:\"Ball bodies\" OR all:\"Ball's theorem\" OR all:\"radial mean bodies\") AND all:\"log-concave\")",
+   "results": 4
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"randomization\" OR all:\"permutation\" OR all:\"rank-based\") AND (all:\"betting\" OR all:\"e-values\" OR all:\"anytime-valid\")",
+   "results": 55
+  },
+  {
+   "engine": "arxiv",
+   "query": "all:\"sequential\" AND (all:\"ranks\" OR all:\"ranks of\" OR all:\"without replacement\") AND (all:\"betting\" OR all:\"martingale\" OR all:\"e-process\")",
+   "results": 18
+  },
+  {
+   "engine": "arxiv",
+   "query": "(all:\"e-process\" OR all:\"test martingale\") AND (all:\"nuisance\" OR all:\"composite null\" OR all:\"randomization inference\")",
+   "results": 12
+  }
+ ],
+ "purpose": "Targeted mathematical precedents. No attribution of priority based on search absence.",
+ "limits": {
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "raw": 239,
+ "unique": 223
+}
