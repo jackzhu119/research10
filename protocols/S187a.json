@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S187a",
+ "date_utc":"2026-12-22",
+ "question":"An author overlap with PROTEUS and a three-class regime were noted in the dataset header. Before reading events, does a cyclic template with N/K swaps generalize in multiclass?",
+ "law":"For N trials equally split between K classes and a repeated ordering followed by N/K uniform index-pair swaps, any slot stays in its initial class with probability 1/K+(1-1/K)(1-2/N)^(N/K). If the actual slot orientation is not documented use only other participants to assign the maximum-agreement bijection between within-cycle residue and label via linear assignment, fixed natural file reset. Average ties over all maximizing bijections. Compare predicted agreement, 1/K and observed leave-one-person-out. No tuning the swap count or phase. Report task and run grouping and all coverage failures. Apply to all eligible three and four-class datasets in S187. A null or reversal disqualifies extension of the software mechanism."
+}
