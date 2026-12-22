@@ -5,7 +5,7 @@ from itertools import product
 import numpy as np
 import pandas as pd
 from scipy.optimize import minimize
-from scipy.special import rel_entr
+from scipy.special import softmax
 from terminal_projection import project,channels,sketch,information
 from coarse_time import frontier
 
@@ -28,7 +28,17 @@ def independent(d):
          constraints={'type':'eq','fun':lambda q:q.sum()-1,'jac':lambda q:np.ones(k+1)},
          method='SLSQP',options={'ftol':1.e-13,'maxiter':1000})
     if not r.success:raise ArithmeticError(r.message)
-    return abs((loss(r.x)-loss(d.marginal))/np.log(2))
+    def theta(v):
+        q=softmax(v)
+        return loss(q),q*(grad(q)+1.)
+    # An independent parameterization on the full simplex, including the
+    # row where SLSQP claimed convergence despite a nonzero feasible descent.
+    z=minimize(theta,np.zeros(k+1),jac=True,method='BFGS',options={'gtol':1.e-12,'maxiter':5000})
+    def gap(q):return max(0.,float(grad(q)@q-grad(q).min()))
+    return dict(slsqp_error=abs((loss(r.x)-loss(d.marginal))/np.log(2)),
+        bfgs_error=abs((loss(softmax(z.x))-loss(d.marginal))/np.log(2)),
+        slsqp_status=int(r.status),bfgs_status=int(z.status),slsqp_gap=gap(r.x),
+        bfgs_gap=gap(softmax(z.x)),certificate_gap=gap(d.marginal))
 
 def extreme(W,p):
     k=len(W);v=normalize(W)
@@ -61,12 +71,12 @@ def varied(reps=300):
         mask=np.unique(r.integers(0,k+1,k+1),return_inverse=True)[1]
         sequence=extreme(W,p)
         sol=project(*sketch(W,mask),mask,p)
-        err=independent(sol);assert err<1.e-8
+        errors=independent(sol);assert errors["bfgs_error"]<1.e-8 and errors["certificate_gap"]<1.e-8
         u=r.permutation(k);permutation=np.r_[0,1+u]
         z=W[u][:,permutation];m=r.permutation(mask.max()+1)[mask[permutation]]
         check=project(*sketch(z,m),m,p[u])
         assert abs(check.bits-sol.bits)<1.e-10
-        rows.append(dict(draw=i,k=k,groups=mask.max()+1,reference=sequence[-1],minimum=sol.bits,solver_error=err))
+        rows.append(dict(draw=i,k=k,groups=mask.max()+1,reference=sequence[-1],minimum=sol.bits,**errors))
     return rows
 
 def run(dest):
@@ -74,5 +84,5 @@ def run(dest):
     e=pd.DataFrame([exhaust(2,6),exhaust(3,2),exhaust(4,1)])
     b=pd.DataFrame(varied())
     e.to_csv(dest/'exact_masks.csv',index=False);b.to_csv(dest/'weighted.csv',index=False)
-    print(e.to_string(index=False));print(b.solver_error.max())
+    print(e.to_string(index=False));print(b[['slsqp_error','bfgs_error','slsqp_gap','bfgs_gap','certificate_gap']].max());print(b[b.slsqp_error>1.e-8].to_string(index=False))
 if __name__=='__main__':run(Path(sys.argv[1]))
