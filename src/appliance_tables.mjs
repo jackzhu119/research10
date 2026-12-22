@@ -103,7 +103,7 @@ function summarize(input) {
   assert(count(all.map(r=>r.file))===all.length,'duplicate names')
   return {sizes:bySize(all),...scan(all)}
 }
-function main(base) {
+function receipt(base) {
   const digest=b=>createHash('sha256').update(b).digest('hex')
   const records=readFileSync(new URL('../catalog/appliance_sources.csv',import.meta.url),'utf8').trim().split('\n').slice(1)
   const input=[]
@@ -122,6 +122,10 @@ function main(base) {
     }
     assert(input.length-n===Number(fields[7]))
   }
+  return input.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0)
+}
+function main(base) {
+  const input=receipt(base)
   const z=summarize(input)
   for(let [key,table]of Object.entries(z)){
     const archive=readFileSync(new URL('../results/S277/'+key+'.csv',import.meta.url),'utf8')
@@ -130,5 +134,5 @@ function main(base) {
   }
   console.log('Verified',input.length,'event tables and',Object.keys(z).length,'aggregates')
 }
-export {studies,readTable,bySize,scan,summarize,csv,group,frequencies,mean,sum,count,assert}
+export {receipt,studies,readTable,bySize,scan,summarize,csv,group,frequencies,mean,sum,count,assert}
 if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)main(process.argv[2])
