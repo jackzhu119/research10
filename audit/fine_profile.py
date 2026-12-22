@@ -9,10 +9,13 @@ PILOT=[1,41,49,52,71,72,73,80,118,195,240]
 
 def spectral(x,y):
     n=min(len(x),len(y))-500
-    f,c=coherence(x[2000:n],y[2000:n].astype(float),fs=500,window='hann',nperseg=1000,
+    a=x[2000:n];b=y[2000:n].astype(float)
+    keep=(np.ptp(a,axis=0)>0)&(np.ptp(b,axis=0)>0)
+    if not keep.any():raise ValueError('No varying channel')
+    f,c=coherence(a[:,keep],b[:,keep],fs=500,window='hann',nperseg=1000,
                   noverlap=500,detrend='constant',axis=0)
-    assert c.shape==(501,32) and np.isfinite(c).all()
-    d={}
+    assert c.shape==(501,int(keep.sum())) and np.isfinite(c).all()
+    d={'constant':int((~keep).sum())}
     for key,i,j in [('task',4,30),('high',40,100)]:
         v=c[(f>=i)&(f<=j)]
         d[key]=np.median(v);d[key+'_mean']=np.mean(v)
@@ -37,7 +40,7 @@ def run(base,log,dest):
             if i%80==0:print(i,flush=True)
     q=pd.DataFrame(rec)
     q.to_csv(log/'format.csv',index=False)
-    s=pd.concat([v.groupby(['group','method']).agg(n=('task','size'),smallest=('task','min'),median=('task','median'),
+    s=pd.concat([v.groupby(['group','method']).agg(n=('task','size'),constant=('constant','sum'),smallest=('task','min'),median=('task','median'),
        largest=('task','max'),mean=('task_mean','mean'),high_median=('high','median'),high_mean=('high_mean','mean')).assign(scope=h)
        for h,v in [('all',q),('new',q[~q.pilot])]])
     s.to_csv(dest/'profile.csv')
