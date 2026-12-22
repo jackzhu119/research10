@@ -41,7 +41,7 @@ def sitstand(d):
     def index(options):
         j=np.flatnonzero(np.isin(codes,options))
         k=np.searchsorted(starts,j,side='right')-1
-        if len(set(k))!=len(j) or k.min()<0:raise ValueError('Duplicate')
+        if len(set(k))!=len(j) or (k<0).any():raise ValueError('Duplicate')
         out=np.full(len(starts),-1,int);out[k]=j
         return out
     cue=index([1,2,3,4]);decoded=index([101,102,103,104])
