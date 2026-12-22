@@ -1,0 +1,16 @@
+{
+  "openneuro": "OpenNeuroDatasets/ds006840",
+  "tag": "1.0.0",
+  "release": "0c701aadfa562b8662e76ca0dd6831788e02e8b6",
+  "task": "Boketto1/IACKD",
+  "tree": "c0b595de7571c7e04abae7477c61d0b92b5702cd",
+  "archive": "psychopy_IACKD.zip",
+  "git_blob": "136aab38b59410a95d305e257f3c73f49ffa06a6",
+  "repetitions": 3,
+  "method": "random",
+  "pixels_per_mm": 4.8,
+  "zero_color_multiplier": 1,
+  "one_color_multiplier": -1,
+  "date": "2026-12-22",
+  "description": "Public example configuration. Acquisition settings cannot be inferred from this example."
+}

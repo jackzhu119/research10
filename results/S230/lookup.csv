@@ -1,0 +1,7 @@
+phase,clock,executions,labeled,clipped_agreements,missing_before_start,all_including_missing
+repeated,nearest_go,6712,6699,4894,0,4894
+repeated,uncorrected_go,6712,6699,6699,13,6712
+repeated,uncorrected_prepare,6712,6699,5713,13,5716
+variable,nearest_go,320,320,290,0,290
+variable,uncorrected_go,320,320,320,0,320
+variable,uncorrected_prepare,320,320,288,0,288

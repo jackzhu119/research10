@@ -1,0 +1,9 @@
+schedule,method,people,sessions,targets,pair,screen,color,action
+repeated,raw,14,106,5920,5920,5920,5920,5920
+repeated,linked_raw,14,106,5636,5636,5636,5636,5636
+repeated,event_ordinal,14,106,5636,5378,5510,5378,5504
+repeated,derivative_ordinal,14,106,5636,3846,4489,4355,4484
+variable,raw,1,7,280,75,140,142,148
+variable,linked_raw,1,7,271,74,137,136,146
+variable,event_ordinal,1,7,271,74,137,136,146
+variable,derivative_ordinal,1,7,271,57,130,125,130
