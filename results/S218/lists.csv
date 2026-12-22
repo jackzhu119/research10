@@ -1,0 +1,3 @@
+task,sessions,logged,matched,unrecorded,lists,unique_permutations,distinct_sides,median_onset_span_ms,max_onset_span_ms,max_adjacent_step_error_ms,max_duration_error_ms
+ME,63,2520,2519,1,252,252,165,8.0,22,15,15
+MI,63,2520,2520,0,252,252,159,8.0,15,11,12
