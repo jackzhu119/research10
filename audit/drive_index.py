@@ -67,6 +67,9 @@ def run(folder,lookup,dest,public,tag):
     public.write_bytes(tab(batches))
     data={'collections.csv':tab(batches),'folders.csv':tab(folders),'volumes.csv':tab(rows),
           'sources.csv':tab(items),'existing.csv':tab(used),'restore.py':Path(__file__).with_name('drive_pack.py').read_bytes()}
+    native=lookup.with_name('native_tables.csv')
+    if native.is_file():
+        data['native_tables.csv']=native.read_bytes()
     archive(dest/('Training-Index-'+tag+'.zip'),data)
     archive(dest/'Kumar-Index.zip',{'existing.csv':tab([r for r in used if r['code']=='Kumar'])})
     print(json.dumps({key:sum(v[key] for v in batches) for key in list(batches[0])[2:-1]}))
