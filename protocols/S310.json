@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S310",
+ "date_utc":"2026-12-26",
+ "exposure":"S306-307 established fixed-panel and quartic special cases. No higher-order enumeration. Known paired stimulus differences and population spectral estimators are prior art. No priority claim.",
+ "prediction":"For n>=2k iid draws of stimulus mean vectors in p-dimensional Euclidean space, the expectation map on translation-invariant, row-permutation-invariant, orthogonally invariant homogeneous degree-2k polynomials with maximum row degree two is a bijection to population symmetric spectral polynomials of degree k in p covariance eigenvalues. Its inverse uses disjoint pairs of stimuli, averaging over ordered distinct assignments. Dimension equals the number of partitions of k with length at most p. For fixed stimuli this does not estimate the power sums except at k=1. The intersection with fixed spectral targets is exactly the line through the elementary coefficient e_k when p>=k, zero otherwise.",
+ "test":"Prove injectivity via polarization and deletion of singleton coefficients, including small p. Prove surjectivity via disjoint contrasts and trace cycles. Verify via independent polynomial orbit constraints, exact finite examples and noisy iid simulation, through order three or more. Investigate computationally feasible estimators beyond quartics and the effect of nonrandom order. Preserve any counterexamples. No ranking by tuned cutoffs."
+}
