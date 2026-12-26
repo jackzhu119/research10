@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S337",
+ "date_utc":"2026-12-26",
+ "exposure":"S335 true second moment results and S336 budget tests known. No new behavioral estimates. Cross-task ERP was insufficient for a general decoding result. Need a distinct domain with interpretable order and a current-item signal, and an explicit limitation on comparison to EEG.",
+ "question":"In public behavioral tasks retaining presentation order, does the randomized contrast isolate a direct item response from past-only outcomes? Are predictions from a temporally disjoint group of people stable? The trial units at risk of competition are current items versus previously consumed items in a randomized list, not classes or nominal participant counts.",
+ "source_screen":"Acquire CRAN source releases and documentation for languageR, afex, mousetrap and LMERConvenienceFunctions. Look for trial number, day or block, item identifiers, response availability, stimulus overlap, sampling with or without replacement and publicly documented selection. Distinguish a trial index from a row number. Check scripts shared across people, missing trials, aggregation, prior conditioning on correctness, duplicate versions and whether an item is a combination of factors. No selecting by scores, no inference about orders absent from a release.",
+ "analysis":"Freeze eligible external comparisons before measuring candidate outcomes. Preserve native direction and units. These data test mathematical transfer to another measurement setting, not a physiological mechanism. If protocols fail, retain structure diagnostics and use independently randomized replays only. Retain code, citations and aggregate design facts publicly, all new source, training and per-record arrays in private Drive."
+}

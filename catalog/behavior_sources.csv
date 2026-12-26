@@ -1,0 +1,5 @@
+package,version,url,bytes,sha256,inner,archives,license
+languageR,1.6,https://cran.r-project.org/src/contrib/languageR_1.6.tar.gz,1593305,37e3e283b7d8226a1a7ebb5cb8dde32421c516f2ed4983834950de3c3640f974,225,51,GPL (>= 2)
+afex,1.5-1,https://cran.r-project.org/src/contrib/afex_1.5-1.tar.gz,4411945,68c5bb370579e288c4e11603a84aa637d2c44995faee10ebc2b42ebd86c03dbb,185,11,GPL (>= 2)
+mousetrap,3.2.3,https://cran.r-project.org/src/contrib/mousetrap_3.2.3.tar.gz,1307671,5fa7e6e70c9fbfb1e80760b5d34930327bdec1f73c79cea5910f55f8f85fbd15,124,5,GPL-3
+LMERConvenienceFunctions,3.2,https://cran.r-project.org/src/contrib/LMERConvenienceFunctions_3.2.tar.gz,53487,63c00a09d0d077338e6a889aad71c5550f08dc5bdcca6f91c1ae59b41dabaa42,45,0,GPL-2
