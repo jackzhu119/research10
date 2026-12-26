@@ -100,29 +100,60 @@ def fetch(p,rec):
         assert good(p.read_bytes())
         return p.stat().st_size
     assert rec['url'].startswith((BIG,'https://data.nemar.org/'))
-    for j in range(5):
+    # Reuse verified format pilot bytes. Never look up a missing input by basename alone.
+    pilot_base=SOURCE/(p.relative_to(SOURCE).parts[0].split('-')[0]+'-00')
+    ref=pilot_base/rec['path']
+    urls=[rec['url']]
+    if rec['url'].startswith(BIG):
+        urls.append('https://physionet-open.s3.amazonaws.com/bigp3bci/1.0.0/'+rec['path'])
+    status=''
+    for j in range(3):
         try:
-            a=requests.get(rec['url'],timeout=(15,120))
-            a.raise_for_status()
-            if not good(a.content):raise ValueError((a.status_code,len(a.content),rec['url']))
+            if ref.exists():data=ref.read_bytes()
+            else:
+                a=requests.get(urls[j%len(urls)],timeout=(12,80))
+                if not a.ok:
+                    status=str(a.status_code)
+                    continue
+                data=a.content
+            if not good(data):
+                raise ValueError('unexpected public source digest for '+str(rec['sha256'])[:12])
             p.parent.mkdir(parents=True,exist_ok=True)
             tmp=p.with_suffix(p.suffix+'.part')
-            tmp.write_bytes(a.content)
+            tmp.write_bytes(data)
             assert good(tmp.read_bytes())
             tmp.replace(p)
-            return len(a.content)
-        except (requests.RequestException,ValueError):
-            if j==4:raise
-            time.sleep(2**j)
+            return len(data)
+        except requests.RequestException as e:status=type(e).__name__
+    return status or 'unavailable'
 
 
-def batch(g,j=0,workers=4):
+def batch(g,j=0,workers=3):
     records=pilot(g) if not j else chunks(g,j)
     assert records and j>=0
     path=SOURCE/('%s-%02d'%(g,j))
-    with ThreadPoolExecutor(workers) as pool:
-        sizes=list(pool.map(lambda r:fetch(path/r['path'],r),records))
-    print(g,j,len(records),sum(sizes),flush=True)
+    remaining=records[:]
+    for attempt in range(12):
+        # Pause the entire batch on service-wide problems, rather than advancing
+        # every item into a failing endpoint.
+        if attempt:
+            time.sleep(min(180,8*2**(attempt-1)))
+        todo=[]
+        with ThreadPoolExecutor(workers) as pool:
+            for i in range(0,len(remaining),workers):
+                group=remaining[i:i+workers]
+                sizes=list(pool.map(lambda r:fetch(path/r['path'],r),group))
+                failures=[r for r,q in zip(group,sizes) if not isinstance(q,int)]
+                todo.extend(failures)
+                if len(failures)==workers:
+                    todo.extend(remaining[i+workers:])
+                    break
+        if not todo:break
+        if len(todo)!=len(remaining) or attempt==0:print('Retrying incomplete group',g,j,len(todo),flush=True)
+        remaining=todo
+    else:raise ConnectionError('service unavailable for %d members of %s-%d'%(len(remaining),g,j))
+    for item in records:assert sha((path/item['path']).read_bytes())==item['sha256']
+    print(g,j,len(records),sum((path/r['path']).stat().st_size for r in records),flush=True)
 
 
 if __name__=='__main__':
