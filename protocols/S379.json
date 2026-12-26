@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S379",
+ "date_utc": "2026-12-26",
+ "known": "Event intervals and epoch widths known. No order reconstruction from waveforms inspected. Shuffling overlapping epochs can leave ordering measurable internally. Threat model is a joint decoder with access to the bag of epochs, aligned identities and block boundary, no clock. Does not apply to isolated independent flash classifiers.",
+ "primary": "Reconstruct chronology from shuffled, baseline-corrected native EEG epochs [-200,600) using one prechosen central electrode Cz. Use only anonymous waveform samples. Compare overlapping suffix/prefix at unknown lag by first differences, indicate edges of exact match or near-numerical identity, require unique path or abstain. Measure first recovery, full path, abstain, target command using first recovered event's ID. Report separately LL coverage and chance tie score. Compare six-option BS and external BCI, where successful reconstruction need not imply command information.",
+ "secondary": "Recovery from 50-ms bins of 31-channel EEG by best overlap over positive lags. Unknown SOA using correlations. Check before/after adding noise, disjoint intervals, timing-independent nulls, onset vs overlap. Mask first row, remove first cycle, check if marker leakage persists. Keep transportable readout restriction and acquisition-level prevention separate."
+}

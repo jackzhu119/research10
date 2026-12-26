@@ -1,0 +1,9 @@
+{
+ "experiment_id": "R10-S378",
+ "date_utc": "2026-12-26",
+ "known": "S277-281 results, timing, authors' methods, potential onset proxy. No new EEG performance seen. Discovery, not independent replication.",
+ "scoring": "S376 DL, EL, TV complete Q. Native within-person calibration. When missing, use same-device pooled other calibration. No Q training. Report calibrated-only stratum. Primary all 10 passes, secondary 1..10. Macro over people, micro and participant-balanced recall. Ties fractional. Bootstrap people within device. Shared fits conditional.",
+ "EEG": "500 Hz. Common average reference over 31 channels. 50 ms bins [0,600) ms vs [-200,0) baseline. Independent event OAS regularized LDA target vs non-target scoring, average score by digit at readout only. No absolute time, cue, ID, index, file order or clock input to learner. Robust scale from anonymous epochs per block. Strict zero-ID alternative mean over all ungrouped flash epochs, multiclass ridge. First event and instruction-locked comparators. Direct target digit and target flash discrimination are distinct estimands.",
+ "joint": "Candidate-symmetric conditional logistic softmax with one indicator per slot by pass, plus EEG scalar, neither hard-coded first position nor class bias. Fivefold by calibration block out-of-fold EEG scores, within-block centered scale to RMS one, fit by summed natural log loss and 0.5 times squared Euclidean norm. Order-only, EEG-only and joint. Also first marker reference and binary flash AUC. No attribution to original authors.",
+ "intervention": "Preserve every EEG-ID pair. Exact cyclic symmetrization of readout positions via averaging logits. Observed versus symmetrized command performance, log loss, wrong-origin order and zero EEG. Same number of passes omitting first vs each other one. Do not equate this with randomizing the physical display. Report pre-event comparator with overlapping responses acknowledged."
+}
