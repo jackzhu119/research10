@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S286a",
+ "date_utc":"2026-12-26",
+ "exposure":"S282 repeated 36-item RSVP streams and opposite task cues, visible event rows in one matching subject code across experiments. No electrophysiological samples examined. Same laboratory, different object/letter scales. Shared subject numbers do not prove common participants.",
+ "question":"Can a cross-experiment attention-label comparison be trivial from an unchanged display order? Independently infer the two possible 2-back targets from physical item identities. Reconcile against native BrainVision marker positions. Determine which target(s) correspond to an instructed response, physical repeat or annotation error. Measure repetition within a person, across codes, experiments and the two cue conditions. Test whole scripts, presentation positions, individual streams and orientation. Do not use donor assignments as EEG features. Evaluate count/clock-only confounds. Do not conflate decoded instruction, attended stimulus, keypress and intention.",
+ "cohorts":"All event tables of ds004816 and ds004817 as previously pinned. Maintain both BIDS subject numbers and experiment IDs, enumerate exact matches before interpreting any transfer. Later lock features conditional on available metadata and leakage findings. No selection by salience or behavior."
+}
