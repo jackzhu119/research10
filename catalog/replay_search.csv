@@ -1,0 +1,223 @@
+dataset_id,concept_doi,name,license,subject_count,file_size_bytes,data_complete
+nm000103,10.82901/nemar.nm000103,Healthy Brain Network EEG - Not for Commercial Use,CC-BY-NC-SA 4.0,447,201548116940,1.0
+nm000113,10.82901/nemar.nm000113,"2020 BCI competition, track 3",CC-BY-4.0,15,613453212,1.0
+nm000114,10.82901/nemar.nm000114,MDD Patients and Healthy Controls EEG Data,CC-BY-4.0,64,851966229,1.0
+nm000118,10.82901/nemar.nm000118,Nakanishi2015 – SSVEP Nakanishi 2015 dataset,Unknown,9,206016438,1.0
+nm000119,10.82901/nemar.nm000119,Oikonomou2016 – SSVEP MAMEM 1 dataset,ODC-By-1.0,11,12255782408,1.0
+nm000120,10.82901/nemar.nm000120,Oikonomou2016 – SSVEP MAMEM 2 dataset,ODC-By-1.0,11,10441235407,1.0
+nm000121,10.82901/nemar.nm000121,Oikonomou2016 – SSVEP MAMEM 3 dataset,ODC-By-1.0,11,290698016,1.0
+nm000122,10.82901/nemar.nm000122,Chen2017 – Single-flicker online SSVEP BCI dataset,CC BY 4.0,12,16748333777,1.0
+nm000123,10.82901/nemar.nm000123,Kalunga2016 – SSVEP Exo dataset,CC-BY-4.0,12,167842786,1.0
+nm000124,10.82901/nemar.nm000124,Han2024 – SSVEP fatigue dataset with two frequency paradigms,CC BY 4.0,24,35490531930,1.0
+nm000125,10.82901/nemar.nm000125,Lee2021 – SSVEP paradigm of the Mobile BCI dataset,CC BY 4.0,23,3808559780,1.0
+nm000126,10.82901/nemar.nm000126,Wang2016 – SSVEP Wang 2016 dataset,CC-BY-4.0,35,7158448765,1.0
+nm000127,10.82901/nemar.nm000127,Kim2025 – 40-class beta-range SSVEP speller dataset,CC BY 4.0,40,17751308998,1.0
+nm000128,10.82901/nemar.nm000128,Dong2023 – 59-subject 40-class SSVEP dataset,CC BY-NC 4.0,59,1117063838,1.0
+nm000129,10.82901/nemar.nm000129,Liu2020 – BETA SSVEP benchmark dataset,Non-commercial research use,70,8289033905,1.0
+nm000130,10.82901/nemar.nm000130,Liu2022 – eldBETA SSVEP benchmark dataset for elderly population,CC BY 4.0,100,37336304087,1.0
+nm000131,10.82901/nemar.nm000131,Wang2021 – Combined SSVEP dataset with single stimulus location for two inputs,CC BY 4.0,8,5690301001,1.0
+nm000132,10.82901/nemar.nm000132,ERP CORE,CC-BY-4.0,40,18807300296,1.0
+nm000133,10.82901/nemar.nm000133,Alljoined1,CC-BY-NC-ND-4.0,8,8631376802,1.0
+nm000134,10.82901/nemar.nm000134,Alljoined-1.6M,CC-BY-NC-ND-4.0,20,9425598558,1.0
+nm000136,10.82901/nemar.nm000136,"Guttmann-Flury et al. 2025 (P300) — Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms",CC0,31,43751956991,1.0
+nm000153,10.82901/nemar.nm000153,Langer et al. 2017 — Multimodal Resource for Studying Information Processing in the Developing Brain (MIPDB),CC-BY-NC-SA-3.0,111,118435314741,1.0
+nm000157,10.82901/nemar.nm000157,"BigP3BCI Study B — 6x6 checkerboard, multi-session (19 healthy subjects)",CC-BY-4.0,19,5017788292,1.0
+nm000163,10.82901/nemar.nm000163,c-VEP and Burst-VEP dataset from Castillos et al. (2023),CC-BY-4.0,12,167363677,1.0
+nm000166,10.82901/nemar.nm000166,"M3CV: Multi-subject, Multi-session, Multi-task EEG Database",CC BY 4.0,95,23200732356,1.0
+nm000168,10.82901/nemar.nm000168,BNCI 2015-013 Error-Related Potentials dataset,CC-BY-NC-ND-4.0,6,5592860510,1.0
+nm000169,10.82901/nemar.nm000169,BNCI 2014-008 P300 dataset (ALS patients),CC-BY-NC-ND-4.0,8,252199234,1.0
+nm000174,10.82901/nemar.nm000174,Imagined Speech EEG dataset comparing paradigm designs (Aguilera-Rodriguez et al. 2025),CC-BY-NC-ND-4.0,15,2396514569,1.0
+nm000176,10.82901/nemar.nm000176,"BigP3BCI Study K — 9x8 adaptive/checkerboard, 2 sessions (5 healthy subjects)",CC-BY-4.0,5,881893235,1.0
+nm000184,10.82901/nemar.nm000184,"BCI Competition 2020 Track 5 — ERP during walking (scalp, ear-EEG, and IMU)",CC-BY-4.0,15,234464335,1.0
+nm000186,10.82901/nemar.nm000186,BigP3BCI Study E — 6x6 checkerboard (8 healthy subjects),CC-BY-4.0,8,578796699,1.0
+nm000187,10.82901/nemar.nm000187,BigP3BCI Study N — 9x8 dry/wet electrode comparison (8 ALS subjects),CC-BY-4.0,8,1431125638,1.0
+nm000188,10.82901/nemar.nm000188,BNCI 2014-009 P300 dataset,CC-BY-NC-ND-4.0,10,259467569,1.0
+nm000189,10.82901/nemar.nm000189,BNCI 2015-003 P300 dataset,CC-BY-NC-ND-4.0,10,77972815,1.0
+nm000190,10.82901/nemar.nm000190,BNCI 2015-012 PASS2D P300 dataset,CC-BY-NC-ND-4.0,10,8183745829,1.0
+nm000191,10.82901/nemar.nm000191,"BigP3BCI Study F — 6x6 multi-paradigm, 3 sessions (10 healthy subjects)",CC-BY-4.0,10,2235710298,1.0
+nm000192,10.82901/nemar.nm000192,BNCI 2015-006 Music BCI dataset,CC-BY-NC-ND-4.0,11,12677539026,1.0
+nm000193,10.82901/nemar.nm000193,Kojima et al. 2024 (Dataset A) — An auditory brain-computer interface based on selective attention to multiple tone streams,CC0-1.0,11,6776125826,1.0
+nm000194,10.82901/nemar.nm000194,BNCI 2015-010 RSVP P300 dataset,CC-BY-NC-ND-4.0,12,6122110639,1.0
+nm000195,10.82901/nemar.nm000195,Mixture of LLP and EM for a visual matrix speller (ERP) dataset from,CC-BY-4.0,12,9518842612,1.0
+nm000196,10.82901/nemar.nm000196,c-VEP dataset from Thielen et al. (2015),CC0-1.0,12,13081292287,1.0
+nm000197,10.82901/nemar.nm000197,BigP3BCI Study M — 9x8 adaptive/checkerboard (21 ALS subjects),CC-BY-4.0,21,2715639518,1.0
+nm000198,10.82901/nemar.nm000198,BNCI 2015-008 Center Speller P300 dataset,CC-BY-NC-ND-4.0,13,9957718421,1.0
+nm000199,10.82901/nemar.nm000199,Learning from label proportions for a visual matrix speller (ERP),CC-BY-4.0,13,10122322631,1.0
+nm000200,10.82901/nemar.nm000200,BigP3BCI Study I — 9x8 checkerboard/performance-based (13 healthy subjects),CC-BY-4.0,13,1791868457,1.0
+nm000201,10.82901/nemar.nm000201,ERP paradigm of the Mobile BCI dataset,CC BY 4.0,24,11319223974,1.0
+nm000202,10.82901/nemar.nm000202,"P300 dataset BI2012 from a ""Brain Invaders"" experiment",CC-BY-4.0,25,57803497,1.0
+nm000203,10.82901/nemar.nm000203,P300 dataset from initial spot study,CC-BY-SA-4.0,13,3036689068,1.0
+nm000204,10.82901/nemar.nm000204,"Bluetooth speaker experiment (14 subjects, 6 classes, 31 EEG ch)",CC-BY-4.0,14,674791425,1.0
+nm000205,10.82901/nemar.nm000205,RSVP collaborative BCI dataset from Zheng et al 2020,CC-BY-4.0,14,12753631433,1.0
+nm000207,10.82901/nemar.nm000207,Kojima et al. 2024 (Dataset B) — Four-class ASME BCI: investigation of the feasibility and comparison of two strategies for multiclassing,CC0-1.0,15,25266663078,1.0
+nm000208,10.82901/nemar.nm000208,"Door lock control experiment (15 subjects, 4 classes, 31 EEG ch)",CC-BY-4.0,14,1336209845,1.0
+nm000210,10.82901/nemar.nm000210,BCIAUT-P300 dataset for autism from Simoes et al 2020,CC-BY-4.0,15,10021236380,1.0
+nm000211,10.82901/nemar.nm000211,RSVP ERP dataset for authentication from Zhang et al 2025,CC-BY-NC-ND-4.0,15,61221290590,1.0
+nm000212,10.82901/nemar.nm000212,BNCI 2015-007 Motion VEP (mVEP) Speller dataset,CC-BY-NC-ND-4.0,16,4071542941,1.0
+nm000213,10.82901/nemar.nm000213,"Television control experiment (30 subjects, 4 classes, 31 EEG ch)",CC-BY-4.0,30,3321050948,1.0
+nm000214,10.82901/nemar.nm000214,c-VEP dataset from Thielen et al. (2021),CC0-1.0,30,3855650742,1.0
+nm000215,10.82901/nemar.nm000215,"P300 dataset BI2014b from a ""Brain Invaders"" experiment",CC-BY-4.0,38,1329333811,1.0
+nm000216,10.82901/nemar.nm000216,"P300 dataset BI2015a from a ""Brain Invaders"" experiment",CC-BY-4.0,43,6643928425,1.0
+nm000217,10.82901/nemar.nm000217,"P300 dataset BI2015b from a ""Brain Invaders"" experiment",CC-BY-4.0,44,9218695902,1.0
+nm000218,10.82901/nemar.nm000218,BigP3BCI Study H — 9x8 checkerboard with gaze conditions (16 healthy subjects),CC-BY-4.0,16,1992871107,1.0
+nm000219,10.82901/nemar.nm000219,BNCI 2020-002 Attention Shift (Covert Spatial Attention) dataset,CC-BY-4.0,18,2309798269,1.0
+nm000222,10.82901/nemar.nm000222,"Air conditioner control experiment (10 subjects, 4 classes, 25 EEG ch)",CC-BY-4.0,10,1117755418,1.0
+nm000223,10.82901/nemar.nm000223,"Electric light control experiment (15 subjects, 4 classes, 31 EEG ch)",CC-BY-4.0,15,1535730655,1.0
+nm000224,10.82901/nemar.nm000224,Imagined speech EEG dataset — short and long words (Nguyen et al. 2017),other-open,6,1476481117,1.0
+nm000228,10.82901/nemar.nm000228,Nieuwland et al. 2018: Multi-site N400 Replication Study,CC-BY 4.0,356,110409617798,1.0
+nm000231,10.82901/nemar.nm000231,P300 dataset from Hoffmann et al 2008,Unknown,8,4376868679,1.0
+nm000232,10.82901/nemar.nm000232,THINGS-EEG2: A large and rich EEG dataset for modeling human visual object recognition,CC-BY 4.0,10,259280212215,1.0
+nm000234,10.82901/nemar.nm000234,BNCI 2015-009 AMUSE (Auditory Multi-class Spatial ERP) dataset,CC-BY-NC-ND-4.0,21,17711992068,1.0
+nm000236,10.82901/nemar.nm000236,Dataset of an EEG-based BCI experiment in Virtual Reality using P300,CC-BY-4.0,21,1207768142,1.0
+nm000239,10.82901/nemar.nm000239,P-ary m-sequence-based c-VEP dataset from Martínez-Cagigal et al. (2023),CC-BY-NC-SA-4.0,16,1833712396,1.0
+nm000240,10.82901/nemar.nm000240,Checkerboard m-sequence-based c-VEP dataset from,CC-BY-NC-SA-4.0,16,1480173102,1.0
+nm000243,10.82901/nemar.nm000243,BNCI 2016-002 Emergency Braking during Simulated Driving dataset,CC-BY-NC-ND-4.0,15,15268803207,1.0
+nm000244,10.82901/nemar.nm000244,"P300 dataset BI2014a from a ""Brain Invaders"" experiment",CC-BY-4.0,64,3287303954,1.0
+nm000247,10.82901/nemar.nm000247,BigP3BCI Study S1 — 9x8 face/house paradigm (10 healthy subjects),CC-BY-4.0,10,1837335619,1.0
+nm000248,10.82901/nemar.nm000248,BigP3BCI Study L — 6x6 multi-paradigm (11 ALS subjects),CC-BY-4.0,11,3150944478,1.0
+nm000251,10.82901/nemar.nm000251,He-2025-vocalmind-10.1038/s41597-025-04741-2,CC BY 4.0,1,2030748678,1.0
+nm000252,10.82901/nemar.nm000252,Imagined speech EEG dataset — long words condition (Nguyen et al. 2017),other-open,6,1626288313,1.0
+nm000257,10.82901/nemar.nm000257,Imagined speech EEG dataset — short words condition (Nguyen et al. 2017),other-open,6,2042956079,1.0
+nm000258,10.82901/nemar.nm000258,Imagined Speech EEG database — Spanish vowels and commands (Pressel et al. 2016),other-open,15,2151095085,1.0
+nm000259,10.82901/nemar.nm000259,Speier et al. 2017 — A comparison of stimulus types in online classification of the P300 speller using language models,CC0,10,909903140,1.0
+nm000260,10.82901/nemar.nm000260,"Van Veen, Barachant & Andreev 2012 — Building Brain Invaders: EEG data of an experimental validation (BI2012)",CC-BY-4.0,25,386001747,1.0
+nm000261,10.82901/nemar.nm000261,Imagined speech EEG dataset — vowels condition (Nguyen et al. 2017),other-open,8,2768975454,1.0
+nm000262,10.82901/nemar.nm000262,P300 BCI EEG dataset (Chailloux Peguero et al. 2020),CC0,19,505886103,1.0
+nm000263,10.82901/nemar.nm000263,Visual object ERP EEG dataset (Kaneshiro et al. 2015),CC-BY-3.0,10,3652595587,1.0
+nm000264,10.82901/nemar.nm000264,"Vaineau, Barachant & Andreev 2013 — Brain Invaders Adaptive versus Non-Adaptive P300 Brain-Computer Interface dataset (BI2013a)",CC-BY-1.0,24,16767314391,1.0
+nm000266,10.82901/nemar.nm000266,Sosulski et al. 2019 — Online Optimization of Stimulation Speed in an Auditory Brain-Computer Interface under Time Constraints,CC-BY-SA-4.0,13,7106534193,1.0
+nm000269,10.82901/nemar.nm000269,"BigP3BCI Study A — P300 BCI EEG dataset (13 healthy subjects, Mainsah et al. 2025)",CC-BY-4.0,13,5044589774,1.0
+nm000272,10.82901/nemar.nm000272,"Romani et al. 2025 — BrainForm: a Serious Game for BCI Training and Data Collection (P300 ERP, University of Trento)",CC-BY-4.0,22,294630879,1.0
+nm000273,10.82901/nemar.nm000273,OpenBMI SSVEP EEG dataset (Lee et al. 2019),CC-BY-4.0,54,77741113150,1.0
+nm000277,10.82901/nemar.nm000277,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study G)",CC-BY-4.0,20,1850786601,1.0
+nm000280,10.82901/nemar.nm000280,A steady-state visual evoked potential (SSVEP)-based BCI dataset in children and adolescents,CC-BY-4.0,47,2588456549,1.0
+nm000301,10.82901/nemar.nm000301,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study D)",CC-BY-4.0,17,2847583274,1.0
+nm000303,10.82901/nemar.nm000303,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study O)",CC-BY-4.0,18,3811612701,1.0
+nm000310,10.82901/nemar.nm000310,"Guttmann-Flury et al. 2025 (SSVEP) — Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms",CC0,11,30750780130,1.0
+nm000313,10.82901/nemar.nm000313,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study S2)",CC-BY-4.0,24,4408214535,1.0
+nm000321,10.82901/nemar.nm000321,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study Q)",CC-BY-4.0,36,4354939609,1.0
+nm000323,10.82901/nemar.nm000323,Lee et al. 2019 (ERP) — EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy,GPL-3.0,54,141388339396,1.0
+nm000326,10.82901/nemar.nm000326,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study C)",CC-BY-4.0,19,6378690846,1.0
+nm000334,10.82901/nemar.nm000334,Schrag2026Pediatric: pediatric SSVEP-BCI dataset in children and adolescents,CC-BY-4.0,47,2743096427,1.0
+nm000336,10.82901/nemar.nm000336,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study R)",CC-BY-4.0,20,7761258233,1.0
+nm000338,10.82901/nemar.nm000338,Lee et al. 2019 (Motor Imagery) — EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy,GPL-3.0,54,130115888561,1.0
+nm000340,10.82901/nemar.nm000340,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study J)",CC-BY-4.0,20,1746304591,1.0
+nm000342,10.82901/nemar.nm000342,"Castillos et al. 2023, m-sequence c-VEP, 40% amplitude depth: Burst c-VEP Based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data and improved user experience",CC-BY-4.0,12,380479204,1.0
+nm000344,10.82901/nemar.nm000344,"Castillos et al. 2023, Burst c-VEP, 100% amplitude depth: Burst c-VEP Based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data and improved user experience",CC-BY-4.0,12,393848652,1.0
+nm000345,10.82901/nemar.nm000345,"Castillos et al. 2023, Burst c-VEP, 40% amplitude depth: Burst c-VEP Based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data and improved user experience",CC-BY-4.0,12,377463640,1.0
+nm000346,10.82901/nemar.nm000346,"Castillos et al. 2023, m-sequence c-VEP, 100% amplitude depth: Burst c-VEP Based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data and improved user experience",CC-BY-4.0,12,393833723,1.0
+nm000349,10.82901/nemar.nm000349,"Chamanzar2020: Ultra high-density EEG of interictal migraine and controls during visual, auditory stimulation and rest",CC-BY-4.0,39,28749532186,1.0
+nm000351,10.82901/nemar.nm000351,"Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study P)",CC-BY-4.0,19,5842157712,1.0
+nm000373,10.82901/nemar.nm000373,"Intracranial entrainment reveals statistical learning across levels of abstraction (Sherman et al., 2023): raw iEEG from 8 neurosurgical patients",CC0-1.0,8,18801859725,1.0
+nm000395,10.82901/nemar.nm000395,"Categorical processing of Chinese lexical tone: ECoG auditory oddball in 6 epilepsy patients (Si, Zhou & Hong 2017)",CC-BY-4.0,6,2088123861,1.0
+nm001012,10.82901/nemar.nm001012,Real-time Synthesis of Imagined Speech Processes from Minimally Invasive Recordings of Neural Activity,CC-BY-4.0,1,1989619779,1.0
+nm001127,10.82901/nemar.nm001127,Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant,CC-BY-4.0,48,42072385489,1.0
+nm001142,10.82901/nemar.nm001142,Open data: Frequency mismatch negativity and visual load,CC-BY-4.0,49,2357127451,1.0
+nm001156,10.82901/nemar.nm001156,EEG data for P300 speller,CC0-1.0,10,953203891,1.0
+nm001179,10.82901/nemar.nm001179,"Manual, SAE L2 and SAE L3 driving on a test track: EEG, ERP, and self-report data",CC-BY-4.0,30,13118975159,1.0
+nm001185,10.82901/nemar.nm001185,Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit,CC-BY-4.0,48,18625035938,1.0
+nm001192,10.82901/nemar.nm001192,Replication Data for: The ASME-speller: 30-class Auditory Brain-Computer Interface Speller Using Stream Segregation and the QWERTY Layout,CC0-1.0,10,7331417568,1.0
+nm001201,10.82901/nemar.nm001201,"Supporting data for: ""Steady state visual evoked potentials in reading aloud: Effects of lexicality, frequency and orthographic familiarity""",CC-BY-4.0,16,3340807940,1.0
+nm001205,10.82901/nemar.nm001205,Fast phonetic learning in infants,CC-BY-4.0,22,5198567175,1.0
+nm001211,10.82901/nemar.nm001211,Distributional learning in adults and infants,CC-BY-4.0,39,4887109512,1.0
+nm001223,10.82901/nemar.nm001223,EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling,CC-BY-4.0,30,16010537606,1.0
+nm001224,10.82901/nemar.nm001224,EEG_Auditory_Oddball_Raw_Data,CC-BY-4.0,21,9677528240,1.0
+nm001249,10.82901/nemar.nm001249,Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset),CC-BY-4.0,36,2430278250,1.0
+nm001264,10.82901/nemar.nm001264,Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI,CC-BY-NC-SA-4.0,12,2174015249,1.0
+nm001270,10.82901/nemar.nm001270,"tFUS-EEG-BCI mVEP Speller Dataset for ""Transcranial Focused Ultrasound to V5 Enhances Human Visual Motion Brain-Computer Interface by Modulating Feature-Based Attention""",CC-BY-4.0,25,3659979441,1.0
+nm001277,10.82901/nemar.nm001277,Lexical semantics trumps syntax during noun composition in predication and modification contexts: Insights from the N400 and alpha and beta band synchronization,CC0-1.0,49,23368146740,1.0
+nm001302,10.82901/nemar.nm001302,(In review) Evaluating portable EEG: A comparison between two wireless systems (EPOC Flex and LiveAmp) and the wired BrainAmp system,CC-BY-4.0,19,5013337878,1.0
+nm001313,10.82901/nemar.nm001313,Magnetoencephalography recordings on newborns with auditory stimulations,CC-BY-4.0,14,9077678021,1.0
+nm001321,10.82901/nemar.nm001321,"EEG dataset for the paper ""Inharmonicity enhances brain signals of attentional capture and auditory stream segregation""",CC-BY-4.0,37,6592600770,1.0
+nm001329,10.82901/nemar.nm001329,"Raw EEG data for the experiment reported in ""Understanding the effects of constraint and predictability in ERP""",CC-BY-4.0,74,28080313275,1.0
+nm001342,10.82901/nemar.nm001342,DERCo: A Dataset for Human Behaviour in Reading Comprehension Using EEG,CC-BY-4.0,22,10328532636,1.0
+nm001344,10.82901/nemar.nm001344,MultiModal Vigilance dataset,CC-BY-4.0,18,124098123558,1.0
+nm001447,10.82901/nemar.nm001447,Electroencephalography Dataset From A Visual-Scene And Auditory-Linguistic N400 Study,CC-BY-4.0,40,24903622157,1.0
+nm001472,10.82901/nemar.nm001472,SSVEP_fNIRS: Low-frequency hemodynamic oscillations in prefrontal cortex during periodic facial expression stimuli,CC-BY-4.0,18,290861120,1.0
+nm001599,10.82901/nemar.nm001599,Mind wandering during breath counting: repeated EEG recordings and structural MRI,CC0,2,9867248541,1.0
+nm001642,10.82901/nemar.nm001642,EEG Dataset for RSVP and P300 Speller Brain-Computer Interfaces,CC0-1.0,1,189146799,1.0
+nm001645,10.82901/nemar.nm001645,Steady-State Visual-Evoked EEG Dataset for Visual Function Assessment via Biomarker Extraction,CC-BY-4.0,104,4261776005,1.0
+nm001653,10.82901/nemar.nm001653,A High-Speed Brain-Computer Interface (BCI) Using Dry EEG Electrodes,CC-BY-4.0,12,793135017,1.0
+nm001667,10.82901/nemar.nm001667,"Replication Data for: ""The effect of stimulus saliency on the modulation of ongoing neural oscillations related to thermonociception: a Registered Report""",CC0-1.0,33,30260263832,1.0
+nm001674,10.82901/nemar.nm001674,An open dataset for human SSVEPs in the frequency range of 1-60 Hz,CC-BY-4.0,15,28423990074,1.0
+nm001689,10.82901/nemar.nm001689,5-Class Burst C-VEP with Dry EEG,CC-BY-4.0,24,327730138,1.0
+nm001691,10.82901/nemar.nm001691,A Conversational Brain-Artificial Intelligence Interface,CC-BY-4.0,5,446381599,1.0
+nm001731,10.82901/nemar.nm001731,ASZED - The African Schizophrenia EEG Dataset,CC-BY-4.0,153,331291919,1.0
+nm001734,10.82901/nemar.nm001734,"Dataset for the paper ""Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds""",CC-BY-4.0,35,107813377907,1.0
+nm001791,10.82901/nemar.nm001791,EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets,CC-BY-4.0,10,228056302,1.0
+nm001810,10.82901/nemar.nm001810,Data from P300-based Neurofeedback Training for Attention Enhancement with 4 EEG Electrodes,CC-BY-4.0,10,202299648,1.0
+nm001812,10.82901/nemar.nm001812,EEG data recorded during spoken and imagined speech interaction with a simulated robot,CC-BY-4.0,15,10161874664,1.0
+on002578,10.82901/nemar.on002578,Visual Oddball Task (256 channels),CC0,2,1429253682,1.0
+on002893,10.82901/nemar.on002893,Auditory-Visual Shift Study,CC0,49,8263051276,1.0
+on003061,10.82901/nemar.on003061,EEG data from an auditory oddball task,CC0,13,2421809707,1.0
+on003190,10.82901/nemar.on003190,Assesment of the visual stimuli properties in P300 paradigm,CC0,19,1361804169,1.0
+on003490,10.82901/nemar.on003490,EEG: 3-Stim Auditory Oddball and Rest in Parkinson's,CC0,50,6276776377,1.0
+on003505,10.82901/nemar.on003505,VEPCON: Source imaging of high-density visual evoked potentials with multi-scale brain parcellations and connectomes,CC0,20,62461252383,1.0
+on003517,10.82901/nemar.on003517,EEG: Continuous gameplay of an 8-bit style video game,CC0,17,6952995096,1.0
+on003522,10.82901/nemar.on003522,EEG: Three-Stim Auditory Oddball and Rest in Acute and Chronic TBI,CC0,96,27225426980,1.0
+on003570,10.82901/nemar.on003570,EEG: Improvisation and Musical Structures,CC0,40,38783078475,1.0
+on003620,10.82901/nemar.on003620,Runabout: A mobile EEG study of auditory oddball processing in laboratory and real-world conditions,CC0,44,95807761920,1.0
+on003825,10.82901/nemar.on003825,"Human electroencephalography recordings from 50 subjects for 22,248 images from 1,854 object concepts",CC0,50,64538108758,1.0
+on003846,10.82901/nemar.on003846,Prediction Error,CC0,19,12193817849,1.0
+on003885,10.82901/nemar.on003885,Capacity for movement is an organisational principle in object representations: EEG data from Experiment 1,CC0,24,88273818648,1.0
+on003887,10.82901/nemar.on003887,Capacity for movement is an organisational principle in object representations: EEG data from Experiment 2,CC0,24,86630175367,1.0
+on004018,10.82901/nemar.on004018,EEG recordings for 200 object images presented in RSVP sequences at 5Hz or 20Hz,CC0,16,11334175448,1.0
+on004033,10.82901/nemar.on004033,Electrode walking study,CC0,18,21270394131,1.0
+on004252,10.82901/nemar.on004252,Rotation-tolerant representations elucidate the time course of high-level object processing,CC0,16,19616889517,1.0
+on004324,10.82901/nemar.on004324,ToonFaces,CC0,26,2637692001,1.0
+on004350,10.82901/nemar.on004350,Executive Functionning Study for Assessing the Effect of Neurofeedback,CC0,24,28810758043,1.0
+on004357,10.82901/nemar.on004357,Features-EEG,CC0,16,74685828889,1.0
+on004574,10.82901/nemar.on004574,Cross-modal Oddball Task.,CC0,146,14470037746,1.0
+on004621,10.82901/nemar.on004621,The Nencki-Symfonia EEG/ERP dataset,CC0,42,83096462053,1.0
+on004660,10.82901/nemar.on004660,TNO,CC0,21,7782410705,1.0
+on004745,10.82901/nemar.on004745,8-Channel SSVEP EEG Dataset with Artifact Trials,CC0,6,253840495,1.0
+on004802,10.82901/nemar.on004802,Pilot data for Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness,CC0,38,31504071615,1.0
+on004816,10.82901/nemar.on004816,EEG-attention-rsvp-exp1,CC0,20,25028992868,1.0
+on004817,10.82901/nemar.on004817,EEG-attention-rsvp-exp2,CC0,20,27207913652,1.0
+on004837,10.82901/nemar.on004837,Magnetoencephalographic (MEG) Pitch and Duration Mismatch Negativity (MMN) in First-Episode Psychosis,CC0,60,128779424102,1.0
+on004860,10.82901/nemar.on004860,Investigating the cognitive conflict triggered by moral judgment of accidental harm : an event-related potentials study,CC0,31,4065633144,1.0
+on005028,10.82901/nemar.on005028,Comparing P300 Flashing paradigms in online typing with language models,CC0,11,1563796472,1.0
+on005087,10.82901/nemar.on005087,rapid-hemifield-object-eeg,CC0,20,63184094860,1.0
+on005170,10.82901/nemar.on005170,Chisco,CC0,5,281068719128,1.0
+on005429,10.82901/nemar.on005429,"Auditory oddball comparison (Optimum-1, Learning-oddball, and the local–global paradigm)",CC0,15,17685376700,1.0
+on005505,10.82901/nemar.on005505,Healthy Brain Network (HBN) EEG - Release 1,CC-BY-SA 4.0,136,110708825000,1.0
+on005506,10.82901/nemar.on005506,Healthy Brain Network (HBN) EEG - Release 2,CC-BY-SA 4.0,150,120126450281,1.0
+on005507,10.82901/nemar.on005507,Healthy Brain Network (HBN) EEG - Release 3,CC-BY-SA 4.0,184,149646718921,1.0
+on005508,10.82901/nemar.on005508,Healthy Brain Network (HBN) EEG - Release 4,CC-BY-SA 4.0,324,246753737716,1.0
+on005509,10.82901/nemar.on005509,Healthy Brain Network (HBN) EEG - Release 5,CC-BY-SA 4.0,330,240701125154,1.0
+on005510,10.82901/nemar.on005510,Healthy Brain Network (HBN) EEG - Release 6,CC-BY-SA 4.0,135,97492962540,1.0
+on005511,10.82901/nemar.on005511,Healthy Brain Network (HBN) EEG - Release 7,CC-BY-SA 4.0,381,262883882681,1.0
+on005512,10.82901/nemar.on005512,Healthy Brain Network (HBN) EEG - Release 8,CC-BY-SA 4.0,257,168778508210,1.0
+on005514,10.82901/nemar.on005514,Healthy Brain Network (HBN) EEG - Release 9,CC-BY-SA 4.0,295,198677729448,1.0
+on005515,10.82901/nemar.on005515,Healthy Brain Network (HBN) EEG - Release 10,CC-BY-SA 4.0,533,172385742662,1.0
+on005516,10.82901/nemar.on005516,Healthy Brain Network (HBN) EEG - Release 11,CC-BY-SA 4.0,430,235564762418,1.0
+on005752,10.82901/nemar.on005752,The NIMH Healthy Research Volunteer Dataset,CC0,251,715632289880,1.0
+on005863,10.82901/nemar.on005863,Cognitive Electrophysiology in Socioeconomic Context in Adulthood,CC0,127,11371794005,1.0
+on006018,10.82901/nemar.on006018,Cognitive Electrophysiology in Socioeconomic Context in Adulthood: An EEG dataset,CC0,127,11372013268,1.0
+on006040,10.82901/nemar.on006040,Sustained Attention Task (gradCPT) Dataset using simultaneous EEG-fMRI and DTI,CC0,28,730412485662,1.0
+on006317,10.82901/nemar.on006317,Chisco-2.0,CC0,2,56822057183,1.0
+on006465,10.82901/nemar.on006465,"3M-CPSEED：An EEG-based Dataset for Chinese Pinyin Production in Overt, Silent-intended, and Imagined Speech",CC0,20,17057973353,1.0
+on006466,10.82901/nemar.on006466,HeartBEAM: Older Adult Resting State and Auditory Oddball Task EEG Data,CC0,66,126131451732,1.0
+on006480,10.82901/nemar.on006480,Young Adult Resting State and Auditory Oddball Task EEG Data,CC0,68,68786103213,1.0
+on006629,10.82901/nemar.on006629,SINGSING,CC0,19,12055760208,1.0
+on006768,10.82901/nemar.on006768,Multiple Object Monitoring (EEG),CC0,30,11945441726,1.0
+on007052,10.82901/nemar.on007052,PURSUE N400 Word Processing,CC0,288,9636995948,1.0
+on007056,10.82901/nemar.on007056,PURSUE P300 Visual Oddball,CC0,286,8413930165,1.0
+on007069,10.82901/nemar.on007069,PURSUE MMN Auditory Oddball,CC0,281,13336121671,1.0
+on007096,10.82901/nemar.on007096,PURSUE N170 Face Perception,CC0,292,12503288662,1.0
+on007137,10.82901/nemar.on007137,PURSUE N2pc Visual Search,CC0,294,13143665080,1.0
+on007139,10.82901/nemar.on007139,PURSUE LRP/ERN Flanker,CC0,292,15599004546,1.0
+on007322,10.82901/nemar.on007322,Personalized smartphone notifications bias auditory salience across processing stages,CC0,57,45648505173,1.0
+on007524,10.82901/nemar.on007524,LittlePrince_MEG_French_Read_Pallier2025,CC0,50,321613286892,1.0
+on007541,10.82901/nemar.on007541,Multi-identity Information Authentication EEG Dataset,CC0,32,1200060327,1.0
+on007720,10.82901/nemar.on007720,BCI-FIT: A customization protocol for communication brain-computer interface systems.,CC0,5,2327377271,1.0
+on007753,10.82901/nemar.on007753,BCCWJ-EEG,CC0,41,95701291014,1.0
+on007763,10.82901/nemar.on007763,BCCWJ-MEG,CC0,35,177737930062,1.0
+on007827,10.82901/nemar.on007827,Loneliness EEG - Roving Oddball Task,CC0,99,77453592255,1.0
+on007964,10.82901/nemar.on007964,Disentangling objects' contextual associations from perceptual and conceptual attributes using time-resolved neural decoding,CC0,19,20244575206,1.0
+on008014,10.82901/nemar.on008014,"Not passive sponges: When attention wanes, our brains are less synchronized with the environment",CC0,78,224246913697,1.0
+on008017,10.82901/nemar.on008017,Learning regularities in noise (ASRT MEG),CC0,15,241678056123,0.0
+on008081,10.82901/nemar.on008081,REAL-ErgoSSVEP: EEG and ergonomic dataset of steady-state visual evoked potentials under realistic backgrounds,CC0,30,14035954424,1.0
+on008198,10.82901/nemar.on008198,Auditory N1/MMN during treadmill walking (passive frequency oddball),CC0,22,8358918797,1.0
+on008711,10.82901/nemar.on008711,RSVP with flankers - sentences with semantic and syntactic violations,CC0,64,6674175395,1.0
+on009136,10.82901/nemar.on009136,Real-World Multiactivity EEG-IMU Dataset for Motion Artifact Removal and Classification Research,CC0,20,21260600256,1.0
