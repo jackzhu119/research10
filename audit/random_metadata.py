@@ -26,11 +26,10 @@ def make(b,k,pick):
     return sorted(a,key=lambda q:q['file'])
 def grab(b):
     folder=b/'s330meta'
+    a=[q for k in KEYS for q in make(b,k,meta)]
+    assert max(q['size']for q in a)<20*1024**2
     stats=[]
-    for k in KEYS:
-        a=make(b,k,meta)
-        assert max(q['size']for q in a)<20*1024**2
-        v=download(folder,a,workers=4)
+    for k,v in download(folder,a,workers=5).groupby('dataset'):
         stats.append(dict(dataset=k,files=len(v),bytes=v['size'].sum(),distinct=v.sha256.nunique(),
                        composite=sha(''.join(v.sha256).encode())))
         print(k,len(v),v['size'].sum(),flush=True)
