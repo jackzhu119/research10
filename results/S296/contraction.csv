@@ -1,0 +1,6 @@
+term,multiplicity,coefficient,vanishes_by_centering
+fifth,3,0,False
+singleton,180,0,True
+diag_times_sum,18,-1944,False
+trace_product,6,972,False
+mixed_pair,36,972,False
