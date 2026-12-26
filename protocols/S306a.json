@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S306-algebra",
+ "date_utc":"2026-12-26",
+ "exposure":"Before processing external responses. An algebraic mismatch was noticed while reviewing the immediately preceding protocol.",
+ "correction":"Use like-for-like comparisons throughout. The difference tr(C12^2) minus tr(C12 C34) has expectation Var(tr C12), as does (tr C12)^2 minus (tr C12)(tr C34). The mixed comparison written once in S306, tr(C12^2) minus (tr C12)(tr C34), would additionally subtract 2e2(H) and is not a bias estimator. This does not change the predicted boundary, the two-view formula, data or target comparisons."
+}
