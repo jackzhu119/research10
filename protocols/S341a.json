@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S341a",
+ "date_utc":"2026-12-26",
+ "exposure":"S341 design and combinatorial derivation before response results. The Boolean slice harmonic decomposition and standard dimensions are classical. A natural operational question is exactly how many order-k contrasts of an arbitrary observable prefix remain even when k separate hidden anchors do not exist.",
+ "hypothesis":"In a uniform binary sequence with m marks, visible prefix size L, hidden tail h=n-L, full order-k subset increments have dimension C(L,k)-C(L,k-h-1) for k up to min(m,n-m). They are spanned by products of k disjoint assignment differences averaged over permutations of the tail. Hidden-hidden pairs vanish, so k>h requires at least k-h simultaneous swaps within the visible prefix. Visible-by-hidden products are sufficient when h>=k. Check finite ranks directly without projection shortcuts. Relate to the harmonic literature and distinguish recoverable joint contrasts from separable focal interventions."
+}
