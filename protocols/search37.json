@@ -1,0 +1,134 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "i": 0,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"biased coin\" OR \"permuted block\" OR \"random allocation rule\") AND TITLE_ABS:(\"optimal\" OR \"prediction\" OR \"predictability\" OR \"selection bias\")",
+   "n": 100
+  },
+  {
+   "i": 1,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"sequential randomization\" OR \"restricted randomization\" OR \"restricted randomisation\") AND TITLE_ABS:(\"maximal procedure\" OR \"optimal\" OR \"imbalance\" OR \"randomness\")",
+   "n": 28
+  },
+  {
+   "i": 2,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"microrandomized\" OR \"micro-randomized\" OR \"excursion effect\") AND TITLE_ABS:(\"efficient\" OR \"weighted\" OR \"causal\")",
+   "n": 48
+  },
+  {
+   "i": 3,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"overlap weights\" OR \"overlap weighting\") AND TITLE_ABS:(\"multiple treatments\" OR \"efficiency\" OR \"dynamic\")",
+   "n": 35
+  },
+  {
+   "i": 4,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"sequential experiments\" OR \"switchback\" OR \"carryover effects\") AND TITLE_ABS:(\"optimal design\" OR \"crossover\" OR \"average treatment effect\")",
+   "n": 100
+  },
+  {
+   "i": 5,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"de Bruijn\" OR \"Eulerian\") AND TITLE_ABS:(\"randomization\" OR \"stimulus history\" OR \"randomisation\" OR \"counterbalancing\")",
+   "n": 1
+  },
+  {
+   "i": 6,
+   "engine": "crossref",
+   "term": "optimal sequential randomization finite horizon worst case predictability selection bias random allocations exact balance randomization entropy dynamic programming Blackwell Hodges",
+   "n": 30
+  },
+  {
+   "i": 7,
+   "engine": "crossref",
+   "term": "optimal design constrained randomization chronological bias biased coin maximum procedure imbalance expected conditional variance permuted block design",
+   "n": 30
+  },
+  {
+   "i": 8,
+   "engine": "crossref",
+   "term": "strictly balanced designs randomization allocation sequences predictability binary entropy quadratic loss selection bias dynamic programming clinical trials",
+   "n": 30
+  },
+  {
+   "i": 9,
+   "engine": "crossref",
+   "term": "optimal randomized experimental design entropy randomization sequential balance minimax selection bias probability guessing treatment assignment",
+   "n": 30
+  },
+  {
+   "i": 10,
+   "engine": "crossref",
+   "term": "maximizing randomness restricted allocation exact balance minimax dynamic programs optimal biased coin Smith Atkinson sequential experimental design",
+   "n": 30
+  },
+  {
+   "i": 11,
+   "engine": "crossref",
+   "term": "conditional variance minimization randomized design probability path sequential constrained assignment information overlapping treatment histories",
+   "n": 30
+  },
+  {
+   "i": 12,
+   "engine": "crossref",
+   "term": "optimal designs randomized time series experiments interference carryover switchback temporal effects sequential randomization design-based",
+   "n": 30
+  },
+  {
+   "i": 13,
+   "engine": "crossref",
+   "term": "continuous time causal excursions optimal weighting sequential randomization conditional moment efficiency weighted centered least squares",
+   "n": 30
+  },
+  {
+   "i": 14,
+   "engine": "crossref",
+   "term": "generalized overlap weights multi treatment Li Li variance harmonic overlap estimand optimal weighting propensity scores",
+   "n": 30
+  },
+  {
+   "i": 15,
+   "engine": "crossref",
+   "term": "optimal experimental design criterion Elfving geometric c optimal heteroscedastic equivalence Kiefer Wolfowitz linear minimax",
+   "n": 30
+  },
+  {
+   "i": 16,
+   "engine": "crossref",
+   "term": "sequence form behavioral strategy extensive form perfect recall realization plan constraint convex optimization tree information set",
+   "n": 30
+  },
+  {
+   "i": 17,
+   "engine": "crossref",
+   "term": "Eulerian directed multigraph random traversal last exit tree uniform sampling conditional Markov exchangeability path BEST theorem",
+   "n": 30
+  },
+  {
+   "i": 18,
+   "engine": "crossref",
+   "term": "maximizing conditional information optimal causal designs treatment assignment policies decision dynamic programming minimax variance inverse probability experimental design",
+   "n": 30
+  },
+  {
+   "i": 19,
+   "engine": "crossref",
+   "term": "exact sequential Bayesian optimal design information gain finite horizon randomized policies experimental treatment assignment",
+   "n": 30
+  },
+  {
+   "i": 20,
+   "engine": "crossref",
+   "term": "weighted information over histories optimal randomization design micro-randomized trials schedule minimum probability control information",
+   "n": 30
+  }
+ ],
+ "raw": 762,
+ "unique": 705,
+ "purpose": "Bounded prior-art and documentation search for design-based claims. No guarantee of novelty or complete coverage."
+}
