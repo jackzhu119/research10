@@ -1,0 +1,6 @@
+tag,n,trials,flashes,full_scripts,answer_sets,target_paths,delay_sets,cycles,min_isi,max_isi,first,tail,unique_cycles
+als,8,280,33600,1,19,19,1,2800,64,64,1800,1343,6
+char,2,20,10800,20,5,20,1,300,20,20,3288,1377,234
+geo,10,180,17280,3,18,18,1,1440,64,64,1544,1599,20
+guger,8,80,14400,50,9,56,3,1200,20,48,2240,1055,344
+matrix,10,180,17280,3,18,18,1,1440,64,64,1544,1599,20

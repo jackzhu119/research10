@@ -1,0 +1,4 @@
+url,source_sha
+https://raw.githubusercontent.com/NeuroTechX/moabb/develop/moabb/datasets/bnci/bnci_2014.py,9289d3b892de1470521d36452688566c652b44cc637851581f9539c87456e5b4
+https://raw.githubusercontent.com/NeuroTechX/moabb/develop/moabb/datasets/bnci/base.py,878cc035b924e6416b76ec27032cff3676167e50010520cf450a0067a7a3b5e7
+https://raw.githubusercontent.com/NeuroTechX/moabb/develop/moabb/datasets/bnci/bnci_2015.py,7d7abf0402c3d579e5c5d9e0ccf2735748d42c6c269757e37974e0765f6860ba
