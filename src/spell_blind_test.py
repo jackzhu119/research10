@@ -52,7 +52,8 @@ def decision(a,y):
         score=correct,ties=opt.sum(1))
 
 def test(base,book,models,roster):
-    ids,tags,x=source(base,'spell18',book)
+    audit=[]
+    ids,tags,x=source(base,'spell18',book,audit=audit)
     labels0,k,z=source(base,'spell18',book,'pre')
     assert ids==labels0;np.testing.assert_array_equal(tags,k)
     A=np.stack([book[s].code for s in tags])
@@ -70,6 +71,7 @@ def test(base,book,models,roster):
     actual=labels(base,'spell18',book)
     y=np.array([actual[r]for r in ids])
     meta=pd.DataFrame(ids,columns=['person','visit','index0'])
+    meta[['view_gap','median_isi']]=np.array(audit)
     meta['seen']=[j in roster for j in meta.index0]
     meta['known']=[roster.get(j,-1)==t for j,t in zip(meta.index0,y)]
     p=np.zeros_like(preds['full'])
@@ -80,12 +82,14 @@ def test(base,book,models,roster):
 
 def report(d,out):
     rows=[]
-    for name,z in [('all',d),('same',d[d.known]),('different',d[d.seen&~d.known]),('beyond',d[~d.seen])]:
+    for name,z in [('all',d),('same',d[d.known]),('different',d[d.seen&~d.known]),('beyond',d[~d.seen]),('short',d[d.view_gap<850]),('long',d[d.view_gap>=850])]:
         v=z.groupby(['person','model'])[['hit','rank','score','ties']].mean().groupby('model').mean()
         rows.append(v.join(z.groupby('model').agg(n=('person','nunique'),symbols=('person','size'))).assign(part=name))
     t=pd.concat(rows)
     print(t[t.part=='all'].round(6).to_string())
     t.to_csv(out/'transfer.csv')
+    d[d.model=='full'].groupby(d.view_gap>=850).agg(people=('person','nunique'),records=('model','size'),min_view_gap=('view_gap','min'),max_view_gap=('view_gap','max'),min_median_isi=('median_isi','min'),max_median_isi=('median_isi','max')).to_csv(out/'clocks.csv',index_label='gap_at_least_850')
+    print(t.loc[['full','em','llp','roster','supervised']].reset_index().query("part in ['short','long','beyond']").pivot(index='model',columns='part',values='hit').round(4))
     g=d.pivot_table(index='person',columns='model',values='hit')
     assert len(g)==12
     x=[]

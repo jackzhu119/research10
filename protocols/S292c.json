@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S292b-clock-note",
+ "date_utc":"2026-12-26",
+ "exposure":"S283 and S287 first directed transfer known, S292 blind fit and correlations known. S292b test stopped in the input check before any S292 test prediction. In 2017 all 2394 training selections have disjoint view windows at the prescribed gaps, minimum 1242 ms. The same gap check on 2018 fails for 1260/2520 (minimum 749 ms) due to faster presentation. No need for independence between artificial views on the evaluation cohort. Test projection uses every physical row once and never forms a cross-product between views.",
+ "resolution":"Retain the hard 850 ms non-overlap check on training. Keep every test record as registered and record the corresponding gaps and medians, as well as descriptive results for records with and without disjoint views by the measurement window width. No estimate of independent-view training on the fast records. No other setting or estimator changed."
+}

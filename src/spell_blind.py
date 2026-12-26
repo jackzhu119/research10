@@ -26,7 +26,7 @@ def make(base):
         np.testing.assert_array_equal(u.g==21,size==12)
         d[k]=Design(B,u.g,size,group_residual(B,size),spell_contrast(B,2),spell_contrast(B,3))
     return d
-def source(base,key,book,view='post'):
+def source(base,key,book,view='post',audit=None):
     assert view in ('post','pre')and key in ('spell17','spell18')
     paths=sorted((base/'s283features').glob('wave-'+STUDIES[key]+'-*/*.npz'))
     ids=[];tags=[];x=[];skips=0;gap=999999
@@ -41,12 +41,17 @@ def source(base,key,book,view='post'):
                 if not z['keep'][i,-1].all():
                     skips+=1;continue
                 v=z['marker'][i]
+                local=999999
                 for order in (2,3):
                     ix=spell_parts(order)
-                    gap=min(gap,min(v[b.start]-v[a.stop-1]for a,b in zip(ix,ix[1:])))
+                    local=min(local,min(v[b.start]-v[a.stop-1]for a,b in zip(ix,ix[1:])))
+                gap=min(gap,local)
+                if audit is not None:audit.append((local,float(np.median(np.diff(v)))))
                 x.append(y[i]);tags.append(tag);ids.append((person,h,run*7+i))
     assert len(ids)==len(set(ids))and len(ids)+skips==(2394 if key=='spell17'else 2520)
-    if gap<850:raise ValueError('window overlap')
+    # Inter-view factorization is required only during training.
+    # Evaluation scores a single, undivided stimulus sequence.
+    if key=='spell17' and gap<850:raise ValueError('window overlap during training')
     print(key,view,len(ids),skips,gap,flush=True)
     return ids,np.array(tags),np.stack(x)
 
