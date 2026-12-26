@@ -1,0 +1,13 @@
+tag,budget,subjects,matched,train,test,used
+EP,all,8,8,96,96,96
+EP,balanced,8,8,96,96,96
+EP,five,8,8,96,96,96
+EP,one,8,8,96,96,96
+SP_FF,all,10,10,200,101,101
+SP_FF,balanced,10,10,200,101,101
+SP_FF,five,10,10,200,101,101
+SP_FF,one,10,10,200,101,101
+SP_Inv,all,10,10,200,101,101
+SP_Inv,balanced,10,10,200,101,101
+SP_Inv,five,10,10,200,101,101
+SP_Inv,one,10,10,200,101,101

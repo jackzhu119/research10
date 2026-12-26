@@ -59,7 +59,7 @@ def averages(x,t,ids,k,step):
     return np.stack([z[ids==j].sum(0)for j in range(k)])
 
 
-def score(g,b,obs,labels,person,group,i,archive=None):
+def score(g,b,obs,labels,person,group,i,archive=None,replay=None):
     hz=obs['rate']
     if g=='EP':
         raw=loadmat(io.BytesIO(b))['data']
@@ -94,6 +94,8 @@ def score(g,b,obs,labels,person,group,i,archive=None):
         n=t-t[0]
         R=rng.standard_normal((int(np.ceil(n[-1]+step*399))+2,32))
         white=averages(R,n,u,k,step)
+        if replay is not None:
+            replay(j,n,u,step,sums,origin,white,R)
         for name,A in [('real',sums),('shift',origin),('noise',white)]:
             p,q,rank,odd,even,profile=translated(A)
             # The endpoint and cue are evaluators only.
