@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S310a",
+ "date_utc":"2026-12-26",
+ "change":"Pre-enumeration strengthening after considering n<2k. No higher-order counts or empirical outcomes inspected.",
+ "prediction":"For iid latent conditions, arbitrary unknown centered independent measurement noise given those conditions, unrestricted compactly supported response distributions and no ancillary information, a universal finite-sample unbiased spectral functional of the latent covariance with n stimuli and R>=2 repeated views exists precisely for symmetric polynomials whose monomial exponent partitions lambda all obey |lambda|+lambda_1<=n. One measurement suffices only for constants. The expectation map from invariant degree-at-most-two-per-row fixed-panel polynomials is injective for all n. Thus the inverse through two views is unique within that clean invariant class. Measure availability of unbiased targets in both finite-panel and superpopulation designs. Contrast with fixed-design R>=2*lambda_1. Beware variance and non-iid stimulus order.",
+ "proof_plan":"Simplex laws and Bernoulli mixtures with a changing mean and covariance give the lower bound with arbitrary estimators. Products of unbiased simplex volumes on disjoint groups of j+1 subjects for each elementary coefficient e_j attain the count. Validate small-n restrictions independently by contrast orbits and discrete simulations. Check relevant prior work in unbiased statistics, multivariate cumulants, U-statistics and sample eigenmoments before making novelty claims."
+}
