@@ -1,0 +1,595 @@
+id,index,rank,engine,title,doi,pmc,year
+0,1,1,epmc,A meta-learning method for estimation of causal excursion effects to assess time-varying moderation.,10.1093/biomtc/ujaf129,,2025
+1,1,2,epmc,Distal causal excursion effects: modeling long-term effects of time-varying treatments in micro-randomized trials.,10.1093/biomtc/ujaf134,,2025
+2,1,3,epmc,Incorporating nonparametric methods for estimating causal excursion effects in mobile health with zero-inflated count outcomes.,10.1093/biomtc/ujae054,,2024
+3,1,4,epmc,Estimating causal effects for binary outcomes using per-decision inverse probability weighting.,10.1093/biostatistics/kxae025,,2025
+4,1,5,epmc,Testing Person-Specific Forecasts as Decision Rules in a Just-in-Time Adaptive Intervention for Rumination: Micro-randomized Trial,10.31234/bpwp8,,2026
+5,1,6,epmc,Testing Person-Specific Forecasts as Decision Rules in a Just-in-Time Adaptive Intervention for Rumination: Micro-randomized Trial,10.31234/bpwp8_v1,,2026
+6,1,7,epmc,Data integration methods for micro-randomized trials.,10.1093/biomtc/ujaf002,PMC12444755,2025
+7,1,8,epmc,Incorporating Auxiliary Variables to Improve the Efficiency of Time-Varying Treatment Effect Estimation.,10.1080/01621459.2025.2516197,PMC12807526,2025
+8,1,9,epmc,"Canopy structure, dry matter intake and performance of Holstein × Gyr cows (Bos taurus taurus L. × Bos taurus indicus L.) under rotational stocking in Urochloa spp. pastures.",10.1007/s11250-026-05169-5,PMC13287148,2026
+9,1,10,epmc,"Canopy structure, herbage quality and performance of Holstein × Gyr cows (Bos taurus taurus L. × Bos taurus indicus L.) under rotational stocking in Urochloa spp. pastures",10.21203/rs.3.rs-9361311/v1,,2026
+10,1,11,epmc,Real-World Evidence as a Driver of Precision Oncology and Personalized Therapeutic Sequencing in Later-Line Metastatic Colorectal Cancer.,10.3390/cancers18193174,PMC13663917,2026
+11,1,12,epmc,Interim analysis in sequential multiple assignment randomized trials for survival outcomes.,10.1093/biomtc/ujag120,,2026
+12,1,13,epmc,Optimizing Engagement with Digital Mental Health Resources Among Sexual and Gender Minority Users: Protocol for a Series of Microrandomized Trials.,10.2196/97126,PMC13318396,2026
+13,1,14,epmc,Reasons for Not Enrolling in a Randomized Clinical Trial and Patient Preferences for Knee Osteoarthritis Treatment.,10.1177/23743735251383853,PMC12501443,2025
+14,1,15,epmc,Therapeutic Strategies After Immunotherapy Failure in Advanced Non-Small Cell Lung Cancer: Mechanisms of Resistance and Emerging Treatment Approaches.,10.3390/cancers18213523,PMC13762440,2026
+15,1,16,epmc,ASSESSING TIME-VARYING CAUSAL EFFECT MODERATION IN THE PRESENCE OF CLUSTER-LEVEL TREATMENT EFFECT HETEROGENEITY AND INTERFERENCE.,10.1093/biomet/asac065,PMC10501736,2023
+16,1,17,epmc,Vessel diameter as a potential predictor of pulsed dye laser response in port wine stain: a retrospective exploratory reflectance confocal microscopy study.,10.1007/s10103-026-04906-4,PMC13253771,2026
+17,1,18,epmc,Faricimab and Aflibercept 8 mg in Neovascular Age-Related Macular Degeneration: Pivotal Trials and Real-World Evidence-A Narrative Review.,10.1007/s40123-026-01543-6,,2026
+18,1,19,epmc,"Fruquintinib Plus FOLFIRI/FOLFOX as Second-Line Therapy in Patients With RAS-Mutant Metastatic Colorectal Cancer: A Multicenter, Open-Label, Single-Arm Phase II Study.",10.1002/mco2.71137,PMC13745995,2026
+19,1,20,epmc,SMARTs with treatment preference: Pragmatic SMART design and methods motivated by STAR*D.,10.1016/j.cct.2025.108162,,2026
+20,1,21,epmc,Why do Antiseizure Medications Differ in Clinical Efficacy in Patients with Focal Epilepsy?,10.1007/s40263-026-01348-y,,2026
+21,1,22,epmc,"Clinical effectiveness of efgartigimod in a broad population of patients with generalized myasthenia gravis: subgroup analyses from a randomized, double‑blind, placebo‑controlled, phase 3 trial (ADAPT).",10.1007/s00415-026-13877-z,PMC13233976,2026
+22,1,23,epmc,Antiretroviral Therapy.,10.1056/nejmra2511692,,2026
+23,1,24,epmc,Sample size considerations for micro-randomized trials with binary proximal outcomes.,10.1002/sim.9748,PMC10314739,2023
+24,1,25,epmc,"A Comparative Analysis of the Efficacy, Safety and Mechanism of Action of Flebogamma DIF, Fostamatinib and Romiplostim in Immune Thrombocytopenia.",10.3390/life16030440,PMC13027866,2026
+25,1,26,epmc,Transcranial direct current stimulation in major depressive disorder: treatment outcomes and associations with antidepressant medication history.,10.1016/j.psychres.2026.117637,,2026
+26,1,27,epmc,Sociodemographic Predictors of Neurological Outcomes and Quality of Life in Acute Stroke Patients: A Hospital-based Prospective Study from South India.,10.4103/jets.jets_44_26,,2026
+27,1,28,epmc,Patient Characteristics Associated with Successful Initiation of Extended-Release Naltrexone in the X:BOT Trial.,10.1080/10826084.2026.2617963,,2026
+28,1,29,epmc,An exploratory study of patient preferences for closed or open weighing following discharge from acute treatment for anorexia nervosa.,10.1080/10640266.2026.2693227,PMC13313036,2026
+29,1,30,epmc,Canine atopic dermatitis clinical trials: study design and methodological considerations.,10.3389/fvets.2026.1878714,PMC13692925,2026
+30,1,31,epmc,Quantifying cancer clinical trial eligibility using artificial intelligence-based matching.,10.1093/jncics/pkag120,PMC13817110,2026
+31,1,32,epmc,"Functional fatty acid-based dietary therapy as a new strategy for small gallstone expulsion: study protocol for a prospective, single-center, double-blind, randomized controlled trial.",10.3389/fnut.2026.1859377,PMC13375476,2026
+32,1,33,epmc,Personalized Treatment of Sexual Dysfunction in Gynecological Cancer Survivors: From Symptom Assessment to Multidisciplinary Oncosexual Rehabilitation,10.20944/preprints202609.1615.v1,,2026
+33,1,34,epmc,Walk and Talk: A Randomized Controlled Trial of Multi-Modal Motion-Assisted Memory Desensitization and Reconsolidation Therapy versus Treatment as Usual for Veterans and First Responders with Posttraumatic Stress Disorder.,10.1159/000549158,PMC12707896,2026
+34,1,35,epmc,An Exploratory Study of Patient Preferences for Closed or Open Weighing Following Discharge from Acute Treatment for Anorexia Nervosa,10.31234/osf.io/ap2qe_v1,,2026
+35,1,36,epmc,Estimating time-varying causal excursion effect in mobile health with binary outcomes.,10.1093/biomet/asaa070,PMC8494142,2021
+36,1,37,epmc,European Network for Optimization of Veterinary Antimicrobial Therapy (ENOVAT) guidelines for antimicrobial and non-steroidal anti-inflammatory drug use in bovine respiratory disease,10.12688/openreseurope.24099.1,,2026
+37,1,38,epmc,Type 2 Diabetes in Obese Individuals Is Associated With Central Adiposity and Atherogenic Dyslipidemia but Does Not Exacerbate Systemic Inflammation: A Cross-Sectional Study.,10.7759/cureus.97351,PMC12718085,2025
+38,1,39,epmc,Heterogeneity in Treatment Effects of Reduced Versus Standard Dose of Cabazitaxel in Metastatic Castration-Resistant Prostate Cancer.,10.1002/cam4.71507,PMC12788979,2026
+39,1,40,epmc,Quantifying Cancer Clinical Trial Eligibility Using Artificial Intelligence-Based Matching,10.64898/2026.06.03.26354859,,2026
+40,1,41,epmc,GH001 Efficacy is Independent of Prior Antidepressant Treatment Failures in Treatment-Resistant Depression: A Post Hoc Analysis of a Phase 2b Randomized Controlled Trial.,10.64719/pb.18507,,2026
+41,1,42,epmc,Bictegravir/emtricitabine/tenofovir alafenamide for HIV: a meta-analysis of efficacy across treatment-naïve and experienced populations and comparative effectiveness versus dolutegravir/lamivudine.,10.3389/fphar.2026.1935865,PMC13759725,2026
+42,1,43,epmc,The microrandomized trial for developing digital interventions: Experimental design and data analysis considerations.,10.1037/met0000283,PMC9276848,2022
+43,1,44,epmc,Guselkumab Efficacy by Psoriasis Disease Severity and Treatment History: VOYAGE 1 and 2 Post Hoc Analyses.,10.36849/jdd.8344,,2025
+44,1,45,epmc,Safety Planning vs Standard Care for Suicide Prevention After Pretrial Jail Detention: A Randomized Clinical Trial.,10.1001/jamanetworkopen.2025.43156,PMC12603856,2025
+45,1,47,epmc,Effects of Early Preventive Interventions on Breast Cancer-Related Lymphedema: A Meta-Analysis and Systematic Review.,10.1097/ncc.0000000000001557,,2026
+46,1,48,epmc,"[Luspatercept combined with roxadustat in the treatment of refractory myelodysplastic neoplasms with ring sideroblasts: a prospective, randomized, single-center study].",10.3760/cma.j.cn121090-20241126-00484,PMC12439732,2025
+47,1,49,epmc,SITC perspective: leveraging patient enrichment biomarkers to accelerate early phase IO drug development.,10.1136/jitc-2024-010739,PMC12184391,2025
+48,1,50,epmc,"Model-Based Economic Evaluations of Interleukin Pathway Inhibitors for Moderate-to-Severe Plaque Psoriasis: A Systematic Review of Model Structures, Assumptions, and Methodological Quality.",10.1007/s40258-026-01087-7,,2026
+49,1,51,epmc,"Bronchial Arterial Chemoembolization Combined with Tislelizumab for Non-Small Cell Lung Cancer: An Exploratory, Prospective, Single-Arm, Phase II Trial.",10.1016/j.jvir.2026.108001,,2026
+50,1,52,epmc,Real-World Experience of Efficacy and Tolerability of Continuous Infusion Ifosfamide for Advanced Soft Tissue and Bone Sarcoma Patients: A Single Centre Retrospective Cohort.,10.1002/cam4.71614,PMC12906969,2026
+51,1,53,epmc,Integrating Psychosocial Factors into Artificial Intelligence Models for Predicting Addiction Treatment Outcomes: A Systematic Review.,10.1159/000553186,PMC13441268,2026
+52,1,54,epmc,Current treatment approach and future perspectives in B cell lymphoma.,10.1007/s12185-024-03879-w,,2025
+53,1,55,epmc,Analysis on the efficacy and safety of chemotherapy combined with or without bevacizumab after CRS+HIPEC in patients with malignant peritoneal mesothelioma: a single-center retrospective study.,10.3389/fonc.2026.1733967,PMC12909197,2026
+54,1,56,epmc,Clinical characteristics and treatment exposure of patients with marked treatment-resistant unipolar major depressive disorder: A RECOVER trial report.,10.1016/j.brs.2024.03.016,,2024
+55,1,57,epmc,Guselkumab effectiveness in real-world settings: observations from an Italian multicentre study.,10.1093/rap/rkaf094,PMC12448697,2025
+56,1,58,epmc,Accelerated Intermittent Theta-Burst Stimulation and Treatment-Refractory Bipolar Depression: A Randomized Clinical Trial.,10.1001/jamapsychiatry.2024.1787,PMC11238064,2024
+57,1,59,epmc,An innovative predictive model for assessing tinnitus sound therapy outcomes: integrating audiological and psychometric variables.,10.3389/fneur.2025.1727373,PMC12753358,2025
+58,1,60,epmc,Evaluating the Potential of Prevalent New User Design as an Alternative When New User Design is Impractical.,10.2147/por.s517514,PMC12323799,2025
+59,1,61,epmc,Evaluating Asthma Clinical Remission with Inhaled Therapy: Post Hoc Analyses of CAPTAIN.,10.1007/s12325-025-03442-x,PMC12909358,2026
+60,1,62,epmc,Efficacy and Safety of Tofacitinib in Patients With Rheumatoid Arthritis and Inadequate Response to Methotrexate: A Real-World Study.,10.7759/cureus.94745,PMC12619675,2025
+61,1,63,epmc,Adaptive randomization in a two-stage sequential multiple assignment randomized trial.,10.1093/biostatistics/kxab020,,2022
+62,1,64,epmc,Long-Term Safety and Efficacy of Repeat Treatments with DaxibotulinumtoxinA in Cervical Dystonia: Results from the ASPEN-Open-Label Study.,10.1002/mdc3.70104,PMC12625142,2025
+63,1,65,epmc,Surveillance esophagogastroduodenoscopy using linked color imaging and narrow-band imaging: A multicenter randomized controlled trial.,10.1111/jgh.16511,,2024
+64,1,66,epmc,Prognostic and Prescriptive Predictors of Treatment Response to Adjunctive VNS Therapy in Major Depressive Disorder: A RECOVER Trial Report.,10.4088/jcp.25m15850,,2025
+65,1,67,epmc,Mental health and body image among SGM youth engaged with a digital eating disorder intervention.,10.1080/19361653.2024.2375519,PMC12333487,2024
+66,1,68,epmc,"Real-Life Data of Secukinumab in Patients with Moderate to Severe Plaque Psoriasis, Psoriatic Arthritis, and Ankylosing Spondylitis: Patient Baseline Characteristics Data from the PROMPT Study.",10.1007/s13555-024-01299-6,PMC11604867,2024
+67,1,69,epmc,Prolonged mass azithromycin distributions and macrolide resistance determinants among preschool children in Niger: A sub-study of a cluster-randomized trial (MORDOR).,10.1371/journal.pmed.1004386,PMC11073710,2024
+68,1,70,epmc,Vutrisiran: a new drug in the treatment landscape of hereditary transthyretin amyloid polyneuropathy.,10.1080/17460441.2024.2306843,,2024
+69,1,71,epmc,Analysis of Clinical Factors in Olaparib-related Anemia Using Adverse Drug Event Reporting Databases.,10.21873/anticanres.16231,,2023
+70,1,72,epmc,Suicide characteristics in patients with marked treatment-resistant major depressive disorder: A RECOVER trial report.,10.1016/j.jad.2024.12.072,,2025
+71,1,73,epmc,Impact of Using Corticosteroid Prophylaxis to Prevent Tumor Flare Reactions During 177Lu-DOTATATE Treatment in Patients with Neuroendocrine Tumors.,10.3390/cancers17213472,PMC12609636,2025
+72,1,74,epmc,Evaluation of the Characteristics of Ovarian Endometriomas in Patients with Endometriosis: Efficacy of a Low-Dose Estrogen/Progestogen Combination.,10.1159/000534666,PMC10794979,2023
+73,1,75,epmc,The Effectiveness of Aligners in the Treatment of Anterior Open Bite in Adult Patients: A Systematic Review and Critical Appraisal.,10.3390/oral4020014,PMC13881173,2024
+74,1,76,epmc,"Efficacy, drug sustainability, and safety of ustekinumab treatment in Crohn's disease patients over three years.",10.1038/s41598-024-65987-1,PMC11213936,2024
+75,1,77,epmc,"Amifampridine phosphate in the treatment of muscle-specific kinase myasthenia gravis: a phase IIb, randomized, double-blind, placebo-controlled, double crossover study.",10.1177/2050312118819013,PMC6299310,2018
+76,1,78,epmc,Treatment of vulvar cancer recurrence with electrochemotherapy: a case-control study.,10.2340/1651-226x.2024.33241,PMC11332505,2024
+77,1,79,epmc,PIONEER-Panc: a platform trial for phase II randomized investigations of new and emerging therapies for localized pancreatic cancer.,10.1186/s12885-021-09095-7,PMC8722115,2022
+78,1,80,epmc,Predictors and moderators of three online interventions for eating disorder symptoms in a randomized controlled trial.,10.1002/eat.24021,,2023
+79,1,81,epmc,"Efficacy, drug sustainability, and safety of ustekinumab treatment in Crohn’s disease patients over three years",10.21203/rs.3.rs-3952188/v1,,2024
+80,1,82,epmc,"Switching to fingolimod in PREFERMS: Effect of treatment history and naïvety on clinical, MRI and treatment satisfaction outcomes✰.",10.1016/j.msard.2020.102346,,2020
+81,1,83,epmc,Prostate Cancer Therapy Cardiotoxicity Map (PROXMAP) for Advanced Disease States: A Systematic Review and Network Meta-analysis with Bayesian Modeling of Treatment Histories.,10.1016/j.eururo.2024.08.031,,2025
+82,1,84,epmc,Risk Factors Affecting the Success Rate of Radiofrequency Thermocoagulation of Lumbar Sympathetic Nerve.,,,2021
+83,1,85,epmc,The relative risk of immune checkpoint inhibitor pneumonitis in advanced non-small- cell lung cancer: Meta-analyses of controlled clinical trials.,10.1371/journal.pone.0301931,PMC11057769,2024
+84,1,86,epmc,"Real-World Treatment Patterns, Clinical Outcomes, and Symptom Burden in Patients With Psoriatic Arthritis Prescribed Ixekizumab in the United States.",10.1002/acr2.11676,PMC11246829,2024
+85,1,87,epmc,"Centanafadine Sustained Release Is Efficacious in Patients with Adult ADHD, Regardless of Their Treatment History.",10.1017/s109285292400138x,,2024
+86,1,88,epmc,Predictors of psychotherapy dropout in patients with borderline personality disorder: A systematic review.,10.1002/cpp.2888,,2023
+87,1,89,epmc,Effect of Minocycline on Depressive Symptoms in Patients With Treatment-Resistant Depression: A Randomized Clinical Trial.,10.1001/jamanetworkopen.2022.30367,PMC9475381,2022
+88,1,90,epmc,Disentangling the varying associations between systolic blood pressure and health outcomes in the very old: an individual patient data meta-analysis.,10.1097/hjh.0000000000003219,PMC9451840,2022
+89,1,91,epmc,Interaction Between Baseline Participant Factors and Treatment Effects Following Peanut Oral Immunotherapy.,10.1016/j.jaip.2023.12.028,,2024
+90,1,92,epmc,A comparative study of PF-06438179/GP1111 (an infliximab biosimilar) and reference infliximab in patients with moderate to severe active rheumatoid arthritis: A subgroup analysis.,10.1111/1756-185x.13846,PMC7496806,2020
+91,1,93,epmc,Real-world Evidence Comparing Tofacitinib and Vedolizumab in Anti-TNF-experienced Patients With Ulcerative Colitis.,10.1093/ibd/izad115,,2024
+92,1,94,epmc,Longitudinal Natural History Study of Children and Adults with Rare Solid Tumors: Initial Results for First 200 Participants.,10.1158/2767-9764.crc-23-0247,PMC10699159,2023
+93,1,95,epmc,A detailed characterization of drug resistance during darunavir/ritonavir monotherapy highlights a high barrier to the emergence of resistance mutations in protease but identifies alternative pathways of resistance.,10.1093/jac/dkad386,PMC10832591,2024
+94,1,96,epmc,Radiotherapy for oligometastatic non-small cell lung cancer: a narrative review.,10.21037/tlcr-20-1051,PMC8350107,2021
+95,1,97,epmc,Comparison of the Efficacy of Two-Week Vonoprazan Versus Lansoprazole-Based Quadruple Sequential Antibiotic Therapy in Eradicating Helicobacter pylori Infection: A Non-randomized Clinical Trial.,10.7759/cureus.52758,PMC10882247,2024
+96,1,98,epmc,Real-world evidence on methotrexate-free subcutaneous tocilizumab therapy in patients with rheumatoid arthritis: 24-week data from the SIMPACT study.,10.1093/rap/rkac038,PMC9154320,2022
+97,1,99,epmc,Hypofractionated radiotherapy versus conventional radiotherapy in early glottic cancer T1-2N0M0: A randomized study.,10.4103/jcrt.jcrt_867_19,,2021
+98,1,100,epmc,Psychosocial and Pharmacologic Interventions for Disruptive Behavior in Children and Adolescents: A Systematic Review,,,2025
+99,2,1,epmc,Defining the Bounds of Cognitive Control: A Meta-analysis of Cross-Task Adaptation,10.31234/osf.io/u8ghw_v2,,2025
+100,2,2,epmc,Can't wait to relax: First-time evidence for a prospective relaxation of control as revealed by a future-based congruency sequence effect.,10.1016/j.cognition.2026.106606,,2026
+101,2,3,epmc,Affective Control in Conflict Tasks: A Meta-Analysis on the Congruency Sequence Effect,10.31234/osf.io/u5jc3_v1,,2026
+102,2,4,epmc,Defining the Bounds of Cognitive Control: A Meta-analysis of Cross-Task Adaptation,10.31234/osf.io/u8ghw_v1,,2025
+103,2,5,epmc,No congruency sequence effect across Simon and Eriksen tasks with aligned temporal processing dynamics: Evidence for domain-specific over domain-general cognitive control.,10.3758/s13421-025-01758-1,PMC12956923,2026
+104,2,6,epmc,Inhibition Resolves Simon Conflict: Evidence From Electroencephalogram Decoding.,10.1162/jocn.a.59,,2025
+105,2,7,epmc,Beyond a unitary Simon effect: dissociating stimulus- and response-driven spatial interference across finger and leg responses.,10.1007/s00426-026-02354-x,PMC13424543,2026
+106,2,8,epmc,Modeling congruency sequence effects with the revised diffusion model for conflict tasks.,10.1037/xlm0001508,,2026
+107,2,9,epmc,Spatiotemporal dynamics of mouse tracking reveal general and selective control mechanisms of the congruency sequence effect in Simon tasks.,10.1016/j.cognition.2025.106259,,2025
+108,2,10,epmc,Linking the Behavioral and Neural Correlates of Cognitive Control: Evidence From the Eriksen Flanker Task.,10.1111/psyp.70159,,2025
+109,2,11,epmc,Probing Monetary Gain and Loss as Affective Signals for Adaptive Control,10.31234/osf.io/byctf_v1,,2026
+110,2,12,epmc,In search of Perruchet's dissociation between expectancy and control in the flanker task,10.21203/rs.3.rs-10176854/v1,,2026
+111,2,13,epmc,Changes in Aperiodic (1/f Slope) Activity During a Picture-Word Interference Task: Effects of Congruency and Sequence Manipulations.,10.1111/psyp.70376,PMC13451924,2026
+112,2,14,epmc,Beyond Conflict Monitoring: Dorsolateral Prefrontal Cortex Mediates Congruency Sequence Effects via Post-Congruent Suppression,10.22541/au.175648009.90764747/v1,,2025
+113,2,15,epmc,Decoding the dynamics of cognitive control: Insights from reach movements and electroencephalography.,10.1016/j.biopsycho.2026.109305,,2026
+114,2,16,epmc,Aimed-movement responses and distributional analysis indicate distinctive cognitive control mechanisms in arrow cueing tasks.,10.3758/s13414-025-03203-6,,2026
+115,2,17,epmc,Meta-analytic evidence for the complex mechanisms underlying congruency sequence effect.,10.1007/s00426-025-02093-5,PMC11885397,2025
+116,2,18,epmc,Transfer of congruency effects between Stroop and multiplication tasks: Evidence that retrieval of multiplication facts requires inhibitory control.,10.1016/j.cognition.2024.106054,,2025
+117,2,19,epmc,The functional role of the task-irrelevant stimulus feature in the congruency sequence effect.,10.1037/xlm0001403,,2025
+118,2,20,epmc,Is conflict adaptation disrupted in schizophrenia? An ERP study.,10.1080/13546805.2026.2653229,,2026
+119,2,21,epmc,Visual dominance of the congruency sequence effect in a cross-modal context.,10.3389/fpsyg.2024.1504068,PMC11688488,2024
+120,2,22,epmc,Distributional analyses reveal the individual differences in congruency sequence effect.,10.1371/journal.pone.0272621,PMC9394795,2022
+121,2,23,epmc,Meta-analytic evidence for complex mechanisms of the congruency sequence effect,10.31234/osf.io/c5wr8,,2024
+122,2,24,epmc,Multiverse simulation to explore the impact of analytical choices on type I and type II errors in a reaction time study.,10.3758/s13428-025-02807-y,PMC12446153,2025
+123,2,25,epmc,Changes in aperiodic (1/ f slope) activity during a picture-word interference task: Effects of congruency and sequence manipulations,10.64898/2025.12.19.695375,,2025
+124,2,26,epmc,Inhibition and updating share common resources: Bayesian evidence from signal detection theory and drift diffusion model.,10.1007/s00426-025-02160-x,,2025
+125,2,27,epmc,Decoding the dynamics of cognitive control: Insights from reach movements and electroencephalography,10.1101/2025.08.29.673147,,2025
+126,2,28,epmc,Reactive control in suicide ideators and attempters: An examination of the congruency sequence effect in cognitive and emotional Simon tasks.,10.1371/journal.pone.0295041,PMC10688694,2023
+127,2,29,epmc,Sharing an automatic link is crucial in the congruency sequence effect between spatial conflict tasks.,10.3758/s13423-025-02707-4,,2025
+128,2,30,epmc,Both congruent and incongruent trials drive the congruency sequence effect: Novel support for an episodic retrieval view of adaptive control in the prime-probe task.,10.1037/xlm0001349,,2025
+129,2,31,epmc,Conflict-monitoring theory in overtime: Is temporal learning a viable explanation for the congruency sequence effect?,10.1037/xhp0000996,,2022
+130,2,32,epmc,The congruency sequence effect of the Simon task in a cross-modality context.,10.1037/xhp0001145,,2023
+131,2,33,epmc,Generalization of sequence effects from conflict to cueing tasks.,10.1007/s00426-024-02014-y,,2024
+132,2,34,epmc,Self-referential information optimizes conflict adaptation.,10.3758/s13421-023-01490-8,,2024
+133,2,35,epmc,Conflict adaptation and related neuronal processing in Parkinson's disease.,10.1007/s11682-021-00520-w,PMC8825575,2022
+134,2,36,epmc,Inhibition and Updating Share Common Resources: Bayesian Evidence from Signal Detection Theory and Drift Diffusion Model,10.1101/2024.11.06.622265,,2024
+135,2,37,epmc,Cognitive control in cross-modal contexts: Abstract feature transitions of task-related but not task-unrelated stimuli modulate the congruency sequence effect.,10.1037/xlm0001300,,2024
+136,2,38,epmc,The binary structure of event files generalizes to abstract features: A nonhierarchical explanation of task set boundaries for the congruency sequence effect.,10.1037/xlm0001148,PMC9918610,2023
+137,2,39,epmc,No temporal decay of cognitive control in the congruency sequence effect.,10.1037/xlm0001159,,2023
+138,2,40,epmc,Inhibition Resolves Simon Conflict: Evidence from EEG Decoding,10.1101/2024.10.13.618127,,2024
+139,2,41,epmc,Is there evidence for cross-domain congruency sequence effect? A replication of Kan et al. (2013).,10.1098/rsos.191353,PMC8074887,2021
+140,2,42,epmc,Repeating head fakes in basketball: Temporal aspects affect the congruency sequence effect and the size of the head-fake effect.,10.1037/xap0000419,,2023
+141,2,43,epmc,A diffusion model for the congruency sequence effect.,10.3758/s13423-022-02119-8,,2022
+142,2,44,epmc,Cognitive control adjustments are dependent on the level of conflict.,10.1038/s41598-024-53090-4,PMC10850143,2024
+143,2,45,epmc,"Adjustments of selective attention to response conflict - controlling for perceptual conflict, target-distractor identity, and congruency level sequence pertaining to the congruency sequence effect.",10.3758/s13414-021-02294-1,PMC8302554,2021
+144,2,46,epmc,Hand posture and cognitive control: The congruency sequence effect is reduced near the hands.,10.3758/s13423-016-1000-2,,2016
+145,2,47,epmc,Proactive and reactive cognitive control in the absence of learning and memory confounds: Evidence from a cross-modal trial-unique Stroop task.,10.1037/cep0000325,,2024
+146,2,48,epmc,Cognitive control adjustments are dependent on the level of conflict: A replication of Zhang et al. (2021) (PREPRINT),10.31234/osf.io/9hcws,,2023
+147,2,49,epmc,Role of cognitive control in resolving two types of conflict during spoken word production.,10.1080/23273798.2023.2202917,PMC10622112,2023
+148,2,50,epmc,Independent and interactive dynamics between statistical learning and inhibitory control,10.31234/osf.io/ptdkr,,2023
+149,2,51,epmc,The Important Role of the Right Dorsolateral Prefrontal Cortex in Conflict Adaptation: A Combined Voxel-Based Morphometry and Continuous Theta Burst Stimulation Study.,10.1162/jocn_a_02155,,2024
+150,2,52,epmc,Memory for abstract control states does not decay with increasing retrieval delays.,10.1007/s00426-023-01870-4,PMC10858070,2024
+151,2,53,epmc,Transfer of cognitive control adjustments within and between speakers.,10.1177/17470218241249471,PMC13168600,2026
+152,2,54,epmc,Proactive and reactive cognitive control in the absence of learning and memory confounds: Evidence from a cross-modal trial-unique Stroop task,10.31234/osf.io/cvpyw,,2023
+153,2,55,epmc,The congruency sequence effect is modulated by the similarity of conflicts.,10.1037/xlm0001054,,2021
+154,2,56,epmc,Cognitive control modulates the expression of implicit sequence learning: Congruency sequence and oddball-dependent sequence effects.,10.1037/xhp0001025,,2022
+155,2,57,epmc,Neural correlates of adaptive cognitive control in working memory.,10.1111/psyp.14457,,2024
+156,2,58,epmc,"Reduced flexibility of cognitive control: reactive, but not proactive control, underpins the congruency sequence effect.",10.1007/s00426-021-01505-6,,2022
+157,2,59,epmc,Local and global control adjustments to stimulus-based task conflict in task switching.,10.1177/17470218231200442,PMC11992644,2025
+158,2,60,epmc,A role of the lateral prefrontal cortex in the congruency sequence effect revealed by transcranial direct current stimulation.,10.1111/psyp.13784,,2021
+159,2,61,epmc,Inflexible adjustment of expectations affects cognitive-emotional conflict control in adolescents with autism spectrum disorder.,10.1016/j.cortex.2020.06.002,,2020
+160,2,62,epmc,Exploring behavioral adjustments of proportion congruency manipulations in an Eriksen flanker task with visual and auditory distractor modalities.,10.3758/s13421-023-01447-x,PMC10806239,2024
+161,2,63,epmc,Generalizability of control across cognitive and emotional conflict.,10.1037/xhp0001155,,2024
+162,2,64,epmc,Cross-task congruency sequence effect without the contribution of multiple expectancy.,10.1016/j.actpsy.2021.103268,,2021
+163,2,65,epmc,The role of task-relevant and task-irrelevant information in congruency sequence effects: Applying the diffusion model for conflict tasks.,10.1016/j.cogpsych.2022.101528,,2023
+164,2,66,epmc,Is there evidence for cross-domain congruency sequence effect? A replication of Kan et al. (2013),10.31234/osf.io/5k8rq,,2019
+165,2,67,epmc,Response mode modulates the congruency sequence effect in spatial conflict tasks: evidence from aimed-movement responses.,10.1007/s00426-020-01376-3,,2021
+166,2,68,epmc,Effects of conflict in cognitive control: Evidence from mouse tracking.,10.1177/17470218221078265,PMC9773156,2023
+167,2,69,epmc,The congruency sequence effect in a modified prime-probe task indexes response-general control.,10.1037/xhp0000790,PMC8589119,2020
+168,2,70,epmc,Memory for abstract Control States does not decay with increasing retrieval delays,10.21203/rs.3.rs-2131227/v1,,2022
+169,2,71,epmc,Performance-contingent reward increases the use of congruent distracting information.,10.3758/s13414-023-02682-9,PMC10014142,2023
+170,2,72,epmc,Generalizability of control across cognitive and emotional conflict,10.31234/osf.io/3x9mq,,2022
+171,2,73,epmc,Age-related deficits in the congruency sequence effect are task-specific: An investigation of nine tasks.,10.1037/pag0000414,,2020
+172,2,74,epmc,Task sets serve as boundaries for the congruency sequence effect.,10.1037/xhp0000750,,2020
+173,2,75,epmc,Attentional adjustment in priming tasks: control strategies depend on context.,10.1007/s10339-022-01117-x,PMC9898381,2023
+174,2,76,epmc,The hot-hand fallacy in cognitive control: repetition expectancy modulates the congruency sequence effect.,10.3758/s13423-013-0390-7,,2013
+175,2,77,epmc,Event-related brain potentials reveal strategy selection in younger and older adults.,10.1016/j.biopsycho.2021.108163,PMC8429274,2021
+176,2,78,epmc,Cognitive control mechanisms in language processing: are there both within- and across-task conflict adaptation effects?,10.1177/17470218221111789,PMC9936448,2023
+177,2,79,epmc,Congruency sequence effect is modulated by the similarity of conflicts,10.31234/osf.io/ajfzu,,2019
+178,2,80,epmc,Let your fingers do the walking: Finger force distinguishes competing accounts of the congruency sequence effect.,10.3758/s13423-019-01626-5,,2019
+179,2,81,epmc,Multiple expectancies underlie the congruency sequence effect in confound-minimized tasks.,10.1016/j.actpsy.2019.102869,,2019
+180,2,82,epmc,Multiple expectancies underlie the congruency sequence effect in confound-minimized tasks,10.31234/osf.io/59tpr,,2019
+181,2,83,epmc,Two sides of the same coin: ADHD affects reactive but not proactive inhibition in children.,10.1080/02643294.2022.2031944,,2021
+182,2,84,epmc,"Deconstructing the Gratton effect: Targeting dissociable trial sequence effects in children, pre-adolescents, and adults.",10.1016/j.cognition.2018.06.007,,2018
+183,2,85,epmc,When the ignored gets bound: sequential effects in the flanker task.,10.3389/fpsyg.2012.00552,PMC3534361,2012
+184,2,86,epmc,Flexible top-down control in the interaction between working memory and perception.,10.1167/jov.22.11.3,PMC9578544,2022
+185,2,87,epmc,Turning distractors into targets increases the congruency sequence effect.,10.1016/j.actpsy.2018.10.010,,2019
+186,2,88,epmc,Rethinking attentional reset: Task sets determine the boundaries of adaptive control.,10.1177/17470218211047424,PMC9969833,2022
+187,2,89,epmc,Flexible top-down control in the interaction between working memory and perception,10.31234/osf.io/65gva,,2022
+188,2,90,epmc,Accounting for Proportion Congruency Effects in the Stroop Task in a Confounded Setup: Retrieval of Stimulus-Response Episodes Explains it All.,10.5334/joc.232,PMC9400611,2022
+189,2,91,epmc,Conflict interference in an insect.,10.1037/com0000294,,2022
+190,2,92,epmc,Adaptive control of working memory.,10.1016/j.cognition.2022.105053,,2022
+191,2,93,epmc,Determining the scope of control underlying the congruency sequence effect: roles of stimulus-response mapping and response mode.,10.1016/j.actpsy.2018.08.012,,2018
+192,2,94,epmc,Perceptual load is not always a crucial determinant of early versus late selection.,10.1016/j.actpsy.2018.02.004,,2018
+193,2,95,epmc,Associative priming and conflict differentially affect two processes underlying cognitive control: Evidence from reaching behavior.,10.3758/s13423-019-01576-y,,2019
+194,2,96,epmc,Conflict adaptation in patients diagnosed with schizophrenia.,10.1016/j.psychres.2017.07.079,,2017
+195,2,97,epmc,"Going, going, gone? Proactive control prevents the congruency sequence effect from rapid decay.",10.1007/s00426-013-0498-4,,2014
+196,2,98,epmc,Congruency sequence effect in cross-task context: evidence for dimension-specific modulation.,10.1016/j.actpsy.2013.09.013,,2013
+197,2,99,epmc,Perturbation of the right prefrontal cortex disrupts interference control.,10.1016/j.neuroimage.2020.117279,,2020
+198,2,100,epmc,The impact of punishment on cognitive control in a clinical population characterized by heightened punishment sensitivity.,10.1037/abn0000713,,2022
+199,3,1,epmc,Randomization-Based Covariate Adjustment for Randomized Block 2 K Factorial Experiments With Missing Baselines.,10.1002/sim.70761,,2026
+200,3,2,epmc,Permuted Block Common-Scale Minimal Sufficient Balance: An Improved Minimization Method for Stroke Trials.,10.1161/strokeaha.126.058991,,2026
+201,3,3,epmc,An Integrated Statistical and Machine Learning Pipeline (FAME) for Factorial Plant Experiments,10.21203/rs.3.rs-9869936/v1,,2026
+202,3,4,epmc,Simulation and minimization: technical advances for factorial experiments designed to optimize clinical interventions.,10.1186/s12874-019-0883-9,PMC6915895,2019
+203,3,5,epmc,Simulation and minimization: Technical advances for factorial experiments designed to optimize clinical interventions,10.21203/rs.2.12285/v3,,2019
+204,3,6,epmc,Controlling false discovery rates in factorial experiments with between-subjects and within-subjects tests.,10.1186/1756-0500-6-204,PMC3682898,2013
+205,3,7,epmc,Sharpening randomization-based causal inference for 22 factorial designs with binary outcomes.,10.1177/0962280217745720,,2019
+206,3,8,epmc,Permutation testing of orthogonal factorial effects in a language-processing experiment using fMRI.,10.1002/hbm.20252,PMC6871336,2006
+207,3,9,epmc,The factorial field experiment,10.1017/s0014479704002364,,2005
+208,4,1,crossref,An Orthogonal Basis for Functions over a Slice of the Boolean Hypercube,10.37236/4567,,2016
+209,4,2,crossref,Boolean constant degree functions on the slice are juntas,10.1016/j.disc.2019.111614,,2019
+210,4,3,crossref,Junta Threshold for Low Degree Boolean Functions on the Slice,10.37236/11115,,2023
+211,4,4,crossref,Analyzing Boolean functions on the biased hypercube via higher-dimensional agreement tests: [Extended abstract],10.1137/1.9781611975482.128,,2019
+212,4,5,crossref,Low Influence Functions over Slices of the Boolean Hypercube Depend on Few Coordinates,10.1109/ccc.2014.20,,2014
+213,4,6,crossref,Comparing the Sensitivity and Degree of Boolean Functions via the Hypercube,10.15760/honors.1832,,None
+214,4,7,crossref,A o(n) monotonicity tester for boolean functions over the hypercube,10.1145/2488608.2488660,,2013
+215,4,8,crossref,Orthogonal Basis Functions over the Binocular Pupil,10.1515/astro-2017-0416,,2010
+216,4,9,crossref,An $o(n)$ Monotonicity Tester for Boolean Functions over the Hypercube,10.1137/13092770x,,2016
+217,4,10,crossref,A $4n$ Lower Bound on the Combinational Complexity of Certain Symmetric Boolean Functions over the Basis of Unate Dyadic Boolean Functions,10.1137/0220032,,1991
+218,4,11,crossref,Orthogonal forms and shellability,10.1017/cbo9780511852008.008,,2011
+219,4,12,crossref,"LOW-DEGREE BOOLEAN FUNCTIONS ON , WITH AN APPLICATION TO ISOPERIMETRY",10.1017/fms.2017.24,,2017
+220,4,13,crossref,Sparse juntas on the biased hypercube,10.46298/theoretics.24.18,,2024
+221,4,14,crossref,"Synthesis of easily testable circuits over the basis {&, ∨, ⁻} for systems of Boolean functions",10.1515/dma-2012-005,,2012
+222,4,15,crossref,Boolean degree 1 functions on some classical association schemes,10.1016/j.jcta.2018.11.006,,2019
+223,4,16,crossref,Slice regular functions and orthogonal complex structures over $\mathbb{R}^8$,10.4171/jncg/452,,2022
+224,4,17,crossref,On the Complexity of Realization of Boolean Functions by Circuits Over an Infinite Basis,10.1007/978-94-011-5678-3_7,,1997
+225,4,18,crossref,orthogonalsplinebasis: Orthogonal B-Spline Basis Functions,10.32614/cran.package.orthogonalsplinebasis,,2009
+226,4,19,crossref,"On the multiplicative complexity of Boolean functions over the basis (∧,⊕,1)",10.1016/s0304-3975(99)00182-6,,2000
+227,4,20,crossref,"On complexity of realisation of linear Boolean functions by circuits of functional elements over the basis {x → y, }",10.1515/156939203322694754,,2003
+228,4,21,crossref,I Piecewise constant orthogonal basis functions,10.1007/bfb0041229,,None
+229,4,22,crossref,Depth of Boolean functions over an arbitrary infinite basis,10.1134/s1990478908020051,,2008
+230,4,23,crossref,Several remarks on non-Boolean functions over Boolean algebras,10.1109/ismvl.2003.1201401,,None
+231,4,24,crossref,Log concavity and concentration of Lipschitz functions on the Boolean hypercube,10.1016/j.jfa.2022.109392,,2022
+232,4,25,crossref,Realization of Boolean functions by combinational circuits embedded in the hypercube,10.3103/s11968-008-1007-4,,2008
+233,4,26,crossref,The depth of Boolean functions realized by circuits over an arbitrary basis,10.3103/s0027132207010044,,2007
+234,4,27,crossref,System Identification with Generalized Orthonormal Basis Functions,10.1007/1-84628-178-4_4,,2005
+235,4,28,crossref,Depth of Boolean functions realized by circuits over an arbitrary infinite basis,10.3103/s0027132213010142,,2013
+236,4,29,crossref,Finding and estimating the number of repetition-free Boolean functions over the elementary basis in the form of a convergent series,10.1515/dma.2009.033,,2009
+237,4,30,crossref,Negation is Powerless for Boolean Slice Functions,10.1137/0215037,,1986
+238,5,1,crossref,Harmonic Polynomials on the Poincare Dodecahedral Three-manifold,10.7546/jgsp-6-2006-55-66,,2012
+239,5,2,crossref,"DYNAMICAL DUAL FRAMES, ANNIHILATING POLYNOMIALS, AND SPECTRAL RADIUS",10.46753/pjaa.2023.v010i03.003,,2024
+240,5,3,crossref,Research problem,10.1080/03081088908817954,,1989
+241,5,4,crossref,Characteristic polynomials of complement of graph bundles and their applications,10.1080/03081089508818390,,1995
+242,5,5,crossref,The L 1 Norm of the Approximation Error for Bernstein-Type Polynomials,10.1007/978-1-4612-0865-5_34,,1994
+243,5,6,crossref,Gradient estimate for harmonic functions on Poincare disc,10.58837/chula.the.2004.1150,,None
+244,5,7,crossref,Appendix: Multilinear interpolation,10.1017/cbo9781139410397.010,,2013
+245,5,8,crossref,Poincare series and a problem of S. Montgomery,10.1080/03081088208817467,,1982
+246,5,9,crossref,Lattice Extensions and Zeros of Multilinear Polynomials,10.5642/cguetd.yuqc2808,,None
+247,5,10,crossref,DYNAMICS OF HOUSEHOLDER’S METHOD APPLIED TO SMALL DEGREE POLYNOMIALS,10.46753/pjaa.2025.v012i02.003,,2025
+248,5,11,crossref,Complete spectral theory for matrices over a field whose graph is a star,10.1080/03081087.2025.2533177,,2026
+249,5,12,crossref,Harmonic functions; Poisson kernel,10.1017/cbo9781139047081.003,,2013
+250,5,13,crossref,The maximum multiplicity of an eigenvalue in a matrix whose graph is a tree,10.1080/03081089908818608,,1999
+251,5,14,crossref,On sequences of Hurwitz polynomials related to orthogonal polynomials,10.1080/03081087.2018.1486369,,2018
+252,5,15,crossref,On almost summing polynomials and multilinear mappings,10.1080/03081087.2011.603315,,2012
+253,5,16,crossref,Derivations with annihilator conditions on multilinear polynomials,10.1080/03081087.2020.1801569,,2020
+254,5,17,crossref,Multilinear mappings versus homogeneous polynomials and a multipolynomial polarization formula,10.1080/03081087.2019.1634672,,2019
+255,5,18,crossref,Graph Polynomials and Set Functions,10.1201/9781315367996-11,,2016
+256,5,19,crossref,Conjugate harmonic functions; Hilbert transform,10.1017/cbo9781139047081.004,,2013
+257,5,20,crossref,Complex eigenvalues of a non-negative matrix with a specified graph II,10.1080/03081087908817270,,1979
+258,5,21,crossref,Classification of edges in a general graph associated with the change in multiplicity of an eigenvalue,10.1080/03081087.2020.1825606,,2020
+259,5,22,crossref,Logic-Based Computation of Graph Polynomials,10.1201/9781315367996-9,,2016
+260,5,23,crossref,Branch duplication for the construction of multiple eigenvalues in an Hermitian matrix whose graph is a tree,10.1080/03081080600597668,,2008
+261,5,24,crossref,The images of multilinear polynomials on 2 × 2 upper triangular matrix algebras,10.1080/03081087.2019.1614519,,2019
+262,5,25,crossref,Polynomials in a matrix,10.1080/03081087608817119,,1976
+263,5,26,crossref,Polynomials of generating series type,10.1080/03081087608817141,,1976
+264,5,27,crossref,2 × 2 monic irreducible matrix polynomials,10.1080/03081088808817885,,1988
+265,5,28,crossref,Characteristic polynomials of symmetric matrices,10.1080/03081089408818296,,1994
+266,5,29,crossref,The minimum number of multiplicity 1 eigenvalues among real symmetric matrices whose graph is a 2-linear tree,10.1080/03081087.2022.2049186,,2022
+267,5,30,crossref,Derivatives and Real Roots of Graph Polynomials,10.1201/9781315367996-8,,2016
+268,6,1,crossref,Harmonicity and invariance on slices of the Boolean cube,10.1007/s00440-019-00900-w,,2019
+269,6,2,crossref,Invariance Principle on the Slice,10.1145/3186590,,2018
+270,6,3,crossref,Approximate polymorphisms,10.1145/3519935.3519966,,2022
+271,6,4,crossref,AND testing and robust judgement aggregation,10.1145/3357713.3384254,,2020
+272,6,5,crossref,Harmonic Analysis on Gelfand Pairs,10.1142/9789819810826_0009,,2025
+273,6,6,crossref,Complements of representation theory,10.1017/cbo9780511619823.010,,2008
+274,6,8,crossref,Basic Representation Theory,10.1201/b19172-5,,2016
+275,6,9,crossref,Basic representation theory of finite groups,10.1017/cbo9780511619823.004,,2008
+276,6,10,crossref,Basic representation theory of the symmetric group,10.1017/cbo9780511619823.011,,2008
+277,6,11,crossref,General theory,10.1017/cbo9781107279087.002,,2014
+278,6,12,crossref,Application of Representation Theory,10.1142/9781800610095_0008,,2021
+279,6,13,crossref,Wreath products of finite groups and their representation theory,10.1017/cbo9781107279087.003,,2014
+280,6,14,crossref,Further Topics in Representation Theory,10.1201/b19172-9,,2016
+281,6,15,crossref,Introduction,10.1142/9789819810826_0001,,2025
+282,6,16,crossref,Boolean Function Analysis on High-Dimensional Expanders,10.1007/s00493-024-00084-5,,2024
+283,6,17,crossref,Harmonic analysis on some homogeneous spaces of finite wreath products,10.1017/cbo9781107279087.004,,2014
+284,6,18,crossref,Introduction to the Theory of Representations and Noncommutative Harmonic Analysis,10.1007/978-3-662-03002-8_1,,1994
+285,6,19,crossref,Representation Theory,10.1002/9781119712169.ch4,,2025
+286,6,20,crossref,Aspects of Representation Theory and Noncommutative Harmonic Analysis,10.1142/14244,,2024
+287,6,21,crossref,FRONT MATTER,10.1142/9789819810826_fmatter,,2025
+288,6,22,crossref,Representation theory of finite groups,10.1017/9781316856383.011,,None
+289,6,23,crossref,Induced Representations,10.1142/9789819810826_0006,,2025
+290,6,24,crossref,BACK MATTER,10.1142/9789819810826_bmatter,,2025
+291,6,25,crossref,Harmonic Analysis on Homogeneous Spaces,10.1007/978-3-662-09756-4_1,,1995
+292,6,26,crossref,Appendix,10.1017/cbo9780511662324.005,,1991
+293,6,27,crossref,"Representation theory of GL(2, Fq)",10.1017/9781316856383.015,,None
+294,6,28,crossref,References,10.1017/cbo9781107279087.005,,2014
+295,6,29,crossref,Preface,10.1017/cbo9781107279087.001,,2014
+296,6,30,crossref,Analysis on Compact Groups and Representations,10.1142/9789819810826_0004,,2025
+297,7,2,crossref,Realization of Boolean polynomials based on incidence matrices,10.1145/1460299.1460313,,1959
+298,7,3,crossref,Optimization Over the Boolean Hypercube Via Sums of Nonnegative Circuit Polynomials,10.1007/s10208-021-09496-x,,2021
+299,7,4,crossref,Orthogonal Polynomials Based Operational Matrices with Applications to Bagley-Torvik Fractional Derivative Differential Equations,10.5772/intechopen.1001144,,2023
+300,7,5,crossref,Poset Ramsey numbers: large Boolean lattice versus a fixed poset,10.1017/s0963548323000032,,2023
+301,7,6,crossref,Incidence Matrices of Boolean Functions and Zero-One Programming,10.1016/b978-0-12-775950-0.50022-4,,1972
+302,7,7,crossref,Computational and Combinatorial Enumeration of Poset Matrices,10.31219/osf.io/vg7pr_v2,,2026
+303,7,9,crossref,Computational and Combinatorial Enumeration of Poset Matrices,10.31219/osf.io/vg7pr,,2026
+304,7,10,crossref,Computational and Combinatorial Enumeration of Poset Matrices,10.31219/osf.io/vg7pr_v1,,2026
+305,7,11,crossref,Boolean matrices with prescribed row/column sums and stable homogeneous polynomials: Combinatorial and algorithmic applications,10.1016/j.ic.2014.09.007,,2015
+306,7,12,crossref,Characteristic polynomials of incidence matrices,10.1016/s0021-9800(69)80059-1,,1969
+307,7,13,crossref,"Matrices, differential operators, and polynomials",10.1063/1.525022,,1981
+308,7,14,crossref,Boolean Logic in Polynomials,10.59350/6cffn-wm881,,2017
+309,7,15,crossref,Input-State Incidence Matrices,10.1007/978-0-85729-097-7_16,,2011
+310,7,16,crossref,Poset Ramsey Numbers for Boolean Lattices,10.1007/s11083-021-09557-4,,2021
+311,7,17,crossref,An approach based on matrix polynomials for linear systems of partial differential equations,10.2478/spma-2013-0007,,2013
+312,7,18,crossref,Boolean Logic in Polynomials,10.59350/hct56-5rw43,,2017
+313,7,19,crossref,BOOLEAN MATRICES,10.1142/9789811298363_0003,,2025
+314,7,20,crossref,A differential equation for varying Krall-type orthogonal polynomials,10.1142/s201032632040002x,,2019
+315,7,21,crossref,A Boolean topological orthomodular poset,10.1007/s00012-012-0203-2,,2012
+316,7,22,crossref,Circulant Boolean relation matrices,10.21136/cmj.1974.101236,,1974
+317,7,23,crossref,A certain class of incidence matrices,10.1090/s0002-9939-1966-0204305-9,,1966
+318,7,24,crossref,Analyzing Perturbation Effects in Boolean Networks Using Incidence Matrices and the Discrete Derivative*,10.1109/ascc70886.2026.11702445,,2026
+319,7,25,crossref,On Poset Boolean Algebras,10.1023/b:orde.0000026462.71837.18,,2003
+320,7,26,crossref,Minimal invariant subset,10.1016/b978-0-32-395422-8.00028-3,,2023
+321,7,27,crossref,Maximal invariant subset,10.1016/b978-0-32-395422-8.00026-x,,2023
+322,7,28,crossref,Commuting Linear Differential Operators and Hankel Matrices,10.1007/978-3-0348-0142-3_1,,2011
+323,7,29,crossref,Graph Embedding in Boolean Hypercube,10.1109/bec.2006.311078,,2006
+324,7,30,crossref,Boolean Matrices and Graph Theory,10.21236/ad0724786,,1968
+325,8,1,crossref,Regression-Based Causal Inference for Person-Specific Effects in Within-Subject Randomization Designs,10.21203/rs.3.rs-11390517/v1,,2026
+326,8,2,crossref,"Randomization-based, Bayesian inference of causal effects",10.1515/jci-2022-0025,,2023
+327,8,3,crossref,8 Fixed Effects,10.12987/9780300292527-009,,2026
+328,8,4,crossref,Fixed Effects and Causal Inference,10.2139/ssrn.4467963,,2023
+329,8,5,crossref,Twoway Fixed Effects with Differential Timing,10.12987/9780300255881-042,,2021
+330,8,6,crossref,Generalized Synthetic Control Method: Causal Inference with Interactive Fixed Effects Models,10.2139/ssrn.2584200,,2015
+331,8,7,crossref,wfe: Weighted Linear Fixed Effects Regression Models for Causal Inference,10.32614/cran.package.wfe,,2011
+332,8,8,crossref,Causal Inference with Intermediates: Simple Methods for Principal Strata Effects and Natural Direct Effects,10.5772/53193,,2013
+333,8,9,crossref,Generalized spatiotemporal modeling and causal inference for assessing treatment effects for multiple groups for ordinal outcome.,10.18297/etd/3039,,None
+334,8,10,crossref,"Causal Inference on Total, Direct, and Indirect Effects",10.1007/978-94-007-0753-5_295,,2014
+335,8,11,crossref,"Causal Inference on Total, Direct, and Indirect Effects",10.1007/978-3-031-17299-1_295,,2023
+336,8,12,crossref,"Causal Inference on Total, Direct, and Indirect Effects",10.1007/978-3-319-69909-7_295-2,,2022
+337,8,13,crossref,Estimating average causal effects with incomplete exposure and confounders,10.1515/jci-2023-0083,,2026
+338,8,14,crossref,Causal Inference on the Engagement Effects of Athletic Participation from Within-Student Variation,10.2139/ssrn.3803992,,2021
+339,8,15,crossref,Fig. 5. Estimating the total and direct effects of exposure on the outcome.,10.17816/humeco683466-4370325,,None
+340,8,16,crossref,Mediation Analysis: Natural Direct and Indirect Effects,10.1201/9781003484080-27,,2024
+341,8,17,crossref,Large Sample Randomization Inference of Causal Effects in the Presence of Interference,10.1080/01621459.2013.844698,,2014
+342,8,18,crossref,Estimating marginal treatment effects under unobserved group heterogeneity,10.1515/jci-2021-0052,,2022
+343,8,19,crossref,A randomization-based causal inference framework for uncovering environmental exposure effects on human gut microbiota,10.1101/2021.02.24.432662,,2021
+344,8,20,crossref,Randomization tests of causal effects under interference,10.1093/biomet/asy072,,2019
+345,8,21,crossref,Fixed-Effects Panel Regression,10.4135/9781446288146.n15,,2014
+346,8,22,crossref,Direct and Indirect Effects,10.1145/3501714.3501736,,2022
+347,8,23,crossref,Panel Data and Fixed Effects,10.1007/978-981-99-3905-3_10,,2023
+348,8,24,crossref,Bayesian Inference for Causal Effects: The Role of Randomization,10.1214/aos/1176344064,,1978
+349,8,25,crossref,"Causal Modeling: Estimating Total, Direct, Indirect and Spurious Effects; Using Effect Coefficients From Different (Nested) Equations",10.4135/9781544364025.n11,,2025
+350,8,26,crossref,Within-Subject Inference: Fixed-Effects Models for Wage Inequality,10.1201/9781003599869-5,,2026
+351,8,27,crossref,Causal Graphical Views of Fixed Effects and Random Effects Models,10.31234/osf.io/cxd2n,,2019
+352,8,28,crossref,Bounds on the fixed effects estimand in the presence of heterogeneous assignment propensities,10.1515/jci-2024-0040,,2025
+353,8,29,crossref,Causal Inference under Interference with Learned Exposure Mappings,10.2139/ssrn.7187459,,2026
+354,8,30,crossref,CausalModels: Causal Inference Modeling for Estimation of Causal Effects,10.32614/cran.package.causalmodels,,2022
+355,9,1,crossref,Causal Inference for Vaccine Effects on Infectiousness,10.2202/1557-4679.1354,,2012
+356,9,2,crossref,Direct and indirect treatment effects: causal chains and mediation analysis with instrumental variables,10.1920/wp.cem.2014.3114,,2014
+357,9,3,crossref,Identification of Causal Direct-Indirect Effects Without Untestable Assumptions,10.2139/ssrn.3691802,,2020
+358,9,4,crossref,Direct and Indirect Treatment Effects: Causal Chains and Mediation Analysis with Instrumental Variables,10.2139/ssrn.2462712,,2014
+359,9,5,crossref,Causal Vaccine Effects on Binary Postinfection Outcomes,10.1198/016214505000000970,,2006
+360,9,6,crossref,A Bayesian approach to estimating causal vaccine effects on binary post‐infection outcomes,10.1002/sim.6573,,2015
+361,9,8,crossref,Comparing Bounds for Vaccine Effects on Infectiousness,10.1097/ede.0b013e31826d0741,,2012
+362,9,10,crossref,Integrating Mendelian randomization with causal mediation analyses for characterizing direct and indirect exposure-to-outcome effects,10.1214/24-aoas1901,,2024
+363,9,12,crossref,Randomization inference for treatment effects on a binary outcome,10.1002/sim.6384,,2014
+364,9,13,crossref,Toward Causal Inference With Interference,10.1198/016214508000000292,,2008
+365,9,14,crossref,"Fig 1. A randomization scheme, group allocation, and data analysis.",10.17816/ra681932-4382692,,None
+366,9,15,crossref,Causal Inference in the Study of Infectious Disease,10.1016/bs.host.2017.07.002,,2017
+367,9,16,crossref,Disentangling direct and indirect soil moisture effects onecosystem carbon uptake with Causal Modeling,10.5194/egusphere-egu22-11148,,2022
+368,9,17,crossref,Direct and indirect utility of education. Causal effects of education on life satisfaction,10.2139/ssrn.3976204,,2021
+369,9,25,crossref,Treatment effects on within-group and between-group inequality. A causal decomposition approach.,10.31235/osf.io/f53kz,,2022
+370,9,26,crossref,Direct and Indirect Treatment Effects–Causal Chains and Mediation Analysis with Instrumental Variables,10.1111/rssb.12232,,2017
+371,9,27,crossref,Direct and Indirect Effects in Vaccine Efficacy and Effectiveness,10.1093/oxfordjournals.aje.a115884,,1991
+372,9,28,crossref,Semantics of causal DAG models and the identification of direct and indirect effects,10.1093/oso/9780198510550.003.0007,,2003
+373,9,29,crossref,Average direct and indirect causal effects under interference,10.1093/biomet/asac008,,2022
+374,9,30,crossref,Treatment Effects on Within-Group and Between-Group Inequality: A Causal Variance Decomposition Approach.,10.31235/osf.io/f53kz_v2,,2026
+375,10,1,crossref,Design-Based Covariate Adjustment for Causal Inference with Interference and Noncompliance,10.2139/ssrn.4783803,,2024
+376,10,2,crossref,Beyond Random Assignment: Credible Inference of Causal Effects in Dynamic Economies,10.3386/w20978,,2015
+377,10,3,crossref,Unconfounded Treatment Assignment,10.1017/cbo9781139025751.013,,None
+378,10,4,crossref,Practical Implications of Modes of Statistical Inference for Causal Effects and the Critical Role of the Assignment Mechanism,10.1017/cbo9780511810725.033,,2006
+379,10,5,crossref,Detecting treatment interference under K-nearest-neighbors interference,10.1515/jci-2023-0029,,2024
+380,10,6,crossref,Homogeneous Treatment Effects,10.12987/9780300255881-026,,2021
+381,10,8,crossref,Heterogeneous Treatment Effects,10.12987/9780300255881-029,,2021
+382,10,9,crossref,Causal Inference under Interference with Forecast-Based Counterfactuals,10.2139/ssrn.7682605,,2026
+383,10,10,crossref,Causal Inference with Network Interference,10.61700/81qtcopjuv3uy3340,,2026
+384,10,11,crossref,Algorithm 1: Procedure of the pairwise swap-based S-Box generation.,10.7717/peerj-cs.4024/table-12,,None
+385,10,12,crossref,A probabilistic pairwise swap search state assignment algorithm for sequential circuit optimization,10.1016/j.vlsi.2016.08.001,,2017
+386,10,13,crossref,State assignment for power optimization of sequential circuits based on a probabilistic pairwise swap search algorithm,10.1109/isspit.2015.7394349,,2015
+387,10,14,crossref,Pairwise Randomized Experiments,10.1017/cbo9781139025751.011,,None
+388,10,15,crossref,Treatment Evaluation under Interference Effects,10.7551/mitpress/14934.003.0012,,2023
+389,10,17,crossref,Causal Inference With Contagion and Latent Homophily Under Full Interference,10.36934/tr2024_235,,None
+390,10,19,crossref,inferference: Methods for Causal Inference with Interference,10.32614/cran.package.inferference,,2015
+391,10,20,crossref,Regression Adjustments for Estimating the Global Treatment Effect in Experiments with Interference,10.1515/jci-2018-0026,,2019
+392,10,21,crossref,2D score-based estimation of heterogeneous treatment effects,10.1515/jci-2022-0016,,2023
+393,10,22,crossref,Limitations of Design-based Causal Inference and A/B Testing under Arbitrary and Network Interference,10.1177/0081175018782569,,2018
+394,10,24,crossref,Agent‐based Models and Causal Inference,10.1002/9781119704492.ch4,,2022
+395,10,25,crossref,Causal inference on networks under continuous treatment interference,10.1016/j.socnet.2023.07.005,,2024
+396,10,26,crossref,Randomized experiments with J ( > 2 ) treatment arms,10.1201/9781003048794-5,,2026
+397,10,27,crossref,Variable importance for causal forests: breaking down the heterogeneity of treatment effects,10.1515/jci-2023-0062,,2025
+398,10,28,crossref,Assignment to Treatment Group on the Basis of a Covariate,10.1017/cbo9780511810725.009,,2006
+399,10,29,crossref,"Including covariates in the design, model-based analysis and subsequent inference",10.1201/9781003048794-10,,2026
+400,10,30,crossref,IBDInfer: Design-Based Causal Inference Method for Incomplete Block Designs,10.32614/cran.package.ibdinfer,,2025
+401,11,1,crossref,Unbiased Estimator,10.4135/9781412961288.n483,,2010
+402,11,2,crossref,A Nonparametric Estimator for Local Quantile Treatment Effects in the Regression Discontinuity Design,10.2139/ssrn.1216062,,2008
+403,11,3,crossref,Unbiased Estimator,10.4135/9781071812082.n658,,2022
+404,11,4,crossref,A Semi-Nonparametric Estimator of Regression Discontinuity Design with Discrete Duration Outcomes,10.2139/ssrn.3095673,,2018
+405,11,5,crossref,"nparsurv: Nonparametric Tests for Main Effects, Simple Effects and Interaction Effect in a Factorial Design with Censored Data",10.32614/cran.package.nparsurv,,2017
+406,11,6,crossref,Unbiased condition of the dispersion effects estimator in unreplicated two-level factorial experiments,10.1007/s11424-016-5194-1,,2016
+407,11,7,crossref,Weighted Unbiased Estimator,10.1007/springerreference_2822,,None
+408,11,8,crossref,Designs With More Than Two Levels and Higher Order Designs,10.4135/9781412984508.n4,,1998
+409,11,9,crossref,The comparison of nonparametric statistical tests for interaction effects in factorial design,10.5267/j.dsl.2018.11.003,,2019
+410,11,10,crossref,A semi-nonparametric estimator of regression discontinuity design with discrete duration outcomes,10.1016/j.jeconom.2018.06.018,,2018
+411,11,11,crossref,Minimum Variance Versus Unbiased Estimator,10.4135/9781529697148,,2024
+412,11,12,crossref,Appendix S1B: Newly proposed estimator is nearly unbiased estimator in homogeneous model,10.7717/peerj.14540/supp-2,,None
+413,11,13,crossref,Nonparametric multiple contrast tests for general multivariate factorial designs,10.1016/j.jmva.2019.02.016,,2019
+414,11,14,crossref,Sequential design for local bandwidth response curve estimator,10.1080/10485250008832821,,2000
+415,11,15,crossref,Research on the Application of Higher-Order Thinking in University English Assignment Design,10.23977/appep.2024.050213,,2024
+416,11,16,crossref,Electron beam induced potential contrast on unbiased planar transistors,10.1016/0026-2714(68)90305-3,,1968
+417,11,17,crossref,Weighted Unbiased Estimator,10.1007/0-387-26336-5_2184,,None
+418,11,18,crossref,Unbiased Estimator,10.4135/9781412952644.n468,,2007
+419,11,19,crossref,On higher order kernels,10.1080/10485259508832644,,1995
+420,11,20,crossref,Adaptive interference canceling using higher order statistics,10.31979/etd.9sds-fvj2,,None
+421,11,21,crossref,Unbiased CCE estimator for Interactive Fixed Effects panels,10.1016/j.econlet.2018.11.029,,2019
+422,11,22,crossref,Unbiased minimum variance estimator design for scalar quadratic maps,10.1109/acc.2005.1470608,,None
+423,11,23,crossref,A nonparametric random effects estimator,10.1016/j.econlet.2005.05.005,,2005
+424,11,24,crossref,A Nonparametric Quantile Estimator: Computation.,10.21236/ada169939,,1986
+425,11,25,crossref,A computationally efficient and interference tolerant nonparametric algorithm for LTI system identification based on higher order cyclostationarity,10.1109/78.827538,,2000
+426,11,26,crossref,Higher Order Between-Subjects Factorial Designs,10.4324/9781410609243-14,,2003
+427,11,27,crossref,Coherent interference excision using higher order spectra,10.1109/host.1997.613482,,None
+428,11,28,crossref,Higher order comparisons of jackknife variance estimators,10.1080/10485259608832687,,1996
+429,11,29,crossref,Improving the threshold performance of higher-order direction finding methods via pseudorandomly generated estimator banks,10.1109/host.1997.613532,,None
+430,11,30,crossref,Option pricing applications of the nonparametric kernel estimator,10.14264/220057,,None
+431,12,2,crossref,Multiple conditional randomization tests for lagged and spillover treatment effects,10.1093/biomet/asae042,,2024
+432,12,4,crossref,Complier average causal effect is a better estimate of the true causal treatment effect than intention-to-treat estimand in the presence of low treatment compliance: Insights from an instrumental variable approach,10.21203/rs.3.rs-3168438/v1,,2023
+433,12,5,crossref,When is the two-way fixed effects estimand a convex combination of treatment effects? Necessary and sufficient conditions,10.1920/wp.ifs.2026.5726,,2026
+434,12,6,crossref,The U.S. Courts of Appeals Experiment: Modeling Randomization to Estimate the Causal Effects of Panel Assignment on Court Outcomes,10.2139/ssrn.1641385,,2010
+435,12,7,crossref,Impact of right-censoring of post-randomization allogeneic stem cell transplantation on hypothetical estimand of the treatment effect in acute leukemia trials,10.2139/ssrn.6922207,,2026
+436,12,8,crossref,Conditional Generative Models are Sufficient to Sample from Any Causal Effect Estimand,10.52202/079017-2458,,2024
+437,12,10,crossref,Debiased machine learning of conditional average treatment effects and other causal functions,10.1093/ectj/utaa027,,2020
+438,12,11,crossref,Consistent tests for conditional treatment effects,10.1111/ectj.12077,,2017
+439,12,12,crossref,Causal Machine Learning and Treatment Effects,10.61700/khy40tr8u1bsy2736,,2026
+440,12,13,crossref,Causal Clustering for Conditional Average Treatment Effects Estimation and Subgroup Discovery,10.1109/bhi67747.2025.11269562,,2025
+441,12,14,crossref,Distributional Policy Analysis and Quantile Treatment Effects,10.1017/9781107337008.009,,2019
+442,12,15,crossref,Dynamic Treatment Evaluation,10.1017/9781107337008.010,,2019
+443,12,16,crossref,Conditional Average Treatment Effects and Decision Making,10.2139/ssrn.2388364,,2014
+444,12,17,crossref,Local average causal effects with continuous treatment and instrument,10.47004/wp.cem.2026.3026,,2026
+445,12,18,crossref,Moving the Goalposts: Addressing Limited Overlap in the Estimation of Average Treatment Effects by Changing the Estimand,10.3386/t0330,,2006
+446,12,20,crossref,Nonparametric tests of conditional treatment effects,10.1920/wp.cem.2009.3609,,2009
+447,12,22,crossref,High Precision Causal Model Evaluation with Conditional Randomization,10.52202/075280-2291,,2023
+448,12,23,crossref,Nonparametric Tests of Conditional Treatment Effects,10.2139/ssrn.1504751,,2009
+449,12,24,crossref,Variance-Weighted Effect of Endogenous Treatment and the Estimand of Fixed-Effect Approach,10.2139/ssrn.3908263,,2021
+450,12,25,crossref,Manifold Causal Conditional Deep Networks for Heterogeneous Treatment Effect Estimation and Policy Evaluation,10.3390/math14040738,,2026
+451,12,27,crossref,Moving the Goalposts: Addressing Limited Overlap in Estimation of Average Treatment Effects by Changing the Estimand,10.2139/ssrn.937912,,2006
+452,12,28,crossref,Supplemental Material for Randomization to Randomization Probability: Estimating Treatment Effects Under Actual Conditions of Use,10.1037/met0000138.supp,,2017
+453,12,29,crossref,Triple/Debiased Lasso for Statistical Inference of Conditional Average Treatment Effects,10.2139/ssrn.4746623,,2024
+454,12,30,crossref,Reproduction of 'Estimating Treatment Effects with Causal Forests: An Application',10.48152/ssrp-t9d1-s075,,2023
+455,13,1,crossref,The Osgood condition for stochastic partial differential equations,10.3150/20-bej1240,,2021
+456,13,2,crossref,Solutions of stochastic partial differential equations considered as Dirichlet processes,10.3150/bj/1099579156,,2004
+457,13,3,crossref,Simulation of volatility modulated Volterra processes using hyperbolic stochastic partial differential equations,10.3150/14-bej675,,2016
+458,13,4,crossref,Large deviations for locally monotone stochastic partial differential equations driven by Lévy noise,10.3150/17-bej947,,2018
+459,13,5,crossref,Two-time-scale stochastic partial differential equations driven by $\alpha $-stable noises: Averaging principles,10.3150/14-bej677,,2017
+460,13,6,crossref,Homogenization of nonlocal partial differential equations related to stochastic differential equations with Lévy noise,10.3150/21-bej1365,,2022
+461,13,7,crossref,The Hölder and the Besov Regularity of the Density for the Solution of a Parabolic Stochastic Partial Differential Equation,10.2307/3318436,,1999
+462,13,8,crossref,Support Theorem for the Solution of a White-Noise-Driven Parabolic Stochastic Partial Differential Equation with Temporal Poissonian Jumps,10.2307/3318607,,2001
+463,13,9,crossref,Nonparametric regression for locally stationary random fields under stochastic sampling design,10.3150/21-bej1385,,2022
+464,13,10,crossref,Beyond complete randomization: blocking and covariates,10.1093/hesc/9780198717355.003.0009,,2016
+465,13,11,crossref,Large deviations for fully local monotone stochastic partial differential equations driven by gradient-dependent noise,10.3150/25-bej1857,,2026
+466,13,12,crossref,Power allocation games on interference channels with complete and partial information,10.1109/wiopt.2015.7151055,,2015
+467,13,13,crossref,Analysis of Possible Interference Effects Minimization in IEEE 802.11ax Network by Partial Allocation of Resource Units,10.31854/2307-1303-2023-11-3-13-26,,2023
+468,13,14,crossref,"Complete and Partial Bell Polynomials at Bernoulli Numbers and Other Sequences, with Applications to Multiple Zeta Values",10.20944/preprints202611.1639.v1,,2026
+469,13,15,crossref,Equivalence between direct and indirect effects with different sets of intermediate variables and covariates,10.3150/14-bej664,,2016
+470,13,16,crossref,Randomization procedures that depend on the responses,10.1201/b18306-9,,2015
+471,13,17,crossref,Randomization procedures that depend on the covariates,10.1201/b18306-12,,2015
+472,13,18,crossref,Estimating Direct and Spillover Vaccine Effectiveness with Partial Interference under Test-Negative Design Sampling,10.1101/2025.02.24.25322826,,2025
+473,13,19,crossref,Testing equality of spectral densities using randomization techniques,10.3150/13-bej584,,2015
+474,13,20,crossref,A Two-Stage Stochastic Problem for Location & Allocation Model with Bernoulli Demands,10.1109/iiiec.2019.8720621,,2019
+475,13,21,crossref,Randomization: Complete vs. Restricted,10.1002/9781118422878.ch52,,2012
+476,13,22,crossref,Efficient semiparametric estimation of network treatment effects under partial interference,10.1093/biomet/asac009,,2022
+477,13,23,crossref,Randomization procedures that are functions of the past allocations,10.1201/b18306-8,,2015
+478,13,24,crossref,Expansion of the modified Zelen's approach randomization and dynamic randomization with partial block supplies at the centers to unequal allocation,10.1016/j.cct.2011.08.006,,2011
+479,13,25,crossref,The Interplay between Design and Analysis of Experiments in Complex Environments: Interference and Randomization Tests,10.2139/ssrn.5239355,,2025
+480,13,26,crossref,"Treatment of deep caries lesions in adults: randomized clinical trials comparing stepwise vs. direct complete excavation, and direct pulp capping vs. partial pulpotomy",10.1038/sj.bdj.2010.694,,2010
+481,13,27,crossref,A novel explicit scheme for stochastic diffusive SIS models with treatment effects,10.1016/j.padiff.2025.101215,,2025
+482,13,28,crossref,Additional randomization test procedures for the changing criterion design,10.1002/bin.1875,,2022
+483,13,29,crossref,Instructional design complexity and pop-up notification interference: effects on attention allocation and information retention in virtual classrooms,10.3389/fpsyg.2025.1618121,,2025
+484,13,30,crossref,"Warming of the Willamette River, 1850–present: the effects of climate change and direct human interventions",10.5194/egusphere-2022-793,,2022
+485,14,2,crossref,Adaptive treatment allocation and selection in multi-arm clinical trials: a Bayesian perspective,10.21203/rs.3.rs-943138/v1,,2021
+486,14,3,crossref,Estimand or estimator? Comparing vowel overlap measures against a known ground truth,10.31234/osf.io/v735g_v3,,2026
+487,14,4,crossref,Adaptive Generalized Neyman Allocation: Local Asymptotic Minimax Optimal Best Arm Identification,10.2139/ssrn.5018835,,2024
+488,14,6,crossref,Estimand or estimator? Comparing vowel overlap measures against a known ground truth,10.31234/osf.io/v735g_v4,,2026
+489,14,7,crossref,A generalized Dunnett test for multi-arm multi-stage clinical studies with treatment selection,10.1093/biomet/ass002,,2012
+490,14,8,crossref,Performance Analysis and Power Allocation of Multi-Hop Multi-Branch Relays with Data Storage over Generalized Fading Channels,10.1109/vetecs.2012.6240339,,2012
+491,14,9,crossref,Efficient Stage-Wise Allocation Ratios in Multi-Arm Multi-Stage Designs,10.2139/ssrn.4615437,,2023
+492,14,10,crossref,Generalized Lee weights for codes over Z/sub 4/,10.1109/isit.1997.613118,,None
+493,14,11,crossref,Overlap weights and their adaptations for the average treatment effect on the treated and on the untreated,10.1016/j.jeph.2026.203426,,2026
+494,14,12,crossref,A Concept for Optimal Warehouse Allocation Using Contextual Multi-Arm Bandits,10.5220/0011839700003467,,2023
+495,14,13,crossref,Adaptive treatment allocation and selection in multi-arm clinical trials: a Bayesian perspective,10.1186/s12874-022-01526-8,,2022
+496,14,14,crossref,Generalized weights of codes over rings and invariants of monomial ideals,10.5070/c63261989,,2023
+497,14,15,crossref,Generalized Multi-Level Performance Attribution - Allocation Effect Ambiguity Implications,10.2139/ssrn.7104438,,2026
+498,14,16,crossref,Optimizing the expected utility over the weights,10.1017/cbo9781107256736.033,,2014
+499,14,17,crossref,Optimal Allocation Designs for a Multi-Arm Multi-Objective Clinical Trial,10.1201/b18640-16,,2015
+500,14,18,crossref,Multi‐Population Random Sampling (Calculations),10.1002/9780470980033.ch8,,2011
+501,14,19,crossref,Resource Allocation Scheduling with Position-Dependent Weights and Generalized Earliness–Tardiness Cost,10.3390/math11010222,,2023
+502,14,20,crossref,On generalized Hamming weights for Preparata codes over Z/sub 4/,10.1109/isit.1997.613120,,None
+503,14,21,crossref,Multi‐Population Random Sampling (Theory),10.1002/9780470980033.ch7,,2011
+504,14,22,crossref,CHAPTER 8. Sex Allocation When Generations Overlap,10.1515/9781400832019.257,,2009
+505,14,23,crossref,A generalized‐weights solution to sample overlap in meta‐analysis,10.1002/jrsm.1441,,2020
+506,14,24,crossref,Generalized weights and bounds for error probability over erasure channels,10.1109/ita.2014.6804237,,2014
+507,14,25,crossref,"Figure 3: Best individual and total population fitness values over time aggregated for several similar networks, Newman and network-based weights.",10.7717/peerjcs.1351/fig-3,,None
+508,14,26,crossref,Inference on Finite Population Treatment Effects Under Limited Overlap,10.2139/ssrn.3128546,,2018
+509,14,27,crossref,"Figure 2: Best individual and total population fitness values over time aggregated for several similar networks, constant and frequency based weights.",10.7717/peerjcs.1351/fig-2,,None
+510,14,28,crossref,Using Balancing Weights to Target the Treatment Effect on the Treated when Overlap is Poor,10.1097/ede.0000000000001644,,2023
+511,14,29,crossref,Cross-layer resource allocation for video transmission over wireless multi-access networks,10.12681/eadd/37389,,None
+512,14,30,crossref,Accounting for sample overlap in economics meta‐analyses: The generalized‐weights method in practice,10.1111/joes.12633,,2024
+513,15,1,crossref,Estimating Causal Effects in the Presence of Partial Interference Using Multivariate Bayesian Structural Time Series Models,10.2139/ssrn.3707723,,2020
+514,15,2,crossref,Defining and Estimating Causal Effects in Randomized Alternating Treatment Design for Single-Case Experiments: A Counterfactual Approach,10.21203/rs.3.rs-9237753/v1,,2026
+515,15,3,crossref,Time-Series Experiments And The Investigation Of Causal Claims,10.1108/978-1-60752-851-720251002,,2008
+516,15,4,crossref,Understanding Time-Lagged Causal Effects of Environmental Drivers on Vegetation Carbon Uptake,10.5194/egusphere-egu26-430,,2026
+517,15,5,crossref,The Cross-Lagged Panel Model Almost Always Provides Evidence for Causal Effects,10.31234/osf.io/b9p6u_v1,,2025
+518,15,7,crossref,Lagged Explanatory Variables and the Estimation of Causal Effects,10.2139/ssrn.2568724,,2015
+519,15,8,crossref,Utilizing Propensity Scores to Estimate Causal Treatment Effects with Censored Time-Lagged Data,10.1111/j.0006-341x.2001.01207.x,,2001
+520,15,9,crossref,Causal Inference in Randomized Experiments,10.1007/978-1-4419-1213-8_2,,2009
+521,15,10,crossref,Causal-Transformer: Spatial-temporal causal attention-based transformer for time series prediction,10.1016/j.ifacol.2024.08.317,,2024
+522,15,11,crossref,Randomized Experiments,10.7551/mitpress/14244.003.0006,,2023
+523,15,12,crossref,A comparison of different approaches for estimating cross-lagged effects from a causal inference perspective,10.31234/osf.io/gcvb4,,2022
+524,15,14,crossref,Causal Inference in Randomized Experiments,10.1007/978-3-030-46405-9_2,,2020
+525,15,15,crossref,CausalImpact: Inferring Causal Effects using Bayesian Structural Time-Series Models,10.32614/cran.package.causalimpact,,2017
+526,15,16,crossref,"Review for ""FCTGE: Fractal-causal temporal graph embedding for unified time series representation learning""",10.1088/1402-4896/aea2e7/v2/review2,,2026
+527,15,17,crossref,"Review for ""FCTGE: Fractal-causal temporal graph embedding for unified time series representation learning""",10.1088/1402-4896/aea2e7/v1/review2,,2026
+528,15,18,crossref,3. Causal Inference in Randomized Experiments,10.4159/9780674982697-006,,2017
+529,15,19,crossref,Beyond Overall Treatment Effects: Leveraging Covariates in Randomized Experiments Guided by Causal Structure,10.2139/ssrn.3331772,,2019
+530,15,20,crossref,Three Essays Using Natural Experiments to Measure Causal Effects on Education,10.33915/etd.7237,,None
+531,15,21,crossref,clusteredinterference: Causal Effects from Observational Studies with Clustered Interference,10.32614/cran.package.clusteredinterference,,2018
+532,15,22,crossref,Causal effects from panel data in randomized experiments with partial compliance,10.1016/s0731-9053(08)23006-9,,2008
+533,15,23,crossref,The Causal Effects of Old Age Pensions,10.1257/rct.4140-2.0,,2019
+534,15,24,crossref,The Causal Effects of Old Age Pensions,10.1257/rct.4140-1.0,,2019
+535,15,25,crossref,The Causal Effects of Old Age Pensions,10.1257/rct.4140,,2019
+536,15,26,crossref,Causal Interactions Indicator Between Two Time Series Using Extreme Variations in First Eigenvalue of Lagged Correlation Matrices,10.2139/ssrn.4841224,,2024
+537,15,27,crossref,The Causal Effects of Old Age Pensions,10.1257/rct.4140-3.0,,2019
+538,15,28,crossref,Time Series Experiments and Causal Estimands: Exact Randomization Tests and Trading,10.2139/ssrn.2991825,,2017
+539,15,29,crossref,In aqua veritas: Triangulation of cross-lagged effects for improved causal inference,10.31234/osf.io/ztwy6,,2024
+540,15,30,crossref,"Review for ""FCTGE: Fractal-causal temporal graph embedding for unified time series representation learning""",10.1088/1402-4896/aea2e7/v2/review1,,2026
+541,16,1,crossref,Hoeffding and Bernstein inequalities for U-statistics without replacement,10.1016/j.spl.2022.109528,,2022
+542,16,2,crossref,Sampling Without Replacement,10.1002/9781118445112.stat00737,,2014
+543,16,3,crossref,Sampling With (or Without) Replacement,10.4135/9781412983907.n1738,,2005
+544,16,4,crossref,Sampling from finite populations.,10.1037/14003-007,,None
+545,16,5,crossref,Sampling With and Without Replacement,10.1002/9781118445112.stat05717,,2014
+546,16,6,crossref,"Finite Populations, Sampling From",10.1002/9781118445112.stat03312,,2014
+547,16,7,crossref,Edgeworth expansion and the bootstrap for stratified sampling without replacement from a finite population,10.2307/3315699,,1993
+548,16,8,crossref,Dwyer Functions DU and Their Applications to Sampling Without Replacement from a Finite Population,10.1007/978-1-4612-2856-1_77,,1992
+549,16,9,crossref,Robust inference under r-size-biased sampling without replacement from finite population,10.1080/02664763.2019.1711031,,2020
+550,16,10,crossref,INVERSE SAMPLING WITHOUT REPLACEMENT,10.1111/j.1467-842x.1969.tb00103.x,,1969
+551,16,11,crossref,Extended Glivenko—Cantelli theorem for simple random sampling without replacement from a finite population,10.1080/03610926.2023.2238233,,2023
+552,16,12,crossref,Bias Correction Technique for Estimating Quantiles of Finite Populations under Simple Random Sampling without Replacement,10.4236/ojs.2021.115050,,2021
+553,16,13,crossref,List Sequential Sampling with Equal or Unequal Probabilities without Replacement,10.2307/2346966,,1977
+554,16,14,crossref,Optimal bounds onl-statistics based on samples drawn with replacement from finite populations,10.1080/02331880410001730711,,2004
+555,16,15,crossref,Orthogonal decomposition of finite population L-statistics,10.15388/lmr.2009.51,,2009
+556,16,16,crossref,Without-replacement sampling for particle methods on finite state spaces,10.1007/s11222-017-9752-8,,2017
+557,16,17,crossref,ON PPS SAMPLING WITH AND WITHOUT REPLACEMENT,10.1111/j.1467-842x.1967.tb00189.x,,1967
+558,16,18,crossref,Minimax Solutions in Sampling from Finite Populations,10.1007/978-1-4612-3442-5,,1990
+559,16,19,crossref,A Method of Sampling with Equal or Unequal Probabilities Without Replacement,10.2307/2347449,,1984
+560,16,20,crossref,Hoeffding–Serfling Inequality for U-Statistics Without Replacement,10.1007/s10959-022-01169-x,,2022
+561,16,21,crossref,Sampling without replacement from finite populations,10.1007/bf03003974,,1957
+562,16,22,crossref,Orthogonal decomposition of finite population statistics and its applications to distributional asymptotics,10.1214/aos/1009210694,,2001
+563,16,23,crossref,Exponential inequality for chaos based on sampling without replacement,10.1016/j.spl.2018.11.003,,2019
+564,16,24,crossref,A mixed sampling strategy for partially geo-referenced finite populations,10.1016/j.spasta.2020.100477,,2021
+565,16,25,crossref,9 Bayesian inference in finite populations,10.1016/s0169-7161(88)06011-0,,1988
+566,16,26,crossref,Sampling finite populations,10.1201/9781584889779.ch3,,2007
+567,16,27,crossref,Sampling finite populations,10.1201/9781584889779.ch2,,2007
+568,16,28,crossref,Sampling,10.4135/9781036211561.n8,,2016
+569,16,29,crossref,On the robustness of the predictive distribution for sampling from finite populations,10.1016/j.spl.2004.03.012,,2004
+570,16,30,crossref,14 On the use of models in sampling from finite populations,10.1016/s0169-7161(88)06016-x,,1988
+571,17,2,crossref,Model-based analysis of designed experiments and superpopulation inference,10.1201/9781003048794-9,,2026
+572,17,4,crossref,Design and analysis of factorial experiments with constraints,10.1201/9781003048794-8,,2026
+573,17,7,crossref,"Efron’s Biased Coin Design Revisited: Statistical Properties, Randomization-Based Inference and Sequential Monitoring",10.1201/b18640-7,,2015
+574,17,8,crossref,Model-Based Inference for Completely Randomized Experiments,10.1017/cbo9781139025751.009,,None
+575,17,9,crossref,Introduction to Modern Randomization-Based Design and Analysis for Causal Inference,10.1201/9781003048794,,2026
+576,17,10,crossref,ri2: Randomization Inference for Randomized Experiments,10.32614/cran.package.ri2,,2018
+577,17,11,crossref,Completely Randomized Designs with a Single Treatment Factor at Two Levels,10.1201/9781003048794-2,,2026
+578,17,14,crossref,Randomized graph cluster randomization,10.1515/jci-2022-0014,,2023
+579,17,15,crossref,Understanding Experimental Design: Fundamental Concepts,10.1201/9781003048794-1,,2026
+580,17,16,crossref,2 factorial designs,10.1201/9781003048794-7,,2026
+581,17,17,crossref,Randomization Inference,10.12987/9780300255881-013,,2021
+582,17,18,crossref,Statistical Inference Following Response–Adaptive Randomization,10.1201/b18640-18,,2015
+583,17,20,crossref,Neymanian inference in randomized experiments,10.1515/jci-2025-0037,,2026
+584,17,21,crossref,The 2 factorial experiment,10.1201/9781003048794-6,,2026
+585,17,22,crossref,"Observational Studies, Selection Bias, and Nonparametric Identification of Causal Effects",10.1201/9781003484080-10,,2024
+586,17,23,crossref,Causal inference and randomized experiments,10.1017/9781139161879.019,,2020
+587,17,24,crossref,Neymanian Repeated Sampling Inference in Completely Randomized Experiments,10.1201/9781003484080-4,,2024
+588,17,25,crossref,Some theoretical foundations for the design and analysis of randomized experiments,10.1515/jci-2023-0067,,2024
+589,17,26,crossref,The Completely Randomized Experiment and the Fisher Randomization Test,10.1201/9781003484080-3,,2024
+590,17,27,crossref,Double machine learning and design in batch adaptive experiments,10.1515/jci-2023-0068,,2024
+591,17,28,crossref,Making better comparisons using blocking,10.1201/9781003048794-3,,2026
+592,17,29,crossref,A Conditional Randomization Test to Account for Covariate Imbalance in Randomized Experiments,10.1515/jci-2015-0018,,2016
+593,17,30,crossref,Statistical Inference Following Covariate–Adaptive Randomization: Recent Advances,10.1201/b18640-13,,2015

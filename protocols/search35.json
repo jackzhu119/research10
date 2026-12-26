@@ -1,0 +1,116 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "i": 0,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"fixed number treated\" OR \"fixed treatment allocation\" OR \"complete randomization\") AND TITLE_ABS:(\"interference\" OR \"spillover\")",
+   "n": 0
+  },
+  {
+   "i": 1,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"switchback\" OR \"treatment history\" OR \"causal excursion\") AND TITLE_ABS:(\"nonparametric\" OR \"randomized\")",
+   "n": 100
+  },
+  {
+   "i": 2,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"Gratton\" OR \"congruency sequence effect\") AND TITLE_ABS:(\"sequence\" OR \"selection\")",
+   "n": 100
+  },
+  {
+   "i": 3,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"randomization\" OR \"permutation\") AND TITLE_ABS:(\"factorial effects\" OR \"factorial experiments\")",
+   "n": 9
+  },
+  {
+   "i": 4,
+   "engine": "crossref",
+   "term": "orthogonal basis for functions over a slice Boolean hypercube Filmus",
+   "n": 30
+  },
+  {
+   "i": 5,
+   "engine": "crossref",
+   "term": "harmonic multilinear polynomials Poincare slice multislice Hoeffding decomposition Johnson graph",
+   "n": 30
+  },
+  {
+   "i": 6,
+   "engine": "crossref",
+   "term": "harmonic analysis on slices of Boolean cube representation theory Filmus Mossel",
+   "n": 30
+  },
+  {
+   "i": 7,
+   "engine": "crossref",
+   "term": "polynomials on slice Boolean hypercube differential poset intersection matrices subset incidence Gottlieb",
+   "n": 30
+  },
+  {
+   "i": 8,
+   "engine": "crossref",
+   "term": "causal inference interference complete randomization marginal effects direct effects within groups fixed total exposure effects",
+   "n": 30
+  },
+  {
+   "i": 9,
+   "engine": "crossref",
+   "term": "allocation strategy causal effects fixed treatment saturation direct indirect Hudgens Halloran group randomization",
+   "n": 30
+  },
+  {
+   "i": 10,
+   "engine": "crossref",
+   "term": "pairwise swap effects causal inference treatment interference design based assignment",
+   "n": 30
+  },
+  {
+   "i": 11,
+   "engine": "crossref",
+   "term": "unbiased estimator factorial contrast assignment interference nonparametric design higher order effects potential outcomes",
+   "n": 30
+  },
+  {
+   "i": 12,
+   "engine": "crossref",
+   "term": "randomization treatment effects conditional assignment swap switchback causal estimand treatment sequence",
+   "n": 30
+  },
+  {
+   "i": 13,
+   "engine": "crossref",
+   "term": "partial interference direct treatment allocation effects Bernoulli design complete randomization stochastic interventions",
+   "n": 30
+  },
+  {
+   "i": 14,
+   "engine": "crossref",
+   "term": "treatment allocation estimand over overlap population multi arm generalized weights",
+   "n": 30
+  },
+  {
+   "i": 15,
+   "engine": "crossref",
+   "term": "design based causal effects temporal interference no anticipation lagged causal effects randomized experiments time series",
+   "n": 30
+  },
+  {
+   "i": 16,
+   "engine": "crossref",
+   "term": "sampling without replacement orthogonal decomposition finite populations Hoeffding statistics degenerate U statistics",
+   "n": 30
+  },
+  {
+   "i": 17,
+   "engine": "crossref",
+   "term": "design based causal inference randomized experiments nonparametric temporal effects adaptive randomization martingale",
+   "n": 30
+  }
+ ],
+ "raw": 629,
+ "unique": 594,
+ "purpose": "Bounded prior-art and documentation search for design-based claims. No guarantee of novelty or complete coverage."
+}

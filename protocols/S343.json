@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S343",
+ "date_utc":"2026-12-26",
+ "exposure":"Binary S341 checks and S342 all outcomes known. ERP CORE task metadata and the first few events inspected. 40 records, 395 complete 40-stimulus blocks with all four labels ten times, 5 partial. No task outcome summaries beyond stimulus codes and completeness. Need a common background rather than comparing interventions that force different remaining compositions.",
+ "hypothesis":"For arbitrary multiset assignment with counts m_c and focal conditions in a given set W of k-letter words, let d_c be the maximum multiplicity of c in any w. To compare all words holding nonfocal visible assignments fixed, require m>=d coordinatewise and at least sum(d)-k positions invisible to the response. Characterize all supported reference backgrounds, prove sharp failure, construct the unique exchangeable projectively consistent background on the full overlap range and derive exact combinatorial weights. Average over compatible reserved assignments, avoiding factorial enumeration. Distinguish common target and contrast-specific target laws.",
+ "verification":"Independent exact intervention and assignment sums on uneven quotas, multi-category interventions, singular and non-rectangular supports. Include variance costs and projected signal augmentation, violations of concealment and biased conditional-only regression. Compare identical binary specializations. Support claims require no causal model except random assignment and concealment for interpretation."
+}
