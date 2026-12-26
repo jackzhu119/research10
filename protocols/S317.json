@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S317",
+ "date_utc":"2026-12-26",
+ "exposure":"The S316 simple first-wedge basis has rank 24 of 28 in a 3 by 3 grid and 55 of 55 in 3 by 4. S315 full fits in both can be unbiased with context-sensitive sample values. No independent-route score calculated.",
+ "prediction":"Given an s by t complete item array with two vector readings X_ij=mu_ij+a_i+error and Y_ij=mu_ij+b_j+error, unknown row and column offsets, the k-th elementary coefficient of the centered item covariance is unbiasedly estimable with exact invariance to all such shifts whenever k+1 <= min(s,t), even if two independent global fits are impossible. A sufficient regime, not claimed necessary. It may be possible to do better in larger grids.",
+ "construction":"For each subset of k+1 items split its readings across two reconstructions. Use differences X-Y on disjoint outside cells to match arbitrary offsets in each. Each reconstruction recovers all selected mean contrasts in expectation and the two have disjoint event support. A cross determinant estimates squared simplex volume. Average subsets or sample them independently. Verify shift invariance, independence of supports and normalization. Include boundary cases with all rows or columns selected and small grids. Test variance versus ordinary fits without claiming efficiency.",
+ "application":"Consider experimental validation on independent external repeated-measurement data with known artificially added batch shifts and a disjoint reference. Distinguish a new deliberate shift intervention from the original provider schedule. No empirical data are used to choose noise thresholds or offset sizes."
+}
