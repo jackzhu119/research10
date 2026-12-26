@@ -1,0 +1,11 @@
+tag,method,budget,n,trials,accuracy,reversed,slope,pre
+char,cross3,3,2,10,0.0,0.2,0.0,0.1
+char,cross3,5,2,10,0.2,0.0,1.0,0.0
+char,drift5,3,2,10,0.0,0.2,0.0,0.1
+char,drift5,5,2,10,0.2,0.0,0.5,0.1
+char,raw3,3,2,10,0.2,0.0,0.5,0.1
+char,raw3,5,2,10,0.0,0.2,0.5,0.0
+char,row3,3,2,10,0.0,0.2,0.0,0.1
+char,row3,5,2,10,0.2,0.0,1.0,0.0
+char,row5,3,2,10,0.2,0.0,0.5,0.1
+char,row5,5,2,10,0.2,0.0,1.0,0.0
