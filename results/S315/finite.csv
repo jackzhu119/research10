@@ -1,0 +1,5 @@
+design,observable,split,deleted,loss,points,expected,estimate,absolute,plugin,variance
+five,True,False,,,32.0,5.9646888861646055,5.964688886164604,1.7763568394002505e-15,8.684360775693463,33.058783984531445
+triple_failure,False,False,3.0,2.0,,,,,,
+nuisance,True,False,,,32.0,3.861936351259647,3.8619363512596454,1.7763568394002505e-15,4.36949012966809,4.495583441601376
+incomplete,False,False,1.0,1.0,,,,,,

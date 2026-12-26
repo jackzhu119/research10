@@ -1,0 +1,89 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "engine": "crossref",
+   "query": "unbiased estimation of quadratic functions linear parameters heteroscedastic errors variance components leave out estimator projection matrix necessary sufficient condition",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "linear model unbiased estimation quadratic functionals heteroscedasticity rank unbiased estimable functions high dimensional quadratic forms Krylov",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "nonparametric unbiased estimation polynomials in regression coefficients estimability heterogeneous linear model interaction leave out",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "optimal unbiased estimation quadratic forms homoskedastic heteroskedastic inference many controls fixed effects homoscedastic higher order bias correction",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "unbiased estimator higher order moments treatment effects heterogeneity leave out estimation variance components skewness fourth order U statistics",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "estimability carryover effects cross-over designs connectedness direct effects graph edge connectivity missing observations robust block designs",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "determinant estimator unbiased minors cross covariance random simplex mixed discriminants independent columns",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "external zonotopal algebra space polynomial span square free products linear forms power ideals matroid",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "matroid constrained exterior algebra wedge spanning partial independent sets tensor product matroid union base packing",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "estimation generalized variance improved unbiased estimator generalized variance covariance determinant independent observations variance dominance",
+   "n": 28
+  },
+  {
+   "engine": "crossref",
+   "query": "unbiased estimator variance crossvalidated Mahalanobis distances representational similarity analysis crossnobis bias variance multivariate noise",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "minimum variance unbiased estimator signal power spectra two independent noise covariance matrices heteroscedastic optimal quadratic estimators null",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "unbiased estimator tr covariance squared unknown mean multivariate nonparametric variance improvement U-statistic high dimensional",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "unbiased estimator variance component of leave-out Kline Saggio Solvsten incomplete block contrasts double deletion nonparametric linear model",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "matroid robust experimental design after deleting observations estimable contrasts minimal redundancy robustness row space",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "minimum variance signal moments estimator covariance spectral trace noise high dimensional response neural representations repeated trials bias",
+   "n": 29
+  }
+ ],
+ "purpose": "Targeted check, neither exhaustive nor a basis for priority claims.",
+ "limit": 30,
+ "raw": 477,
+ "unique": 406
+}
