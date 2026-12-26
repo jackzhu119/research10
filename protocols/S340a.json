@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S340a",
+ "date_utc":"2026-12-26",
+ "exposure":"Mathematical correction prior to executing S340. S339 results known. With all subsequent pairs included inside each nine-trial group, the pooled immediate-prefix forecast residual is IDENTICALLY zero because the forecast is the observed remaining average. Use it only as a software invariant. Counting its zero as inferential validation would be circular.",
+ "amendment":"For that component of the nine tests use the difference between the next and the LAST label remaining following the reading, for every source position 1 through 7. Neither label is disclosed to the source outcome under the reference law. Equal weight over such source positions. Compute mean (next-last)(Y-mu)/[q(1-q)]. Keep first-family and long-lag comparisons as planned. Also compare lags 1..8 separately, with no claim for the final deterministic entry. The within vs crossing association tests the effect of group boundary, not the accuracy of the prefix forecast."
+}
