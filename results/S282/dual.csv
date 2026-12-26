@@ -1,0 +1,5 @@
+dataset,query,people,streams,sequences,perfect_people,complete,opposite,object,letter,both,names,same_gaps,target_changes,two_back_change,n
+on004816,ref,12,576,1152,12,576,576,576,576,576,576,140,0,2100,20736
+on004816,rep,6,288,576,6,288,288,288,288,288,288,71,0,1032,10368
+on004817,ref,11,528,1056,11,528,528,528,528,528,528,229,0,1912,19008
+on004817,rep,6,288,576,6,288,288,288,288,288,288,132,0,1040,10368

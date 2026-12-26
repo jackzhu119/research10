@@ -34,3 +34,20 @@ class Replay(unittest.TestCase):
         m,_=matches(a,b)
         self.assertEqual((m['eligible_runs'],m['hit_runs'],m['hit_people'],m['same_gaps'],m['renamed']),
                          (3,2,1,0,3))
+
+class Units(unittest.TestCase):
+    def test_myers(self):
+        from replay_units import distance
+        import random
+        rng=random.Random(282)
+        for _ in range(60):
+            a=rng.choices('abce',k=rng.randrange(135))
+            b=rng.choices('abce',k=rng.randrange(138))
+            row=list(range(len(a)+1))
+            for j,c in enumerate(b):
+                w=[j+1]
+                for i,d in enumerate(a):
+                    w.append(min(row[i]+int(c!=d),row[i+1]+1,w[-1]+1))
+                row=w
+            self.assertEqual(distance(a,b),row[-1])
+            self.assertEqual(distance(b,a),row[-1])
