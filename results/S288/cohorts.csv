@@ -1,0 +1,4 @@
+dataset,files,total,standard,excluded,nominal_rows,permutation,balanced,constant,gap_match,initial_count,initial_balanced,initial_constant,max_internal,min_break,rare
+nm000132,40,8000,40,0,8000,40.0,0.0,40.0,40.0,0.0,0.0,0.0,1.5997000000000412,6.5976,
+on007056,286,59149,264,22,55380,264.0,264.0,264.0,264.0,258.0,258.0,258.0,1.6100000000000136,6.800000000000011,
+on007069,280,275435,274,6,269890,,,,,,,,,,55927.0
