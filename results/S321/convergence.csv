@@ -1,0 +1,7 @@
+source,hold,inputs,n,converged,maximum
+core,pursue,packed,128,128,73.0
+core,pursue,pair,128,128,188.0
+pursue,core,packed,128,128,46.0
+pursue,core,pair,128,127,200.0
+pursue,pursue,packed,128,128,46.0
+pursue,pursue,pair,128,127,200.0
