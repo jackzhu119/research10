@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S373",
+ "date_utc":"2026-12-26",
+ "exposure":"S372 24 of 210 switches improve pair information, none without guessing cost. Exploratory LP on all two-way constraints gives no positive tangent at unchanged or lower best guess rate for 3:3, 4:3 or 4:4. Positive tangent for 6:3, 5:5 and 8:4. No results at 5:3 or 5:4 yet.",
+ "question":"Characterize binary inventories admitting a strict simultaneous improvement in pair information and a reduction (or no increase) in the expected total number of Bayes-correct label guesses, keeping every uniform two-coordinate law and the exact inventory. Seek a finite basis of small suffix replacements and exact dual obstructions. Guess rate is a proxy for order predictability, distinct from preserving quadratic single-step precision, participant performance, and actual participant knowledge of a schedule.",
+ "checks":"Test 5:3,5:4 where needed. For positive tangents obtain rational laws near uniform by an analytic step preserving full path support, calculate exact values, verify every pair count. For negative cases derive supporting hyperplane certificates with a valid subgradient on every guessing tie. Check embedding in all larger inventories and horizon scaling of the construction separately. Characterize impossibility of keeping the full first-order Gini level. Include changes to nonzero menu coverage and entropy as caveats."
+}

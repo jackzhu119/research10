@@ -30,7 +30,7 @@ def flow_constraints(p,d):
     a=sp.kron(sp.eye(n),np.ones((1,k)),format='csr')-sp.hstack([sp.eye(n)]*k,format='csr')
     c=sp.kron(sp.eye(k),np.ones((1,n)))
     return sp.vstack([a[:-1],c],format='csr'),np.r_[np.zeros(n-1),p]
-def program(A,b,M,W,initial,tol=2.e-10):
+def program(A,b,M,W,initial,tol=2.e-10,*,witness=None):
     # variables y, u, z
     A=sp.csc_matrix(A);M=sp.csc_matrix(M);W=np.asarray(W,float)
     d,n=A.shape;r=M.shape[0];g=r//len(W)
@@ -57,6 +57,7 @@ def program(A,b,M,W,initial,tol=2.e-10):
     z/=z@W[:,None]
     err=max(0.,np.max(M.T@(z*z).ravel()-A.T@y))
     upper=b@y+err
+    if witness is not None:witness.update(z=z.copy(),price=y.copy())
     x=np.asarray(sol.z[g:g+n])
     x+=A.T@spsolve((A@A.T).tocsc(),b-A@x)
     mix=max(0.,np.max(-x/x0))
