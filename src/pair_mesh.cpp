@@ -15,7 +15,14 @@
 using std::size_t;
 struct Cell {double hi=0,lo=0,f=0;};
 struct Law {double single=0, pair=0, first=0, correct=0, full=0;};
+struct OrderDecision {
+    int child[2]={-1,-1};
+    double fixed[3]={0.,0.,0.}; // uniform, single, reserved
+    std::vector<double> p;
+    std::vector<uint16_t> next;
+};
 struct Node {
+    int index=0;
     unsigned __int128 paths=1, reserved=1;
     std::array<Law,4> laws{};
     std::vector<Cell> value;
@@ -28,12 +35,22 @@ static double joint(double p,double a,double b) {
 }
 struct Solver {
     int M;
+    bool keep=false;
+    std::vector<OrderDecision> policy;
     std::vector<double> u,c,d;
     explicit Solver(int n): M(n), u(M+1),c(M+2),d(M+1){
         for(int i=0;i<=M;i++){double v=2.*i/M;u[i]=v*v;}
     }
     Node build(const Node *A,const Node *B,bool no_low=false) {
         Node h(M);
+        OrderDecision* record=nullptr;
+        if(keep){
+            h.index=int(policy.size());policy.emplace_back();
+            record=&policy.back();
+            if(A)record->child[0]=A->index;
+            if(B)record->child[1]=B->index;
+            if(A&&B){record->p.resize(M+1);record->next.resize(M+1);}
+        }
         if (!A&&!B) throw std::runtime_error("no successor");
         if (!A||!B) {
             const Node &a=A?*A:*B;
@@ -53,6 +70,7 @@ struct Solver {
             // uniform over viable actions
             double p=t==0?double(A->paths)/double(h.paths):t==1?std::clamp(.5+(v.single-w.single)/8.,0.,1.):
                 t==2?(h.reserved?double(count)/double(h.reserved):0.):.5;
+            if(keep&&t<3)record->fixed[t]=p;
             l.first=unit(p);l.single=l.first+p*v.single+(1-p)*w.single;
             double j=joint(p,v.first,w.first);
             l.pair=j+p*v.pair+(1-p)*w.pair;
@@ -82,9 +100,11 @@ struct Solver {
             double p=std::clamp(w>0?.5+d[l]/(8*w):double(d[l]>0),c[l+1],c[l]);
             auto &z=h.value[i];z.f=unit(p);
             z.hi=w*z.f+p*a[l].hi+(1-p)*b[M-l].hi;
+            if(keep){record->p[i]=p;record->next[i]=uint16_t(l);}
             for(int j=std::max(0,l-1);j<=std::min(M,l+1);j++){
                 auto &v=a[j],&o=b[M-j];
                 double act=joint(p,v.f,o.f)+p*v.lo+(1-p)*o.lo;
+                if(keep&&act>z.lo)record->next[i]=uint16_t(j);
                 z.lo=std::max(z.lo,act);
             }
             if(!(z.lo+w*z.f<=z.hi+1e-8))throw std::runtime_error("primal check");
@@ -115,6 +135,7 @@ struct Solver {
         // A suffix key carries 8 remaining labeled edge counts in 4-bit
         // fields and the state in the top byte. Start/end at source 2.
         // Generate only suffixes with an actual path to that terminal.
+        if(keep){policy.clear();policy.emplace_back();}
         using Key=uint64_t;
         constexpr Key codes=(Key(1)<<32)-1;
         struct Arc {Key key; int bit; size_t child;};
@@ -150,9 +171,10 @@ struct Solver {
         }
         if(prev.size()!=1||keys[0]>>32!=2||prev[0].paths!=8*prev[0].reserved)
             throw std::runtime_error("terminal");
-        row("tour",8*quota,quota,count,prev[0]);
+        if(!keep)row("tour",8*quota,quota,count,prev[0]);
     }
 };
+#ifndef PAIR_MESH_LIBRARY
 int main(int argc,char **argv){
     if(argc!=4)return 2;
     std::cout<<std::setprecision(15);
@@ -163,3 +185,4 @@ int main(int argc,char **argv){
     else if(std::string(argv[1])=="tour")s.tour(n);
     else return 2;
 }
+#endif
