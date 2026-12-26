@@ -1,0 +1,392 @@
+id,i,rank,title,doi,lead,year
+0,0,1,Minimizing Selection Bias Under the Blackwell and Hodges Model with an Equal Allocation Procedure in a Symmetric Allocation Space,10.1080/19466315.2023.2208061,Kuznetsova,2023
+1,0,2,Design for the Control of Selection Bias,10.1214/aoms/1177706973,Blackwell,1957
+2,0,3,Selection Bias in Case–Control Studies,10.1093/acprof:oso/9780195108408.003.0005,Savitz,2003
+3,0,4,Selection Bias in Case-Control Studies,10.1093/acprof:oso/9780190243777.003.0008,Savitz,2016
+4,0,5,[Hodges:] [Hodges:],10.1093/oseo/instance.00021103,Hodges,2010
+5,0,6,Avoiding Bias in Case and Control Selection,10.1093/acprof:oso/9780195187113.003.0003,Armenian,2009
+6,0,7,A Note on Blackwell and Hodges (1957) and Diaconis and Graham (1981),10.1214/aos/1176348144,Proschan,1991
+7,0,8,Simple Sensitivity Analysis for Control Selection Bias,10.1097/ede.0000000000001207,Smith,2020
+8,0,9,Does matching introduce confounding or selection bias into the matched case-control design?,10.1353/obs.2024.a929114,Wan,2024
+9,0,10,Conditioning on the Probability of Selection to Control Selection Bias,10.3386/t0181,Angrist,1995
+10,0,11,The Nth-Bias and Blackwell Optimality,10.1007/978-3-030-56678-4_5,Cao,2020
+11,0,12,When is selection bias not selection bias?,10.1002/(sici)1096-8652(199608)52:4<330::aid-ajh20>3.0.co;2-g,Przepiorka,1996
+12,0,13,On the random allocation design for the control of selection bias in sequential experiments,10.1093/biomet/65.1.79,WEI,1978
+13,0,14,On the Random Allocation Design for the Control of Selection Bias in Sequential Experiments,10.2307/2335280,Wei,1978
+14,0,15,Matched Case-Control Data Analysis with Selection Bias,10.1111/j.0006-341x.2001.01106.x,Lin,2001
+15,0,16,Selection Bias?,10.1016/j.ophtha.2007.04.046,Anderson,2007
+16,0,17,Selection Bias,10.1007/978-3-030-39903-0_301696,,2020
+17,0,18,Selection Bias,10.1002/0471667196.ess2375.pub2,Wei,2005
+18,0,19,Selection Bias,10.4135/9781506326139.n618,,2018
+19,0,20,Selection Bias,10.1002/9781118742112.ch5,,2015
+20,0,21,Selection bias,10.1016/b978-0-443-26629-4.00413-5,Heckman,2005
+21,0,22,Selection Bias,10.1007/978-3-031-40295-1_4,Cohen,2023
+22,0,23,Selection Bias,10.1007/978-3-031-81653-6_300962,,2025
+23,0,24,Selection Bias,10.1002/9780470631102.ch5,,2010
+24,0,25,Selection Bias,10.4135/9781412959636.n550,,2011
+25,0,26,Selection Bias,10.1002/0471667196.ess2375,Wei,2004
+26,0,27,Selection Bias,10.1002/0470854200.ch8,,2002
+27,0,28,Selection Bias,10.1007/978-3-030-82673-4_4,Fox,2021
+28,0,29,Selection Bias,10.1891/9780826166944.0010,,2024
+29,0,30,Selection bias?,10.1007/s11016-010-9490-4,Cowles,2010
+30,1,1,Selection bias versus allocation bias,10.1136/bmj.f3345,Sedgwick,2013
+31,1,2,Bias properties and nonparametric inference for truncated binomial randomization,10.1080/10485250310001604604,Rosenberger,2003
+32,1,3,Unequal sample size allocation to optimal design for binomial logistic models,10.1007/bf02932608,Jain,1987
+33,1,4,Nearly optimal truncated group sequential test on binomial proportions,10.1080/03610918.2017.1343837,Hu,2017
+34,1,5,Truncated Binomial and Negative Binomial Distributions,10.1080/01621459.1955.10501973,Rider,1955
+35,1,6,"Selection bias, allocation concealment and randomization design in clinical trials",10.1016/j.cct.2013.07.005,Zhao,2013
+36,1,7,Corrigenda: Truncated Binomial and Negative Binomial Distributions,10.2307/2281225,Rider,1955
+37,1,8,Truncated inverse binomial sampling,10.1080/03461238.1951.10432124,Sandelius,1951
+38,1,9,THE TRUNCATED BINOMIAL DISTRIBUTION,10.1111/j.1469-1809.1947.tb02410.x,FINNEY,1947
+39,1,10,Optimal truncated lot reinspection based on Beta-Binomial Lognormal failure counts,10.1080/00207543.2025.2604310,Fernández,2025
+40,1,11,"Allocation concealment, prediction and selection bias",10.69645/yewg9259,Torgerson,2007
+41,1,12,Response adaptive allocation and selection bias,10.1214/lnms/1215451475,Bather,1995
+42,1,13,Lotteries and truncated binomial coefficients,10.1002/mana.200910169,Sasvári,2011
+43,1,14,The Truncated Negative Binomial Distribution,10.2307/2333422,Sampford,1955
+44,1,15,Outage-optimal power adaptation and allocation for truncated HARQ,10.1109/icc.2014.6883599,Jabi,2014
+45,1,16,THE TRUNCATED NEGATIVE BINOMIAL DISTRIBUTION,10.1093/biomet/42.1-2.58,SAMPFORD,1955
+46,1,17,Selection bias in studies with unequal allocation,10.69645/vfro9711,Kuznetsova,2020
+47,1,18,Mitigating selection bias in organ allocation models,10.1186/s12874-021-01379-7,Schnellinger,2021
+48,1,19,Selection Bias in Studies with Unequal Allocation,10.1201/9781315305110-8,Kuznetsova,2017
+49,1,20,Advancing Randomized Response: Logistic Regression with Zero-Truncated Negative Binomial Design,10.37119/jpss2026.v24i1.949,Neelam,2026
+50,1,21,Estimation with truncated inverse binomial sampling,10.1080/03610928008827938,B1umenthal,1980
+51,1,22,Generalized Exponential Truncated Negative Binomial Distribution,10.1080/01966324.2017.1295892,Jayakumar,2017
+52,1,23,Zero-truncated negative binomial - Erlang distribution,10.1063/1.5012230,Bodhisuwan,2017
+53,1,24,Diophantine equations with truncated binomial polynomials,10.1016/j.indag.2015.11.006,Dubickas,2016
+54,1,25,Nearly Optimal Committee Selection For Bias Minimization,10.1145/3580507.3597761,Cai,2023
+55,1,26,Optimal portfolio selection with transaction costs in compound binomial model,10.1504/ijads.2022.120300,Jin,2022
+56,1,27,P-values and confidence intervals of linear rank tests for left-truncated data under truncated binomial design,10.1080/10543406.2023.2171431,Abd El-Raheem,2023
+57,1,28,Optimal pole allocation and weighting matrix selection,10.1080/00207728608926807,LEE,1986
+58,1,29,Optimal guessing in ‘Guess Who’,10.1371/journal.pone.0247361,O’Neill,2021
+59,2,2,On linear rank tests for truncated binomial randomization,10.1016/j.spl.2004.12.005,Zhang,2005
+60,2,3,Zero-truncated Binomial Distribution as a Randomization Device,10.1177/0049124119882469,Zapata,2019
+61,2,5,Random allocation and dynamic allocation randomization,10.17085/apm.2017.12.3.201,Kang,2017
+62,2,7,"Randomization Technique, Allocation Concealment, Masking, And Susceptibility Of Trials To Selection Bias",10.22237/jmasm/1051747680,Berger,2003
+63,2,8,How to Do Random Allocation (Randomization),10.4055/cios.2014.6.1.103,Kim,2014
+64,2,9,binomialRF: Binomial Random Forest Feature Selection,10.32614/cran.package.binomialrf,Rachid Zaim,2020
+65,2,10,Two Classes of Numbers Appearing in the Convolution of Binomial-Truncated Poisson and Poisson-Truncated Binomial Random Variables,10.1080/00150517.1990.12429470,Koutras,1990
+66,2,11,Pseudo cluster randomization: a treatment allocation method to minimize contamination and selection bias,10.1002/sim.2200,Borm,2005
+67,2,12,The use of random allocation for the control of selection bias,10.1093/biomet/56.3.553,STIGLER,1969
+68,2,13,The Use of Random Allocation for the Control of Selection Bias,10.2307/2334663,Stigler,1969
+69,2,15,Elementary expressions for moments of truncated negative binomial random variables,10.1080/03610926.2017.1361991,Nadarajah,2017
+70,2,16,Colonial Choice or Random Contingency? Addressing Selection Bias in British Indirect Rule,10.1017/9781108954266.006,,2021
+71,2,17,"When randomization is not random: Allocation bias in small sample, group sequential randomized clinical trials",10.1177/09622802261442914,Bodden,2026
+72,2,18,Efron–Stein inequalities for random matrices,10.1214/15-aop1054,Paulin,2016
+73,2,21,Restricted randomization,10.1093/biomet/70.1.183,BAILEY,1983
+74,2,22,"Randomization, permuted blocks, masking, allocation concealment, and selection bias in the Tobacco Quit Line Study",10.1016/j.cct.2010.02.004,Berger,2010
+75,2,23,Restricted Randomization,10.2307/2335956,Bailey,1983
+76,2,25,Curtailed procedures for binomial random-sized subset selection,10.1080/10543406.2025.2575945,Zhang,2025
+77,2,28,"Selection of control, randomization, blinding, and allocation concealment",10.4103/idoj.idoj_149_19,Das,2019
+78,3,1,Appendix 10) Location Guessing Experiment: No. of Correct Guesses for each Word,10.1515/9783110258899.470,,2011
+79,3,3,Guessing Individual Sequences: Generating Randomized Guesses Using Finite–State Machines,10.1109/tit.2019.2946303,Merhav,2020
+80,3,5,Limit theorems for out guesses with mean-guided second guessing,10.2307/3213484,Hwang,1982
+81,3,6,Limit theorems for out guesses with mean-guided second guessing,10.1017/s0021900200022804,Hwang,1982
+82,3,7,Scoring Formulas that “Correct for Guessing”,10.1080/00220973.1965.11010891,Edgington,1965
+83,3,10,Selection bias in cluster trial,10.1136/bmj.39514.402535.80,Torgerson,2008
+84,3,11,International Diversification and Return Predictability: Optimal Dynamic Asset Allocation,10.2139/ssrn.911205,Basu,2006
+85,3,15,Measuring Target Predictability for Optimal Environment Design,10.1109/cdc42340.2020.9304082,Ornik,2020
+86,3,21,Optimal design of measures to correct seawater intrusion,10.1029/2005wr004524,Abarca,2006
+87,3,22,Return Predictability and Intertemporal Asset Allocation: Evidence from a Bias-Adjusted VAR Model,10.2139/ssrn.1138186,Engsted,2008
+88,3,23,"Optimal allocation of participants for the estimation of selection, preference and treatment effects in the two‐stage randomised trial design",10.1002/sim.4486,Walter,2012
+89,3,24,Return predictability and intertemporal asset allocation: Evidence from a bias-adjusted VAR model,10.1016/j.jempfin.2012.01.003,Engsted,2012
+90,3,25,Product Cost Bias and Selection of an Allocation Base.,10.2308/jmar-9701211559,Hwang,1993
+91,3,26,Optimal System Design and Resource Allocation,10.1007/0-306-48636-9_9,,None
+92,3,27,Dynamic Sampling Allocation and Design Selection,10.1287/ijoc.2015.0673,Peng,2016
+93,3,28,Constrained Sequential Resource Allocation and Guessing Games,10.1109/tit.2008.929946,Chang,2008
+94,3,29,Optimal asset allocation and nonlinear return predictability from the dividend-price ratio,10.1007/s10479-024-06332-7,Ghezzi,2024
+95,3,30,Errors in Customer Satisfaction Surveys and Methods to Correct Self-Selection Bias,10.1080/16843703.2011.11673254,Giovanna,2011
+96,4,1,Biased‐Coin Randomization,10.1002/0471667196.ess7241,Smith,2005
+97,4,2,Biased‐Coin Randomization,10.1002/0471667196.ess7161,Smith,2005
+98,4,3,Biased Coin Randomization,10.1002/9781118596005.ch9,Smith,2014
+99,4,4,Biased‐Coin Randomization,10.1002/9780471462422.eoct370,Smith,2007
+100,4,5,Biased‐Coin Randomization,10.1002/9781118445112.stat07134,Smith,2014
+101,4,6,Exact Significance Testing with Biased Coin Randomization.,10.21236/ada172030,Hollander,1986
+102,4,7,Exact properties of Efron’s biased coin randomization procedure,10.1214/09-aos758,Markaryan,2010
+103,4,8,Work probability distribution and tossing a biased coin,10.1103/physreve.83.011104,Saha,2011
+104,4,9,Sequential Monitoring of Conditional Randomization Tests: Generalized Biased Coin Designs,10.1080/07474940802240969,Zhang,2008
+105,4,10,Probability Entanglement and Destructive Interference in Biased Coin Tossing,10.1007/978-3-030-79412-5_7,Volchenkov,2021
+106,4,11,Conditioning Efron’s biased coin design to ensure final balance,10.1214/21-ejs1866,P. Johnson,2021
+107,4,12,"A Method of Biased Coin Randomization, Its Implementation, and Its Validation",10.1177/009286159803200213,Frane,1998
+108,4,13,Using the Biased Coin Design for Randomization in Health Care Research,10.1177/019394599101300211,Hjelm-Karlsson,1991
+109,4,14,Sequential Treatment Allocation Using Biased Coin Designs,10.1111/j.2517-6161.1984.tb01323.x,Smith,1984
+110,4,15,A Sequential Probability Ratio Test Using a Biased Coin Design,10.1214/aos/1176349556,Heckman,1985
+111,4,16,Modelling the Expected Probability of Correct Assignment Under Uncertainty,10.2139/ssrn.3668882,Dvir,2020
+112,4,17,Modelling the expected probability of correct assignment under uncertainty,10.1038/s41598-020-71558-x,Dvir,2020
+113,4,18,Biased Coin Puzzles,10.1007/s00283-021-10056-y,Winkler,2021
+114,4,19,Adaptive randomization biased coin design: Experience in a cooperative group clinical trial,10.1016/0197-2456(80)90050-1,Hannigan,1980
+115,4,20,A comparative analysis of treatment balance utilizing sequential assignment and other randomization schemes,10.1016/0197-2456(86)90075-9,Gross Fisher,1986
+116,4,21,Quantifying the exact allocation ratios in randomized clinical trials with biased coin randomization,10.1016/j.cmpb.2012.03.013,Lin,2012
+117,4,22,Validity of Tests under Covariate-Adaptive Biased Coin Randomization and Generalized Linear Models,10.1111/biom.12062,Shao,2013
+118,4,23,Beyond biased coin minimization: eliminating shift in covariate-adaptive randomization for unequal allocation,10.1093/biomet/asag073,Fang,2026
+119,4,24,"Efron’s Biased Coin Design Revisited: Statistical Properties, Randomization-Based Inference and Sequential Monitoring",10.1201/b18640-7,,2015
+120,4,25,Unbiased Coin Tossing with a Biased Coin,10.1214/aoms/1177697074,Hoeffding,1970
+121,4,26,Unbiased Coin Tossing With a Biased Coin,10.1007/978-1-4612-0865-5_31,Hoeffding,1994
+122,4,27,The Biased Coin Problem,10.1137/0409004,Boppana,1996
+123,4,28,The biased coin problem,10.1145/167088.167164,Boppana,1993
+124,4,29,Asymptotic Properties of Biased Coin Designs for Treatment Allocation,10.1007/978-3-7908-2693-7_9,Giovagnoli,2004
+125,4,30,Coin Balance,10.1007/978-3-030-58292-0_30737,,2021
+126,6,1,Optimal rules for the sequential selection of uniform spacings,10.1080/17442508.2020.1755286,Lin,2020
+127,6,2,An optimal sequential selection procedure,10.1080/03610929508831498,Dragalin,1995
+128,6,3,Optimal Sequential Selection of Secretaries,10.1287/moor.10.4.709,Mallows,1985
+129,6,4,Statistically Near-Optimal Hypothesis Selection,10.1109/focs52979.2021.00092,Bousquet,2022
+130,6,5,Optimal and Near-Optimal Standards for Project Selection,10.2139/ssrn.2218972,Li,2013
+131,6,6,OPTIMAL PORTFOLIO SELECTION WITH FIXED COMMISSION,10.36871/ek.up.p.r.2024.04.02.017,,2024
+132,6,7,Optimal Sequential Selection From a Known Distribution With Holding Costs,10.2307/2288853,Ferenstein,1988
+133,6,8,Optimal Sequential Selection from a Known Distribution with Holding Costs,10.1080/01621459.1988.10478608,Ferenstein,1988
+134,6,9,Near-optimal instruction selection on dags,10.1145/1356058.1356065,Koes,2008
+135,6,10,Optimal selection of sequential tests for reliability,10.1016/s0026-2692(80)80126-1,,1980
+136,6,11,Sequential advantage selection for optimal treatment regime,10.1214/15-aoas849,Fan,2016
+137,6,12,Optimal Selection of Sequential Tests for Reliability,10.1109/tr.1977.5220070,Mogg,1977
+138,6,13,Optimal sensor selection in sequential estimation problems,10.1080/00207177808922500,COLANTUONI,1978
+139,6,14,Sequential item selection: Optimal and heuristic policies,10.1016/0022-2496(81)90054-7,Marshall,1981
+140,6,15,Sequential selection of an optimal operating window,10.1080/10286608.2012.716425,Maes,2013
+141,6,16,Balancing Optimal Large Deviations in Sequential Selection,10.1287/mnsc.2022.4527,Chen,2023
+142,6,17,Optimal selection of sequential tests for reliability,10.1016/0026-2714(78)91008-9,,1978
+143,6,18,An optimal opportunity cost selection procedure for a fixed number of designs,10.1109/wsc.2014.7020220,Gao,2014
+144,6,19,WHEN IS A FIXED NUMBER OF OBSERVATIONS OPTIMAL?,10.1525/9780520422001-005,Darling,1972
+145,6,20,Optimal and near-optimal partner selection algorithms in cooperative OFDMA,10.1109/wcnc.2012.6214413,Baksi,2012
+146,6,21,Near-optimal feature selection for large databases,10.1057/palgrave.jors.2602651,Yang,2009
+147,6,22,A Near-Optimal Mechanism for Impartial Selection,10.1007/978-3-319-13129-0_10,Bousquet,2014
+148,6,23,Efficient and Near-Optimal Online Portfolio Selection,10.1287/moor.2023.0175,Jézéquel,2026
+149,6,24,Robust Portfolio Selection with Near Optimal Centering,10.2139/ssrn.3572435,Cajas,2019
+150,6,25,Optimal sequential selection and resource allocation under uncertainty,10.2307/1426750,Chikte,1980
+151,6,26,On the Optimal Sequential Selection in Capital Budgeting,10.2307/3665834,Chun,1992
+152,6,27,Optimal Test Point Selection for Sequential Manufacturing Processes,10.1002/j.1538-7305.1972.tb01914.x,Garey,1972
+153,6,28,Optimal Sequential Selection in Capital Budgeting: A Shortcut,10.2307/3665915,Kwan,1988
+154,6,29,Optimal Task Rate Selection in Fixed Priority Systems,10.1109/rtss.2005.32,Bini,None
+155,6,30,Optimal portfolio selection under vanishing fixed transaction costs,10.1017/apr.2017.36,Christensen,2017
+156,7,1,Candidate Selection and Hiring,10.9734/bpi/mono/978-93-5547-546-6,Tiwari,2022
+157,7,2,Generating Uniform Random Variables,10.1007/978-1-4899-3282-2_3,Morgan,1984
+158,7,3,Generating Uniform Random Variables,10.1201/9780203758229-3,Morgan,2018
+159,7,4,Optimal Sequential selection of n random variables under a constraint,10.1017/s0021900200028734,Chen,1984
+160,7,5,Two Algorithms with Logarithmic Regret for Online Portfolio Selection,10.1007/978-3-030-03766-6_45,Lee,2018
+161,7,6,Uniform nonintegrability of random variables,10.1007/s11464-017-0623-6,Hu,2017
+162,7,7,Uniform approximation by random variables,10.1216/rmj-1984-14-2-373,Andrus,1984
+163,7,8,Sums of standard uniform random variables,10.1017/jpr.2019.52,Mao,2019
+164,7,9,Sum of N Uniform Random Variables,10.1016/b978-0-12-418660-6.50013-9,,1987
+165,7,10,Uniform Integrability for Fuzzy Random Variables,10.22457/ijfma.v14n1a18,Manora,2017
+166,7,11,Product of independent uniform random variables,10.1016/j.spl.2009.09.004,Dettmann,2009
+167,7,12,On uniform integrability of random variables,10.1016/j.spl.2005.04.046,Majerek,2005
+168,7,13,Optimal Sequential selection of n random variables under a constraint,10.2307/3213615,Chen,1984
+169,7,14,Probability Inequalities for Sequential Random Variables,10.1017/9781009093057.014,,2023
+170,7,15,AN ONLINE PORTFOLIO SELECTION ALGORITHM WITH REGRET LOGARITHMIC IN PRICE VARIATION,10.1111/mafi.12006,Hazan,2012
+171,7,16,Regret lower bounds for budget-constrained sequential method selection,10.2139/ssrn.7274314,Laitinen-Fredriksson Lundström-Imanov,2026
+172,7,17,Logarithmic averages of stable random variables are asymptotically normal,10.1016/s0304-4149(98)00034-9,Berkes,1998
+173,7,18,Non-uniform Bounds for Independent Random Variables,10.1007/978-3-642-15007-4_8,Chen,2011
+174,7,19,Particular Methods For Non-uniform Random Variables,10.1201/9780203758229-4,Morgan,2018
+175,7,20,A Normalizing Logarithmic Transformation for Inverse Gaussian Random Variables,10.1080/00401706.1978.10489648,Whitmore,1978
+176,7,21,Best predictors in logarithmic distance between positive random variables,10.2478/jamsi-2019-0006,Gzyl,2019
+177,7,22,On the significands of uniform random variables,10.1017/jpr.2018.23,Berger,2018
+178,7,23,Sum of squares of uniform random variables,10.1016/j.spl.2017.05.018,Weissman,2017
+179,7,24,General Methods For Non-uniform Random Variables,10.1201/9780203758229-5,Morgan,2018
+180,7,25,Particular Methods for Non-Uniform Random Variables,10.1007/978-1-4899-3282-2_4,Morgan,1984
+181,7,26,General Methods for Non-Uniform Random Variables,10.1007/978-1-4899-3282-2_5,Morgan,1984
+182,7,27,Some characterizations involving uniform and powers of uniform random variables,10.1080/02331880801987836,Arnold,2008
+183,7,28,Optimizing Hiring Practices: A Machine Learning Approach for Candidate Selection,10.1109/idciot64235.2025.10914989,Dogiparthy,2025
+184,7,29,Sequential order statistics from dependent random variables,10.1080/03610926.2018.1496257,Baratnia,2018
+185,7,30,Expressing a Random Variable in Terms of Uniform Random Variables,10.1214/aoms/1177704983,Marsaglia,1961
+186,8,1,The Secretary Problem with Distributions,10.1007/978-3-031-06901-7_32,Nuti,2022
+187,8,2,Degeneracy Is OK: Logarithmic Regret for Network Revenue Management with Indiscrete Distributions,10.1287/opre.2022.0641,Jiang,2025
+188,8,3,Multiple-Choice Secretary Problem with Predictions,10.2139/ssrn.7681596,Yuan,2026
+189,8,4,Multiple-Choice Secretary Problem with Predictions,10.2139/ssrn.7684890,Yuan,2026
+190,8,5,Multiple-Choice Secretary Problem with Predictions,10.2139/ssrn.7681578,Yuan,2026
+191,8,6,The degeneracy problem in non-canonical inflation,10.1088/1475-7516/2013/03/028,Easson,2013
+192,8,7,Multiple-Choice Secretary Problem with Predictions,10.2139/ssrn.7681589,Yuan,2026
+193,8,8,Multiple-Choice Secretary Problem with Predictions,10.2139/ssrn.7683470,Yuan,2026
+194,8,9,Fornax globular cluster distributions: implications for the cusp-core problem,10.1093/mnras/stz573,Boldrini,2019
+195,8,10,The Non-Regular CEO Problem,10.1109/tit.2015.2417154,Vempaty,2015
+196,8,11,A bi-criteria multiple-choice secretary problem,10.1080/24725854.2018.1516054,Yu,2019
+197,8,12,Multiple Criteria Secretary Problem: A New Approach,10.12785/jsap/030213,Padhye,2014
+198,8,13,Weak degeneracy of regular graphs,10.1016/j.disc.2024.114023,Yang,2024
+199,8,14,Cusp and Regular Ion-Acoustic Solitons,10.1007/s13538-011-0050-1,Qureshi,2011
+200,8,15,"Non‐Regular Distributions, Virtual Values and Monopoly Problems",10.1111/joie.70038,Morganti,2026
+201,8,16,Non-linear Optimization Methods for Learning Regular Distributions,10.1007/978-3-031-17244-1_4,Chu,2022
+202,8,17,Consensus String Problem for Multiple Regular Languages,10.1007/978-3-319-53733-7_14,Han,2017
+203,8,18,Consensus string problem for multiple regular languages,10.1016/j.ic.2020.104615,Han,2021
+204,8,19,Local uniqueness and non-degeneracy of blowup solutions for regular Liouville systems,10.1016/j.aim.2026.111481,Cheng,2027
+205,8,20,Secretary Problem,10.1002/0471667196.ess2372,Petruccelli,2004
+206,8,21,Multiple Cusp Bifurcation,10.1007/978-1-4612-1828-9_11,Hoppensteadt,1997
+207,8,22,Asymptotic non-degeneracy of multiple blowup solutions to the Liouville–Gel’fand problem with an inhomogeneous coefficient,10.1016/j.jmaa.2012.09.028,Ohtsuka,2013
+208,8,23,Secretary Problem,10.1002/9781118445112.stat01812,Petruccelli,2014
+209,8,24,Secretary Problem,10.1002/0471667196.ess2372.pub2,Petruccelli,2005
+210,8,25,Multiple cusp bifurcations,10.1016/s0893-6080(97)00117-2,Izhikevich,1998
+211,8,26,Secretary Problem,10.1017/9781009349178.008,,2023
+212,8,27,Structural degeneracy in pair distance distributions,10.1063/1.5096894,Stillinger,2019
+213,8,28,Non-Gibbsian Multivariate Ewens Probability Distributions on Regular Trees,10.2139/ssrn.5163060,Mustafoyeva,2025
+214,8,29,Non-Gibbsian Multivariate Ewens Probability Distributions on Regular Trees,10.1007/s11040-025-09540-0,Rozikov,2025
+215,8,30,Asymptotic results in partially non-regular log-exponential distributions,10.1080/00949655.2010.540578,Barranco-Chamorro,2012
+216,9,1,Nondegenerate Versus Degenerate Coupling,10.1002/mma.71076,Efendiev,2026
+217,9,2,Stochastic variational inequalities and regularity for degenerate stochastic partial differential equations,10.1090/tran/6981,Gess,2016
+218,9,3,'Degenerate' nondegenerate spacetime metrics,10.1088/0264-9381/7/9/001,McIntosh,1990
+219,9,4,Revisiting Regret Benchmarks in Online Non-Stochastic Control,10.1109/cdc57313.2025.11312691,Hebbar,2025
+220,9,5,Online Allocation and Pricing: Constant Regret via Bellman Inequalities,10.1287/opre.2020.2061,Vera,2021
+221,9,6,Regret-Optimal Online Caching for Adversarial and Stochastic Arrivals,10.1007/978-3-031-31234-2_9,Faizal,2023
+222,9,7,Online Stochastic Allocation of Reusable Resources,10.1109/cdc49753.2023.10383443,Zhang,2023
+223,9,8,Constant Regret via GPG Transfer in Nonstationary Online Resource Allocation,10.2139/ssrn.7545626,Zhang,2026
+224,9,9,Trendelenburg sign in nondegenerate and degenerate hips,10.1097/bco.0000000000000128,Fukushima,2014
+225,9,10,Anderson Acceleration for Degenerate and Nondegenerate Problems,10.1201/9781003050575-9,Pollock,2021
+226,9,11,Regularity for Shape Optimizers: The Nondegenerate Case,10.1002/cpa.21743,Kriventsov,2018
+227,9,12,Stochastic representation and interior regularity of solutions of degenerate elliptic-parabolic equations,10.1007/bf00542640,Amano,1981
+228,9,13,Ergodicity of stochastic Cahn-Hilliard equations with logarithmic potentials driven by degenerate or nondegenerate noises,10.1016/j.jde.2020.04.047,Goudenège,2020
+229,9,14,Regularity of a degenerate equation,10.17077/etd.005663,Wang,None
+230,9,15,Dirichlet regularity and degenerate diffusion,10.1090/s0002-9947-2010-05077-9,Arendt,2010
+231,9,16,Erratum to “Online Allocation and Pricing: Constant Regret via Bellman Inequalities”,10.1287/opre.2025.1668,Vera,2026
+232,9,17,Dynamic Fluid Policy for Online Resource Allocation: Logarithmic Correction and Constant Optimality Gap,10.2139/ssrn.7515319,Chen,2026
+233,9,18,Regularity of degenerate Hessian equations,10.1007/s00526-019-1574-4,Dinew,2019
+234,9,19,Regularity Theory for Degenerate Models,10.1017/9781009099899.006,,2022
+235,9,20,Degenerate and nondegenerate isomerizations of 7-norbornadienyl cations,10.1021/ja00762a028,Lustgarten,1972
+236,9,21,Degenerate and Nondegenerate States in Jahn-Teller Problems,10.1007/978-94-010-0985-0_8,Bersuker,2001
+237,9,22,Online Regret Measure,10.1037/t50932-000,Dhir,2016
+238,9,23,Regularity of random elliptic operators with degenerate coefficients and applications to stochastic homogenization,10.1007/s40072-023-00322-9,Bella,2024
+239,9,24,Nondegenerate graded lie algebras with degenerate transitive subalgebras,10.1007/s10958-009-9536-6,Gregory,2009
+240,9,25,Stochastic Regret Guarantees for Online Zeroth- and First-Order Bilevel Optimization,10.52202/085713-4931,Nazari,2025
+241,9,26,Geometric phases for nondegenerate and degenerate mixed states,10.1103/physreva.67.032106,Singh,2003
+242,9,27,A C?-Regularity Theorem for Nondegenerate CR Mappings,10.1007/s00605-003-0053-2,Lamel,2004
+243,9,28,Optimal Policy for Sequential Stochastic Resource Allocation,10.1016/j.procs.2016.09.325,Krishnamoorthy,2016
+244,9,29,Quantum-Inspired Stochastic Modeling and Regularity in Turbulent Fluid Dynamics,10.32388/8lu3ry,dos Santos,2024
+245,9,30,"Stochastic dominance, regret dominance and regret-theoretic dominance",10.1007/s40070-013-0018-1,Tan,2013
+246,10,1,Generalized Maximum Entropy Differential Dynamic Programming,10.1109/cdc56724.2024.10886519,Aoyama,2024
+247,10,2,Optimal constrained restoration and dynamic programming,10.1109/icassp.1984.1172471,Akkouche,None
+248,10,3,Dynamic Control Allocation Using Constrained Quadratic Programming,10.2514/6.2002-4761,Härkegård,2002
+249,10,4,Dynamic Control Allocation Using Constrained Quadratic Programming,10.2514/1.11607,Härkegård,2004
+250,10,5,Optimal Redundancy Allocation by Dynamic Programming,10.1109/tr.1972.5216174,Woodhouse,1972
+251,10,6,Efficient Optimal Constrained Control Allocation via Multiparametric Programming,10.2514/1.10780,Johansen,2005
+252,10,8,Differential dynamic programming technique for constrained optimal control,10.1007/bf00369913,Lin,1991
+253,10,9,Differential dynamic programming technique for constrained optimal control,10.1007/bf00369914,Lin,1991
+254,10,10,A generalized fuzzy credibility-constrained linear fractional programming approach for optimal irrigation water allocation under uncertainty,10.1016/j.jhydrol.2017.08.008,Zhang,2017
+255,10,11,Optimal shunt capacitor allocation by fuzzy dynamic programming,10.1016/0140-6701(96)88708-x,Chin,1996
+256,10,12,Optimal shunt capacitor allocation by fuzzy dynamic programming,10.1016/0378-7796(95)00999-x,Chin,1995
+257,10,13,Dynamic stability and network constrained optimal spinning reserve allocation,10.1109/pes.2011.6039906,Hoballah,2011
+258,10,14,Optimal spectrally-constrained sequences,10.1109/isit.2015.7282945,Liu,2015
+259,10,15,A dynamic programming approach to distribution-constrained optimal stopping,10.1214/21-aap1724,Källblad,2022
+260,10,16,COMPUTING AVERAGE OPTIMAL CONSTRAINED POLICIES IN STOCHASTIC DYNAMIC PROGRAMMING,10.1017/s0269964801151089,Sennott,2001
+261,10,17,Dynamic Programming Method for Constrained Discrete-Time Optimal Control,10.1023/a:1021733425632,Dohrmann,1999
+262,10,18,Dynamic Constrained Optimal Power Flow Using Semi-Infinite Programming,10.1109/tpwrs.2006.879241,Xia,2006
+263,10,19,Chance-constrained programming (CCP) with bivariate generalized exponential distributed random parameters,10.12988/ijcms.2020.91440,El-Khabeary,2020
+264,10,20,A chance-constrained programming based approach to optimal hydro energy allocation,10.1109/pecon.2008.4762665,Guozhong Liu,2008
+265,10,21,Fuzzy chance-constrained linear fractional programming approach for optimal water allocation,10.1007/s00477-013-0810-2,Guo,2013
+266,10,22,Optimal Priority Rating of Resources-Allocation by Dynamic Programming,10.1287/trsc.1.4.251,Gulbrandsen,1967
+267,10,23,Further improvement on dynamic programming for optimal bit allocation,10.1007/bf02946658,Chen,2003
+268,10,24,Entropy Regularized Variational Dynamic Programming for Stochastic Optimal Control,10.1109/tac.2026.3741797,Lambert,2026
+269,10,25,Finding the Optimal Allocation of Checkpoints Using the Dynamic Programming method,10.33095/argab145,Aziz Dawood,2024
+270,10,26,Optimal entropy constrained scalar quantization for exponential and Laplacian random variables,10.1109/icassp.1994.389481,Sullivan,None
+271,10,27,Fuzzy random chance-constrained programming,10.1109/91.963757,Baoding Liu,2001
+272,10,28,Random Fuzzy Chance-Constrained Programming,10.1007/978-3-7908-1781-2_21,Liu,2002
+273,10,29,Fuzzy Random Chance-Constrained Programming,10.1007/978-3-7908-1781-2_17,Liu,2002
+274,10,30,Solving Mission-Wide Chance-Constrained Optimal Control Using Dynamic Programming,10.1109/cdc51059.2022.9993003,Wang,2022
+275,11,1,Logarithmic Regret in Multisecretary and Online Linear Programs with Continuous Valuations,10.1287/opre.2022.0036,Bray,2025
+276,11,2,Uniformly Bounded Regret in the Multisecretary Problem,10.1287/stsy.2018.0028,Arlotto,2019
+277,11,3,Does the Multisecretary Problem Always Have Bounded Regret?,10.2139/ssrn.3497056,Bray,2019
+278,11,5,Logarithmic Distributions,10.1007/978-0-387-68477-2_12,Marshall,2007
+279,11,6,Logarithmic asymptotic flatness,10.1007/bf01882485,Winicour,1985
+280,11,7,Beyond Regret,10.1002/j.1556-6676.1989.tb01361.x,BULLOCK,1989
+281,11,8,Asymptotic Efficient Estimation of the Change Point with Unknown Distributions,10.1214/aos/1176347881,Ritov,1990
+282,11,9,Beyond Moral Regret,10.52214/vib.v12i.14660,Tuvida,2026
+283,11,10,The logarithmic Choquard equation: Sharp asymptotics and nondegeneracy of the groundstate,10.1016/j.jfa.2017.02.026,Bonheure,2017
+284,11,11,Dynamic Regret with Unknown Delays,10.2139/ssrn.4531613,Wu,2023
+285,11,12,Dynamic Regret with Unknown Delays,10.2139/ssrn.4679653,Wu,2023
+286,11,13,Finite-Time Logarithmic Bayes Regret Upper Bounds,10.52202/075280-0192,Atsidakou,2023
+287,11,14,Logarithmic regret algorithms for online convex optimization,10.1007/s10994-007-5016-8,Hazan,2007
+288,11,15,Asymptotic Distributions,10.1002/9781118032718.ch6,,2000
+289,11,16,Asymptotic Distributions,10.1007/978-3-319-75001-9_14,Söderström,2018
+290,11,17,On Logarithmic Regret for Bandits with Knapsacks,10.1109/ciss50987.2021.9400269,Ren,2021
+291,11,18,Logarithmic Regret Algorithms for Online Convex Optimization,10.1007/11776420_37,Hazan,2006
+292,11,19,Asymptotic Distributions,10.1017/cbo9780511806957.008,,2009
+293,11,20,Logarithmic and Lagrangian Distributions,10.1002/0471715816.ch7,,2005
+294,11,21,Entire function with logarithmic asymptotic,10.12988/ams.2013.310573,Kouznetsov,2013
+295,11,22,Asymptotic behavior for logarithmic diffusion,10.1063/1.3259207,Salvarani,2009
+296,11,23,Logarithmic Online Regret Bounds for Undiscounted Reinforcement Learning,10.7551/mitpress/7503.003.0011,Auer,2007
+297,11,24,Reinforcement Learning with Logarithmic Regret and Policy Switches,10.52202/068431-2612,Velegkas,2022
+298,11,25,Logarithmic regret bound over diffusion based distributed estimation,10.1109/icassp.2014.6855217,Sayin,2014
+299,11,26,Asymptotic failure distributions,10.1016/0304-4149(81)90021-1,Gottlieb,1981
+300,11,27,Probabilities in Logarithmic Skewed Distributions,10.2307/2278956,Davies,1941
+301,11,28,LRT — Asymptotic Distributions,10.1007/978-1-4613-8914-9_38,Nguyen,1989
+302,11,29,Asymptotic Failure Distributions,10.21236/ada044894,Gottlieb,1977
+303,11,30,Logarithmic asymptotic of the Laplace integrals,10.1007/bf01140224,Maslov,1981
+304,13,1,Martingale optimal transport,10.1201/9781315161747-2,Henry-Labordère,2017
+305,13,2,Martingale optimal transport duality,10.1007/s00208-019-01952-y,Cheridito,2020
+306,13,3,Multidimensional martingale optimal transport.,10.70675/7ac2ff25zebddz42e7z90a1z6e671841fd26,De march,None
+307,13,4,Time-Discrete Markov Martingale Transport,10.2139/ssrn.3297018,Sester,2018
+308,13,5,"Martingale Inequalities, Optimal Martingale Transport, and Robust Superhedging",10.1051/proc/201445004,Touzi,2014
+309,13,6,Martingale Optimal Transport with Stopping,10.2139/ssrn.2926552,Bayraktar,2017
+310,13,7,Entropic Semi-Martingale Optimal Transport,10.1137/24m1719499,Benamou,2026
+311,13,8,Martingale Optimal Transport with Stopping,10.1137/17m1114065,Bayraktar,2018
+312,13,9,The McCormick Martingale Optimal Transport,10.1137/24m1684475,Bayraktar,2026
+313,13,10,Stability of martingale optimal transport and weak optimal transport,10.1214/21-aap1694,Backhoff-Veraguas,2022
+314,13,11,Martingale optimal transport in the discrete case via simple linear programming techniques,10.1007/s00186-019-00684-8,Bäuerle,2019
+315,13,12,On entropy martingale optimal transport theory,10.1007/s10203-023-00432-y,Doldi,2024
+316,13,13,Martingale conditions for optimal saving-discrete time,10.1016/0304-4068(78)90007-1,Foldes,1978
+317,13,14,q-Optimal Martingale Measures for Discrete Time Models,10.1007/s10690-008-9076-y,Arai,2008
+318,13,15,Continuous-time Martingale Optimal Transport and Optimal Skorokhod Embedding,10.70675/5ccaaa32z852az4197za793z3c478383e722,Guo,None
+319,13,16,Martingale Optimal Transport in the Skorokhod Space,10.2139/ssrn.2512292,Dolinsky,2014
+320,13,17,Martingale optimal transport and graphon mean fieldgames,10.70675/d79a9ba3z2b60z467bz8745z4cec4993625c,Shao,None
+321,13,18,Computational methods for martingale optimal transport problems,10.1214/19-aap1481,Guo,2019
+322,13,19,Martingale optimal transport in the Skorokhod space,10.1016/j.spa.2015.05.009,Dolinsky,2015
+323,13,20,Asymptotic and discrete concepts for optimal control in radiative transfer,10.1002/zamm.200610316,Herty,2007
+324,13,21,Control Laguerre Tessellation: Semi-Discrete Optimal Transport Over Control Systems,10.1109/lcsys.2026.3741511,Sarker,2026
+325,13,22,The p-Optimal Martingale Measure and Its Asymptotic Relation with the Minimal-Entropy Martingale Measure,10.2307/3318433,Grandits,1999
+326,13,23,A Benamou–Brenier formulation of martingale optimal transport,10.3150/18-bej1069,Huesmann,2019
+327,13,24,Stability of the weak martingale optimal transport problem,10.1214/23-aap1950,Beiglböck,2023
+328,13,25,Asymptotic Solution of Singularly Perturbed Nonlinear Discrete Periodic Optimal Control Problem,10.1109/cdc.2005.1582709,Kurina,None
+329,13,26,Regularized Discrete Optimal Transport,10.1137/130929886,Ferradans,2014
+330,13,27,Regularized Discrete Optimal Transport,10.1007/978-3-642-38267-3_36,Ferradans,2013
+331,13,28,Discrete martingale theory,10.1007/bfb0069775,Meyer,1972
+332,13,29,Discrete Optimal Control,10.1007/978-1-4471-5102-9_47-1,Diego,2014
+333,13,30,Discrete Optimal Control,10.1007/978-1-4471-5058-9_47,Diego,2015
+334,14,1,No-regret Algorithms for Fair Resource Allocation,10.52202/075280-2086,Sinha,2023
+335,14,2,Online Resource Allocation without Re-solving: The Effectiveness of Primal-Dual Policies,10.2139/ssrn.5133857,He,2025
+336,14,3,Proportionally Fair Resource Allocation,10.1017/9781108772662.011,,2020
+337,14,5,Optimal Regularized Online Allocation by Adaptive Re-Solving,10.1287/opre.2022.0486,Ma,2025
+338,14,6,An online fair resource allocation solution for fog computing,10.1080/17445760.2022.2061484,Sun,2022
+339,14,7,Minmax regret linear resource allocation problems,10.1016/s0167-6377(03)00091-9,Averbakh,2004
+340,14,8,Fair Resource Allocation Over Time,10.65109/zveh2690,Bampis,2018
+341,14,9,Fair Allocation in Online Markets,10.1145/2661829.2662011,Gollapudi,2014
+342,14,10,Online Max-min Fair Allocation,10.1007/978-3-031-15714-1_30,Kawase,2022
+343,14,11,A First-Order Learning Algorithm for Online Resource Allocation with Constant Regret,10.2139/ssrn.7414358,Li,2026
+344,14,12,Fair resource allocation in rich domains,10.32657/10356/152488,,None
+345,14,13,Resource allocation in a fair manner,10.14711/thesis-991012758169303412,Mao,None
+346,14,14,Fair Resource Allocation in Wireless Networks,10.1109/vtcfall.2018.8690792,Ron,2018
+347,14,15,Survey Design for Fair Resource Allocation,10.2139/ssrn.7555080,Aznag,2026
+348,14,16,Fair Resource Allocation for Fleet Intelligence,10.1109/globecom59602.2025.11432781,Baser,2025
+349,14,17,Fair resource allocation in active networks,10.1109/icccn.2000.885531,Ramachandran,None
+350,14,18,Fair Resource Allocation for Heterogeneous Tasks,10.1109/ipdps.2015.70,Mukherjee,2015
+351,14,19,Resource marking and fair rate allocation,10.1109/icc.2002.997061,Zimmermann,None
+352,14,20,Inequality measures for fair resource allocation,10.1109/icsmc.1992.271563,Dey,None
+353,14,21,Online Fair Allocation of Perishable Resources,10.1145/3578338.3593558,Banerjee,2023
+354,14,22,Online Fair Allocation of Reusable Resources,10.1145/3726854.3727300,Liu,2025
+355,14,23,Online Fair Allocation of Reusable Resources,10.1145/3744970.3727300,Liu,2025
+356,14,24,Online Fair Allocation of Perishable Resources,10.1145/3606376.3593558,Banerjee,2023
+357,14,25,Online Fair Allocation of Perishable Resources,10.1287/opre.2024.0847,Banerjee,2026
+358,14,26,Online Fair Allocation of Reusable Resources,10.1145/3727121,Liu,2025
+359,14,27,Online Fair Allocation of Perishable Resources,10.2139/ssrn.4739232,Banerjee,2024
+360,14,28,Capturing resource tradeoffs in fair multi-resource allocation,10.1109/infocom.2015.7218479,Zarchy,2015
+361,14,29,Online Resource Allocation with Predictions,10.21872/annual2025_7038,,None
+362,14,30,Online Resource Allocation with Samples,10.2139/ssrn.4054796,Golrezaei,2022
+363,15,1,Sequential normalized maximum likelihood in log-loss prediction,10.1109/itw.2012.6404734,Kotlowski,2012
+364,15,2,Regret Bounds for Log-Loss via Bayesian Algorithms,10.1109/tit.2023.3279197,Wu,2023
+365,15,4,Minimizing Maximum Regret in Commitment Constrained Sequential Decision Making,10.1609/icaps.v27i1.13836,Zhang,2017
+366,15,5,Minimax regret under log loss for general classes of experts,10.1145/307400.307407,Cesa-Bianchi,1999
+367,15,7,Information-regret compromise in covariate-adaptive treatment allocation,10.1214/16-aos1518,Metelkina,2017
+368,15,8,Precise Regret Bounds for Log-Loss Via a Truncated Bayesian Algorithm,10.52202/068431-1950,Wu,2022
+369,15,9,Situational-Constrained Sequential Resources Allocation via Reinforcement Learning,10.24963/ijcai.2025/1014,Zhang,2025
+370,15,10,Self-Supervised Pansharpening Network Constrained by Orthogonal Space Projection Prior,10.1109/jstars.2025.3619391,Zhou,2025
+371,15,11,Constrained no-regret learning,10.1016/j.jmateco.2020.02.002,Du,2020
+372,15,12,Log-convexity and log-concavity of hypergeometric-like functions,10.1016/j.jmaa.2009.10.057,Karp,2010
+373,15,13,Constrained Inverse Regression for Incorporating Prior Information,10.1198/016214504000000773,Naik,2005
+374,15,14,Recursive PAC-Bayes: A Frequentist Approach to Sequential Prior Updates with No Information Loss,10.52202/079017-0570,Wu,2024
+375,15,15,Prior information and bias in sequential estimation,10.1109/tac.1968.1098807,Klinger,1968
+376,15,16,Noise estimation using a constrained sequential HMM IN log-spectral domain,10.1109/icassp.2012.6288931,Ying,2012
+377,15,17,Budget-constrained sequential auctions with incomplete information,10.1016/j.geb.2008.10.001,Pitchik,2009
+378,15,18,Supply Allocation Under Sequential Advance Demand Information,10.2139/ssrn.2395509,Papier,2014
+379,15,19,Multi-Behavioral Sequential Prediction with Recurrent Log-Bilinear Model,10.1109/tkde.2017.2661760,Liu,2017
+380,15,20,Optimal sequential allocation with imperfect feedback information,10.1017/s0021900200018660,Mo,2001
+381,15,21,Supply Allocation Under Sequential Advance Demand Information,10.1287/opre.2015.1465,Papier,2016
+382,15,22,Optimal sequential allocation with imperfect feedback information,10.1239/jap/996986659,Mo,2001
+383,15,23,PMPh: Mitigating Interference in Sequential Knowledge Editing via Hard-constrained Projection,10.3724/dra-202600102,Sun,2026
+384,15,24,Hypergeometric Functions in Sequential Analysis,10.1214/aoms/1177699819,Ifram,1965
+385,15,25,Worst Case Prediction over Sequences under Log Loss,10.1007/978-1-4612-1524-0_6,Opper,1999
+386,15,26,Polynomial-Time Linear-Swap Regret Minimization in Imperfect-Information Sequential Games,10.52202/075280-1228,Farina,2023
+387,15,27,Application of Closed Gap-Constrained Sequential Pattern Mining in Web Log Data,10.1007/978-3-642-26007-0_80,Yu,2012
+388,15,28,Locality preserving and global discriminant projection with prior information,10.1007/s00138-009-0213-z,Zhang,2009
+389,15,29,Prior information in optimal allocation for multinomial population,10.1080/03610929808832661,Fang,1998
+390,15,30,Sequential Bargaining with Constrained Players Under Asymmetric Information,10.2139/ssrn.4956697,Yilmaz,2024

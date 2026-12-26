@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S365",
+ "date_utc":"2026-12-26",
+ "exposure":"S364 initial arguments, S360 one-step solver and real trial constraints. No results from a multistep adaptive solver yet.",
+ "algorithm":"For a two-letter interaction under hard constraints, let V_s(lambda) be optimal total expected overlapping information starting in viable state s plus inherited reward lambda H(p) for the very next distribution. Factor joint H as the minimum of sum_i p_i z_i^2 H(p_next|i), sum w_i z_i=1. Use minimax on feasible realization plans to propagate z_i^2 as the argument of the daughter value functions. Test the need for this extra state beyond the inventory or transition graph. Generalize to longer overlapping words if possible.",
+ "checks":"Compare with literal full path mass optimization via second-order cones on small instances, enumeration, an independently feasible policy and computable upper bounds. Include short 6:3 trials, balanced and imbalanced longer inventories and Euler task graphs. Compare optimized versus uniform complete paths and the published reserved-edge generator under their actual constraints, and versus one-step design. Identify what model makes the criterion relevant and distinguish exclusions, absence of response data under hypothetical assignments and extrapolation. Do not report grid estimates as exact."
+}

@@ -1,0 +1,77 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "term": "design for control of selection bias Blackwell Hodges",
+   "n": 30
+  },
+  {
+   "term": "truncated binomial design selection bias optimal guessing allocation",
+   "n": 30
+  },
+  {
+   "term": "restricted randomization truncated binomial random allocation rule selection bias Efron",
+   "n": 30
+  },
+  {
+   "term": "predictability allocation trial design optimal guessing selection bias correct guesses",
+   "n": 30
+  },
+  {
+   "term": "biased coin randomization probability correct prediction balance treatment assignment",
+   "n": 30
+  },
+  {
+   "term": "counting with partial feedback complete feedback prediction card guessing Diaconis Graham",
+   "error": "HTTPError"
+  },
+  {
+   "term": "optimal selection fixed number observations uniform distribution sequential selection near optimal",
+   "n": 30
+  },
+  {
+   "term": "sequential selection uniform random variables regret logarithmic correction candidate hiring",
+   "n": 30
+  },
+  {
+   "term": "multiple secretary problem non regular distributions regret cusp degeneracy",
+   "n": 30
+  },
+  {
+   "term": "stochastic online allocation degenerate fluid policy regret regularity nondegenerate",
+   "n": 30
+  },
+  {
+   "term": "generalized allocation entropy optimal guessing dynamic programming constrained random sequences",
+   "n": 30
+  },
+  {
+   "term": "asymptotic logarithmic regret unknown distributions multisecretary beyond nondegeneracy",
+   "n": 30
+  },
+  {
+   "term": "certainty equivalent aggregation online allocation nondegeneracy regret continuum",
+   "error": "HTTPError"
+  },
+  {
+   "term": "hypergeometric bridge control discrete martingale asymptotic optimal transport",
+   "n": 30
+  },
+  {
+   "term": "online fair resource allocation allocation proportion fluid re-solving regret",
+   "n": 30
+  },
+  {
+   "term": "information projection log loss regret sequential prediction hypergeometric prior constrained allocation",
+   "n": 30
+  },
+  {
+   "term": "unpredictable sequences with finite balance exact unconditional treatment sequences allocation restricted randomization",
+   "error": "HTTPError"
+  }
+ ],
+ "engine": "Crossref title",
+ "raw": 420,
+ "unique": 391,
+ "scope": "Focused precedent screen, no claim of priority."
+}

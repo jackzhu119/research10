@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S364",
+ "date_utc":"2026-12-26",
+ "exposure":"S339, S351-359 and S360-363. One-step gain is bounded for smooth information. This does not show a similar bound when physical interactions require multiple future assignments. No optimizing or simulation of this objective so far. The overlap target depends on the design. No empirical response claims.",
+ "objective":"Every start t=1,...,n-L+1 earns H(P_t) = 1/sum_w W_w^2/P_t(w) with W a fixed positive normalized contrast magnitude on length L words, P_t the conditional word law given all assignments before t. A missing required word earns zero. Compare ANY policy achieving deterministic final item counts n p with the uniform multiset permutation. K,L fixed, p fully positive. Starts overlap.",
+ "hypothesis":"At product target W=p^L, one log penalty per letter of contrast memory times K-1, and only bounded total gain over uniform. At product W=q^L with q different from p and L>=2, stationary correlated draws plus quota completion should gain linearly. More generally test whether first order gain is determined by projecting the gradient at the independent distribution on stationary word perturbations of zero marginal. Use explicit path or exact expectation checks and test nonproduct weights.",
+ "tests":"Check the coefficient, gradient obstruction, constructive finite policy and realistic sizes separately. Include balanced, 3:6 and more extreme binary ratios and at least three symbols. Upper bound with disjoint windows if attainable. Compare against probability-weighted full-word coverage and distinguish sustained asymptotic improvement from finite usefulness. Check precedents before claiming originality."
+}
