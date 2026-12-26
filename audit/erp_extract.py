@@ -222,6 +222,9 @@ def extract(g,j,store=True):
         else:signal,v,y=parse_edf(b)
         ix='%03d'%i
         q=eeg_view(signal,v)
+        if g in ('EP','SP') and (BASE/'s390out/frozen-6.npz').is_file():
+            from timing_transfer import save
+            save(g,b,v,y,group,i,item['path'])
         if store:
             dump_npz(target/(ix+'-x.npz'),**q)
             dump_npz(target/(ix+'-s.npz'),**v)
