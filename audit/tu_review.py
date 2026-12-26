@@ -12,7 +12,7 @@ def receipts(base,tag):
     for i,p in enumerate(folders(base,tag)):
         a=pd.read_csv(p/'summary.csv')
         assert list(a.stage)==[0,1]
-        assert set(a.tag)=={tag}and set(a['index'])=={i}
+        assert set(a.tag)=={tag}and set(a['index'])=={int(p.name.split('-')[1])}
         o=pd.read_csv(p/'overlap.csv')
         shared.append(o.assign(person=i))
         t=pd.read_csv(p/'trials.csv')

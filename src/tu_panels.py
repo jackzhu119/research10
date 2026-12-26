@@ -9,11 +9,12 @@ from tu_windows import SITES16,ITEMS
 from support_fit import Panel
 from choice_support import centered
 from panel_native import ROOT
-COUNT={'PASS':12,'AMUSE':21,'RSVP':12,'Center':13}
+COUNT={'PASS':10,'AMUSE':21,'RSVP':12,'Center':13}
 
 def folders(base,tag):
     p=sorted((base/'s295features').glob(tag+'-*'))
-    assert len(p)==COUNT[tag] and all(f.name==tag+f'-{i:02}'for i,f in enumerate(p))
+    released=[0,1,3,4,6,7,8,9,10,11]if tag=='PASS'else range(COUNT[tag])
+    assert len(p)==COUNT[tag] and all(f.name==tag+f'-{i:02}'for i,f in zip(released,p,strict=True))
     return p
 
 def align(idx,stim,ticks,complete,k):

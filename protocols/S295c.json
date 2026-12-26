@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S295-access",
+ "date_utc":"2026-12-26",
+ "exposure":"All 58 provider-listed links checked. 56 return MATLAB headers. Two PASS2D files (release positions 3 and 6, one-based) answer HTTP 404. Independently the MOABB BNCI2015-012 loader names exactly those two missing public files. The first request for one of these failed across ten retries. Using all 10 currently available PASS2D files and retaining original indices for restoration. No estimate or replacement for unavailable recordings.",
+ "conditions":"Only the actual public availability count is changed. Keep algorithms and score criteria fixed. A later recovery of an authorized copy would be supplemental, retaining this availability snapshot."
+}
