@@ -16,7 +16,7 @@ COMMON=('Fz','Cz','P3','Pz','P4','PO7','PO8','Oz')
 OUT=BASE/'s380views'
 
 
-def parse_edf(blob):
+def parse_edf(blob,audit416=None):
     """Explicit standard EDF+ calibration. Ignore annotation samples."""
     size=int(blob[184:192])
     nrec=int(blob[236:244])
@@ -65,6 +65,9 @@ def parse_edf(blob):
     assert set(np.unique(masks)).issubset({0,1})
     phase=state('PhaseInSequence')
     selected=state('SelectedTarget')
+    if audit416 is not None:
+        display=next((state(k)for k in ('DisplayResults','DisplayResult')if k in names),None)
+        override=state('FakeFeedback') if 'FakeFeedback' in names else None
     current=state('CurrentTarget')
     flags=state('StimulusType')
     begin=np.flatnonzero(np.diff((phase==2).astype(int),prepend=0)==1)
@@ -82,6 +85,25 @@ def parse_edf(blob):
             old=selected[max(lo,hi-1)]
             z=[old] if old>0 else []
         picked.append(z[0]-1 if len(z)==1 else -1)
+        if audit416 is not None:
+            last=int(t[ii[-1]]) if len(ii) else lo-1
+            def first(a):
+                if a is None:return -1
+                pos=np.flatnonzero(a[lo:stop]>0)
+                return int(lo+pos[0])if len(pos)else -1
+            def unique(a):
+                if a is None:return -2
+                v=np.unique(a[lo:stop])
+                v=v[v>0]
+                if len(v)==0:return 0
+                return int(v[0])if len(v)==1 else -1
+            u=first(selected)
+            audit416.append(dict(trial=j,start=lo,end=hi,last=last,selected_at=u,
+                selection_phase=int(phase[u])if u>=0 else -1,
+                output_unique=unique(selected),post_values=len(np.unique(after[after>0])),
+                selected_active=int(np.any(selected[lo:hi]>0)),
+                display_recorded=int(display is not None),display_at=first(display),
+                override_at=first(override),override=unique(override),exposures=len(ii)))
         q=int(what[0])-1 if len(what)==1 else -1
         cue.append(q)
         eventflags=flags[t[ii]]
@@ -219,6 +241,15 @@ def extract(g,j,store=True):
         assert sha(b)==item['sha256']
         if g=='EP':signal,v,y=parse_ep(b)
         elif g=='SP':signal,v,y=parse_speier(b)
+        elif g in ('K','M'):
+            trace=[]
+            signal,v,y=parse_edf(b,trace)
+            t=BASE/'s416trace'/group
+            t.mkdir(exist_ok=True,parents=True)
+            dest=t/('%03d.csv'%i)
+            tmp=dest.with_suffix('.part')
+            pd.DataFrame(trace).assign(file_hash=item['sha256']).to_csv(tmp,index=False)
+            tmp.replace(dest)
         else:signal,v,y=parse_edf(b)
         ix='%03d'%i
         q=eeg_view(signal,v)

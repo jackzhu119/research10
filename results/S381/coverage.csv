@@ -1,0 +1,9 @@
+study,phase,condition,people,files,n,usable,events,pilot_trials,duplicate_files
+O,Test,CBP,17,85,612,612,46824,7,0
+O,Test,SUP,17,82,590,590,37536,7,0
+O,Train,CBP,18,90,648,648,77760,7,0
+O,Train,SUP,18,90,648,648,77760,7,0
+K,Test,AD,5,40,240,240,13384,6,0
+K,Test,CB,5,40,240,240,20909,6,0
+K,Train,AD,5,24,144,144,20880,6,0
+K,Train,CB,5,24,144,144,20736,6,0

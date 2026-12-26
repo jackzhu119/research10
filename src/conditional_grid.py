@@ -92,6 +92,8 @@ def analyze(g):
     if (PREV/(g+'_scores.csv')).exists()and not d.empty:
         keys=['file_hash','trial','stage','budget']
         old=pd.read_csv(PREV/(g+'_scores.csv'))
+        # S406 has only same-session test or within-session hold-one-file fits.
+        old=old[old.stage.isin(['test','leave_file'])]
         v=d.set_index(keys)
         for h in ('eeg','joint','zero_geometry','joint_exact'):
             a=old[old.model==h].set_index(keys)

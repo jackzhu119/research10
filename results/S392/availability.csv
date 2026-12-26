@@ -5,3 +5,9 @@ O,other_session,CBP,18,648,0,0
 O,other_session,SUP,18,648,0,0
 O,test,CBP,17,612,612,612
 O,test,SUP,17,590,590,590
+K,leave_file,AD,5,144,144,144
+K,leave_file,CB,5,144,144,144
+K,other_session,AD,5,144,108,108
+K,other_session,CB,5,144,108,108
+K,test,AD,5,240,240,240
+K,test,CB,5,240,240,240
