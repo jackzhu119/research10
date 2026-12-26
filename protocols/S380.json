@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S380",
+ "date_utc": "2026-12-26",
+ "known": "EPFL Hoffmann et al. 2008, 10.1016/j.jneumeth.2007.03.005, NEMAR nm000231 v1.0.3, upstream file schema in MOABB, 192 archives and 8 participants. No upstream arrays or order scores yet in this analysis. Verify bytewise against NEMAR manifest and provenance. Include all available public native MAT files. Upstream license marked unknown, keep recordings private and publish only aggregate checks and code.",
+ "contrast": "Closest independent test of the single flashing household device paradigm. Six stimuli, expected random order. Recover original target ID separately from schedule via native cue field and validate counts. Preserve all parseable trials in coverage. Report first emitted ID rule, first one-hot mask complement, second and third pass, all in subject blocks, shifts against participant-specific priors. If a release provides no independent cue, use target status only for scoring and separate conditional consistency checks. Distinguish familiar fixed script cues, replay, and direct structural position. Examine whether counts alone identify target.",
+ "eeg": "If valid use initial sessions as calibration and later as testing. Native 6-way choice. Compare fixed complete passes and all genuinely usable events, plus anonymous EEG and explicit schedule, cross-fitted joint, order symmetrization, frozen first-position method and waveform reassembly. Empirically quantify missingness, no tuning on test. Distinguish a negative control from a replication."
+}
