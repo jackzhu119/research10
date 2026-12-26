@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S293a-physical-correction",
+ "date_utc":"2026-12-26",
+ "exposure":"All native physical streams inventoried. Trigger counts checked against target flags for assignment consistency. 009-2014 shortest interval between target flashes is three or four steps, never two. Sequences seem highly reused. No waveform results. Additional analyses descriptive only.",
+ "correction":"Contrary to a literal all-row/column reading of the 003-2015 guide, two records use 36 unique single-character flashes per cycle and eight use 12. The MOABB implementation already documents this distinction. Keep both categories separately. Use native mat channels 10 and 11 only for physical and outcome checks respectively. Channel map and 256 Hz follow the archived MOABB source for this release. For 009-2014, stimulus IDs called Gr1..Gr12. Use all 66 unordered pairs as a conservative alternative and the nominal 6+6 split consistent with the physical publication and 360/360 target checks.",
+ "extension":"Also record candidate counts using no separation below three steps (two intervening rows), accounting for the observed difference from a literal <500ms rule at 250ms per step. This post-observation diagnostic will not be fed to the signal decoder. Audit actual collision counts, spacing signatures, position and majority-label predictability across people and interfaces. Do not treat repeated scripts as independent draws."
+}
