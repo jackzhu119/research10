@@ -1,0 +1,6 @@
+{
+ "experiment_id": "R10-S382",
+ "date_utc": "2026-12-26",
+ "known": "Independent 2017 Speier et al. PLOS ONE DOI 10.1371/journal.pone.0175382, NEMAR nm000259 v1.1.0 (upstream 10.7910/DVN/PHHHB6). File names, size, MOABB class description known. Prior Huebner, BCI speller results known. No Speier recording inspected. Cohort of ten volunteers, two display variants, copy mode only, no free spelling truth.",
+ "evaluation": "Preserve complete native stimulus identities and physical onset stream without using target/non-target, file ordinal, trial index or filenames as predictors. Reserve masks / target status for labels. For conventional row-column, identify fraction of first emitted groups containing target (a set-valued prediction), first row plus first column full-command accuracy, separately evaluate command script lookup by ordinal across participants and schedule reuse. Keep visible leak versus paired evidence distinct. First two calibration recordings to last per display/person for anonymous EEG and/or position-only and joint. Across-person controls as feasible. Include free mode only in source counts. Check marker degeneracy before interpreting. Negative results count."
+}

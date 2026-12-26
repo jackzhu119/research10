@@ -1,0 +1,8 @@
+{
+ "experiment_id": "R10-S381a",
+ "date_utc": "2026-12-26",
+ "stage": "Metadata correction and prespecification. Before viewing any EDF outcomes.",
+ "correction": "The registry, manual and directory listing establish that K (AD) and M (ADdiff) have adaptive versus CB Test. L has RC, CB and CBCol (ALS), an additional static comparison. Use K and M as paired adaptive contrasts. M's diffuse and K's row-free adaptive optimizers need not produce the same frequency footprint.",
+ "new_primary": "Study O specifically targets surrounding-item suppression in calibration (Frye et al. 2011, manual). Independent positive control. Use all public training and testing records of both sessions irrespective of expected magnitude. Expect possible structural recovery of instructed item in suppression calibration only. Design-based positive, not a newly discovered flaw or a reproduction of first-flash coupling. Compare recovery with standard CB calibration and Test. Calibration is not deployment.",
+ "exposure": "Headers, sizes and documentation only so far. Use indicated character mask channel coordinates, not StimulusType or CurrentTarget, to score: minimize frequency of flashes of physical neighbors of each candidate, comparing to its own and distant frequencies. If masks are annotated only for selected characters or contradictory, retain audit and avoid command claims. First inspect one pilot in each format, then freeze parsed contrasts. First-event hit/lift, count-only, neighborhood, adaptive vs fixed controls. No disease inference."
+}
