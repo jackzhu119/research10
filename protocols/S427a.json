@@ -1,0 +1,6 @@
+{
+ "experiment_id": "R10-S427a",
+ "date_utc": "2026-12-26",
+ "known": "BS has no earlier usable calibration subset in S376. Previously observed 6-group structure and S398 chronology. S427 EP/SP/L initial results, no BS performance for this endpoint.",
+ "amendment": "Explicit supplemental held-person fit for BS using other BS individuals, keeping all passes. Do not call this a personal calibration. Restore the pilot-file flag from discovery in PhysioNet views and report sensitivity when present. Calibration from different participants in the same study may share order policy. Mark pilot sensitivity as retaining fixed fitted heads."
+}
