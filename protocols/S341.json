@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S341",
+ "date_utc":"2026-12-26",
+ "exposure":"S339 one-step data and S340 plan known. New estimand for arbitrary order interactions rather than the fixed additive model. No factorial or position-specific carryover outcome estimates inspected. Standard sampling, randomization weights, factorial contrasts, exchangeability and martingale transforms have prior literature. Do not declare priority.",
+ "question":"For a binary assignment containing exactly m marked positions among n, estimate the causal contrast at a selected subset S of positions through a given response, with arbitrary interaction and history, balancing the assignment changes on later slots unseen by the response. Can the estimator use all such compensating assignments? Give the precise averaged intervention, observability conditions, weights, variance and no-future assumption. Check whether this procedure can identify genuine lag adaptation separately from fixed-composition associations. Extend to multiple categories or distinct labels if justified.",
+ "tests":"Independently enumerate potentials, assignments, ordered anchor sets, interaction contrasts and optimal symmetrization. Include feedback and future dependence falsification, missing anchors, boundary and collinearity cases. Determine if a full nonparametric contrast or a conditional overlap-weighted one is learned. Compare to population regression and conditional comparisons; retain negative outcomes. A separate protocol will precede estimation on recorded responses."
+}

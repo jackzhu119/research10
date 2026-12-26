@@ -1,0 +1,6 @@
+package,label,n,rows,items,sets,orders,unique_items,complete,first,last
+languageR,lexdec,21,1659,79,1,21,21,21,23,185
+languageR,weightRatings,20,1620,81,1,12,20,20,1,81
+languageR,beginningReaders,59,7923,184,59,59,59,0,1,567
+languageR,primingHeid,26,832,40,21,24,26,5,68,346
+mousetrap,KH2017_raw,60,1140,19,1,60,60,60,1,19

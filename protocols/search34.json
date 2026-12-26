@@ -1,0 +1,128 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "i": 0,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"Stroop\" OR \"congruency sequence\") AND TITLE_ABS:(\"contingency\" OR \"expectancy\" OR \"stimulus history\")",
+   "n": 100
+  },
+  {
+   "i": 1,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"permuted block\" OR \"permuted blocks\") AND TITLE_ABS:(\"selection bias\" OR \"predictability\" OR \"sequential assignment\")",
+   "n": 40
+  },
+  {
+   "i": 2,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"micro-randomized\" OR \"microrandomized\") AND TITLE_ABS:(\"centered\" OR \"efficient\" OR \"causal excursion\")",
+   "n": 37
+  },
+  {
+   "i": 3,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"EEG\" OR \"fMRI\" OR \"ERP\") AND TITLE_ABS:(\"without replacement\" OR \"stimulus history\" OR \"sequence confound\") AND TITLE_ABS:(\"design\" OR \"bias\" OR \"prediction\")",
+   "n": 4
+  },
+  {
+   "i": 4,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"Stroop\") AND TITLE_ABS:(\"pseudorandom\" OR \"proportion congruent\" OR \"congruency sequence\") AND TITLE_ABS:(\"trial sequence\" OR \"sampling\" OR \"predictable\" OR \"confound\")",
+   "n": 10
+  },
+  {
+   "i": 5,
+   "engine": "epmc",
+   "term": "DOI:10.1177/0956797620904990",
+   "n": 1
+  },
+  {
+   "i": 6,
+   "engine": "crossref",
+   "term": "fixed balance congruency sequence effects Gratton task contingency confounds randomized sequences sampling without replacement",
+   "n": 30
+  },
+  {
+   "i": 7,
+   "engine": "crossref",
+   "term": "randomization without replacement within trial blocks experimental design response latency bias sequence effects carryover reaction time",
+   "n": 30
+  },
+  {
+   "i": 8,
+   "engine": "crossref",
+   "term": "assignment probabilities constrained randomization probability centered weights time varying treatment effects causal inference treatment history",
+   "n": 30
+  },
+  {
+   "i": 9,
+   "engine": "crossref",
+   "term": "causal inference for time series experiments randomized treatment history effect carryover design based",
+   "n": 30
+  },
+  {
+   "i": 10,
+   "engine": "crossref",
+   "term": "recursive residuals tests constancy regression relationships Brown Durbin Evans orthogonal residuals time series",
+   "n": 30
+  },
+  {
+   "i": 11,
+   "engine": "crossref",
+   "term": "best quadratic unbiased estimator variance components repeated measures experimental designs covariance Rao minimum variance",
+   "n": 30
+  },
+  {
+   "i": 12,
+   "engine": "crossref",
+   "term": "forward orthogonal deviations panel data dynamic transformation generalized least squares Helmert",
+   "n": 30
+  },
+  {
+   "i": 13,
+   "engine": "crossref",
+   "term": "unbiased estimator minors determinants matrix gaussian compound matrices exterior representation polynomial statistics",
+   "n": 30
+  },
+  {
+   "i": 14,
+   "engine": "crossref",
+   "term": "permutation randomized exposure effects negative control lag outcome sequential inverse assignment probabilities",
+   "n": 30
+  },
+  {
+   "i": 15,
+   "engine": "crossref",
+   "term": "micro randomized trials weighted centered least squares treatment orthogonalized estimating equations excursion effects",
+   "n": 30
+  },
+  {
+   "i": 16,
+   "engine": "crossref",
+   "term": "permuted block randomization selection bias next treatment allocation conditional probability imbalance Blackwell Hodges",
+   "n": 30
+  },
+  {
+   "i": 17,
+   "engine": "crossref",
+   "term": "unbiased causal effects of treatment assignments switchback design carryover interference controlled experiments",
+   "n": 30
+  },
+  {
+   "i": 18,
+   "engine": "crossref",
+   "term": "Kieslich Henninger mouse-tracking responses psychological experiments typical atypical open sesame",
+   "n": 30
+  },
+  {
+   "i": 19,
+   "engine": "crossref",
+   "term": "Baayen lexical decision latencies languageR lexdec 79 nouns English experiment word frequency randomization",
+   "n": 30
+  }
+ ],
+ "raw": 612,
+ "unique": 585,
+ "purpose": "Bounded prior-art and documentation search for design-based claims. No guarantee of novelty or complete coverage."
+}

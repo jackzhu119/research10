@@ -1,0 +1,586 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,epmc,"Evidence accumulation modeling of learning, repetition, and control adaptation processes in Stroop and contingency learning",10.31234/osf.io/v2s5y_v1,,2026
+1,0,2,epmc,In search of Perruchet's dissociation between expectancy and control in the flanker task,10.21203/rs.3.rs-10176854/v1,,2026
+2,0,3,epmc,Face expectancy cues differentially modulate conflict processing driven by emotional incongruence: an EEG study.,10.1038/s41598-025-34447-9,PMC12864925,2026
+3,0,4,epmc,Conflict adaptation in a confound-minimized face-word Stroop task: exploring the potential settings of an fMRI-related experiment.,10.3389/fpsyg.2026.1794231,PMC13311132,2026
+4,0,5,epmc,Probing Monetary Gain and Loss as Affective Signals for Adaptive Control,10.31234/osf.io/byctf_v1,,2026
+5,0,6,epmc,Face expectancy cues differentially modulate conflict processing driven by emotional incongruence: An EEG study,10.21203/rs.3.rs-7440652/v1,,2025
+6,0,7,epmc,Conflict adaptation in a confound-minimized face-word Stroop task: Exploration of parameter space for studying neural mechanisms,10.31234/osf.io/qm68c_v1,,2026
+7,0,8,epmc,Spatiotemporal dynamics of mouse tracking reveal general and selective control mechanisms of the congruency sequence effect in Simon tasks.,10.1016/j.cognition.2025.106259,,2025
+8,0,9,epmc,Proactive control adaptation in Stroop tasks reflects adjustments in the strength of distractor suppression.,10.1037/xlm0001520,,2026
+9,0,10,epmc,Waves of control: An ER(S)P study to explore the neural dynamics of proactive and reactive stability.,10.1016/j.cortex.2026.09.004,,2026
+10,0,11,epmc,Proactive control adaptation in Stroop tasks reflects adjustments in the strength of distractor suppression,10.31234/osf.io/zxm9t_v2,,2025
+11,0,12,epmc,An examination of how reward associations facilitate and impair Stroop performance.,10.1007/s00426-025-02135-y,,2025
+12,0,13,epmc,An examination of how reward associations facilitate and impair Stroop performance,10.31234/osf.io/36gp7_v2,,2025
+13,0,14,epmc,Both congruent and incongruent trials drive the congruency sequence effect: Novel support for an episodic retrieval view of adaptive control in the prime-probe task.,10.1037/xlm0001349,,2025
+14,0,15,epmc,Predictive stability code: Trial-by-trial conflict expectations tune task representations via proactive and reactive spatio-temporo-spectral dynamics,10.64898/2026.09.20.752953,,2026
+15,0,16,epmc,Disentangling task conflict and information conflict in the Stroop task.,10.1016/j.concog.2025.103820,,2025
+16,0,17,epmc,Cognitive control controls the effect of irrelevant stimulus-response learning.,10.3758/s13414-024-02860-3,,2024
+17,0,18,epmc,Proactive control adaptation in Stroop tasks reflects adjustments in the strength of distractor suppression,10.31234/osf.io/zxm9t,,2024
+18,0,19,epmc,Proactive control adaptation in Stroop tasks reflects adjustments in the strength of distractor suppression,10.31234/osf.io/zxm9t_v1,,2024
+19,0,20,epmc,A thin line between conflict and reaction time effects on EEG and fMRI brain signals.,10.1162/imag_a_00161,PMC12247625,2024
+20,0,21,epmc,Electrophysiological evidence for flexible adjustments in cognitive control depending on feedback's contingency.,10.1016/j.biopsycho.2025.109059,,2025
+21,0,22,epmc,The Cost of Regulating Effort: Reward and Difficulty Cues With Longer Prediction Horizons Have a Stronger Impact on Performance.,10.5334/joc.415,PMC11720864,2025
+22,0,23,epmc,Conflict-monitoring theory in overtime: Is temporal learning a viable explanation for the congruency sequence effect?,10.1037/xhp0000996,,2022
+23,0,24,epmc,Proactive control affects task conflict beyond contingency learning.,10.1177/17470218231210533,,2025
+24,0,25,epmc,Multiple expectancies underlie the congruency sequence effect in confound-minimized tasks.,10.1016/j.actpsy.2019.102869,,2019
+25,0,26,epmc,Accounting for Proportion Congruency Effects in the Stroop Task in a Confounded Setup: Retrieval of Stimulus-Response Episodes Explains it All.,10.5334/joc.232,PMC9400611,2022
+26,0,27,epmc,Multiple expectancies underlie the congruency sequence effect in confound-minimized tasks,10.31234/osf.io/59tpr,,2019
+27,0,28,epmc,"Executive functions modulate conditioned fear extinction and reinstatement: The differential roles of shifting, updating, and inhibition.",10.1016/j.ijchp.2025.100581,PMC12136828,2025
+28,0,29,epmc,"Effects of Short-Term Low- and High-Dose New Zealand Blackcurrant Supplementation on Exercise and Cognitive Performance in Resistance-Trained Adults: A Randomized, Double-Blind, Placebo-Controlled Crossover Study.",10.3390/nu18121929,,2026
+29,0,30,epmc,The neural dynamics of conflict adaptation induced by conflict observation: Evidence from univariate and multivariate analysis.,10.1016/j.ijpsycho.2024.112324,,2024
+30,0,31,epmc,The role of contingency and correlation in the Stroop task.,10.1177/17470218211032548,,2021
+31,0,32,epmc,Mental Health and Cognitive Performance Among Older People Living with HIV in Georgia.,10.18865/ethndis-2024-17,PMC12080747,2025
+32,0,33,epmc,Resistance Training Improves Cognitive Function and Depression Without Changing BDNF Levels in People Living with HIV: a Randomized Controlled Clinical Trial.,10.1007/s10461-025-04824-6,,2025
+33,0,34,epmc,Contingency learning on the proportional congruency effect of the Stroop task is manifest in deviant processing.,10.1097/wnr.0000000000001991,,2024
+34,0,35,epmc,A thin line between conflict and reaction time effects on EEG and fMRI brain signals,10.1101/2023.02.14.528515,,2023
+35,0,36,epmc,Cognitive control adjustments are dependent on the level of conflict.,10.1038/s41598-024-53090-4,PMC10850143,2024
+36,0,37,epmc,"Cognitive tasks, anatomical MRI, and functional MRI data evaluating the construct of self-regulation.",10.1038/s41597-024-03636-y,PMC11271451,2024
+37,0,38,epmc,An examination of how reward associations facilitate and impair Stroop performance,10.31234/osf.io/36gp7,,2022
+38,0,39,epmc,An examination of how reward associations facilitate and impair Stroop performance,10.31234/osf.io/36gp7_v1,,2022
+39,0,40,epmc,Cross-task congruency sequence effect without the contribution of multiple expectancy.,10.1016/j.actpsy.2021.103268,,2021
+40,0,41,epmc,The cost of regulating effort: Reward and difficulty cues with longer prediction horizons have a stronger impact on performance,10.31234/osf.io/mvy63,,2023
+41,0,42,epmc,Cognitive control adjustments are dependent on the level of conflict: A replication of Zhang et al. (2021) (PREPRINT),10.31234/osf.io/9hcws,,2023
+42,0,43,epmc,Parsing the contributions of negative affect vs. aversive motivation to cognitive control: an experimental investigation.,10.3389/fnbeh.2023.1209824,PMC10543231,2023
+43,0,44,epmc,Interactive modulations between congruency sequence effects and validity sequence effects.,10.1007/s00426-021-01612-4,,2022
+44,0,45,epmc,Target-response contingency learning is not modulated by cognitive control demands,10.31234/osf.io/z5ngw,,2021
+45,0,46,epmc,Congruency sequence effects without feature integration or contingency learning confounds.,10.1371/journal.pone.0102337,PMC4096924,2014
+46,0,47,epmc,"Proportion of conflict, contingency learning, and recency effects in a Stroop task.",10.1177/17470218211056813,,2022
+47,0,48,epmc,"From proactive to reactive control, and back: Electrophysiological evidence for flexible adjustments in cognitive control",10.22541/au.171900385.58245771/v1,,2024
+48,0,49,epmc,Robust evidence for proactive conflict adaptation in the proportion-congruent paradigm.,10.1037/xlm0001144,,2023
+49,0,50,epmc,"Adjustments of selective attention to response conflict - controlling for perceptual conflict, target-distractor identity, and congruency level sequence pertaining to the congruency sequence effect.",10.3758/s13414-021-02294-1,PMC8302554,2021
+50,0,51,epmc,Does incidental sequence learning allow us to better manage upcoming conflicting events?,10.1007/s00426-019-01201-6,,2020
+51,0,52,epmc,"Cognitive tasks, anatomical MRI, and functional MRI data evaluating the construct of self-regulation",10.1101/2023.09.27.559869,,2023
+52,0,53,epmc,Item-specific control of attention in the Stroop task: Contingency learning is not the whole story in the item-specific proportion-congruent effect.,10.3758/s13421-019-00980-y,,2020
+53,0,54,epmc,Observation of conflict triggers conflict adaptation.,10.1037/cep0000335,,2024
+54,0,55,epmc,Conflict adaptation in patients diagnosed with schizophrenia.,10.1016/j.psychres.2017.07.079,,2017
+55,0,56,epmc,The congruency sequence effect 3.0: a critical test of conflict adaptation.,10.1371/journal.pone.0110462,PMC4207697,2014
+56,0,57,epmc,Working memory load dissociates contingency learning and item-specific proportion-congruent effects.,10.1037/xlm0000934,,2020
+57,0,58,epmc,What is cued by faces in the face-based context-specific proportion congruent manipulation?,10.3758/s13414-022-02447-w,,2022
+58,0,59,epmc,Attentional Reorientation and Inhibition Adjustment in a Verbal Stroop Task: A Lifespan Approach to Interference and Sequential Congruency Effect.,10.3389/fpsyg.2019.02028,PMC6743350,2019
+59,0,60,epmc,Correction to: Item-specific control of attention in the Stroop task: Contingency learning is not the whole story in the item-specific proportion-congruent effect.,10.3758/s13421-020-01020-w,,2020
+60,0,61,epmc,Working memory capacity modulates expectancy-based strategic processing: Behavioral and electrophysiological evidence.,10.1016/j.biopsycho.2021.108023,,2021
+61,0,62,epmc,Congruency sequence effects and previous response times: conflict adaptation or temporal learning?,10.1007/s00426-015-0681-x,,2016
+62,0,63,epmc,The hot-hand fallacy in cognitive control: repetition expectancy modulates the congruency sequence effect.,10.3758/s13423-013-0390-7,,2013
+63,0,64,epmc,Machine-based learning of multidimensional data in bipolar disorder - pilot results.,10.1111/bdi.13426,,2024
+64,0,65,epmc,"Going, going, gone? Proactive control prevents the congruency sequence effect from rapid decay.",10.1007/s00426-013-0498-4,,2014
+65,0,66,epmc,Effects of combined cognitive and resistance training on physical and cognitive performance and psychosocial well-being of older adults ≥65: study protocol for a randomised controlled trial.,10.1136/bmjopen-2023-082192,PMC11033638,2024
+66,0,67,epmc,Event-related potential indices of congruency sequence effects without feature integration or contingency learning confounds.,10.1111/psyp.12625,,2016
+67,0,68,epmc,Reappraising cognitive control: normal reactive adjustments following conflict processing are abolished by proactive emotion regulation.,10.1007/s00426-018-1099-z,,2019
+68,0,69,epmc,"Contingency and congruency switch in the congruency sequence effect: a reply to Blais, Stefanidi, and Brewer (2014).",10.3389/fpsyg.2014.01405,PMC4260488,2014
+69,0,70,epmc,Expectancy-Based Strategic Processes Are Influenced by Spatial Working Memory Load and Individual Differences in Working Memory Capacity.,10.3389/fpsyg.2018.01239,PMC6057434,2018
+70,0,71,epmc,Congruency sequence effect without feature integration and contingency learning.,10.1016/j.actpsy.2014.03.004,,2014
+71,0,72,epmc,When awareness gets in the way: Reactivation aversion effects resolve the generality/specificity paradox in sensorimotor interference tasks.,10.1037/xge0000755,,2020
+72,0,73,epmc,"Contingency learning is not affected by conflict experience: Evidence from a task conflict-free, item-specific Stroop paradigm.",10.1016/j.actpsy.2015.12.009,,2016
+73,0,74,epmc,Slowed Processing Speed Disrupts Patient Expectancy in Late Life Depression.,10.1016/j.jagp.2020.11.001,PMC8099936,2021
+74,0,75,epmc,The art of getting things done: Training affective shifting improves intention enactment.,10.1037/emo0001128,,2023
+75,0,76,epmc,The heterogeneous world of congruency sequence effects: an update.,10.3389/fpsyg.2014.01001,PMC4158803,2014
+76,0,77,epmc,The neural mechanisms underlying effort process modulated by efficacy.,10.1016/j.neuropsychologia.2022.108314,,2022
+77,0,78,epmc,Engagement in a structured physical activity program and its effects upon health-related quality of life in elderly women: An observational study.,10.3389/fpsyg.2023.1135433,PMC10075252,2023
+78,0,79,epmc,Determinants of congruency sequence effects without learning and memory confounds.,10.1037/a0037454,,2014
+79,0,80,epmc,Disentangling Genuine Semantic Stroop Effects in Reading from Contingency Effects: On the Need for Two Neutral Baselines.,10.3389/fpsyg.2016.00386,PMC4794500,2016
+80,0,81,epmc,The Influence of Working Memory Load on Expectancy-Based Strategic Processes in the Stroop-Priming Task.,10.3389/fpsyg.2017.00129,PMC5285375,2017
+81,0,82,epmc,Context-specific proportion congruent effects: Compound-cue contingency learning in disguise.,10.1177/1747021818787155,,2019
+82,0,83,epmc,The impact of expectancy on cognitive performance during alcohol hangover.,10.1186/s13104-018-3827-2,PMC6193303,2018
+83,0,84,epmc,Functional neural changes following behavioral therapies and disulfiram for cocaine dependence.,10.1037/adb0000298,PMC5548432,2017
+84,0,85,epmc,"Proactive control in the Stroop task: A conflict-frequency manipulation free of item-specific, contingency-learning, and color-word correlation confounds.",10.1037/xlm0000820,,2021
+85,0,86,epmc,Adaptation to conflict frequency without contingency and temporal learning: Evidence from the picture-word interference task.,10.1037/xhp0000656,,2019
+86,0,87,epmc,Situation selection and cognitive conflict: explicit knowledge is necessary for conflict avoidance.,10.1080/02699931.2020.1736006,,2020
+87,0,88,epmc,Evaluating the learning of stimulus-control associations through incidental memory of reinforcement events.,10.1037/xlm0001058,PMC8758512,2021
+88,0,89,epmc,"Behavioral, Physiological and EEG Activities Associated with Conditioned Fear as Sensors for Fear and Anxiety.",10.3390/s20236751,PMC7728331,2020
+89,0,90,epmc,"The Parallel Episodic Processing (PEP) model 2.0: A single computational model of stimulus-response binding, contingency learning, power curves, and mixing costs.",10.1016/j.cogpsych.2016.10.004,,2016
+90,0,91,epmc,Context-Specific Proportion Congruency Effects: An Episodic Learning Account and Computational Model.,10.3389/fpsyg.2016.01806,PMC5110540,2016
+91,0,92,epmc,Expectancy effects during response selection modulate attentional selection and inhibitory control networks.,10.1016/j.bbr.2014.08.006,,2014
+92,0,93,epmc,Surgery versus intervention in congenital heart disease as a risk factor for executive dysfunction: a case control study,10.21203/rs.3.rs-871738/v1,,2021
+93,0,94,epmc,Cognitive Decline and Retirement: Findings From the Canadian Longitudinal Study on Aging,,PMC8969429,2021
+94,0,95,epmc,Repetition or alternation of context influences sequential congruency effect depending on the presence of contingency.,10.1007/s00426-016-0751-8,,2017
+95,0,96,epmc,The altered early components and the decisive later process underlying attention bias modification in social anxiety: evidence from event-related potentials.,10.1093/scan/nsz098,PMC7137723,2019
+96,0,97,epmc,"The interactive effects of listwide control, item-based control, and working memory capacity on Stroop performance.",10.1037/a0023437,,2011
+97,0,98,epmc,Evaluating the learning of stimulus-control associations through incidental memory of reinforcement events,10.31234/osf.io/cdpxh,,2020
+98,0,99,epmc,Motivational and cognitive determinants of control during conflict processing.,10.1080/02699931.2013.870134,,2014
+99,0,100,epmc,Focusing on task conflict in the Stroop effect.,10.1007/s00426-016-0832-8,,2018
+100,1,1,epmc,Reducing selection bias risk to enhance RCT validity: sandwich mixed randomization outperforms permuted block design.,10.1186/s12874-026-02877-2,PMC13344029,2026
+101,1,2,epmc,Understanding an impact of patient enrollment pattern on predictability of central (unstratified) randomization in a multi-center clinical trial.,10.1002/sim.10117,,2024
+102,1,3,epmc,Assessing allocation bias in stratified clinical trials with multi-component endpoints evaluated using the stratified Wei-Lachin test.,10.1371/journal.pone.0341039,PMC12904587,2026
+103,1,4,epmc,"Rapid, effective, and affordable randomisation for emergency neonatal research in a low-resource setting: a feasibility randomised controlled trial.",10.1186/s12874-026-02765-9,PMC12888521,2026
+104,1,5,epmc,Replacing permuted block design with big stick design in stratified randomization.,10.1016/j.cct.2021.106450,,2021
+105,1,6,epmc,Steady-state statistical properties and implementation of randomization designs with maximum tolerated imbalance restriction for two-arm equal allocation clinical trials.,10.1002/sim.10013,PMC10925840,2024
+106,1,7,epmc,"Impact of minimal sufficient balance, minimization, and stratified permuted blocks on bias and power in the estimation of treatment effect in sequential clinical trials with a binary endpoint.",10.1177/09622802211055856,PMC9026574,2022
+107,1,8,epmc,Robot-assisted versus navigated spinal fusion surgery: a comparative multicenter study on transpedicular screw placement accuracy and patient outcomes.,10.1007/s10143-025-03674-z,,2025
+108,1,9,epmc,Failure to look beyond blocks is a mistake.,10.3414/me15-04-0002,,2015
+109,1,10,epmc,Comparing MTI randomization procedures to blocked randomization.,10.1002/sim.6637,,2016
+110,1,11,epmc,Dealing with Possible Baseline Inequalities Between Experimental Groups - The Case of Motor Learning.,10.1080/00222895.2019.1649996,,2020
+111,1,12,epmc,Merged block randomisation: A novel randomisation procedure for small clinical trials.,10.1177/1740774519827957,,2019
+112,1,13,epmc,The impact of selection bias in randomized multi-arm parallel group clinical trials.,10.1371/journal.pone.0192065,PMC5792025,2018
+113,1,14,epmc,"RRApp, a robust randomization app, for clinical and translational research.",10.1017/cts.2017.310,PMC5915802,2017
+114,1,15,epmc,Wide brick tunnel randomization - an unequal allocation procedure that limits the imbalance in treatment totals.,10.1002/sim.6051,,2014
+115,1,16,epmc,Inference for blocked randomization under a selection bias model.,10.1111/biom.12334,,2015
+116,1,17,epmc,A simplified formula for quantification of the probability of deterministic assignments in permuted block randomization.,10.1016/j.jspi.2010.06.023,PMC2968741,2011
+117,1,18,epmc,Risk of selection bias in randomised trials.,10.1186/s13063-015-0920-x,PMC4566301,2015
+118,1,19,epmc,"Randomization, permuted blocks, masking, allocation concealment, and selection bias in the Tobacco Quit Line Study.",10.1016/j.cct.2010.02.004,,2010
+119,1,20,epmc,Use of randomisation in clinical trials: a survey of UK practice.,10.1186/1745-6215-13-198,PMC3522058,2012
+120,1,21,epmc,A relevant question for site balanced studies relates to the comparative predictability of minimization to the alternative of permuted blocks.,10.1016/j.cct.2010.07.013,,2010
+121,1,22,epmc,Influence of selection bias on the test decision. A simulation study.,10.3414/me11-01-0043,,2012
+122,1,23,epmc,The impact of selection bias on test decisions in randomized clinical trials.,10.1002/sim.4279,,2011
+123,1,24,epmc,Mass weighted urn design--A new randomization algorithm for unequal allocations.,10.1016/j.cct.2015.06.008,PMC4522356,2015
+124,1,25,epmc,Minimizing imbalances on patient characteristics between treatment groups in randomized trials using classification tree analysis.,10.1111/jep.12792,,2017
+125,1,26,epmc,Generalization of Wei's urn design to unequal allocations in sequential clinical trials.,10.1016/j.conctc.2015.12.007,PMC4747061,2016
+126,1,27,epmc,Choosing a covariate-adaptive randomization procedure in practice.,10.1080/10543406.2017.1289944,,2017
+127,1,28,epmc,"Studies with group treatments required special power calculations, allocation methods, and statistical analyses.",10.1016/j.jclinepi.2011.05.007,,2012
+128,1,29,epmc,Chronological bias in randomized clinical trials arising from different types of unobserved time trends.,10.3414/me14-01-0048,,2014
+129,1,30,epmc,Preserving the allocation ratio at every allocation with biased coin randomization and minimization in studies with unequal allocation.,10.1002/sim.4447,,2012
+130,1,31,epmc,Evaluating the efficacy and safety of human anti-SARS-CoV-2 convalescent plasma in severely ill adults with COVID-19: A structured summary of a study protocol for a randomized controlled trial.,10.1186/s13063-020-04422-y,PMC7276974,2020
+131,1,32,epmc,"Azithromycin for prevention of exacerbations in non-cystic fibrosis bronchiectasis (EMBRACE): a randomised, double-blind, placebo-controlled trial.",10.1016/s0140-6736(12)60953-2,,2012
+132,1,33,epmc,Unequal group sizes in randomised trials: guarding against guessing.,10.1016/s0140-6736(02)08029-7,,2002
+133,1,34,epmc,Generic-to-generic lamotrigine switches in people with epilepsy: the randomised controlled EQUIGEN trial.,10.1016/s1474-4422(16)00014-4,,2016
+134,1,35,epmc,Properties of permuted-block randomization in clinical trials.,10.1016/0197-2456(88)90047-5,,1988
+135,1,36,epmc,"Restrictive versus liberal blood transfusion for acute upper gastrointestinal bleeding (TRIGGER): a pragmatic, open-label, cluster randomised feasibility trial.",10.1016/s0140-6736(14)61999-1,,2015
+136,1,37,epmc,Statistical properties of randomization in clinical trials.,10.1016/0197-2456(88)90045-1,,1988
+137,1,38,epmc,Dynamic balanced randomization for clinical trials.,10.1002/sim.4780122410,,1993
+138,1,39,epmc,"Coping with an embarrassment of riches. How stroke centers may participate in multiple, concurrent clinical stroke trials.",10.1161/01.str.26.7.1289,,1995
+139,1,40,epmc,Sequential treatment assignment with balancing for prognostic factors in the controlled clinical trial.,10.2307/2529712,,1975
+140,2,1,epmc,A meta-learning method for estimation of causal excursion effects to assess time-varying moderation.,10.1093/biomtc/ujaf129,,2025
+141,2,2,epmc,Distal causal excursion effects: modeling long-term effects of time-varying treatments in micro-randomized trials.,10.1093/biomtc/ujaf134,,2025
+142,2,3,epmc,Optimizing Engagement with Digital Mental Health Resources Among Sexual and Gender Minority Users: Protocol for a Series of Microrandomized Trials.,10.2196/97126,PMC13318396,2026
+143,2,4,epmc,Estimating causal effects for binary outcomes using per-decision inverse probability weighting.,10.1093/biostatistics/kxae025,,2025
+144,2,5,epmc,Testing Person-Specific Forecasts as Decision Rules in a Just-in-Time Adaptive Intervention for Rumination: Micro-randomized Trial,10.31234/bpwp8,,2026
+145,2,6,epmc,Testing Person-Specific Forecasts as Decision Rules in a Just-in-Time Adaptive Intervention for Rumination: Micro-randomized Trial,10.31234/bpwp8_v1,,2026
+146,2,7,epmc,Data integration methods for micro-randomized trials.,10.1093/biomtc/ujaf002,PMC12444755,2025
+147,2,8,epmc,Incorporating nonparametric methods for estimating causal excursion effects in mobile health with zero-inflated count outcomes.,10.1093/biomtc/ujae054,,2024
+148,2,9,epmc,The microrandomized trial for developing digital interventions: Experimental design and data analysis considerations.,10.1037/met0000283,PMC9276848,2022
+149,2,10,epmc,Personalizing digital mental health: a micro-randomized trial analysis of cognitive behavioral therapy/dialectical behavioral therapy text messages to improve mood.,10.1093/jamiaopen/ooag156,PMC13659918,2026
+150,2,11,epmc,Impact of Push Notifications on Physical Activity and Sodium Intake Among Patients with Hypertension: Microrandomized Trial of a Just-in-Time Adaptive Intervention.,10.2196/78218,PMC12779098,2026
+151,2,12,epmc,Effectiveness of Smartphone-Based Dyadic Interventions to Increase Physical Activity in Romantic Couples: Microrandomized Trial.,10.2196/67136,PMC12892032,2026
+152,2,13,epmc,Dynamic Structural Equation Modeling: A Tutorial Using Stan,10.31234/osf.io/qw547_v1,,2026
+153,2,14,epmc,A bibliometric analysis of research on the application of just-in-time adaptive interventions in mental health.,10.1097/md.0000000000050540,PMC13549630,2026
+154,2,15,epmc,Incorporating Auxiliary Variables to Improve the Efficiency of Time-Varying Treatment Effect Estimation.,10.1080/01621459.2025.2516197,PMC12807526,2025
+155,2,16,epmc,ASSESSING TIME-VARYING CAUSAL EFFECT MODERATION IN THE PRESENCE OF CLUSTER-LEVEL TREATMENT EFFECT HETEROGENEITY AND INTERFERENCE.,10.1093/biomet/asac065,PMC10501736,2023
+156,2,17,epmc,Regression-Based Causal Inference for Person-Specific Effects in Within-Subject Randomization Designs,10.21203/rs.3.rs-11390517/v1,,2026
+157,2,18,epmc,Momentary mindfulness versus distraction coping messages to reduce cannabis craving among young adults: A microrandomized trial.,10.1037/adb0001029,PMC11875986,2025
+158,2,19,epmc,Rapid Innovation of Precision Psychiatry Interventions Using Dynamical Systems Modeling and Ecological Quasi-Experiments: Protocol for a Proof-of-Concept Study on Eating Disorders.,10.2196/104849,,2026
+159,2,20,epmc,Sample size considerations for micro-randomized trials with binary proximal outcomes.,10.1002/sim.9748,PMC10314739,2023
+160,2,21,epmc,"Auditing psychological inferences about memory from adaptive learning logs: Cognitive-model recovery, policy logging, and randomized validation",10.31234/osf.io/ky4az_v1,,2026
+161,2,22,epmc,"Engagement-Supportive Mechanisms in Stress-Focused Digital Mental Health Interventions With Adaptive, Conversational, and Context-Aware Systems: Narrative Review.",10.2196/90855,PMC13726798,2026
+162,2,23,epmc,Estimating time-varying causal excursion effect in mobile health with binary outcomes.,10.1093/biomet/asaa070,PMC8494142,2021
+163,2,24,epmc,Microrandomized Trial Design for Evaluating Just-in-Time Adaptive Interventions Through Mobile Health Technologies for Cardiovascular Disease.,10.1161/circoutcomes.120.006760,PMC8887814,2021
+164,2,25,epmc,Mobile Acceptance and Commitment Therapy With Distressed First-Generation College Students: Microrandomized Trial.,10.2196/43065,PMC10227702,2023
+165,2,26,epmc,Health-Promoting Effects and Everyday Experiences With a Mental Health App Using Ecological Momentary Assessments and AI-Based Ecological Momentary Interventions Among Young People: Qualitative Interview and Focus Group Study.,10.2196/65106,PMC12076033,2025
+166,2,27,epmc,Text Messages to Promote Physical Activity in Patients With Cardiovascular Disease: A Micro-Randomized Trial of a Just-In-Time Adaptive Intervention.,10.1161/circoutcomes.123.010731,PMC11251861,2024
+167,2,28,epmc,Evaluating and Optimizing Just-in-Time Adaptive Interventions in a Digital Mental Health Intervention (Wysa for Chronic Pain) for Middle-Aged and Older Adults With Chronic Pain: Protocol for a Series of Randomized Trials.,10.2196/77532,PMC12489412,2025
+168,2,29,epmc,A Text Messaging Intervention for Priming the Affective Rewards of Exercise in Adults: Protocol for a Microrandomized Trial.,10.2196/46560,PMC10504629,2023
+169,2,30,epmc,Determining Timing Effects of Microrandomized Trials Using Intensive Longitudinal Data and the Differential Time-Varying Effect Model,10.31234/osf.io/bt93s,,2020
+170,2,31,epmc,A Gambling Just-In-Time Adaptive Intervention (GamblingLess: In-The-Moment): Protocol for a Microrandomized Trial.,10.2196/38958,PMC9449828,2022
+171,2,32,epmc,The Dosing of Mobile-Based Just-in-Time Adaptive Self-Management Prompts for Caregivers: Preliminary Findings From a Pilot Microrandomized Study.,10.2196/43099,PMC10540022,2023
+172,2,33,epmc,Understanding Adolescent and Young Adult 6-Mercaptopurine Adherence and mHealth Engagement During Cancer Treatment: Protocol for Ecological Momentary Assessment.,10.2196/32789,PMC8571686,2021
+173,2,34,epmc,Theory-Informed Design of a Tailored Strategy for Implementing Household TB Contact Investigation in Uganda.,10.3389/fpubh.2022.837211,PMC8987305,2022
+174,2,35,epmc,Efficacy of Contextually Tailored Suggestions for Physical Activity: A Micro-randomized Optimization Trial of HeartSteps.,10.1093/abm/kay067,PMC6401341,2019
+175,2,36,epmc,Assessing Real-Time Moderation for Developing Adaptive Mobile Health Interventions for Medical Interns: Micro-Randomized Trial.,10.2196/15033,PMC7157494,2020
+176,2,37,epmc,Optimizing an Acceptance and Commitment Therapy Microintervention Via a Mobile App With Two Cohorts: Protocol for Micro-Randomized Trials.,10.2196/17086,PMC7542401,2020
+177,3,1,epmc,Bootstrapping promotes the RSFC-behavior associations: an application of individual cognitive traits prediction,10.1101/800243,,2019
+178,3,2,epmc,Lingering representations of stimulus history at encoding influence recall organization,10.1101/068353,,2016
+179,3,3,epmc,de Bruijn cycles for neural decoding.,10.1016/j.neuroimage.2011.02.005,PMC3104402,2011
+180,3,4,epmc,Parametric classification of multichannel averaged event-related potentials.,10.1109/tbme.2002.800787,,2002
+181,4,1,epmc,"Adaptive control in Stroop, Stroop-like, and Simon task types.",10.1016/j.cogpsych.2026.101828,,2026
+182,4,3,epmc,A diffusion model for the congruency sequence effect.,10.3758/s13423-022-02119-8,,2022
+183,4,4,epmc,Associative priming and conflict differentially affect two processes underlying cognitive control: Evidence from reaching behavior.,10.3758/s13423-019-01576-y,,2019
+184,4,5,epmc,"Reduced flexibility of cognitive control: reactive, but not proactive control, underpins the congruency sequence effect.",10.1007/s00426-021-01505-6,,2022
+185,4,7,epmc,Evidence against conflict monitoring and adaptation: An updated review.,10.3758/s13423-018-1520-z,,2019
+186,4,10,epmc,Removing the influence of feature repetitions on the congruency sequence effect: why regressing out confounds from a nested design will often fall short.,10.1037/a0038073,,2014
+187,5,1,epmc,Strong Effort Manipulations Reduce Response Caution: A Preregistered Reinvention of the Ego-Depletion Paradigm.,10.1177/0956797620904990,PMC7238509,2020
+188,6,3,crossref,"Registered Replication Report of Weissman, D. H., Jiang, J., &amp; Egner, T. (2014). Determinants of congruency sequence effects without learning and memory confounds",10.31219/osf.io/fd6k8,,2020
+189,6,5,crossref,Changes in aperiodic (1/ f slope) activity during a picture-word interference task: Effects of congruency and sequence manipulations,10.64898/2025.12.19.695375,,2025
+190,6,7,crossref,Changes in Aperiodic (1/ f Slope) Activity During a Picture‐Word Interference Task: Effects of Congruency and Sequence Manipulations,10.1111/psyp.70376,,2026
+191,6,9,crossref,"Registered Replication Report of Weissman, D. H., Jiang, J., & Egner, T. (2014). Determinants of congruency sequence effects without learning and memory confounds",10.3758/s13414-020-02021-2,,2020
+192,6,11,crossref,Additive Effects of Item-Specific and Congruency Sequence Effects in the Vocal Stroop Task,10.3389/fpsyg.2019.00860,,2019
+193,6,12,crossref,Conflict Background Triggered Congruency Sequence Effects in Graphic Judgment Task,10.1371/journal.pone.0054780,,2013
+194,6,14,crossref,The role of task-relevant and task-irrelevant information in congruency sequence effects: Applying the diffusion model for conflict tasks,10.1016/j.cogpsych.2022.101528,,2023
+195,6,15,crossref,Target-Response Associations Can Produce Response-Congruency Effects Without Task-Switching Costs,10.3389/fpsyg.2019.00040,,2019
+196,6,16,crossref,Comparison of randomized branch sampling with and without replacement at the first stage,10.14214/sf.384,,2005
+197,6,17,crossref,Sampling without Replacement,10.1002/0471667196.ess2338,,2004
+198,6,18,crossref,Sampling without replacement with probabilities proportional to size.,10.22215/etd/1961-00201,,None
+199,6,19,crossref,Sampling Without Replacement,10.1002/9781118445112.stat00737,,2014
+200,6,20,crossref,Sampling Without Replacement,10.1002/0471667196.ess2338.pub2,,2005
+201,6,21,crossref,Sampling Without Replacement,10.4135/9781412963947.n516,,2008
+202,6,22,crossref,Interacting congruency effects in the hybrid Stroop–Simon task prevent conclusions regarding the domain specificity or generality of the congruency sequence effect.,10.1037/xlm0000769,,2020
+203,6,23,crossref,"Congruency sequence effects are driven by previous-trial congruency, not previous-trial response conflict",10.3389/fpsyg.2013.00587,,2013
+204,6,24,crossref,Isolating a Mediated Route for Response Congruency Effects in Task Switching,10.1037/e528942014-013,,2014
+205,6,25,crossref,Supplemental Material for An Evaluation of Fixed and Randomized Price Sequence on the Alcohol Purchase Task,10.1037/pha0000421.supp,,2020
+206,6,26,crossref,Contributions to the theory of unequal probability sampling without replacement,10.31274/rtd-180815-2231,,None
+207,6,27,crossref,wrswoR: Weighted Random Sampling without Replacement,10.32614/cran.package.wrswor,,2016
+208,6,28,crossref,Sampling without Replacement,10.1201/b11493-5,,2018
+209,6,29,crossref,Sampling With (or Without) Replacement,10.4135/9781412983907.n1738,,2005
+210,6,30,crossref,Sampling With and Without Replacement,10.1002/0470011815.b2a16065,,2005
+211,7,1,crossref,Trial-to-trial Carryover Effects on Spatial Attentional Bias,10.31234/osf.io/3b8hx,,2019
+212,7,2,crossref,Trial-to-trial carryover effects on spatial attentional bias,10.1016/j.actpsy.2019.04.006,,2019
+213,7,3,crossref,Within-Subjects Designs Randomization,10.4135/9781452270012.n3,,2012
+214,7,4,crossref,"Reaction time as a function of perceptual bias, response bias, and stimulus discriminability.",10.1037/h0029788,,1970
+215,7,5,crossref,Sequential Construction of an Experimental Design from an I.I.D. Sequence of Experiments without Replacement,10.1007/978-1-4757-3419-5_11,,2001
+216,7,6,crossref,The latency operating characteristic: I. Effects of stimulus probability on choice reaction time.,10.1037/h0032360,,1972
+217,7,7,crossref,The latency operating characteristic: II. Effects of visual stimulus intensity on choice reaction time.,10.1037/h0032465,,1972
+218,7,8,crossref,Do Carryover Effects Influence Attentional Bias to Threat in the Dot-Probe Task?,10.36850/e9,,2022
+219,7,9,crossref,"Response to Correspondence Regarding the Article by Pirilä, S. et al (2025), “A Randomized Controlled Trial With Female Teachers: Are There Differences Between and Within the Outcomes in Voice Therapy Groups With and Without Carryover Strategies?”",10.1016/j.jvoice.2025.07.037,,2025
+220,7,10,crossref,Beyond the mean reaction time: Trial-by-trial reaction time reveals the distraction effect on perceptual-motor sequence learning,10.1016/j.cognition.2020.104287,,2020
+221,7,11,crossref,Perceptual versus response bias in discrete choice reaction time.,10.1037/h0029283,,1970
+222,7,12,crossref,Amplification Bias-Free Sequence-Generic Exponential Amplification Reaction,10.1021/acs.analchem.4c05633.s001,,None
+223,7,13,crossref,Amplification Bias-Free Sequence-Generic Exponential Amplification Reaction,10.1021/acs.analchem.4c05633.s002,,None
+224,7,14,crossref,Carryover and Sequence Effects,10.1002/0470013192.bsa070,,2005
+225,7,15,crossref,Sequential response bias in response randomization: A computer simulation.,10.1037/e431582004-001,,1976
+226,7,16,crossref,"Age differences in sensitivity, response bias, and reaction time on a visual discrimination task",10.1080/03610739208253912,,1992
+227,7,17,crossref,Discriminating the effects of triazolam on stimulus and response processing by means of reaction time and P300 latency,10.1007/bf02245575,,1994
+228,7,18,crossref,Bias and Randomization in Clinical Trials: 1980s–2020s–2060s,10.1007/978-3-031-65948-5_1,,2024
+229,7,19,crossref,"Randomization, bias, and blinding",10.1016/b978-0-443-13627-6.00016-0,,2024
+230,7,20,crossref,Retrieval bias and the response relative frequency effect in choice reaction time.,10.1037/h0036320,,1974
+231,7,21,crossref,Randomization without replacement using replacement without losing your place,10.3758/bf03205167,,1978
+232,7,22,crossref,Decisional carryover effects in interval timing: Evidence of a generalized response bias,10.3758/s13414-019-01922-1,,2020
+233,7,23,crossref,Naltrexone blocks the response-latency increasing effects but not the discriminative effects of diazepam in rats,10.1016/0014-2999(83)90400-4,,1983
+234,7,24,crossref,Figure 5. Plots showing how movement bias (top) and vigor (bottom) vary as a function of preparation time and target angle within each preparation time condition in experiment 2 (reaction time task).,10.7554/elife.26713.009,,None
+235,7,25,crossref,Differentiation and response bias in episodic memory: Evidence from reaction time distributions.,10.1037/a0018435,,2010
+236,7,26,crossref,"The effect of response execution on P3 latency, reaction time, and movement time",10.1017/s0048577299980563,,1999
+237,7,27,crossref,The Latency of the Skin Resistance Response and Reaction Time,10.1111/j.1469-8986.1973.tb01102.x,,1973
+238,7,28,crossref,Exploring the Fading Affect Bias Using a Within-Participants Experimental Design,10.4135/9781526475251,,2019
+239,7,29,crossref,"Response Expiration, Accuracy, and Response Time Across Two Time-Limited Immersive VR Quiz Blocks: An Exploratory Within-Subject Comparison",10.3390/electronics15215029,,2026
+240,7,30,crossref,Effects of stimulus and response patterns on choice reaction time.,10.1037/h0033624,,1972
+241,8,1,crossref,Estimation of time-varying treatment effects using marginal structural models dependent on partial treatment history,10.1515/jci-2025-0036,,2026
+242,8,2,crossref,Estimating curvilinear time-varying treatment effects: combining g-estimation of structural nested mean models with time-varying effect models for longitudinal causal inference,10.31234/osf.io/7grc3,,2023
+243,8,3,crossref,Covariate Balancing Inverse Probability Weights for Time-Varying Continuous Interventions,10.1515/jci-2017-0002,,2018
+244,8,4,crossref,Time-Varying Treatment and Confounding,10.1201/9781003484080-29,,2024
+245,8,5,crossref,Posterior predictive treatment assignment methods for causal inference in the context of time-varying treatments,10.1515/em-2019-0024,,2020
+246,8,6,crossref,Estimating curvilinear time-varying treatment effects: Combining g-estimation of structural nested mean models with time-varying effect models for longitudinal causal inference.,10.1037/met0000637,,2026
+247,8,7,crossref,Projecting Fundraising Impact of Diagnostic Criteria Revisions Using Rubin Causal Inference with Time-Varying Treatment Prevalence,10.1109/southeastcon63549.2026.11476710,,2026
+248,8,8,crossref,Unconfounded Treatment Assignment,10.1017/cbo9781139025751.013,,None
+249,8,9,crossref,Estimation of time-varying causal effects with multivariable Mendelian randomization: some cautionary notes,10.1101/2022.03.16.22272492,,2022
+250,8,10,crossref,"Randomization-based, Bayesian inference of causal effects",10.1515/jci-2022-0025,,2023
+251,8,11,crossref,Homogeneous Treatment Effects,10.12987/9780300255881-026,,2021
+252,8,12,crossref,Heterogeneous Treatment Effects,10.12987/9780300255881-029,,2021
+253,8,13,crossref,"Causal Inference with Observational Data in R: Propensity Scores, Inverse Probability Treatment Weighting, and Marginal Structural Models",10.61700/qp1korrfs9hkv469,,2022
+254,8,14,crossref,Enhancing Causal Inference in Functional Data: a Method for Estimating Time-Varying Causal Treatment Effects,10.1007/978-3-031-92383-8_35,,2025
+255,8,15,crossref,Modeling time‐varying exposure using inverse probability of treatment weights,10.1002/bimj.201600223,,2017
+256,8,16,crossref,Forward time-series causal inference based on forest weights and conditional dependence,10.64898/2026.10.02.756132,,2026
+257,8,17,crossref,RI2by2: Randomization Inference for Treatment Effects on a Binary Outcome,10.32614/cran.package.ri2by2,,2014
+258,8,18,crossref,Randomization Inference,10.12987/9780300255881-013,,2021
+259,8,19,crossref,Causal inference in longitudinal studies with time-varying confounding: A Mendelian randomization approach,10.4310/dat.202610133602,,2026
+260,8,20,crossref,Supplemental Material for Randomization to Randomization Probability: Estimating Treatment Effects Under Actual Conditions of Use,10.1037/met0000138.supp,,2017
+261,8,21,crossref,Randomized experiments with J ( > 2 ) treatment arms,10.1201/9781003048794-5,,2026
+262,8,22,crossref,Beyond Random Assignment: Credible Inference of Causal Effects in Dynamic Economies,10.3386/w20978,,2015
+263,8,23,crossref,On randomization-based causal inference for matched-pair factorial designs,10.1016/j.spl.2017.02.007,,2017
+264,8,24,crossref,Estimation of causal effects of a time-varying exposure at multiple time points through Multivariable Mendelian randomization,10.1101/2022.01.04.22268740,,2022
+265,8,25,crossref,Generalized spatiotemporal modeling and causal inference for assessing treatment effects for multiple groups for ordinal outcome.,10.18297/etd/3039,,None
+266,8,26,crossref,Conditional average treatment effect estimation with marginally constrained models,10.1515/jci-2022-0027,,2023
+267,8,27,crossref,Estimation of time-varying causal effects with multivariable Mendelian randomization: the importance of model specification,10.1093/ije/dyae100,,2024
+268,8,28,crossref,"Methods in Causal Inference Part 2: Interaction, Mediation, and Time-Varying Treatments",10.31234/osf.io/vr268,,2024
+269,8,29,crossref,Optimal probability weights for estimating causal effects of time‐varying treatments with marginal structural Cox models,10.1002/sim.8080,,2018
+270,8,30,crossref,Assignment to Treatment Group on the Basis of a Covariate,10.1017/cbo9780511810725.009,,2006
+271,9,2,crossref,Causal Inference in Randomized Experiments,10.1007/978-1-4419-1213-8_2,,2009
+272,9,3,crossref,Randomized Experiments,10.7551/mitpress/14244.003.0006,,2023
+273,9,4,crossref,Causal Inference in Randomized Experiments,10.1007/978-3-030-46405-9_2,,2020
+274,9,5,crossref,3. Causal Inference in Randomized Experiments,10.4159/9780674982697-006,,2017
+275,9,6,crossref,Model-Based Inference for Completely Randomized Experiments,10.1017/cbo9781139025751.009,,None
+276,9,7,crossref,Time-Series Experiments And The Investigation Of Causal Claims,10.1108/978-1-60752-851-720251002,,2008
+277,9,8,crossref,A Class of Unbiased Estimators of the Average Treatment Effect in Randomized Experiments,10.1515/jci-2012-0009,,2013
+278,9,9,crossref,Causal Inference in Time Series,10.1201/9781003028543-6,,2022
+279,9,10,crossref,Neymanian inference in randomized experiments,10.1515/jci-2025-0037,,2026
+280,9,11,crossref,Causal inference and randomized experiments,10.1017/9781139161879.019,,2020
+281,9,12,crossref,Neymanian Repeated Sampling Inference in Completely Randomized Experiments,10.1201/9781003484080-4,,2024
+282,9,13,crossref,Some theoretical foundations for the design and analysis of randomized experiments,10.1515/jci-2023-0067,,2024
+283,9,15,crossref,Causal Inference in Block-Randomized Experiments: Analysis Based on Neyman’s Stochastic Causal Model,10.11648/j.ajtas.20140306.13,,2014
+284,9,16,crossref,Model-based analysis of designed experiments and superpopulation inference,10.1201/9781003048794-9,,2026
+285,9,17,crossref,Stratified Randomized Experiments,10.1017/cbo9781139025751.010,,None
+286,9,18,crossref,Pairwise Randomized Experiments,10.1017/cbo9781139025751.011,,None
+287,9,19,crossref,Completely Randomized Designs with a Single Treatment Factor at Two Levels,10.1201/9781003048794-2,,2026
+288,9,20,crossref,Future Prediction of Regional City based on Causal Inference using Time-series Data,10.5220/0005961902030210,,2016
+289,9,21,crossref,Stratification and Post-Stratification in Randomized Experiments,10.1201/9781003484080-5,,2024
+290,9,22,crossref,Causal Inference in Randomized Experiments,10.1201/9781003039648-ch1,,2021
+291,9,23,crossref,Model-Based Analysis in Instrumental Variable Settings: Randomized Experiments with Two-Sided Noncompliance,10.1017/cbo9781139025751.026,,None
+292,9,24,crossref,Regression Adjustments for Estimating the Global Treatment Effect in Experiments with Interference,10.1515/jci-2018-0026,,2019
+293,9,25,crossref,A Taxonomy of Classical Randomized Experiments,10.1017/cbo9781139025751.005,,None
+294,9,26,crossref,Regression Methods for Completely Randomized Experiments,10.1017/cbo9781139025751.008,,None
+295,9,27,crossref,Causal inference with dyadic data in randomized experiments,10.1093/jrsssb/qkag140,,2026
+296,9,28,crossref,Design and analysis of factorial experiments with constraints,10.1201/9781003048794-8,,2026
+297,9,29,crossref,Forest-weighted causal correlation: A scalable framework for causal inference in ecological time series,10.64898/2026.10.01.756118,,2026
+298,9,30,crossref,Defining and Estimating Causal Effects in Randomized Alternating Treatment Design for Single-Case Experiments: A Counterfactual Approach,10.21203/rs.3.rs-9237753/v1,,2026
+299,10,1,crossref,Techniques for Testing the Constancy of Regression Relationships Over Time,10.1111/j.2517-6161.1975.tb01532.x,,1975
+300,10,2,crossref,Testing the Constancy of Regression Relationships Over Time Using Least Squares Residuals,10.2307/2986299,,1980
+301,10,3,crossref,Tests for Serial Correlation in Regression Analysis Based on the Periodogram of Least-Squares Residuals,10.2307/2334686,,1969
+302,10,4,crossref,Tests for serial correlation in regression analysis based on the periodogram of least-squares residuals,10.1093/biomet/56.1.1,,1969
+303,10,5,crossref,Residuals and Diagnostic Tests,10.1201/9780429488443-10,,2019
+304,10,6,crossref,The Approximate Distribution of Partial Serial Correlation Coefficients Calculated from Residuals from Regression on Fourier Series,10.2307/2335476,,1980
+305,10,7,crossref,Correction: Diagnostics for Use with Regression Recursive Residuals,10.2307/1269445,,1991
+306,10,8,crossref,Recursive M-tests for the constancy of multivriate regression relationships over time,10.1080/07474948408836062,,1984
+307,10,9,crossref,Diagnostics for Use with Regression Recursive Residuals,10.2307/1269048,,1991
+308,10,10,crossref,Asymptotic theory of some tests for constancy of regression relationships over time,10.1080/02331888208801625,,1982
+309,10,11,crossref,The development of a time series methodology: from recursive residuals to dynamic conditional score models,10.1093/acprof:oso/9780199683666.003.0002,,2015
+310,10,12,crossref,The approximate distribution of partial serial correlation coefficients calculated from residuals from regression on Fourier series,10.1093/biomet/67.2.335,,1980
+311,10,13,crossref,Classical Regression with ARMA Residuals,10.1017/9781108942812.010,,2023
+312,10,14,crossref,Serial Correlation in the Residuals and the Durbin–Watson Test,10.1002/9781118625590.ch7,,1998
+313,10,15,crossref,Multiple hypothesis test for parameter constancy based on recursive residuals,10.1080/07474939708800391,,1997
+314,10,16,crossref,Diagnostics for Use With Regression Recursive Residuals,10.1080/00401706.1991.10484809,,1991
+315,10,17,crossref,LARGE-SAMPLE PROPERTIES OF LEAST-SQUARES ESTIMATORS OF HARMONIC COMPONENTS IN A TIME SERIES WITH STATIONARY RESIDUALS. I. INDEPENDENT RESIDUALS,10.21236/ad0672519,,1968
+316,10,18,crossref,THE ESTIMATION OF THE ORDER OF AN AUTOREGRESSION USING RECURSIVE RESIDUALS AND CROSS‐VALIDATION,10.1111/j.1467-9892.1989.tb00028.x,,1989
+317,10,19,crossref,Regression Diagnostics: Residuals,10.1002/0471704091.ch8,,2005
+318,10,20,crossref,Figure 4: Time series and residuals of modeled and observed temperature data.,10.7717/peerj.12055/fig-4,,None
+319,10,21,crossref,Figure 3: Time series and residuals of modeled and observed precipitation data.,10.7717/peerj.12055/fig-3,,None
+320,10,22,crossref,Recursive Residuals,10.1002/9780470057339.var023,,2001
+321,10,23,crossref,Residuals‐based tests for the null of no‐cointegration: an Analytical comparison,10.1111/j.1467-9892.2006.00501.x,,2006
+322,10,24,crossref,RECURSIVE RESIDUALS FOR MULTIVARIATE REGRESSION MODELS,10.1111/j.1467-842x.1992.tb01355.x,,1992
+323,10,25,crossref,Recursive Residuals,10.1002/9781118445112.stat07812,,2014
+324,10,26,crossref,Figure 1: Predicted values against the standardized residuals (Z-score) of sport performance tests scores obtained from the multiple linear regression analysis.,10.7717/peerj.13564/fig-1,,None
+325,10,27,crossref,Default Bayesian Priors for Regression Models with First‐Order Autoregressive Residuals,10.1111/1467-9892.00307,,2003
+326,10,28,crossref,Residuals,10.1007/978-1-349-20865-4_31,,1990
+327,10,29,crossref,Reversed Residuals in Autoregressive Time Series Analysis,10.21236/ada222711,,1990
+328,10,30,crossref,"Using Recursive Residuals, Calculated on Adaptively-Ordered Observations, to Identify Outliers in Linear Regression",10.2307/2531498,,1989
+329,11,1,crossref,Minimum variance quadratic unbiased estimation of variance components,10.1016/0047-259x(71)90019-4,,1971
+330,11,2,crossref,Minimum Variance Versus Unbiased Estimator,10.4135/9781529697148,,2024
+331,11,3,crossref,Optimality of balanced designs for minimum norm quadratic unbiased estimation of variance components,10.1007/bf02613519,,1990
+332,11,4,crossref,"Variances of Locally Minimum Variance Quadratic Unbiased Estimators (""MIVQUE's"") of Variance Components",10.2307/1267791,,1981
+333,11,5,crossref,Minimum Variance Quadratic Unbiased Estimation (MIVQUE) of Variance Components,10.1080/00401706.1978.10489671,,1978
+334,11,6,crossref,On variance of the two-stage estimator in variance-covariance components model,10.21136/am.1993.104529,,1993
+335,11,7,crossref,Best Quadratic unbiased Estimator for Variance Component of One-Way Repeated Measurement Model,10.24297/jam.v14i1.7342,,2018
+336,11,8,crossref,Unbiased minimum variance estimator design for scalar quadratic maps,10.1109/acc.2005.1470608,,None
+337,11,9,crossref,The Modified Best Quadratic Unbiased Non-Negative Estimator (MBQUNE) of variance components,10.1007/s11200-008-0023-1,,2008
+338,11,10,crossref,Estimation of Components of Variance and Covariance by Symmetric Differences Squared and Minimum Norm Quadratic Unbiased Estimation: a Comparison,10.2527/jas1989.672348x,,1989
+339,11,11,crossref,On modified minimum variance quadratic unbiased estimation (MIVQUE) of variance components in mixed linear models,10.3233/mas-2012-0225,,2012
+340,11,12,crossref,Best quadratic unbiased estimation in variance-covariance component models2,10.1080/02331887708801367,,1977
+341,11,13,crossref,Exact Optimality of Balanced Designs for Minimum Norm Quadratic Unbiased Estimation of Variance Components in one-way Classified data,10.21608/esju.2004.313771,,2004
+342,11,14,crossref,Minimum Variance Unbiased ( MVU ) Estimator,10.1002/9781118445112.stat05910,,2014
+343,11,15,crossref,Minimum Variance Unbiased ( MVU ) Estimator,10.1002/0470011815.b2a15091,,2005
+344,11,16,crossref,Repeated-measures designs,10.1017/cbo9780511611377.009,,2007
+345,11,17,crossref,Best quadratic unbiased estimators of the variance-covariance matrix in normal regression,10.1016/0304-4076(73)90003-1,,1973
+346,11,18,crossref,Minimum Variance Unbiased,10.1007/springerreference_205447,,None
+347,11,19,crossref,"Inadmissibility of the Best Equivariant Estimator of the Variance-Covariance Matrix, the Precision Matrix, and the Generalized Variance: A Study.",10.21236/ada177099,,1986
+348,11,20,crossref,Invariant nonnegative minimum norm quadratic estimator of variance components and its application,10.1080/02331889208802360,,1992
+349,11,21,crossref,Best quadratic unbiased estimators for variance components in the balanced two-way classification model,10.1080/02331937508842243,,1975
+350,11,22,crossref,On Quadratic Unbiased Estimator for Variance Components of One-Way Repeated Measurements Model,10.29304/jqcm.2019.11.3.582,,2019
+351,11,23,crossref,Minimum Variance Quadratic Unbiased Estimation for the Variance Components in Simple Linear Regression with Onefold Nested Error,10.1080/03610920600692706,,2006
+352,11,24,crossref,Best Quadratic Unbiased Estimators of Integrated Variance in the Presence of Market Microstructure Noise,10.2139/ssrn.1714751,,2010
+353,11,25,crossref,REPEATED MEASURES ANALYSIS OF VARIANCE,10.1201/9781420035926-8,,2000
+354,11,26,crossref,Repeated Measures Analysis of Variance,10.1201/9781420035926.ch7,,2000
+355,11,27,crossref,Repeated Measures Analysis of Variance,10.4135/9781483348940.n6,,1997
+356,11,28,crossref,Bayes and best quadratic unbiased estimators for variance components and heteroscedastic variances in linear models,10.1080/02331937408842181,,1974
+357,11,29,crossref,Minimum variance unbiased invariant estimation of variance components under normality,10.1080/02331880412331328279,,2005
+358,11,30,crossref,On the Best Quadratic Minimum Bias Non-Negative Estimator of a Two-Variance Component Model,10.2478/v10156-011-0006-y,,2011
+359,12,1,crossref,2d Helmert and Affine Coordinate Transformation Using the Least Squares Method: Trabzon Province in Turkey,10.21203/rs.3.rs-3082466/v1,,2023
+360,12,2,crossref,Panel Data Regression with Feasible Generalized Least Squares for Analyzing School Participation Rate Among Adolescents in Indonesia,10.12962/j27213862.v9i2.10102,,2026
+361,12,3,crossref,Orthogonal-Least-Squares Forward Selection for Parsimonious Modelling from Data,10.4236/eng.2009.12008,,2009
+362,12,4,crossref,Closed-form and iterative weighted least squares solutions of Helmert transformation parameters,10.2478/jogs-2013-0002,,2013
+363,12,5,crossref,Nonlinear least squares estimation,10.1017/cbo9780511526480.008,,2006
+364,12,6,crossref,Recursive least squares estimation,10.1017/cbo9780511526480.009,,2006
+365,12,7,crossref,Statistical least squares estimation,10.1017/cbo9780511526480.015,,2006
+366,12,8,crossref,Generalized least-squares for data analysis,10.2172/6812933,,1978
+367,12,9,crossref,Fuzzy Least Squares and Fuzzy Orthogonal Least Squares Linear Regressions,10.5220/0012182700003595,,2023
+368,12,10,crossref,Iterated Feasible Generalized Least-Squares Estimation of Augmented Dynamic Panel Data Models,10.1198/jbes.2009.08106,,2010
+369,12,11,crossref,Least Squares Orthogonal Polynomials,10.1007/springerreference_72406,,None
+370,12,12,crossref,Figure 3: Orthogonal partial least squares discriminant analysis (OPLS-DA) of the lipidomic data.,10.7717/peerj.19542/fig-3,,None
+371,12,13,crossref,Reproducing Estimators via Least-Squares: An Optimal Alternative to the Helmert Transformation,10.1007/978-3-662-05296-9_40,,2003
+372,12,14,crossref,Linear least squares estimation: method of normal equations,10.1017/cbo9780511526480.006,,2006
+373,12,15,crossref,Panel Data Inference in Finance: Least-Squares vs Fama-Macbeth,10.2139/ssrn.891408,,2006
+374,12,16,crossref,Novel Robust Least-Squares Estimator for Linear Dynamic Data Reconciliation,10.1021/acs.iecr.8b04853.s001,,None
+375,12,17,crossref,On least-squares solution to 3D similarity transformation problem under Gauss–Helmert model,10.1007/s00190-015-0799-z,,2015
+376,12,18,crossref,Generalized Least Squares (GLS) transformation in analyzing Single-Case Experimental Design (Poster 7),10.3102/ip.25.2184885,,2025
+377,12,19,crossref,Generalized Total Least Squares,10.1007/springerreference_72292,,None
+378,12,20,crossref,Generalized Least Squares Estimators,10.1002/0470866993.ch2,,2004
+379,12,21,crossref,Dynamic data processing,10.59490/tb.98,,2024
+380,12,22,crossref,Generalized Least Squares Estimation,10.1201/9780203748923-12,,2018
+381,12,23,crossref,Least squares and generalized least squares in models with orthogonal block structure,10.1016/j.jspi.2009.12.007,,2010
+382,12,24,crossref,The non-linear 2D symmetric helmert transformation: An exact non-linear least-squares solution,10.1007/bf02519322,,1988
+383,12,25,crossref,Dynamic space–time panel data models: An eigendecomposition-based bias-corrected least squares procedure,10.1016/j.spasta.2023.100758,,2023
+384,12,26,crossref,Generalized Difference in Differences With Panel Data and Least Squares Estimator,10.1177/0049124114566717,,2015
+385,12,27,crossref,Figure 2: Orthogonal partial least squares discriminant analysis plot.,10.7717/peerj.19131/fig-2,,None
+386,12,28,crossref,Least orthogonal absolute deviations,10.1016/0167-9473(88)90076-x,,1988
+387,12,29,crossref,Second-Order Least Squares Method for Dynamic Panel Data Models with Application,10.3390/jrfm14090410,,2021
+388,12,30,crossref,Sparse linear regression via generalized orthogonal least-squares,10.1109/globalsip.2016.7906052,,2016
+389,13,1,crossref,Unbiased Estimator,10.4135/9781412952644.n468,,2007
+390,13,2,crossref,Best Linear Unbiased Estimator (BLUE),10.4135/9781412983907.n152,,2005
+391,13,3,crossref,Inadmissibility of the uniformly minimum variance unbiased estimator of the inverse gaussian variance,10.1080/03610929008830330,,1990
+392,13,4,crossref,Unbiased Estimator for a Covariance Matrix Under Two-Step Monotone Incomplete Sample,10.1080/03610926.2012.671881,,2014
+393,13,7,crossref,Small deviations of the determinants of random matrices with Gaussian entries,10.1016/j.spl.2013.09.019,,2014
+394,13,8,crossref,A Distribution-Free Median-Unbiased Quantile Estimator,10.1080/02331888808802089,,1988
+395,13,9,crossref,An Easy Ridiculous Unbiased Estimator,10.1111/j.1467-9639.1993.tb00248.x,,1993
+396,13,10,crossref,Polynomial Representation in Alternative Matrix Form,10.22541/au.155872418.84440800,,2019
+397,13,11,crossref,Compound Matrices,10.1002/9781118445112.stat02288,,2014
+398,13,12,crossref,"Matrix Polynomial Equations, and Rational and Algebraic Matrix Equations",10.1007/978-1-84628-605-6_6,,2007
+399,13,13,crossref,Weighted Unbiased Estimator,10.1007/springerreference_2822,,None
+400,13,14,crossref,A Median-Unbiased Estimator of the Characteristic Exponent of a Symmetric Stable Distribution,10.1080/02331880008802721,,2000
+401,13,15,crossref,On the almost unbiased generalized liu estimator and unbiased estimation of the bias and mse,10.1080/03610929508831585,,1995
+402,13,16,crossref,Efficiency of an almost unbiased two-parameter estimator in linear regression model,10.1080/02331888.2011.605891,,2013
+403,13,18,crossref,Appendix S1B: Newly proposed estimator is nearly unbiased estimator in homogeneous model,10.7717/peerj.14540/supp-2,,None
+404,13,19,crossref,Doubly Sparse estimator for high-dimensional covariance matrices,10.1016/j.ecosta.2024.06.001,,2024
+405,13,20,crossref,On the existence of the weighted bridge penalized Gaussian likelihood precision matrix estimator,10.1214/14-ejs973,,2014
+406,13,21,crossref,"Almost unbiased Liu type estimator in Bell regression model: theory, simulation and application",10.1080/02331888.2025.2586679,,2025
+407,13,22,crossref,Gaussian fluctuation for Gaussian Wishart matrices of overall correlation,10.1016/j.spl.2021.109269,,2022
+408,13,23,crossref,Almost unbiased Liu estimator in Bell regression model,10.1080/03610918.2026.2648869,,2026
+409,13,24,crossref,On the almost unbiased ridge regression estimator,10.1080/03610918808812690,,1988
+410,13,25,crossref,Almost unbiased ridge estimator in Bell regression model: theory and application to plastic polywood data,10.1080/02331888.2024.2389416,,2024
+411,13,26,crossref,Almost Unbiased Ratio Cum Product Estimator for Finite Population Mean with Known Coefficient of Skewness,10.24321/2455.7021.201701,,2017
+412,13,27,crossref,An estimator of Gini Separation Index which is nearly median-unbiased,10.1016/0167-9473(95)00027-5,,1996
+413,13,28,crossref,An Uniformly Minimum Variance Unbiased Point Estimator Using Fuzzy Observations,10.17713/ajs.v36i4.341,,2016
+414,13,29,crossref,"OPTIMAL UNBIASED MEANS, POLYNOMIAL MOMENT RELATIONS, AND NATURAL EXPONENTIAL FAMILIES",10.1524/strm.1996.14.4.343,,1996
+415,13,30,crossref,"Moment representation of Bernoulli polynomial, Euler polynomial and Gegenbauer polynomials",10.1016/j.spl.2006.11.011,,2007
+416,14,1,crossref,A generalized outcome-adaptive sequential multiple assignment randomized trial design,10.1093/biomtc/ujae073,,2024
+417,14,2,crossref,Permutation codes for the state assignment of fault tolerant sequential machines,10.1109/dasc.1991.177148,,None
+418,14,3,crossref,"Review for ""The Role of Different Risk Groups and Treatment Assignment Probabilities in Subgroup Analysis of Randomized Trials""",10.1002/hon.70132/v1/review1,,2025
+419,14,4,crossref,GROUP SEQUENTIAL TESTS WITH OUTCOME-DEPENDENT TREATMENT ASSIGNMENT,10.1081/sqa-100107646,,2001
+420,14,5,crossref,rsmart: Sequential Multiple Assignment Randomized Trials Design and Analyses,10.32614/cran.package.rsmart,,2026
+421,14,6,crossref,Effects of Exposure to Virtual Nature on Negative Affect in Adolescents: A Randomized Controlled Trial,10.31234/osf.io/n8tu7_v1,,2025
+422,14,7,crossref,"Decision letter for ""The Role of Different Risk Groups and Treatment Assignment Probabilities in Subgroup Analysis of Randomized Trials""",10.1002/hon.70132/v2/decision1,,2025
+423,14,8,crossref,"Decision letter for ""The Role of Different Risk Groups and Treatment Assignment Probabilities in Subgroup Analysis of Randomized Trials""",10.1002/hon.70132/v1/decision1,,2025
+424,14,9,crossref,snSMART: Small N Sequential Multiple Assignment Randomized Trial Methods,10.32614/cran.package.snsmart,,2022
+425,14,10,crossref,Evaluating Misclassification Effects on Single Sequential Treatment in Sequential Multiple Assignment Randomized Trial (SMART) Designs,10.1080/19466315.2021.1883472,,2021
+426,14,11,crossref,A Sequential Multiple Assignment Randomized Trial Design with Response-Adaptive Tailoring Function,10.64898/2026.04.28.26351992,,2026
+427,14,12,crossref,smartDesign: Sequential Multiple Assignment Randomized Trial Design,10.32614/cran.package.smartdesign,,2021
+428,14,13,crossref,"Sequential, Multiple Assignment, Randomized Trial Designs",10.1001/jama.2022.24324,,2023
+429,14,14,crossref,"Peer Review #2 of ""SMARTAR: an R package for designing and analyzing Sequential Multiple Assignment Randomized Trials (v0.3)""",10.7287/peerj.10559v0.3/reviews/2,,2021
+430,14,15,crossref,"Author response for ""The Role of Different Risk Groups and Treatment Assignment Probabilities in Subgroup Analysis of Randomized Trials""",10.1002/hon.70132/v2/response1,,2025
+431,14,16,crossref,Get SMART — Understanding Sequential Multiple Assignment Randomized Trials,10.1056/evide2300031,,2023
+432,14,17,crossref,"Peer Review #2 of ""SMARTAR: an R package for designing and analyzing Sequential Multiple Assignment Randomized Trials (v0.1)""",10.7287/peerj.10559v0.1/reviews/2,,2021
+433,14,18,crossref,"Peer Review #1 of ""SMARTAR: an R package for designing and analyzing Sequential Multiple Assignment Randomized Trials (v0.2)""",10.7287/peerj.10559v0.2/reviews/1,,2021
+434,14,19,crossref,"Peer Review #2 of ""SMARTAR: an R package for designing and analyzing Sequential Multiple Assignment Randomized Trials (v0.2)""",10.7287/peerj.10559v0.2/reviews/2,,2021
+435,14,20,crossref,"Peer Review #3 of ""SMARTAR: an R package for designing and analyzing Sequential Multiple Assignment Randomized Trials (v0.1)""",10.7287/peerj.10559v0.1/reviews/3,,2021
+436,14,21,crossref,"Peer Review #1 of ""SMARTAR: an R package for designing and analyzing Sequential Multiple Assignment Randomized Trials (v0.1)""",10.7287/peerj.10559v0.1/reviews/1,,2021
+437,14,22,crossref,Can Information on School Attributes and Assignment Probabilities Direct Search and Choice? Evidence from Choice Platforms in Ecuador and Peru,10.1257/rct.7122-1.0,,2021
+438,14,23,crossref,Can Information on School Attributes and Assignment Probabilities Direct Search and Choice? Evidence from Choice Platforms in Ecuador and Peru,10.1257/rct.7122,,2021
+439,14,24,crossref,Supplemental Information 2: Assignment probabilities for fuzzy clustering.,10.7717/peerj.7090/supp-2,,None
+440,14,25,crossref,Sequential Multiple Assignment Randomized Trial ( SMART ),10.1002/9781118445112.stat08073,,2018
+441,14,26,crossref,"Evaluating longitudinal treatment effects for Duchenne muscular dystrophy using dynamically enriched Bayesian small sample, sequential, multiple assignment randomized trial (snSMART)",10.1093/biomtc/ujaf103,,2025
+442,14,27,crossref,Short-term PM10 exposure and hospital admissions for respiratory illness in children under five in Rio de Janeiro: a distributed lag study with negative-control evaluation of fifteen estimators,10.21203/rs.3.rs-11099089/v1,,2026
+443,14,28,crossref,Sequential Multiple Assignment Randomized Treatment (SMART),10.1016/b978-0-12-405170-6.00007-5,,2015
+444,14,29,crossref,Using a SMART (Sequential Multiple Assignment Randomized Trial) Design to Develop a Personalized Literacy Intervention to Improve Reading Engagement and Comprehension,10.1257/rct.2983,,2018
+445,14,30,crossref,"Erratum: Live-smart: A sequential, multiple assignment randomized trial to reduce falls in cirrhosis",10.1097/hc9.0000000000000736,,2025
+446,15,1,crossref,"Review for ""Estimating the reliability of predictions in locally weighted partial least‐squares modeling""",10.1002/cem.3364/v1/review2,,2021
+447,15,2,crossref,"Review for ""Estimating the reliability of predictions in locally weighted partial least‐squares modeling""",10.1002/cem.3364/v2/review1,,2021
+448,15,3,crossref,Estimating Detection Limits in Chromatography from Calibration Data: Ordinary Least Squares Regression vs. Weighted Least Squares,10.3390/separations5040049,,2018
+449,15,4,crossref,"Review for ""Estimating the reliability of predictions in locally weighted partial least‐squares modeling""",10.1002/cem.3364/v1/review1,,2020
+450,15,5,crossref,"Author response for ""Estimating the reliability of predictions in locally weighted partial least‐squares modeling""",10.1002/cem.3364/v3/response1,,2021
+451,15,6,crossref,Estimating Heterogeneous Treatment Effects in Randomized Control Trials,10.2139/ssrn.2433064,,2014
+452,15,7,crossref,"Decision letter for ""Estimating the reliability of predictions in locally weighted partial least‐squares modeling""",10.1002/cem.3364/v1/decision1,,2021
+453,15,8,crossref,"Author response for ""Estimating the reliability of predictions in locally weighted partial least‐squares modeling""",10.1002/cem.3364/v2/response1,,2021
+454,15,9,crossref,"Decision letter for ""Estimating the reliability of predictions in locally weighted partial least‐squares modeling""",10.1002/cem.3364/v3/decision1,,2021
+455,15,10,crossref,"Decision letter for ""Estimating the reliability of predictions in locally weighted partial least‐squares modeling""",10.1002/cem.3364/v2/decision1,,2021
+456,15,11,crossref,The Analysis of Longitudinal Polytomous Data: Generalized Estimating Equations and Connections with Weighted Least Squares,10.2307/2532245,,1993
+457,15,13,crossref,Review of Generalized Linear Models and Generalized Estimating Equations,10.1201/b16446-5,,2014
+458,15,14,crossref,Weighted Least-Squares Method,10.1007/springerreference_61186,,None
+459,15,15,crossref,Non-randomized and randomized stepped-wedge designs using an orthogonalized least squares framework,10.1177/0962280216657852,,2016
+460,15,16,crossref,"MRTAnalysis: Assessing Proximal, Distal, and Mediated Causal Excursion Effects for Micro-Randomized Trials",10.32614/cran.package.mrtanalysis,,2023
+461,15,17,crossref,Alternatives to randomized trials for estimating treatment effects,10.1017/cbo9780511759512.011,,2009
+462,15,18,crossref,Estimating Variances in Weighted Least-Squares Estimation of Distributional Parameters,10.3390/mca21020007,,2016
+463,15,19,crossref,Error distribution: weighted least squares,10.5194/bg-2016-182-ec1,,2016
+464,15,20,crossref,Weighted total least squares problems with inequality constraints solved by standard least squares theory,10.5194/egusphere-egu2020-6362,,2020
+465,15,21,crossref,Least Squares Regression for estimating the GRP,10.5194/nhess-2015-273-rc2,,2016
+466,15,22,crossref,A simulation study on estimating biomarker–treatment interaction effects in randomized trials with prognostic variables,10.1186/s13063-018-2491-0,,2018
+467,15,23,crossref,Weighted Monte Carlo with Least Squares and Randomized Extended Kaczmarz for Option Pricing,10.2139/ssrn.3471164,,2019
+468,15,24,crossref,Elimination with Weighted Row Combinations for Solving Linear Equations and Least Squares Problems,10.1007/978-3-662-39778-7_9,,1971
+469,15,25,crossref,Numerical algorithms for estimating least squares problems,10.35662/unine-thesis-1795,,None
+470,15,26,crossref,Online Quality-Relevant Monitoring with Dynamic Weighted Partial Least Squares,10.1021/acs.iecr.0c03901.s001,,None
+471,15,27,crossref,Effects of conservation on least-squares meshless discretization for hyperbolic equations,10.2139/ssrn.7242948,,2026
+472,15,28,crossref,Alternatives to Randomized Trials for Estimating Treatment Effects,10.1017/9781108500111.010,,2020
+473,15,29,crossref,Weighted Least Squares Method and Construction of Volume Tables,10.1093/forestscience/10.2.180,,1964
+474,15,30,crossref,Estimating the reliability of predictions in locally weighted partial least‐squares modeling,10.1002/cem.3364,,2021
+475,16,2,crossref,Reduce Allocation Predictability by Replacing the Permuted Block Design with the Block Urn Design for Subject Randomization in Clinical Trials,10.1002/9781118445112.stat08022,,2018
+476,16,3,crossref,Better alternatives to permuted block randomization for clinical trials with unequal allocation,10.1080/10245332.2016.1236996,,2016
+477,16,4,crossref,Minimizing Selection Bias Under the Blackwell and Hodges Model with an Equal Allocation Procedure in a Symmetric Allocation Space,10.1080/19466315.2023.2208061,,2023
+478,16,5,crossref,Selection Bias in Studies with Unequal Allocation,10.1201/9781315305110-8,,2017
+479,16,6,crossref,Sympathetic Bias: A Neglected Source of Selection Bias,10.1201/9781315305110-3,,2017
+480,16,7,crossref,Flexible Minimization: Synergistic Solution for Selection Bias,10.1201/9781315305110-15,,2017
+481,16,9,crossref,Selection Bias,10.1002/9781118742112.ch5,,2015
+482,16,10,crossref,"Response to letter: Wenle Zhao and Vance W. Berger, Better alternatives to permuted block randomization for clinical trials with unequal allocation",10.1080/10245332.2016.1232551,,2016
+483,16,11,crossref,The Berger–Exner Test to Detect Third-Order Selection Bias in the Presence of a True Treatment Effect,10.1201/9781315305110-11,,2017
+484,16,12,crossref,Evolution of Restricted Randomization with Maximum Tolerated Imbalance,10.1201/9781315305110-6,,2017
+485,16,13,crossref,Selection Bias,10.1002/0471722103.ch6,,2002
+486,16,14,crossref,Adjusting for and Detection of Selection Bias in Randomized Controlled Clinical Trials,10.1201/9781315305110-12,,2017
+487,16,15,crossref,Design for the Control of Selection Bias,10.1214/aoms/1177706973,,1957
+488,16,17,crossref,Probability Transform of Kriging Estimates and Its Effects on Selection Bias and Conditional Bias,10.1007/s11004-021-09974-6,,2021
+489,16,18,crossref,"Selection bias, allocation concealment and randomization design in clinical trials",10.1016/j.cct.2013.07.005,,2013
+490,16,19,crossref,Randomization and Bias in Historical Perspective,10.1201/9781315305110-1,,2017
+491,16,20,crossref,Sandwich Mixed Randomisation: A Pragmatic Allocation Scheme to Prevent Guessing and Imbalance and a Call for the Abandonment of Permuted Block Randomisation in Clinical Trials,10.2139/ssrn.4557644,,2023
+492,16,21,crossref,Pseudo cluster randomization: a treatment allocation method to minimize contamination and selection bias,10.1002/sim.2200,,2005
+493,16,22,crossref,Testing for Second-Order Selection Bias Effect in Randomised Controlled Trials Using Reverse Propensity Score (RPS),10.1201/9781315305110-10,,2017
+494,16,25,crossref,Characterizing permuted block randomization as a big stick procedure,10.1016/j.conctc.2016.01.001,,2016
+495,16,26,crossref,Balancing Treatment Allocation over Continuous Covariates: A New Imbalance Measure for Minimization,10.1155/2012/842369,,2012
+496,16,27,crossref,Conditioning on the Probability of Selection to Control Selection Bias,10.3386/t0181,,1995
+497,16,29,crossref,"Randomization Technique, Allocation Concealment, Masking, And Susceptibility Of Trials To Selection Bias",10.22237/jmasm/1051747680,,2003
+498,16,30,crossref,A better alternative to stratified permuted block design for subject randomization in clinical trials,10.1002/sim.6266,,2014
+499,17,1,crossref,Design and Analysis of Switchback Experiments,10.2139/ssrn.3684168,,2020
+500,17,2,crossref,Efficient Switchback Experiments with Surrogate Variables: Estimation and Experimental Design,10.2139/ssrn.4436643,,2023
+501,17,3,crossref,Treatment Evaluation under Interference Effects,10.7551/mitpress/14934.003.0012,,2023
+502,17,7,crossref,"Basic Definitions, Assumptions and Randomised Experiments",10.1017/9781107337008.003,,2019
+503,17,8,crossref,Unbiased and efficient estimation of causal treatment effects in crossover trials,10.1002/bimj.202200170,,2023
+504,17,9,crossref,Design and Analysis of Experiments in Networks: Reducing Bias from Interference,10.1515/jci-2015-0021,,2016
+505,17,10,crossref,Decision Analytics of Switchback Experiments: A Robust Optimization Approach,10.2139/ssrn.5245482,,2025
+506,17,11,crossref,Power-Optimal Covariate Adjustment for Switchback Experiments,10.21203/rs.3.rs-10782284/v1,,2026
+507,17,12,crossref,Design and Analysis of Switchback Experiments,10.1287/mnsc.2022.4583,,2023
+508,17,13,crossref,Efficient Switchback Experiments with Surrogate Variables: Estimation and Experimental Design,10.1287/mnsc.2023.03818,,2026
+509,17,14,crossref,Regression Discontinuity Design,10.1017/9781107337008.008,,2019
+510,17,15,crossref,Figure 1: Mendelian randomization unbiased causal associations and assumptions.,10.7717/peerj.14595/fig-1,,None
+511,17,16,crossref,Unbiased Estimation of the Average Treatment Effect in Cluster-Randomized Experiments,10.2139/ssrn.1803849,,2011
+512,17,17,crossref,Beyond Overall Treatment Effects: Leveraging Covariates in Randomized Experiments Guided by Causal Structure,10.2139/ssrn.3331772,,2019
+513,17,18,crossref,Unconditional Treatment Effects in Information Provision Experiments,10.1257/rct.16983,,2025
+514,17,19,crossref,Unconditional Treatment Effects in Information Provision Experiments,10.1257/rct.16983-1.0,,2025
+515,17,20,crossref,Detecting treatment interference under K-nearest-neighbors interference,10.1515/jci-2023-0029,,2024
+516,17,21,crossref,clusteredinterference: Causal Effects from Observational Studies with Clustered Interference,10.32614/cran.package.clusteredinterference,,2018
+517,17,23,crossref,Computerized management of treatment assignments,10.1016/0197-2456(91)90268-q,,1991
+518,17,24,crossref,Spectral Considerations of Entangled Two-Photon Absorption Effects in HongOuMandel Interference Experiments,10.1021/acs.jpca.2c07356.s002,,None
+519,17,25,crossref,Measuring Long-Term Treatment Effects,10.1017/9781108653985.029,,2020
+520,17,26,crossref,Towards an unbiased method for quantifying treatment effects on soil carbon in long-term experiments considering initial within-field variation,10.1016/j.geoderma.2015.12.026,,2016
+521,17,27,crossref,Three Essays Using Natural Experiments to Measure Causal Effects on Education,10.33915/etd.7237,,None
+522,17,28,crossref,Minimax designs for causal effects in temporal experiments with treatment habituation,10.1093/biomet/asac024,,2022
+523,17,29,crossref,Enhancing Efficiency and Robustness for Switchback Experiments: A Practical Model-assisted Framework,10.2139/ssrn.5229804,,2025
+524,17,30,crossref,Switchback Experiments Under Geometric Mixing,10.1287/mnsc.2024.05538,,2026
+525,18,1,crossref,"Mousetrap: An integrated, open-source mouse-tracking package",10.3758/s13428-017-0900-z,,2017
+526,18,2,crossref,Privacy attitudes toward mouse-tracking paradata collection,10.31235/osf.io/6weqx,,2022
+527,18,3,crossref,Mouse-tracking: Detecting Types in Movement Trajectories,10.31234/osf.io/6edca,,2018
+528,18,4,crossref,mousetrap: Process and Analyze Mouse-Tracking Data,10.32614/cran.package.mousetrap,,2016
+529,18,5,crossref,Mouse-tracking: A practical guide to implementation and analysis,10.31234/osf.io/zuvqa,,2018
+530,18,6,crossref,Mouse-Tracking,10.4324/9781315160559-10,,2019
+531,18,7,crossref,Movement tracking of psychological processes: A tutorial using mousetrap,10.31234/osf.io/v685r,,2021
+532,18,8,crossref,Mouse-Tracking,10.4324/9781315160559-9,,2019
+533,18,9,crossref,Privacy Attitudes toward Mouse-Tracking Paradata Collection,10.1093/poq/nfad034,,2023
+534,18,10,crossref,Movement tracking of psychological processes: A tutorial using mousetrap,10.3758/s13428-025-02695-2,,2025
+535,18,11,crossref,"Psynteract: A flexible, cross-platform, open framework for interactive experiments",10.3758/s13428-016-0801-6,,2016
+536,18,12,crossref,Publisher Correction: Movement tracking of psychological processes: A tutorial using mousetrap,10.3758/s13428-025-02894-x,,2026
+537,18,13,crossref,"Exploring Speech Disfluencies: An Investigation into Atypical and Typical Patterns, Genetic and Neurobiological Factors, and Psychological Responses",10.58445/rars.986,,2024
+538,18,14,crossref,"lab.js: A free, open, online study builder",10.31234/osf.io/fqr49,,2019
+539,18,15,crossref,Atypical case of a neurocutaneous melanosis with typical magnetic resonance imaging findings,10.1055/s-0033-1337868,,2013
+540,18,16,crossref,readbulk: Read and Combine Multiple Data Files,10.32614/cran.package.readbulk,,2016
+541,18,17,crossref,"lab.js: A free, open, online study builder",10.3758/s13428-019-01283-5,,2021
+542,18,18,crossref,Validating Mouse-Tracking: How Design Factors Influence Action Dynamics in Intertemporal Decision Making,10.31234/osf.io/fkcgv,,2019
+543,18,19,crossref,Classification ensembles for multivariate functional data with application to mouse movements in web surveys,10.1093/jrsssc/qlag053,,2026
+544,18,20,crossref,Revisiting the Open Sampling format: Improving risky choices through a novel graphical representation,10.3758/s13423-021-02018-4,,2021
+545,18,21,crossref,Learning from Mouse Movements: Improving Questionnaires and Respondents' User Experience Through Passive Data Collection,10.1002/9781119263685.ch16,,2019
+546,18,22,crossref,EEG Mu Rhythm in Typical and Atypical Development,10.3791/51412-v,,2014
+547,18,23,crossref,Predicting Question Difficulty in Web Surveys: A Machine Learning Approach Based on Mouse Movement Features,10.1177/08944393211032950,,2021
+548,18,24,crossref,EEG Mu Rhythm in Typical and Atypical Development,10.3791/51412,,2014
+549,18,25,crossref,A Typical Psychological Treatment with EMDR,10.23880/nnoaj-16000171,,2022
+550,18,26,crossref,Stuck at the starting line: How the starting procedure influences mouse-tracking data,10.3758/s13428-017-0977-4,,2017
+551,18,27,crossref,Synthesis: Psychological Understanding and Social Skills,10.4324/9780203488508-17,,2004
+552,18,28,crossref,Open SESAME: status and further plans,10.5194/egusphere-egu25-16188,,2025
+553,18,29,crossref,Pathogenesis of Mycobacterium avium Infection: Typical Responses to an Atypical Mycobacterium?,10.1385/ir:35:3:179,,2006
+554,18,30,crossref,Design factors in mouse-tracking: What makes a difference?,10.3758/s13428-019-01228-y,,2019
+555,19,1,crossref,Word frequency distributions and lexical semantics,10.1007/bf00115137,,1996
+556,19,2,crossref,Neighborhood frequency effects in visual word recognition: A comparison of lexical decision and masked identification latencies,10.3758/bf03205983,,1990
+557,19,3,crossref,10 Typological shifts in lexical structure and word formation,10.1515/9783111317717-013,,2024
+558,19,4,crossref,Parametric models,10.1007/978-94-010-0844-0_3,,2001
+559,19,5,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245252-008,,2023
+560,19,6,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245139-007,,2023
+561,19,7,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245115-008,,2023
+562,19,8,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245092-008,,2023
+563,19,9,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245115-007,,2023
+564,19,10,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245153-007,,2023
+565,19,11,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245290-007,,2023
+566,19,12,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245399-008,,2023
+567,19,13,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245290-008,,2023
+568,19,14,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245238-008,,2023
+569,19,15,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245139-008,,2023
+570,19,16,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245054-008,,2023
+571,19,17,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245252-007,,2023
+572,19,18,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245351-007,,2023
+573,19,19,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245214-008,,2023
+574,19,20,crossref,The Quran. Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245375-007,,2023
+575,19,21,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245238-007,,2023
+576,19,22,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245313-007,,2023
+577,19,23,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245092-007,,2023
+578,19,24,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245177-007,,2023
+579,19,25,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245078-008,,2023
+580,19,26,crossref,The Quran. Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245375-008,,2023
+581,19,27,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245399-007,,2023
+582,19,28,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 1,10.31826/9781463245078-007,,2023
+583,19,29,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245313-008,,2023
+584,19,30,crossref,The Quran: Key Word Distribution and Lexical Associations by Sura. Part 2,10.31826/9781463245177-008,,2023
