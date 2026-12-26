@@ -14,7 +14,7 @@ from scipy.fft import rfft,irfft,next_fast_len
 from donor_boundary import whiten
 from lag_remainder import smooth,filter_mean
 from bag_boundary import aggregate,preprocess,argprob
-from appliance_eeg import fit_logit,idx,interval
+from appliance_eeg import idx,interval
 from first_order import BASE,LCD,blocks,load_records,tab
 
 OUT=BASE/'s390out'
@@ -61,11 +61,39 @@ def synth_block(seed,k,n,disjoint=False):
     return tuple(map(np.stack,zip(*v,strict=True)))
 
 
+
+def newton(X,y):
+    """Same L2-regularized conditional softmax. Solve the smooth signed-lag
+    problem by full Hessian steps instead of limited-memory steps."""
+    from scipy.special import softmax,logsumexp
+    from scipy.linalg import solve
+    n,k,d=X.shape
+    t=X[np.arange(n),y].sum(0)
+    f=X.reshape(-1,d)
+    w=np.zeros(d)
+    def objective(w):
+        return logsumexp((f@w).reshape(n,k),axis=1).sum()-t@w+.5*w@w
+    for j in range(100):
+        v=softmax((f@w).reshape(n,k),axis=1)
+        mu=np.einsum('nk,nkd->nd',v,X)
+        grad=mu.sum(0)-t+w
+        if np.linalg.norm(grad)<1.e-5:return w
+        h=(f.T*v.ravel())@f-mu.T@mu+np.eye(d)
+        z=solve(h,grad,assume_a='pos')
+        a=1.
+        obj=objective(w)
+        while objective(w-a*z)>obj-.01*a*(grad@z)+1.e-9:
+            a*=.5
+            if a<1.e-12:raise ArithmeticError('insufficient descent')
+        w-=a*z
+    raise ArithmeticError('not converged')
+
+
 def fit(k):
     X,y,end=synth_block(39000+k,k,2048)
     scale=np.sqrt(np.mean(X*X))
-    m=fit_logit(X/scale,y)/scale
-    v=fit_logit(X/scale,end)/scale
+    m=newton(X/scale,y)/scale
+    v=newton(X/scale,end)/scale
     path=OUT/('frozen-%d.npz'%k)
     OUT.mkdir(exist_ok=True,parents=True)
     if path.exists():
