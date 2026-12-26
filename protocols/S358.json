@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S358",
+ "date_utc":"2026-12-26",
+ "exposure":"S353 structural audit on 10.1098/rsos.191353. Filename partitions 153, 178, 94 records while lab plus numeric subject number does not. In experiment one the 120 ProcStroop positions share one script; six test variants are present in experiments 2-3. Repeated words appear to identify physical color equality, and some task labels differ from dictionary matching. No new endpoint interactions computed here.",
+ "audit":"Check original OSF task materials, physical color-word mappings in both languages, and the nominal congruency field. Inspect all 3 original tables and corresponding release masks as separate sources. Reconstruct actual neighbors only when the task and timing fields permit them. Separate physical equality from labels used by the study. Verify the physical-word identification restriction by an explicit representation of equality as a function of word alone, if possible. If so every interaction with the other trial is aliased with a lower-order word effect under M1. Check this algebra independently and do not test a nonidentified interaction. Describe scope without assuming a problem with the authors' different estimand or changing any labels."
+}
