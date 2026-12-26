@@ -106,11 +106,12 @@ def approximate(a,lags):
 def score(g,coarse=True):
     raw=collect(g,['key','person','wave','lag','order','digits','cue'],'s379features')
     if coarse:
-        b=collect(g,['key','phase','flash','digits'])
+        b=collect(g,['key','phase','frame','flash','digits'])
         test=b.phase=='Q'
         b.key,b.flash,b.digits=b.key[test],b.flash[test],b.digits[test]
         assert len(set(b.key))==len(b.key)==len(raw.key)
-        code={v:i for i,v in enumerate(b.key)}
+        code={f'{v}-{j}':i for i,(v,j) in enumerate(zip(b.key,b.frame[test]))}
+        assert set(code)==set(raw.key)
     out=[]
     rng=np.random.default_rng(379)
     for i,key in enumerate(raw.key):
