@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S371",
+ "date_utc":"2026-12-26",
+ "exposure":"S365 unconstrained 6:3 results and S367 plan. No constrained program solved yet. Exact binary one-step and multivariate Gini formulas from S362. No empirical participant endpoints for these design comparisons.",
+ "question":"If all one- and two-position laws of the uniform fixed-count experiment are preserved, does improved pair information require any loss in one-step Gini? The uniform linear forecast from preceding counts should be uniquely optimal at one step given these moments. But its marginal Gini cost along any feasible tangent is zero, unlike the pair information gradient when there is higher-order structure.",
+ "hypothesis":"Derive an exact quadratic identity under moment constraints. Show a projected gradient criterion for strict improvement in conditional pair information using only higher-order dependence. Obtain the leading square-root tradeoff coefficient for small Gini losses, a constructive direction, and a matching upper expansion. Check a fixed fractional move halfway to the probability boundary to describe finite usefulness, not selected on results. Contrast binary and more symbols. Investigate a local exact certificate that separate adjacent-pair laws alone cannot specify precision."
+}
