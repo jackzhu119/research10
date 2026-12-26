@@ -1,0 +1,477 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,epmc,Conflict adaptation in a confound-minimized face-word Stroop task: exploring the potential settings of an fMRI-related experiment.,10.3389/fpsyg.2026.1794231,PMC13311132,2026
+1,0,2,epmc,Linking the Behavioral and Neural Correlates of Cognitive Control: Evidence From the Eriksen Flanker Task.,10.1111/psyp.70159,,2025
+2,0,3,epmc,Conflict adaptation in a confound-minimized face-word Stroop task: Exploration of parameter space for studying neural mechanisms,10.31234/osf.io/qm68c_v1,,2026
+3,0,4,epmc,The neural dynamics of conflict adaptation induced by conflict observation: Evidence from univariate and multivariate analysis.,10.1016/j.ijpsycho.2024.112324,,2024
+4,0,5,epmc,Observation of conflict triggers conflict adaptation.,10.1037/cep0000335,,2024
+5,0,6,epmc,Both congruent and incongruent trials drive the congruency sequence effect: Novel support for an episodic retrieval view of adaptive control in the prime-probe task.,10.1037/xlm0001349,,2025
+6,0,7,epmc,Conflict adaptation in patients diagnosed with schizophrenia.,10.1016/j.psychres.2017.07.079,,2017
+7,0,8,epmc,Cross-task congruency sequence effect without the contribution of multiple expectancy.,10.1016/j.actpsy.2021.103268,,2021
+8,0,9,epmc,Interactive modulations between congruency sequence effects and validity sequence effects.,10.1007/s00426-021-01612-4,,2022
+9,0,10,epmc,A diffusion model for the congruency sequence effect.,10.3758/s13423-022-02119-8,,2022
+10,0,11,epmc,Alertness modulates conflict adaptation and feature integration in an opposite way.,10.1371/journal.pone.0079146,PMC3826738,2013
+11,0,12,epmc,Internet addicts show impaired interference control ability: Evidence from Event- related potentials and oscillatory brain responses,10.21203/rs.3.rs-3869933/v1,,2024
+12,0,13,epmc,Multiple expectancies underlie the congruency sequence effect in confound-minimized tasks.,10.1016/j.actpsy.2019.102869,,2019
+13,0,14,epmc,A role of the lateral prefrontal cortex in the congruency sequence effect revealed by transcranial direct current stimulation.,10.1111/psyp.13784,,2021
+14,0,15,epmc,Multiple expectancies underlie the congruency sequence effect in confound-minimized tasks,10.31234/osf.io/59tpr,,2019
+15,0,16,epmc,Determining the scope of control underlying the congruency sequence effect: roles of stimulus-response mapping and response mode.,10.1016/j.actpsy.2018.08.012,,2018
+16,0,17,epmc,Sequential Modulations in a Combined Horizontal and Vertical Simon Task: Is There ERP Evidence for Feature Integration Effects?,10.3389/fpsyg.2017.01094,PMC5492773,2017
+17,0,18,epmc,Congruency sequence effects without feature integration or contingency learning confounds.,10.1371/journal.pone.0102337,PMC4096924,2014
+18,0,19,epmc,Congruency sequence effects and cognitive control.,10.3758/cabn.7.4.380,,2007
+19,0,20,epmc,Internet addicts show impaired interference control ability: Event-related potentials and oscillatory brain responses associated with Stroop Task,10.31234/osf.io/ruxqj,,2023
+20,0,21,epmc,The heterogeneous world of congruency sequence effects: an update.,10.3389/fpsyg.2014.01001,PMC4158803,2014
+21,0,22,epmc,Cingulate-Prefrontal Connectivity During Dynamic Cognitive Control Mediates Association Between p Factor and Adaptive Functioning in a Transdiagnostic Pediatric Sample.,10.1016/j.bpsc.2022.07.003,PMC10152206,2023
+22,0,23,epmc,Determinants of congruency sequence effects without learning and memory confounds.,10.1037/a0037454,,2014
+23,0,24,epmc,"Tracking the Within-Trial, Cross-Trial, and Developmental Dynamics of Cognitive Control: Evidence From the Simon Task.",10.1111/cdev.13111,,2019
+24,0,25,epmc,Conflict background triggered congruency sequence effects in graphic judgment task.,10.1371/journal.pone.0054780,PMC3553050,2013
+25,0,26,epmc,Event-related potential indices of congruency sequence effects without feature integration or contingency learning confounds.,10.1111/psyp.12625,,2016
+26,0,27,epmc,Congruency sequence effect without feature integration and contingency learning.,10.1016/j.actpsy.2014.03.004,,2014
+27,0,28,epmc,The influence of stimulus-set size on developmental changes in cognitive control and conflict adaptation.,10.1016/j.actpsy.2012.03.005,,2012
+28,0,29,epmc,Measuring Adaptive Control in Conflict Tasks.,10.1016/j.tics.2019.07.002,PMC6699878,2019
+29,0,30,epmc,Sequential modulations of the Simon effect depend on episodic retrieval.,10.3389/fpsyg.2014.00855,PMC4126466,2014
+30,0,31,epmc,Analyzing the generality of conflict adaptation effects.,10.1037/a0017598,,2010
+31,0,32,epmc,Perceptual load is not always a crucial determinant of early versus late selection.,10.1016/j.actpsy.2018.02.004,,2018
+32,0,33,epmc,Sequential effects in the Simon task: conflict adaptation or feature integration?,10.1016/j.brainres.2009.08.003,,2009
+33,0,34,epmc,Opposing influences on conflict-driven adaptation in the Eriksen flanker task.,10.3758/mc.36.7.1217,PMC2743077,2008
+34,0,35,epmc,Working memory load dissociates contingency learning and item-specific proportion-congruent effects.,10.1037/xlm0000934,,2020
+35,0,36,epmc,Dissociating conflict adaptation from feature integration: a multiple regression approach.,10.1037/0096-1523.33.5.1256,,2007
+36,1,1,epmc,The Effect of Three Work-Equivalent Whole-Body Vibration Protocols on Acute Neuromuscular Performance in Highly Trained Adolescent Soccer Players.,,PMC13539743,2026
+37,1,2,epmc,Longitudinal Designs for Diagnostic Models: Identification and Estimation.,10.1017/psy.2026.10128,PMC13878286,2026
+38,1,3,epmc,Non-invasive temporal interference stimulation targeting the hippocampus enhances fast motor memory consolidation,10.64898/2026.11.11.766003,,2026
+39,1,4,epmc,Urban Green Space Exposure Reduces Subjective Stress and Physiological Arousal.,10.1111/psyp.70472,PMC13817315,2026
+40,1,5,epmc,Within-session dose-response and between-session carry-over effects of eccentric contractions versus static stretches on range of motion and muscle-tendon mechanics.,10.1007/s00421-025-05979-9,PMC12948847,2026
+41,1,6,epmc,Anodal Transcranial Pulsed Current Stimulation at Alpha-Gamma Frequencies: Effects on Corticospinal and Cortico-Cortical Excitability.,10.1016/j.neurom.2026.03.014,,2026
+42,1,7,epmc,Self-initiated feedback enhances reward positivity during motor learning in a standing weight-shifting task.,10.3389/fnhum.2026.1861427,PMC13388544,2026
+43,1,8,epmc,From Soft to Stiff: Nanoparticle Jamming Governs the Interfacial Behavior of Liquid Metals under Electrochemical Oxidation.,10.1021/acs.langmuir.5c06025,,2026
+44,1,9,epmc,Perceived Workload During Review of a Series of Written Nursing Notes and a Corresponding Clinical Trajectory Visual Display Among Critical Care Nurses: Exploratory Fixed-Order Within-Participant Pilot Study.,10.2196/102954,PMC13854840,2026
+45,1,10,epmc,"Low carbohydrate availability reduces power output at the moderate-to-heavy transition, impairs efficiency, and increases median power frequency during cycling in females.",10.1007/s00421-026-06260-3,PMC13541816,2026
+46,1,11,epmc,Polycomb Repressive Complex 2 drives flow-sensitive endothelial states underlying vascular inflammation and disease.,10.1073/pnas.2603888123,PMC13552879,2026
+47,1,12,epmc,Wind-like sonification of footsteps for walking rehabilitation in individuals with chronic stroke: A multiple case study,10.21203/rs.3.rs-8022957/v1,,2025
+48,1,13,epmc,Wind-like sonification of footsteps to support walking rehabilitation in chronic stroke patients: A multiple case study,10.31234/osf.io/ve93u_v1,,2025
+49,1,14,epmc,Seeing Disease in Three Dimensions: A Comparison of Extended Reality and Traditional Lectures in Pre-Medical Pathology Education,10.21203/rs.3.rs-10944095/v1,,2026
+50,1,15,epmc,Endothelial Cell Phenotypic Plasticity in Atherosclerosis.,10.1007/164_2026_814,,2026
+51,1,16,epmc,Urban green space exposure reduces subjective stress and physiological arousal,10.64898/2026.05.18.724862,,2026
+52,1,17,epmc,Comparative Life History and Demographic Traits of Parthenogenetic and Bisexual Haemaphysalis longicornis in the Republic of Korea.,10.1002/arch.70232,,2026
+53,1,18,epmc,Orbital Spatial Asymmetry Mediates Curvature-Dependent Modulation of Adsorption and Pathway Selectivity in TM-N-C Oxygen Reduction Catalysts.,10.1021/acs.jpclett.6c03054,,2026
+54,1,19,epmc,"Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists' use, capability, and concerns for generative artificial intelligence.",10.1371/journal.pdig.0001881,PMC13869097,2026
+55,1,20,epmc,Theranostic potential of MXene-based platforms for dual MiRNA targeting in metastatic bladder cancer.,10.1186/s12935-025-04084-3,PMC12801870,2025
+56,1,21,epmc,Exercise-induced histone lactylation in monocyte-derived macrophages restores cardiac immune homeostasis and function in sepsis-induced cardiomyopathy.,10.1038/s41467-025-67443-8,PMC12819526,2025
+57,1,22,epmc,Sustainable All-Mn-Based Layered Cathode with Dynamic Structural Stability for Durable Sodium-Ion Batteries.,10.1002/adma.73049,,2026
+58,1,23,epmc,Is Mental Effort Exertion Contagious? A Replication Study.,10.5334/joc.456,PMC12315684,2025
+59,1,24,epmc,A Comparative Usability Study of Three Artificial Intelligence Interpretation Tools in Simulated Intensive Care Unit Family Meetings.,10.1055/a-3008-8015,,2026
+60,1,25,epmc,Modeling Future Climate Impacts on Brazil’s Operational Wind and Solar Energy Capacity,10.21203/rs.3.rs-8065972/v1,,2025
+61,1,26,epmc,Net primary productivity and carbon allocation along secondary succession in a central African tropical forest.,10.1111/nph.70888,,2026
+62,1,27,epmc,The mass spectrometric intact transition epitope mapping method supports protein engineering of foldon trimer variants.,10.1038/s41598-025-28101-7,PMC12644675,2025
+63,1,28,epmc,"The biological cosmological constant ΛB: Exploratory propensity, dynamical habitability and the geometric origin of life.",10.1016/j.biosystems.2026.105816,,2026
+64,1,29,epmc,Development of an Equity-Centered Sociotechnical Architecture for Generative AI Integration in Public Health Promotion: Conceptual Framework.,10.2196/97852,PMC13608233,2026
+65,1,30,epmc,"Adapt, Mitigate, and Target: The Role of Oxidative Stress in Intervertebral Disc Homeostasis and Disc Degeneration.",10.14245/ns.26420332.0166,PMC13152717,2026
+66,1,31,epmc,Machine Learning Classification of Physiological Dynamics During Standardized Task-Demand Transitions.,10.3390/bioengineering13080898,PMC13509354,2026
+67,1,32,epmc,Multifunctional bigels from beeswax and sesbania gum–gelatin: Toward natural fat replacement,,,2025
+68,1,33,epmc,Faster rhythmic auditory cueing induced less severe movement abnormalities in people with subclinical psychosis.,10.1111/nyas.70036,,2025
+69,1,34,epmc,"Acute Effects of Molecular Hydrogen Inhalation on Exercise-Induced Oxidative Stress, Vascular Responses, and Performance in National-Level Female Rowers: An Exploratory Pilot Case Series",10.22541/au.177023286.62113807/v1,,2026
+70,1,35,epmc,Aligning Alternative Proteins with Consumer Values in Germany: A Values-Centric Communication Framework.,10.3390/foods14244322,PMC12732274,2025
+71,1,36,epmc,Aligning Alternative Proteins with Consumer Values in Germany: A Values-Centric Communication Framework,10.20944/preprints202510.1577.v1,,2025
+72,1,37,epmc,Electric fields for warming cryopreserved tissue.,10.1016/j.cryobiol.2026.105627,,2026
+73,1,38,epmc,Effects of 400 Hz cortico-cerebellar transcranial pulsed current stimulation montages on brain excitability and hand dexterity: a double-blind single-session trial,10.22541/au.174599868.88597001/v1,,2025
+74,1,39,epmc,"Gravitational load, sex, and age-sex effects on cardiovascular compensatory responses during sit-to-stand and lie-to-stand transitions.",10.1152/ajpregu.00019.2026,,2026
+75,1,40,epmc,Investigating the Effects of Anodal Transcranial Pulsed Current Stimulation at Low Frequencies (0.5 to 5 Hz) on Corticospinal and Corticocortical Excitability.,10.1111/psyp.70092,PMC12171088,2025
+76,1,41,epmc,The joint evolution of separate sexes and sexual dimorphism.,10.1093/jeb/voae136,,2025
+77,1,42,epmc,"Anodal Transcranial Pulsed Current Stimulation at Alpha-Gamma Range Frequencies (10, 25, and 80 Hz): Effects on Corticospinal and Cortico-Cortical Excitability",10.22541/au.174582395.51659763/v1,,2025
+78,1,43,epmc,"Ginsenoside Rh7 affects β-catenin nuclear translocation by inhibiting SHCBP1 expression, thereby inhibiting epithelial-mesenchymal transition in gastric cancer cells.",10.7150/ijms.112622,PMC12244034,2025
+79,1,44,epmc,The Counterbalancing Role of Oxygen Vacancy between the Electrochromic Properties and the Trapping Effect Passivation for Amorphous Tungsten Oxide Films.,10.1002/smsc.202300219,PMC11935010,2024
+80,1,45,epmc,Aerobic exercise modulates EEG microstates under distinct mental workload.,10.1109/embc58623.2025.11254068,,2025
+81,1,46,epmc,Counterbalancing for serial order carryover effects in experimental condition orders.,10.1037/a0029310,,2012
+82,1,47,epmc,Bispecific Antibody Targeting VEGF/TGF-β Synergizes with Local Radiotherapy: Turning Tumors from Cold to Inflamed and Amplifying Abscopal Effects.,10.1002/advs.202501819,PMC12376579,2025
+83,1,48,epmc,Subsistence and population development from the Middle Neolithic B (2800-2350 BCE) to the Late Neolithic (2350-1700 BCE) in Southern Scandinavia.,10.1371/journal.pone.0301938,PMC11516014,2024
+84,1,49,epmc,The Tibetan Plateau acts as a net greenhouse gas sink.,10.1016/j.scib.2025.05.001,,2025
+85,1,50,epmc,Finding the Effective Dynamics to Make Rare Events Typical in Chaotic Maps.,10.1103/physrevlett.131.227201,,2023
+86,1,51,epmc,Topological comparison of flexible and semiflexible chains in polymer melts with θ-chains.,10.1063/5.0228826,,2024
+87,1,52,epmc,Microstructure and Thermophysical Characterization of Tetra-Arsenic Biselenide As4Se2 Alloy Nanostructured by Mechanical Milling.,10.3390/ma18112422,PMC12155682,2025
+88,1,53,epmc,Towards operational net-zero pathways in industrial wastewater treatment systems using digital decision support tools.,10.1016/j.watres.2026.125639,,2026
+89,1,54,epmc,Transition support for patients admitted to intensive treatment for anorexia nervosa: qualitative study of patient and carer experiences of a hybrid online guided self-help intervention (ECHOMANTRA).,10.1192/bjo.2023.642,PMC11060069,2024
+90,1,55,epmc,Loss of daylength sensitivity by splice site mutation in Cannabis pseudo-response regulator.,10.1111/tpj.16726,,2024
+91,1,56,epmc,The joint evolution of separate sexes and sexual dimorphism,10.1101/2024.05.31.596835,,2024
+92,1,57,epmc,Impact of the polymer dispersity on the properties of curcumin/polyvinylpyrrolidone amorphous solid dispersions.,10.1016/j.ijpharm.2024.123895,,2024
+93,1,58,epmc,"Systems analysis of packaging HDPE plastic recycling chain – an informal sector circular economy case in Brazil, Global South: Stakeholder dynamics, material quality, rejects and value appropriation",10.21203/rs.3.rs-5147384/v1,,2024
+94,1,59,epmc,"The Activation of PPARγ by (2Z,4E,6E)-2-methoxyocta-2,4,6-trienoic Acid Counteracts the Epithelial-Mesenchymal Transition Process in Skin Carcinogenesis.",10.3390/cells12071007,PMC10093137,2023
+95,1,60,epmc,Differential effects of transcranial current type on heart rate variability during emotion regulation in internalizing psychopathologies.,10.1016/j.jad.2023.01.102,,2023
+96,1,61,epmc,Counterbalancing Regulation in Response Memory of a Positively Autoregulated Two-Component System.,10.1128/jb.00390-17,PMC5573069,2017
+97,1,62,epmc,Development and Performance Evaluation of an Asphalt Regenerant Derived from Waste Engine Oil Residue.,10.3390/ma16196488,PMC10573831,2023
+98,1,63,epmc,Curiosity and intentions to use myblu e-cigarettes and an examination of the 'gateway' theory: Data from cross-sectional nationally representative surveys.,10.1002/dta.3450,,2023
+99,1,64,epmc,Prospective Assessment of Clinical Tests Used to Evaluate Tibial Stress Fracture.,10.1177/23259671221122356,PMC9486277,2022
+100,1,65,epmc,Multi-scale characterisation of a ferroelectric polymer reveals the emergence of a morphological phase transition driven by temperature.,10.1038/s41467-020-20407-6,PMC7794429,2021
+101,1,66,epmc,A thin mantle transition zone beneath the equatorial Mid-Atlantic Ridge.,10.1038/s41586-020-03139-x,,2021
+102,1,67,epmc,Reading digital- versus print-easy texts: a study with university students who prefer digital sources.,10.1186/s41155-022-00212-4,PMC9076761,2022
+103,1,68,epmc,Critical Quantum Metrology with a Finite-Component Quantum Phase Transition.,10.1103/physrevlett.124.120504,,2020
+104,1,69,epmc,Modelling brake transition time of young alcohol-impaired drivers using hazard-based duration models.,10.1016/j.aap.2021.106169,,2021
+105,1,70,epmc,"What's cooking, if not meat? Effects of repeated home-use, recipe inspiration and meal context on perception of plant-based meat analogues.",10.1016/j.appet.2023.107135,,2024
+106,1,71,epmc,Thermodynamic and structural study of DMPC-alkanol systems.,10.1039/d0cp04991c,,2021
+107,1,72,epmc,Effects of Back Pressure on the Feasibility and Tolerability of Laryngeal Diadochokinetic Exercise: A Pilot Study.,10.1016/j.jvoice.2024.05.007,PMC11698956,2026
+108,1,73,epmc,Effect of Molecular Architecture and Composition on the Aggregation Pathways of POEGMA Random Copolymers in Water.,10.1021/acs.langmuir.0c02538,,2020
+109,1,74,epmc,de Bruijn cycles for neural decoding.,10.1016/j.neuroimage.2011.02.005,PMC3104402,2011
+110,1,75,epmc,Phonetic Effects in Child and Adult Word Segmentation.,10.1044/2020_jslhr-19-00275,,2021
+111,1,76,epmc,Effect of ion fluxes on regulating the light-induced transthylakoid electric potential difference.,10.1016/j.plaphy.2022.10.028,,2023
+112,1,77,epmc,"Structure-Reactivity Relationships in Borane-Based FLP-Catalyzed Hydrogenations, Dehydrogenations, and Cycloisomerizations.",10.1021/acs.accounts.2c00832,,2023
+113,1,78,epmc,Blocking NK1 receptors disrupts the sequential and temporal organization of chain grooming in rats.,10.1016/j.neuropharm.2021.108716,,2021
+114,1,79,epmc,Systematic monitoring of 2-Cys peroxiredoxin-derived redox signals unveiled its role in attenuating carbon assimilation rate.,10.1073/pnas.2119719119,PMC9191664,2022
+115,1,80,epmc,Sex differences in implicit processing of allocentric relationships between objects and location in a Simon task.,10.1371/journal.pone.0235964,PMC7375599,2020
+116,1,81,epmc,A pandemic-resilient open-inquiry physical science lab course which leverages the Maker movement,,,2020
+117,1,82,epmc,Psychophysiological effects of rhythmic music combined with aerobic exercise in college students with minimal depressive symptoms.,10.1016/j.smhs.2022.03.004,PMC9806715,2022
+118,1,83,epmc,Continuous carryover of temporal context dissociates response bias from perceptual influence for duration.,10.1371/journal.pone.0100803,PMC4071004,2014
+119,1,84,epmc,Examining the standard model of signal detection theory in motion discrimination.,10.1167/16.7.9,,2016
+120,1,85,epmc,COVID-19 Pandemic-Related Practices and Policies Affecting the Continuity of Behavioral Health Care Among Children With Diabetes.,10.1093/tbm/ibaa072,PMC7529096,2020
+121,1,86,epmc,Parental mentalizing as a key resource for difficult transitions.,10.1080/14616734.2019.1589060,,2020
+122,1,87,epmc,Long bone human anlage longitudinal and circumferential growth in the fetal period and comparison with the growth plate cartilage of the postnatal age.,10.1002/jemt.23153,,2019
+123,1,88,epmc,Counterbalancing in smoking cue research: a critical analysis.,10.1093/ntr/ntq159,PMC2981013,2010
+124,1,89,epmc,Continuous carry-over designs for fMRI.,10.1016/j.neuroimage.2007.02.005,PMC2147064,2007
+125,1,90,epmc,Cost-utility of ticagrelor plus aspirin in diabetic patients with stable coronary artery disease.,10.1093/ehjcvp/pvaa082,,2021
+126,1,91,epmc,Interannual variability of leaf area index of an evergreen conifer stand was affected by carry-over effects from recent climate conditions.,10.1038/s41598-018-31672-3,PMC6133949,2018
+127,1,92,epmc,USP29 enhances chemotherapy-induced stemness in non-small cell lung cancer via stabilizing Snail1 in response to oxidative stress.,10.1038/s41419-020-03008-5,PMC7511960,2020
+128,1,93,epmc,Serially balanced designs for two sets of treatments.,10.1081/bip-200049829,,2005
+129,1,94,epmc,An Evaluation of Assistive Technology in Determining Job-Specific Preference for Adults With Autism and Intellectual Disabilities.,10.1007/s40617-019-00380-3,PMC7314875,2020
+130,1,95,epmc,Repetitive Transcranial Magnetic Stimulation as a Potential Tool to Reduce Sexual Arousal: A Proof of Concept Study.,10.1016/j.jsxm.2020.05.002,,2020
+131,1,96,epmc,Role of DAMPs in respiratory virus-induced acute respiratory distress syndrome-with a preliminary reference to SARS-CoV-2 pneumonia.,10.1038/s41435-021-00140-w,PMC8210526,2021
+132,1,97,epmc,The effect of an acute bout of exercise on executive function among individuals with schizophrenia.,10.1016/j.psychres.2016.10.075,,2016
+133,1,98,epmc,Cellular Blebs and Membrane Invaginations Are Coupled through Membrane Tension Buffering.,10.1016/j.bpj.2019.08.002,PMC6817528,2019
+134,1,99,epmc,From wastewater treatment to water resource recovery: Environmental and economic impacts of full-scale implementation.,10.1016/j.watres.2021.117554,,2021
+135,1,100,epmc,Core@Corona Functional Nanoparticle-Driven Rod-Coil Diblock Copolymer Self-Assembly.,10.1021/acs.langmuir.9b02744,,2019
+136,2,3,epmc,Beyond conflict adaptation: Affectively experiencing and observing conflict enhance performance across conflict and non-conflict trials,10.31234/osf.io/h35ej_v2,,2026
+137,2,4,epmc,"Evidence accumulation modeling of learning, repetition, and control adaptation processes in Stroop and contingency learning",10.31234/osf.io/v2s5y_v1,,2026
+138,2,5,epmc,Temporal cueing of conflict reduces congruency effects in the Eriksen flanker and Simon tasks.,10.1037/xlm0001625,,2026
+139,2,6,epmc,On the separability of target and distractor processing in conflict tasks.,10.1016/j.cogpsych.2026.101832,,2026
+140,2,7,epmc,Is conflict adaptation disrupted in schizophrenia? An ERP study.,10.1080/13546805.2026.2653229,,2026
+141,2,8,epmc,Beyond conflict adaptation: Affectively experiencing and observing conflict enhance performance across conflict and non-conflict trials,10.31234/osf.io/h35ej_v1,,2025
+142,2,9,epmc,"Congruency drives ""conflict adaptation"" independent of conflict: Converging evidence from behavior and computational modeling.",10.1016/j.cogpsych.2026.101800,,2026
+143,2,10,epmc,Electrophysiological evidence for flexible adjustments in cognitive control depending on feedback's contingency.,10.1016/j.biopsycho.2025.109059,,2025
+144,2,11,epmc,The benefit of extrinsic motivation on effortful cognitive control is influenced by need for cognition.,10.1007/s00426-024-02074-0,,2025
+145,2,14,epmc,"From proactive to reactive control, and back: Electrophysiological evidence for flexible adjustments in cognitive control",10.22541/au.171900385.58245771/v1,,2024
+146,2,15,epmc,Control in context: The theta rhythm provides evidence for reactive control but no evidence for proactive control.,10.1111/psyp.14625,,2024
+147,2,16,epmc,Modulation of Conflict Processing by Reappraisal: An Experimental Investigation.,10.3390/brainsci12050564,PMC9139397,2022
+148,2,18,epmc,The selective use of punishments on congruent versus incongruent trials in the Stroop task.,10.1016/j.nlm.2022.107654,,2022
+149,2,19,epmc,Parsing the contributions of negative affect vs. aversive motivation to cognitive control: an experimental investigation.,10.3389/fnbeh.2023.1209824,PMC10543231,2023
+150,2,21,epmc,What is cued by faces in the face-based context-specific proportion congruent manipulation?,10.3758/s13414-022-02447-w,,2022
+151,2,22,epmc,Associative priming and conflict differentially affect two processes underlying cognitive control: Evidence from reaching behavior.,10.3758/s13423-019-01576-y,,2019
+152,2,23,epmc,Dynamic Adjustments of Midfrontal Control Signals in Adults and Adolescents.,10.1093/cercor/bhaa258,,2021
+153,2,24,epmc,"Reduced flexibility of cognitive control: reactive, but not proactive control, underpins the congruency sequence effect.",10.1007/s00426-021-01505-6,,2022
+154,2,25,epmc,Cognitive control across adolescence: Dynamic adjustments and mind-wandering.,10.1037/xge0000698,,2020
+155,2,26,epmc,Response mode modulates the congruency sequence effect in spatial conflict tasks: evidence from aimed-movement responses.,10.1007/s00426-020-01376-3,,2021
+156,2,28,epmc,Effects of Emotional Experience in Lexical Decision.,10.3389/fpsyg.2016.01157,PMC4977304,2016
+157,2,29,epmc,Context-Specific Proportion Congruency Effects: An Episodic Learning Account and Computational Model.,10.3389/fpsyg.2016.01806,PMC5110540,2016
+158,2,30,epmc,Interhemispheric Stroop effects in partial and complete agenesis of the corpus callosum.,10.1017/s1355617701733048,,2001
+159,3,1,epmc,High-throughput label-free single-cell proteomics enabled by multicolumn NanoLC.,10.1038/s41467-026-78059-x,PMC13691111,2026
+160,3,2,epmc,Web generation of experimental designs balanced for indirect effects of treatments (WEB-DBIE),10.1016/j.compag.2014.12.005,,2015
+161,3,3,epmc,On nearly balanced designs for sensory trials,10.1016/j.foodqual.2005.05.011,,2006
+162,3,4,epmc,Use of multi-stratum design and analysis in a sensory trial,10.1016/j.foodqual.2006.09.002,,2007
+163,4,1,epmc,Does sensorimotor adaptation affect detection of and pupil response to motor perturbations?,10.31234/osf.io/xmvsq_v3,,2026
+164,4,2,epmc,Does sensorimotor adaptation affect detection of and pupil response to motor perturbations?,10.31234/osf.io/xmvsq_v2,,2026
+165,4,3,epmc,Does sensorimotor adaptation affects detection of and pupil response to motor perturbations?,10.31234/osf.io/xmvsq_v1,,2026
+166,4,4,epmc,Linking White-Matter Development to Clinical Variation in Autism: Longitudinal Normative Modelling of Fractional Anisotropy (FA) in the EU-AIMS LEAP Cohort,10.1101/2025.11.25.690402,,2025
+167,4,5,epmc,"Divergent effects of oxytocin on ""mind-reading"" in healthy males.",10.3758/s13415-021-00936-3,PMC8791897,2022
+168,5,1,epmc,Defining the Bounds of Cognitive Control: A Meta-analysis of Cross-Task Adaptation,10.31234/osf.io/u8ghw_v2,,2025
+169,5,2,epmc,Defining the Bounds of Cognitive Control: A Meta-analysis of Cross-Task Adaptation,10.31234/osf.io/u8ghw_v1,,2025
+170,5,3,epmc,Probing Monetary Gain and Loss as Affective Signals for Adaptive Control,10.31234/osf.io/byctf_v1,,2026
+171,5,4,epmc,Memory for abstract control states does not decay with increasing retrieval delays.,10.1007/s00426-023-01870-4,PMC10858070,2024
+172,5,5,epmc,Transfer of cognitive control adjustments within and between speakers.,10.1177/17470218241249471,PMC13168600,2026
+173,5,6,epmc,Is there evidence for cross-domain congruency sequence effect? A replication of Kan et al. (2013).,10.1098/rsos.191353,PMC8074887,2021
+174,5,7,epmc,Cognitive control adjustments are dependent on the level of conflict: A replication of Zhang et al. (2021) (PREPRINT),10.31234/osf.io/9hcws,,2023
+175,5,8,epmc,Memory for abstract Control States does not decay with increasing retrieval delays,10.21203/rs.3.rs-2131227/v1,,2022
+176,5,9,epmc,Gaze elicits social and nonsocial attentional orienting: An interplay of shared and unique conflict processing mechanisms.,10.1037/xhp0001015,,2022
+177,5,10,epmc,Is there evidence for cross-domain congruency sequence effect? A replication of Kan et al. (2013),10.31234/osf.io/5k8rq,,2019
+178,5,11,epmc,"Registered Replication Report of Weissman, D. H., Jiang, J., & Egner, T. (2014). Determinants of congruency sequence effects without learning and memory confounds.",10.3758/s13414-020-02021-2,PMC7593296,2020
+179,5,12,epmc,The unique effects of relatively recent conflict on cognitive control.,10.1037/xhp0000860,PMC8447603,2020
+180,5,13,epmc,Mood state and conflict adaptation: an update and a diffusion model analysis.,10.1007/s00426-019-01258-3,,2021
+181,6,1,crossref,RESULTS ON NON-ORTHOGONAL INCOMPLETE FACTORIAL DESIGNS,10.21236/ad0653592,,1967
+182,6,2,crossref,Full factorial design,10.4135/9781473985650,,2017
+183,6,3,crossref,10 General Minimum Lower-Order Confounding Criterion for Orthogonal Arrays,10.1051/978-2-7598-3945-2.c011,,2025
+184,6,4,crossref,Fractional Factorial Designs in the Form of Incomplete Orthogonal Arrays.,10.21236/ada174569,,1986
+185,6,5,crossref,Fractional Factorial Designs and Orthogonal Arrays,10.1201/b16253-13,,2016
+186,6,6,crossref,Orthogonal Blocking for Full 2k Factorial Designs,10.1007/b105081_19,,2009
+187,6,7,crossref,Complete Factorial Designs with Orthogonal Block Structures,10.1201/b16253-18,,2016
+188,6,8,crossref,Systems factorial technology: unconditional interaction contrasts for correct and incorrect responses,10.2139/ssrn.5575577,,2025
+189,6,9,crossref,THE BALANCED TWO-WAY FACTORIAL DESIGN WITHOUT INTERACTION,10.1016/b978-0-12-257350-7.50011-2,,1978
+190,6,10,crossref,More Full Factorial Design Examples,10.1007/b105081_4,,2009
+191,6,11,crossref,Factorial designs in incomplete blocks,10.1017/cbo9780511611483.013,,2008
+192,6,12,crossref,full-factorial design,10.1351/goldbook.10074,,2025
+193,6,13,crossref,Algorithm AS 166: Generation of Polynomial Contrasts for Incomplete Factorial Designs with Quantitative Levels,10.2307/2346364,,1981
+194,6,14,crossref,Extrusion-Based 3D Printing of Poly(propylene fumarate) in a Full-Factorial Design,10.1021/acsbiomaterials.6b00026.s001,,None
+195,6,15,crossref,sFFLHD: Sequential Full Factorial-Based Latin Hypercube Design,10.32614/cran.package.sfflhd,,2016
+196,6,16,crossref,Magnitude Estimation and Interval Estimation Approaches,10.4135/9781412984508.n2,,1998
+197,6,17,crossref,Full Factorial and Fractional Factorial Design Applications in Pharmaceutical Product Development,10.1007/978-981-33-4717-5_4,,2021
+198,6,18,crossref,Orthogonal Block Structures and Strata,10.1201/b16253-17,,2016
+199,6,19,crossref,Contrasts in Factorial Designs,10.1017/cbo9780511804403.005,,1999
+200,6,20,crossref,4 General Minimum Lower-Order Confounding Blocked Designs,10.1051/978-2-7598-3945-2.c005,,2025
+201,6,21,crossref,On the construction of confounded asymmetrical factorial experiments using balanced incomplete block design,10.22271/maths.2026.v11.i11a.88615,,2026
+202,6,22,crossref,Analysis of Some Simple Orthogonal Designs,10.1201/b16253-10,,2016
+203,6,23,crossref,Factorial Treatment Structure and Complete Factorial Designs,10.1201/b16253-11,,2016
+204,6,24,crossref,Full factorial designs,10.1016/b978-0-443-15173-6.00009-3,,2023
+205,6,25,crossref,Full Factorial Designs,10.1016/b978-0-08-099417-8.00006-7,,2014
+206,6,26,crossref,Full factorial designs,10.1016/b978-075064709-0/50007-7,,2003
+207,6,27,crossref,6 General Minimum Lower-Order Confounding Split-plot Designs,10.1051/978-2-7598-3945-2.c007,,2025
+208,6,28,crossref,The Factorial 2-Level Design General Factorial Designs,10.1201/b16649-14,,2005
+209,6,29,crossref,The Factorial Two-Level Design and General Factorial Designs,10.1201/b19616-14,,2016
+210,6,30,crossref,Full Factorial Experiments,10.1201/9781420000283.ch8,,2002
+211,7,1,crossref,Enumeration of binary orthogonal arrays of strength 1,10.1016/s0012-365x(01)00045-0,,2001
+212,7,2,crossref,Embedding Hypercubes into Torus and Cartesian Product of Paths and Cycles for Minimizing Wirelength,10.2139/ssrn.4403291,,2023
+213,7,3,crossref,Embedding Hypercubes into Torus and Cartesian Product of Paths And/Or Cycles for Minimizing Wirelength,10.2139/ssrn.4549778,,2023
+214,7,4,crossref,On hyper-Hamiltonian Cartesian product of undirected cycles,10.47443/dml.2021.0022,,2021
+215,7,5,crossref,On construction of strong orthogonal arrays and column-orthogonal strong orthogonal arrays of strength two plus,10.1007/s11425-023-2300-6,,2025
+216,7,6,crossref,Cartesian Product & Binary Relations,10.1201/9781315275079-5,,2017
+217,7,7,crossref,When the Cartesian product of directed cycles is hyper-Hamiltonian,10.47443/dml.2021.0088,,2021
+218,7,8,crossref,On decomposition of the Cartesian product of directed cycles into cycles of equal lengths,10.1016/j.dam.2017.05.017,,2017
+219,7,10,crossref,ON CARTESIAN PRODUCT OF CYCLES AND PATHS,10.71330/thenucleus.2011.832,,2011
+220,7,11,crossref,On Endogenous Product Cycles Under Costly Trade,10.2139/ssrn.2715982,,2016
+221,7,12,crossref,On Cartesian Products of Cyclic Orthogonal Double Covers of Circulants,10.5539/jmr.v6n4p118,,2014
+222,7,13,crossref,Efficient Domination in Cartesian Product of Cycles,10.5373/jarpm.594.100910,,2011
+223,7,14,crossref,Column-orthogonal strong orthogonal arrays of strength two plus and three minus,10.1093/biomet/asz043,,2019
+224,7,15,crossref,Generalised minimum aberration construction results for symmetrical orthogonal arrays,10.1093/biomet/92.2.485,,2005
+225,7,16,crossref,Disk allocation methods for binary Cartesian product files,10.1007/bf01933739,,1986
+226,7,17,crossref,The 3-Rainbow Domination Number of the Cartesian Product of Cycles,10.3390/math8010065,,2020
+227,7,18,crossref,Construction of Mixed Column‐Orthogonal Strong Orthogonal Arrays of Strength Two Star,10.1002/sta4.70072,,2025
+228,7,19,crossref,ON DOMINATION NUMBER OF CARTESIAN PRODUCT OF EVEN CYCLES,10.71330/thenucleus.2011.819,,2011
+229,7,20,crossref,Group distance magic Cartesian product of two cycles,10.1016/j.disc.2019.111807,,2020
+230,7,21,crossref,Multidecomposition of cartesian product of some graphs into even cycles and matchings,10.2298/fil1718525k,,2017
+231,7,22,crossref,On isomorphism between circulant and Cartesian product of 2 cycles,10.1016/j.dam.2015.05.022,,2015
+232,7,23,crossref,Asymptotic Enumeration of Binary Orthogonal Arrays*,10.17747/teds-2018-86-89,,2019
+233,7,24,crossref,Construction of Asymmetric Orthogonal Arrays of Strength t from Orthogonal Partition of Small Orthogonal Arrays,10.1587/transfun.e101.a.1267,,2018
+234,7,25,crossref,Coloring the square of the Cartesian product of two cycles,10.1016/j.disc.2010.05.011,,2010
+235,7,26,crossref,Cartesian Product,10.1007/springerreference_64174,,None
+236,7,27,crossref,NEARLY-OPTIMUM SELECTION OF STRENGTH t ORTHOGONAL ARRAYS: A STRENGTH AND EFFICIENCY APPRAISAL,10.21660/2018.50.7293,,2018
+237,7,28,crossref,The Cartesian Product,10.1201/b10613-3,,2008
+238,7,29,crossref,Bounds for the Minimum Distance and Covering Radius of Orthogonal Arrays via Their Distance Distributions,10.20944/preprints202112.0293.v1,,2021
+239,7,30,crossref,Identifying Hamilton cycles in the Cartesian product of directed cycles,10.1016/j.akcej.2019.03.007,,2020
+240,8,2,crossref,Interactive Space Layout: A Graph Theoretical Approach,10.1109/dac.1978.1585162,,1978
+241,8,3,crossref,Figure 1: Two-factorial experimental design of the precipitation-predictability treatment.,10.7717/peerj.6443/fig-1,,None
+242,8,4,crossref,Estimability of Variance Components for the Two-Way Classification with Interaction,10.1214/aoms/1177698705,,1967
+243,8,5,crossref,Two -Way ANOVA Factorial Design,10.4324/9781003541578-17,,2024
+244,8,6,crossref,Packing two bipartite graphs into a complete bipartite graph,10.1002/(sici)1097-0118(199710)26:2<95::aid-jgt4>3.0.co;2-a,,1997
+245,8,7,crossref,Two-way layout factorial experiments of spatial point pattern responses in mineral flotation,10.1007/s11749-021-00768-w,,2021
+246,8,8,crossref,"(3,2)-Track Layout of Bipartite Graph Subdivisions",10.1007/978-3-540-89550-3_14,,2008
+247,8,9,crossref,Nonparametric Tests for the Interaction in Two-way Factorial Designs Using R,10.32614/rj-2016-027,,2016
+248,8,11,crossref,Two-way partitioning based on direction vector [layout design],10.1109/edtc.1997.582375,,None
+249,8,12,crossref,More Powerful Tests of Simple Interaction Contrasts in the Two-Way Factorial Design,10.1080/00220973.2015.1065220,,2015
+250,8,13,crossref,Two-Way Analysis of Variance: Between-Subjects Factorial Design,10.4135/9781544309088.n11,,2020
+251,8,14,crossref,Fractional Factorial Designs: Designs with Treatment-Interaction Confounding,10.4135/9781483384733.n16,,2013
+252,8,15,crossref,Clustering of Incomplete Data via a Bipartite Graph Structure,10.23919/eusipco63237.2025.11226778,,2025
+253,8,16,crossref,Towards feature-graph incomplete multi-view clustering: Paired and balanced tensor bipartite graph learning,10.1016/j.sigpro.2026.110891,,2027
+254,8,17,crossref,"Multi-factorial designs Using two or more independent variables; Central features (interaction effects, main effects, simple effects); Effect sizes and power;Three-way ANOVA calculation; SPSS procedures for two-way between groups ANOVA",10.4324/9780203769669-22,,2013
+255,8,19,crossref,De Novo Design of Bipartite Mini-Protein IgE/FcεRI Interaction Inhibitors for Allergic Disease Treatment,10.20944/preprints202611.1625.v1,,2026
+256,8,20,crossref,ON TESTS FOR INTERACTION IN A NONREPLICATED TWO‐WAY LAYOUT,10.1111/j.1467-842x.1994.tb00889.x,,1994
+257,8,21,crossref,Cycle-pancyclism in bipartite tournaments I,10.7151/dmgt.1231,,2004
+258,8,22,crossref,Cycle-pancyclism in bipartite tournaments II,10.7151/dmgt.1250,,2004
+259,8,23,crossref,Projection-based incomplete multi-view consensus bipartite graph representation learning,10.1016/j.neucom.2025.131766,,2026
+260,8,24,crossref,Effective data analysis methods for incomplete two-level factorial experiments,10.1504/ijedpo.2010.034990,,2010
+261,8,25,crossref,introduction to factorial design: two-way analysis of variance,10.1016/b978-0-12-743250-2.50021-1,,1971
+262,8,26,crossref,Packing two forests into a bipartite graph,10.1002/(sici)1097-0118(199610)23:2<209::aid-jgt12>3.0.co;2-b,,1996
+263,8,27,crossref,Two‐Way Layout,10.1002/9780470258354.ch32,,2004
+264,8,29,crossref,Meaningful design and contrast estimability in FMRI,10.1016/j.neuroimage.2006.09.019,,2007
+265,8,30,crossref,Figure S1: Two-way interaction plots for soil chemical variables showing the effects of treatment and depth,10.7717/peerj.3930/supp-4,,None
+266,9,1,crossref,Higher-Order Circuit Processes,10.1007/0-387-36081-6_7,,None
+267,9,2,crossref,New 5th-order Schwarzian evolution equations and their higher-order symmetries,10.46298/ocnmp.19000,,2026
+268,9,3,crossref,Serial pattern learning: Higher order transitions.,10.1037/h0034751,,1973
+269,9,4,crossref,Hybrid correction of highly noisy Oxford Nanopore long reads using a variable-order de Bruijn graph,10.1101/238808,,2017
+270,9,5,crossref,vMUS-dBG: A Novel De Bruijn Graph Model for De Novo Genome Assembly Using Variable-Length Minimum Unique Substrings,10.21203/rs.3.rs-8997819/v1,,2026
+271,9,6,crossref,Higher-order Link Prediction Using Graph Embeddings,10.31979/etd.dw9r-5f63,,None
+272,9,7,crossref,Second-order pole-zero pair selection for nth-order minimum sensitivity networks,10.1109/tct.1970.1083158,,1970
+273,9,8,crossref,Higher-Order Circuit Processes,10.1007/978-1-4757-3929-9_7,,1995
+274,9,9,crossref,On Higher Order Transitions,10.4159/harvard.9780674287839.c34,,1964
+275,9,10,crossref,Higher-order effects in multiphoton transitions,10.1103/physreva.10.2070,,1974
+276,9,11,crossref,Determination of Phosphorylation and Deprotonation Induced Higher Order Structural Transitions in sCaseins,10.1021/acs.analchem.9b03457.s001,,None
+277,9,12,crossref,The Ramsey number for a cycle of length five vs. a complete graph of order six,10.1002/1097-0118(200010)35:2<99::aid-jgt4>3.0.co;2-6,,2000
+278,9,13,crossref,Second-Order and Higher-Order Transitions,10.1016/b978-0-12-801494-3.00010-5,,2019
+279,9,14,crossref,A Cycle of Maximum Order in a Graph of High Minimum Degree has a Chord,10.37236/7152,,2017
+280,9,15,crossref,The role of oligodendrocytes in higher-order circuit functions,10.53846/goediss-7137,,None
+281,9,16,crossref,Efficient Simulation of Higher-Order Transitions in Resonance Raman Spectroscopy and Its Chiral Extension,10.1021/acs.jctc.6c01051.s001,,None
+282,9,17,crossref,A Higher-Order Hybridisable Discontinuous Galerkin Imex Method for the Incompressible Euler Equations,10.2139/ssrn.4998453,,2024
+283,9,18,crossref,2.4 Higher Order Stresses,10.1515/9780691249568-008,,2023
+284,9,19,crossref,Expressible sharing for functional circuit description,10.1007/s10990-009-9043-y,,2009
+285,9,20,crossref,Graph-based communication in Eden,10.1007/s10990-014-9101-y,,2013
+286,9,21,crossref,The Maximum Size of a Nonhamiltonian-Connected Graph With Given Order and Minimum Degree,10.2139/ssrn.5289767,,2025
+287,9,22,crossref,Variant Alternating Euler Sums of Higher Order,10.47443/dml.2022.192,,2023
+288,9,23,crossref,Minimum Insertion Loss Filters of Even Order,10.1109/tct.1964.1082338,,1964
+289,9,24,crossref,Digital fractional‐order differentiator and integrator models based on first‐order and higher order operators,10.1002/cta.650,,2010
+290,9,25,crossref,Higher-order degenerate Euler polynomials,10.12988/ams.2015.4121007,,2015
+291,9,26,crossref,Problems: Second-Order and Higher-Order Circuits,10.1007/978-3-030-50711-4_5,,2020
+292,9,27,crossref,Higher-Order vs. Lower-Order Questions: Effects on Academic Achievement,10.55248/gengpi.06.1225.4263,,2025
+293,9,28,crossref,Second-order recursion operators of third-order evolution equations with fourth-order integrating factors,10.2991/jnmp.2007.14.3.2,,2007
+294,9,29,crossref,Hybrid correction of highly noisy long reads using a variable-order de Bruijn graph,10.1093/bioinformatics/bty521,,2018
+295,9,30,crossref,HIGHER ORDER STRUCTURES AND THEIR TRANSITIONS,10.1142/9789812776051_0005,,2007
+296,10,1,crossref,Supplemental Material for Counterbalancing for Serial Order Carryover Effects in Experimental Condition Orders,10.1037/a0029310.supp,,2012
+297,10,3,crossref,Efficient Circular Repeated Measurements Designs Nearly Strongly Balanced for Carryover Effects,10.18576/jsap/120338,,2023
+298,10,4,crossref,Counterbalancing and Other Uses of Repeated-Measures Latin-Square Designs: Analyses and Interpretations,10.1006/jecp.1996.2333,,1997
+299,10,5,crossref,Estimation of the parameters of first order autoregressive process for balanced repeated measures designs,10.1080/00949659408811621,,1994
+300,10,6,crossref,Repeated measurements designs and counterbalancing.,10.1037/h0046169,,1961
+301,10,7,crossref,Efficient minimal balanced cross-over designs in higher-order carryover effects,10.1080/03610926.2024.2353370,,2024
+302,10,8,crossref,Repeated Measures Designs,10.4135/9781412984010.n5,,2000
+303,10,9,crossref,Serial Position and Sequential Dependencies in Repeated Measures Designs,10.2466/pms.1969.29.3.736,,1969
+304,10,10,crossref,Repeated Measurement Designs of Five Periods: Estimating the Parameter of Carryover Effects,10.3390/stats9010003,,2025
+305,10,11,crossref,Analysis of Repeated Measures Designs with Linear Mixed Models,10.4324/9781410604477-10,,2013
+306,10,12,crossref,Balanced Repeated Measurements Designs,10.2307/2335957,,1983
+307,10,13,crossref,ANOVA for repeated measures designs Related designs (rationale for one-way repeated measures ANOVA); Between subjects and between conditions variation; Data assumptions for repeated measures ANOVA; Two-way related design; ANOVA mixed design – one repeated measure and one unrelated factor ; More complex ANOVA designs; Effect size and power; A non- parametric equivalent – the Friedman test for correlated samples; SPSS procedures for repeated measures ANOVA and Friedman,10.4324/9780203769669-23,,2013
+308,10,14,crossref,Repeated-Measures and Randomized Block Designs,10.1201/9781420011814-12,,2007
+309,10,15,crossref,Repeated-Measures Designs,10.4324/9781410607034-13,,2003
+310,10,16,crossref,Efficient circular repeated measurements designs strongly balanced to control carryover effects,10.1080/03610918.2024.2360142,,2024
+311,10,17,crossref,The Effects of Serial Order in Long Sequences of Auditory Stimuli on Event‐Related Potentials,10.1111/j.1469-8986.1981.tb02473.x,,1981
+312,10,18,crossref,Balanced repeated measurements designs,10.1093/biomet/70.1.199,,1983
+313,10,19,crossref,REPEATED MEASURES ANALYSIS OF VARIANCE,10.1201/9781420035926-8,,2000
+314,10,20,crossref,Conditional Process Analysis in Two-Instance Repeated-Measures Designs,10.35542/osf.io/a2hxw,,2019
+315,10,21,crossref,Conditional Process Analysis for Two-Instance Repeated-Measures Designs,10.31234/osf.io/wrtb6,,2023
+316,10,22,crossref,Repeated Measures Analysis of Variance,10.1201/9781420035926.ch7,,2000
+317,10,23,crossref,Latin square designs for crossover studies balanced for carryover effects,10.1002/sim.4780110419,,1992
+318,10,24,crossref,Repeated measurements designs with a first order autoregressive pattern: Testing circularity and serial correlation,10.1016/0197-2456(91)90110-8,,1991
+319,10,25,crossref,mod2rm: Moderation Analysis for Two-Instance Repeated Measures Designs,10.32614/cran.package.mod2rm,,2022
+320,10,26,crossref,Split-Plot and Repeated Measures Designs,10.4135/9781412984218.n10,,1990
+321,10,27,crossref,How many repeated measures in repeated measures designs? Statistical issues for comparative trials,10.1186/1471-2288-3-22,,2003
+322,10,28,crossref,Investigating Implicit Observational Learning of Second-Order Conditional Repeated Sequences Presented in Rapid Serial Visual Presentation,10.2139/ssrn.5098260,,2025
+323,10,29,crossref,Repeated Measures Designs,10.1007/978-3-319-24612-3_302234,,2020
+324,10,30,crossref,Repeated Measures Designs,10.4135/9781506326139.n586,,2018
+325,11,1,crossref,Finding an interaction between Stroop congruency and flanker congruency requires a large congruency effect: A within-trial combination of conflict tasks,10.31219/osf.io/nkfeq,,2020
+326,11,3,crossref,Finding an interaction between Stroop congruency and flanker congruency requires a large congruency effect: A within-trial combination of conflict tasks,10.3758/s13414-019-01914-1,,2020
+327,11,4,crossref,Conflict-Frequency Affects Flanker Interference,10.1027/1618-3169.56.3.206,,2009
+328,11,5,crossref,The Gratton Effect Remains After Controlling for Contingencies and Stimulus Repetitions,10.1037/e528942014-633,,2014
+329,11,7,crossref,The Gratton effect remains after controlling for contingencies and stimulus repetitions,10.3389/fpsyg.2014.01207,,2014
+330,11,9,crossref,Proportion compatibility/congruency effects on event-related potential components depend on task characteristics in the flanker and Stroop tasks,10.1016/j.biopsycho.2026.109390,,2026
+331,11,10,crossref,"Response set, repetitions, and runs moderate working memory capacity's effect on Stroop interference",10.1037/e520592012-853,,2010
+332,11,11,crossref,Accounting for Proportion Congruency Effects in the Stroop Task in a Confounded Setup: Retrieval of Stimulus-Response Episodes Explains it All,10.5334/joc.232,,2022
+333,11,12,crossref,"Now you see it, now you don't: Controlling for contingencies and stimulus repetitions eliminates the Gratton effect",10.1016/j.actpsy.2011.06.002,,2011
+334,11,13,crossref,On the role of stimulus-response and stimulus-stimulus compatibility in the Stroop effect,10.3758/bf03194393,,2003
+335,11,14,crossref,Reviewer #2 (Public review): Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.2.sa1,,2024
+336,11,15,crossref,Reviewer #1 (Public review): Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.1.sa2,,2024
+337,11,16,crossref,eLife Assessment: Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.3.sa0,,2025
+338,11,17,crossref,Reviewer #1 (Public review): Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.2.sa2,,2024
+339,11,18,crossref,Reviewer #2 (Public review): Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.3.sa2,,2025
+340,11,19,crossref,Reviewer #2 (Public review): Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.1.sa1,,2024
+341,11,20,crossref,Reviewer #1 (Public review): Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.3.sa1,,2025
+342,11,21,crossref,eLife Assessment: Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.2.sa3,,2024
+343,11,22,crossref,eLife Assessment: Temporal dynamics analysis reveals that concurrent working memory load eliminates the Stroop effect through disrupting stimulus-response mapping,10.7554/elife.100918.1.sa3,,2024
+344,11,23,crossref,Congruency effects on the basis of instructed response-effect contingencies,10.1016/j.actpsy.2015.04.002,,2015
+345,11,24,crossref,Testing the attention shift hypothesis as an account for the flanker sequence-based congruency modulation in spatial flanker tasks,10.5406/amerjpsyc.123.3.0337,,2010
+346,11,25,crossref,Goal congruency without stimulus congruency in bimanual coordination,10.1007/s00426-008-0140-z,,2008
+347,11,27,crossref,Inconsistent flanker congruency effects across stimulus types and age groups: A cautionary tale,10.3758/s13428-022-01889-2,,2022
+348,11,28,crossref,Distractor preview moderates the alerting-congruency interaction in Stroop and flanker tasks,10.3758/s13414-026-03328-2,,2026
+349,11,29,crossref,Interacting congruency effects in the hybrid Stroop–Simon task prevent conclusions regarding the domain specificity or generality of the congruency sequence effect.,10.1037/xlm0000769,,2020
+350,11,30,crossref,Increased Trial-to-Trial Spatial Uncertainty Amplifies the Context-Specific Proportion Congruency Effect in a Flanker Paradigm,10.1037/e524912015-044,,2014
+351,12,3,crossref,Control of Eye Movements: Effects of Stimulus Type On Flanker Effects and Conflict Adaptation,10.1037/e520602012-967,,2011
+352,12,4,crossref,Stimulus conflict predicts conflict adaptation in a numerical flanker task,10.3758/bf03213929,,2006
+353,12,5,crossref,Investigating interactions between transient and sustained cognitive control: Differential conflict adaptation patterns for Stroop and Flanker interference in a color response task,10.1037/e520592012-057,,2010
+354,12,6,crossref,"Cognitive inhibition behavioral tasks in online and laboratory settings: Data from Stroop, SART and Eriksen Flanker tasks",10.1016/j.dib.2022.108398,,2022
+355,12,7,crossref,"Breathing New Life into Old Measures of Attention and Self-Control: An Exploratory Data Analysis of the Newly Modified Simon, Flanker, and Stroop Squared Tasks",10.46569/ww72bk62x,,None
+356,12,8,crossref,Supplemental Information 1: Raw reaction time data from the Stroop task under congruent and incongruent conditions during a 12-week aerobic exercise intervention,10.7717/peerj.22094/supp-1,,None
+357,12,9,crossref,Modulation of conflict related ERP components in the stroop and flanker tasks by nature of the response conflict,10.3389/conf.fnhum.2011.207.00265,,2011
+358,12,10,crossref,Stroop N450 reflects both stimulus conflict and response conflict,10.1097/wnr.0000000000001454,,2020
+359,12,13,crossref,Dynamic Cognitive Control of Conflict From Task-Irrelevant Information: Evidence From Sequential Stroop and Flanker Tasks,10.1037/e527312012-371,,2008
+360,12,14,crossref,Behavioral and ERP indices of response conflict in Stroop and flanker tasks,10.1111/j.1469-8986.2011.01203.x,,2011
+361,12,15,crossref,Stimulus-stimulus discrepancy and stimulus-response conflict in Stroop task: an event-related fMRI study,10.1016/j.neures.2009.09.1353,,2009
+362,12,16,crossref,"The effects of irrelevant stimuli: 1. The time course of stimulus–stimulus and stimulus–response consistency effects with Stroop-like stimuli, Simon-like tasks, and their factorial combinations.",10.1037/0096-1523.25.3.688,,1999
+363,12,17,crossref,Neural time course of conflict adaptation effects on the Stroop task,10.1016/j.neuropsychologia.2008.11.013,,2009
+364,12,18,crossref,Fig. 1. Stroop test data,10.17816/nb54539-31429,,None
+365,12,19,crossref,"Overshooting cognitive control adjustments in older age: Evidence from conflict- and error-related slowing in the Stroop, Simon, and flanker tasks",10.1016/j.actpsy.2023.103874,,2023
+366,12,24,crossref,"""The effects of irrelevant stimuli: 1. The time course of stimulus–stimulus and stimulus–response consistency effects with Stroop-like stimuli, Simon-like tasks, and their factorial combinations"": Correction to Kornblum et al. (1999).",10.1037/a0019929,,2010
+367,12,25,crossref,Cognitive conflict could facilitate negative stimulus processing,10.1097/wnr.0000000000001222,,2019
+368,12,26,crossref,Order of Stimulus Presentation Modulates Interference in Stroop Matching Tasks: A Reaction Time Study,10.15348/1980-6906/psicologia.v16n3p143-154,,2014
+369,12,27,crossref,Conflict processing is modulated by positive emotion: ERP data from a flanker task,10.1016/j.bbr.2011.01.043,,2011
+370,13,3,crossref,Orthogonal Array Experiments,10.1142/9789812778697_0004,,2008
+371,13,6,crossref,Design and outcome-model estimability in doubly robust survival analysis: a breast cancer reanalysis,10.64898/2026.09.29.26364358,,2026
+372,13,7,crossref,Robust Subspace Learning-Based Orthogonal Nonnegative Tucker Decomposition for Incomplete Multiview Clustering_supp1-3717430.pdf,10.1109/tsmc.2026.3717430/mm1,,None
+373,13,8,crossref,npIntFactRep: Nonparametric Interaction Tests for Factorial Designs with Repeated Measures,10.32614/cran.package.npintfactrep,,2015
+374,13,10,crossref,Robust recovery of low-rank matrices with non-orthogonal sparse decomposition from incomplete measurements,10.1016/j.amc.2020.125702,,2021
+375,13,11,crossref,Robust Design of a Ceiling Fan Halbach Array PMBLDC Motor using Taguchi Orthogonal Array,10.1109/gucon48875.2020.9231078,,2020
+376,13,12,crossref,k ‐Sample Repeated Measurements Design,10.1002/9781118709153.ch3,,2014
+377,13,13,crossref,Robust Design Of Parameters Fluctuations Based On Finite Element Method And Orthogonal Array In Springback,10.1063/1.2740845,,2007
+378,13,16,crossref,Incomplete Data,10.1115/1.801578_ch9,,2000
+379,13,17,crossref,Repeated Interaction in the Commons,10.1017/9781108923095.006,,2021
+380,13,18,crossref,Combining Dependent Tests with Incomplete Repeated Measurements,10.2307/2336088,,1985
+381,13,19,crossref,Analysis of Incomplete Data from a Clinical Trial with Repeated Measurements,10.2307/2337030,,1991
+382,13,20,crossref,Nonparametric Methods for Analyzing Incomplete Nondecreasing Repeated Measurements,10.2307/2531731,,1988
+383,13,21,crossref,Analysis of incomplete repeated measurements with dependent censoring times,10.1093/biomet/85.1.139,,1998
+384,13,22,crossref,Robust Parameter Design,10.1007/0-387-37344-6_9,,None
+385,13,23,crossref,Incomplete block size for factorial experiments,10.1017/cbo9781139020879.016,,2012
+386,13,24,crossref,2n Factorial Experiments (Complete and Incomplete Blocks),10.1201/9781315141039-9,,2018
+387,13,25,crossref,Mixed Factorial Experiments and Other Incomplete Block Designs,10.1201/9781315141039-12,,2018
+388,13,26,crossref,Combining dependent tests with incomplete repeated measurements,10.1093/biomet/72.2.359,,1985
+389,13,27,crossref,Application of sequential factorial design and orthogonal array composite design (OACD) to study combination of 5 prostate cancer drugs,10.1016/j.compbiolchem.2017.01.010,,2017
+390,13,28,crossref,Design of a Robust State Estimator for a Discrete-Time Nonlinear Fractional-Order System With Incomplete Measurements and Stochastic Nonlinearities,10.1109/access.2020.2965252,,2020
+391,13,29,crossref,Repeated Games with Incomplete Information,10.1007/springerreference_60624,,None
+392,13,30,crossref,Analysis of incomplete data from a clinical trial with repeated measurements,10.1093/biomet/78.3.609,,1991
+393,14,1,crossref,Two-Way Tables with Structural Zeros and Fixed Subtable Sums,10.1007/978-1-4614-3719-2_10,,2012
+394,14,2,crossref,Algebraic Markov Bases and MCMC for Two‐Way Contingency Tables,10.1111/1467-9469.00337,,2003
+395,14,3,crossref,Markov Basis for No-Three-Factor Interaction Models and Some Other Hierarchical Models,10.1007/978-1-4614-3719-2_9,,2012
+396,14,4,crossref,Decomposable Models of Contingency Tables,10.1007/978-1-4614-3719-2_8,,2012
+397,14,5,crossref,Exact Tests for Contingency Tables and Discrete Exponential Families,10.1007/978-1-4614-3719-2_1,,2012
+398,14,6,crossref,Running Markov Chain Without Markov Bases,10.1007/978-1-4614-3719-2_16,,2012
+399,14,7,crossref,Definition of Markov Bases and Other Bases,10.1007/978-1-4614-3719-2_4,,2012
+400,14,8,crossref,Markov Bases,10.1007/978-3-7643-8905-5_1,,2009
+401,14,9,crossref,Symmetry of Markov Bases,10.1007/978-1-4614-3719-2_7,,2012
+402,14,10,crossref,Structure of Minimal Markov Bases,10.1007/978-1-4614-3719-2_5,,2012
+403,14,11,crossref,Markov bases for two-way change-point models of ladder determinantal tables,10.18409/jas.v8i1.55,,2017
+404,14,12,crossref,Algebraic Statistics for p 1 Random Graph Models: Markov Bases and Their Uses,10.1007/978-1-4419-9389-2_2,,2011
+405,14,13,crossref,A Change-point Model for Interaction in the Two-way Ordered Contingency Table and Its Application,10.5023/jappstat.24.93,,1995
+406,14,14,crossref,A Multivariate Test for Three-Factor Interaction in 3-Way Contingency Table under the Multiplicative Model,10.4236/ojs.2014.48055,,2014
+407,14,15,crossref,Markov Bases in Algebraic Statistics,10.1007/978-1-4614-3719-2,,2012
+408,14,16,crossref,Disclosure Limitation Problem and Markov Basis,10.1007/978-1-4614-3719-2_14,,2012
+409,14,17,crossref,Toric Ideals and Their Gröbner Bases,10.1007/978-1-4614-3719-2_3,,2012
+410,14,18,crossref,Model selection for contingency tables with algebraic statistics,10.1017/cbo9780511642401.005,,2009
+411,14,19,crossref,Markov bases and structural zeros,10.1016/j.jsc.2005.04.002,,2006
+412,14,20,crossref,Markov Chain Monte Carlo Methods over Discrete Sample Space,10.1007/978-1-4614-3719-2_2,,2012
+413,14,21,crossref,Groupwise Selection Models,10.1007/978-1-4614-3719-2_12,,2012
+414,14,22,crossref,Detecting epistasis via Markov bases,10.18409/jas.v2i1.27,,2011
+415,14,23,crossref,Method of Distance Reduction,10.1007/978-1-4614-3719-2_6,,2012
+416,14,24,crossref,A markov chain sampler for contingency table exact inference,10.1007/bf02736123,,2005
+417,14,25,crossref,Partitioning Second-Order Interaction in Three-Way Contingency Tables,10.2307/2346918,,1973
+418,14,26,crossref,Resolving contingency table analysis with structural zeros with applications to ordos plateau energy resource mapping,10.22271/maths.2025.v10.i6d.2483,,2025
+419,14,27,crossref,The Set of Moves Connecting Specific Fibers,10.1007/978-1-4614-3719-2_13,,2012
+420,14,28,crossref,Gröbner Basis Techniques for Design of Experiments,10.1007/978-1-4614-3719-2_15,,2012
+421,14,29,crossref,"On the Hypothesis of No ""Interaction"" In a Multi-way Contingency Table",10.1214/aoms/1177728181,,1956
+422,14,30,crossref,Regular Factorial Designs with Discrete Response Variables,10.1007/978-1-4614-3719-2_11,,2012
+423,15,1,crossref,Fractional Factorial Design,10.1007/springerreference_60914,,None
+424,15,2,crossref,Fractional Factorial Designs with Randomization Restrictions,10.1007/b105081_10,,2009
+425,15,4,crossref,Design Factor Analysis Based on Fractional Factorial Experiment,10.1007/978-981-10-6553-8_34,,2017
+426,15,5,crossref,On invariance and randomization under factor permutation in fractional factorial designs,10.1016/0378-3758(83)90039-3,,1983
+427,15,6,crossref,Regular Fractional Factorial Designs,10.1201/b16253-14,,2016
+428,15,7,crossref,Distributive randomization: a pragmatic fractional factorial design to screen or evaluate multiple simultaneous interventions in a clinical trial,10.1186/s12874-024-02191-9,,2024
+429,15,8,crossref,Multi-Stratum Fractional Factorial Designs,10.1201/b16253-19,,2016
+430,15,9,crossref,Unraveling the Seedless Growth of Gold Nanostars through Fractional Factorial Design,10.1021/acs.jpcc.2c06396.s001,,None
+431,15,11,crossref,Randomization and Blocking,10.1201/b16253-8,,2016
+432,15,12,crossref,Fractional factorial design,10.1201/9781003663935-5,,2026
+433,15,13,crossref,Appendix C: Calculation of Factor Effects for a Fractional Factorial Design 2 8‐4,10.1002/9783527614851.app3,,1996
+434,15,14,crossref,Serial Factorial Design,10.2307/2334453,,1968
+435,15,15,crossref,Constructing Fractional Factorial Designs,10.1201/b10934-14,,2011
+436,15,16,crossref,fractional-factorial design,10.1351/goldbook.10073,,2025
+437,15,17,crossref,Fractional factorial designs,10.1017/cbo9780511611483.014,,2008
+438,15,18,crossref,More Fractional Factorial Design Examples,10.1007/b105081_11,,2009
+439,15,19,crossref,Fractional Factorial Designs,10.1201/9781439882740-10,,2010
+440,15,20,crossref,Fractional Factorial Design,10.1007/978-0-387-32833-1_150,,2008
+441,15,21,crossref,Fractional Factorial Designs,10.1201/b17883-9,,2014
+442,15,22,crossref,Fractional factorial design of screening experiments on cryopreservation of fish sperm,10.1046/j.1365-2109.2000.00383.x,,2000
+443,15,23,crossref,Randomization: Complete vs. Restricted,10.1002/9781118422878.ch52,,2012
+444,15,24,crossref,Understanding the Seed-Mediated Growth of Gold Nanorods through a Fractional Factorial Design of Experiments,10.1021/acs.langmuir.6b03606.s001,,None
+445,15,25,crossref,Serial factorial design,10.1093/biomet/55.1.67,,1968
+446,15,26,crossref,Multistratum Fractional Factorial Designs,10.1201/b18619-16,,2015
+447,15,27,crossref,Regular Fractional Factorial Designs,10.1201/b18619-15,,2015
+448,15,28,crossref,Design-Plots for Factorial and Fractional-Factorial Designs,10.1007/978-1-4612-1398-7_3,,1999
+449,15,29,crossref,Serial Correlation,10.4135/9781412961288.n415,,2010
+450,15,30,crossref,Fractional Factorial Designs,10.1007/978-3-031-08176-7_6,,2022
+451,17,1,crossref,Item-Specific Proportion Congruency: Dissociating Contingency and Conflict Adaptation,10.1037/e636952013-091,,2013
+452,17,2,crossref,Sequential congruency effects: disentangling priming and conflict adaptation,10.1007/s00426-011-0360-5,,2011
+453,17,3,crossref,No evidence for predicting from conflict: A reverse cueing study reveals the limits of congruency-stimulus learning,10.31234/osf.io/2hxnq_v1,,2026
+454,17,4,crossref,Belief in Astrology Inventory,10.1037/t68702-000,,2006
+455,17,5,crossref,Repetition expectancy vs. conflict adaptation: which better explains the congruency sequence effect?,10.3389/conf.fnhum.2014.216.00011,,2014
+456,17,7,crossref,Statistical Anxiety Scale,10.1037/t62688-000,,2008
+457,17,8,crossref,Reciprocating internal combustion engine driven alternating current generating sets,10.3403/30400505,,None
+458,17,9,crossref,Reciprocating internal combustion engine driven alternating current generating sets,10.3403/30067100,,None
+459,17,10,crossref,Reciprocating internal combustion engine driven alternating current generating sets,10.3403/30067100u,,None
+460,17,11,crossref,"Contingency and congruency switch in the congruency sequence effect: a reply to Blais, Stefanidi, and Brewer (2014)",10.3389/fpsyg.2014.01405,,2014
+461,17,12,crossref,Reciprocating internal combustion engine driven alternating current generating sets,10.3403/00314251,,None
+462,17,13,crossref,Psychological Maturity Assessment Scale,10.1037/t23562-000,,2013
+463,17,14,crossref,Temporal Learning and List-Level Proportion Congruency: Conflict Adaptation or Learning When to Respond?,10.1371/journal.pone.0082320,,2013
+464,17,17,crossref,Reciprocating internal combustion engine driven alternating current generating sets,10.3403/00314251u,,None
+465,17,18,crossref,A mass assignment theory of the probability of fuzzy events,10.1016/0165-0114(95)00297-9,,1996
+466,17,19,crossref,Acquiescence and Dogmatism Measure,10.1037/t55155-000,,2016
+467,17,20,crossref,Per què ens emocionem durant un eclipsi solar total,10.64628/adg.rhf5xcxnu,,2026
+468,17,21,crossref,Conflict Adaptation,10.1002/9781118920497.ch4,,2017
+469,17,24,crossref,Spanish adaptation of Dickman's impulsivity inventory: its relationship to Eysenck's personality questionnaire,10.1016/s0191-8869(03)00037-0,,2003
+470,17,25,crossref,Questioning conflict adaptation: proportion congruent and Gratton effects reconsidered,10.3758/s13423-012-0373-0,,2013
+471,17,26,crossref,It's more than just conflict: The functional role of congruency in the sequential control adaptation,10.1016/j.actpsy.2019.04.016,,2019
+472,17,27,crossref,Statistical Anxiety Scale--Revised Version,10.1037/t92159-000,,2022
+473,17,28,crossref,Psychometric Properties of the Spanish Adaptation of the Barratt Impulsiveness Scale-11-A for Children,10.2466/pr0.103.2.336-346,,2008
+474,17,29,crossref,Congruency sequence effects and previous response times: conflict adaptation or temporal learning?,10.1007/s00426-015-0681-x,,2015
+475,17,30,crossref,Psychometric Properties of the Spanish Adaptation of the Five Factor Personality Inventory,10.1027//1015-5759.17.2.145,,2001

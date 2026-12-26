@@ -1,0 +1,9 @@
+test,m,d,k,windows,dropped,tests,feasible
+all_partial_products,2,2,2,16,-1,65536,1
+all_losses,2,2,2,32,0,1,1
+all_losses,2,2,2,32,1,32,32
+all_losses,2,2,2,32,2,496,240
+all_losses,3,2,2,48,0,1,1
+all_losses,3,2,2,48,1,48,48
+all_losses,3,2,2,48,2,1128,1128
+all_losses,3,2,2,48,3,17296,13200

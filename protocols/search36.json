@@ -1,0 +1,116 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "i": 0,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"congruency sequence\" OR \"conflict adaptation\") AND TITLE_ABS:(\"permutation\" OR \"feature integration\" OR \"stimulus set\" OR \"identification\" OR \"counterbalance\")",
+   "n": 36
+  },
+  {
+   "i": 1,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"counterbalancing\" OR \"counterbalanced\" OR \"serially balanced\") AND TITLE_ABS:(\"Euler\" OR \"de Bruijn\" OR \"carry-over\" OR \"carryover\" OR \"transition\")",
+   "n": 100
+  },
+  {
+   "i": 2,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"Stroop\" OR \"flanker\") AND TITLE_ABS:(\"contingency-unbiased\" OR \"stimulus pairs\" OR \"stimulus sets\" OR \"confound-minimized\")",
+   "n": 30
+  },
+  {
+   "i": 3,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"carryover\") AND TITLE_ABS:(\"balanced\" OR \"uniform\") AND TITLE_ABS:(\"fMRI\" OR \"stimulus\" OR \"sensory\")",
+   "n": 4
+  },
+  {
+   "i": 4,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"de Bruijn\" OR \"Eulerian circuit\") AND TITLE_ABS:(\"cognitive\" OR \"behavioral\" OR \"sequential effects\")",
+   "n": 5
+  },
+  {
+   "i": 5,
+   "engine": "epmc",
+   "term": "TITLE_ABS:(\"congruency sequence\") AND TITLE_ABS:(\"open data\" OR \"preregistered\" OR \"multi-lab\" OR \"registered report\" OR \"replication\")",
+   "n": 13
+  },
+  {
+   "i": 6,
+   "engine": "crossref",
+   "term": "contrast estimation full factorial balanced lower order margins orthogonal interaction contrasts structural zeros incomplete factorial design",
+   "n": 30
+  },
+  {
+   "i": 7,
+   "engine": "crossref",
+   "term": "cyclic minimal trade orthogonal arrays bitrade strength t minimum volume cartesian product cycles binary",
+   "n": 30
+  },
+  {
+   "i": 8,
+   "engine": "crossref",
+   "term": "loop generic bipartite cycle space estimability interaction contrast incomplete two way layout graph treatment factorial design",
+   "n": 30
+  },
+  {
+   "i": 9,
+   "engine": "crossref",
+   "term": "de Bruijn cycle counterbalance order effects psychology Euler circuit higher order graph transitions minimum length",
+   "n": 30
+  },
+  {
+   "i": 10,
+   "engine": "crossref",
+   "term": "carryover balanced designs counterbalancing repeated measures stimuli length randomize serial order Aguirre neuroimaging sequences",
+   "n": 30
+  },
+  {
+   "i": 11,
+   "engine": "crossref",
+   "term": "congruency sequence effect CSE without repetitions response contingencies confound free stimulus sets Stroop flanker",
+   "n": 30
+  },
+  {
+   "i": 12,
+   "engine": "crossref",
+   "term": "data reaction time conflict adaptation confound minimized flanker Stroop factorial counterbalanced stimulus transitions public data",
+   "n": 30
+  },
+  {
+   "i": 13,
+   "engine": "crossref",
+   "term": "incomplete factorial robust design for dropout estimability erasure interaction orthogonal array repeated measurements",
+   "n": 30
+  },
+  {
+   "i": 14,
+   "engine": "crossref",
+   "term": "Markov bases graph cycles hierarchical model no n way interaction structural zeros algebraic statistics contingency table",
+   "n": 30
+  },
+  {
+   "i": 15,
+   "engine": "crossref",
+   "term": "fractional factorial restricted randomization sequence design minimal period k factor interaction balance serial correlation",
+   "n": 30
+  },
+  {
+   "i": 16,
+   "engine": "crossref",
+   "term": "random sequence prior sequential stimulus counterbalancing psychological experiment transitions pseudorandom graph Euler tours",
+   "error": "HTTPError"
+  },
+  {
+   "i": 17,
+   "engine": "crossref",
+   "term": "Lorenzo-Seva conflict adaptation stimulus assignment match probability congruency contingency unbiased alternating sets gratton",
+   "n": 30
+  }
+ ],
+ "raw": 518,
+ "unique": 476,
+ "purpose": "Bounded prior-art and documentation search for design-based claims. No guarantee of novelty or complete coverage."
+}
