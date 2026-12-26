@@ -1,0 +1,8 @@
+key,url,sha256,bytes
+epmanifest,https://data.nemar.org/nm000231/v1.0.3/manifest.json,eca8be9dc46ce7757798a37a49a3310a76f3bc0f215ab146fbb6525d8d0ed1cb,568115
+ep_prov,https://raw.githubusercontent.com/nemarDatasets/nm000231/v1.0.3/sourcedata/sourcedata_provenance.json,5e45c15f78c34a8f949a76fdf3e98b037119e18b6c673f5206a2871ba1586cd4,36992
+spmanifest,https://data.nemar.org/nm000259/v1.1.0/manifest.json,37970ceb57cd8c2c03048e0117ff455556362a612bf6253298539871b559b088,245621
+bigp3sha,https://physionet.org/files/bigp3bci/1.0.0/SHA256SUMS.txt,75ce052ae8626a73b43887c994c4c0d17e5b0d775ad3083f759af20028e32fbb,980915
+bigp3r,https://physionet.org/files/bigp3bci/1.0.0/README.md,9589d354f3d432fba1906ea94350679e706b30cf0c582c42d507edb44daea86a,3611
+bigmanual,https://physionet.org/files/bigp3bci/1.0.0/bigP3BCI_v1_0_0.pdf,aba8093730c7b1c970fba58f53e9e2f80e15060c96dfc40bf6acaf566b2566a6,921834
+biglic,https://physionet.org/files/bigp3bci/1.0.0/LICENSE.txt,9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2,14842
