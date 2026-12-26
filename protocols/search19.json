@@ -1,0 +1,138 @@
+{
+ "date_utc": "2026-12-26",
+ "purpose": "Targeted prior-art check. No inference of absence or priority.",
+ "limits": {
+  "epmc": 100,
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "counts": [
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(P300 OR speller) AND TITLE_ABS:(\"stimulus code\" OR \"error correcting\" OR \"error-correcting\" OR \"separable codes\" OR \"superimposed codes\" OR \"stimulus matrix\" OR \"coding scheme\" OR \"target-to-target interval\") AND TITLE_ABS:(BCI OR \"brain-computer\" OR speller)",
+   "n": 7
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(ERP OR EEG OR BCI) AND TITLE_ABS:(\"difference wave\" OR \"pairwise subtraction\" OR \"contrastive decoding\" OR \"difference classifier\" OR \"pairwise difference\") AND TITLE_ABS:(classifier OR classification OR decoding OR \"signal detection\")",
+   "n": 7
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(EEG OR ERP OR MEG) AND TITLE_ABS:(\"attentional selection\" OR \"attention decoding\" OR \"selective attention\") AND TITLE_ABS:(\"overlapping images\" OR \"superimposed\" OR \"two-back\" OR \"2-back\" OR \"object-based\" OR RSVP)",
+   "n": 57
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(EEG OR MEG) AND TITLE_ABS:(\"attention decoding\" OR \"task decoding\" OR \"decoding attention\") AND TITLE_ABS:(\"stimulus-independent\" OR \"identical stimuli\" OR \"same stimulus\" OR \"same stimuli\" OR \"stimulus invariant\" OR \"paired\" OR \"difference signal\")",
+   "n": 4
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"repeated stimuli\" OR \"repeated trials\" OR \"stimulus repetitions\") AND TITLE_ABS:(EEG OR ERP OR electrocorticography OR \"electroencephalography\") AND TITLE_ABS:(\"task relevance\" OR \"selective attention\")",
+   "n": 3
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"permutation\" OR \"exchangeability\" OR \"reverse information projection\") AND TITLE_ABS:(\"e-process\" OR \"e-values\" OR \"test martingale\" OR \"betting\" OR \"anytime valid\")",
+   "n": 15
+  },
+  {
+   "service": "epmc",
+   "query": "DOI:(10.51628/001c.19129 OR 10.1109/MCI.2018.2807039)",
+   "n": 0
+  },
+  {
+   "service": "crossref",
+   "query": "binary Sidon sets distinct sums uniquely decodable codes synchronous adder channel error correcting superimposed code",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "difference of binary codewords linear nuisance subspace additive multiple access channel signature code separable detectable matrix",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "error correcting output codes P300 BCI optimal sequence flashing grouping overlap visual evoked potential ensemble",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "classification attentional state using differences identical sequences superimposed letters object decoding Grootswagers",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "decoding target frequency attentional modulation paired differences regression EEG evoked response overlap stimuli deconvolution",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "stimulus repeated distractor condition blind decoding paired observations common noise rejection speller P300",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "directed information side information causally conditioned log loss optimal gambling horse race Kelly wealth",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "reverse information projection growth optimal e value composite testing group invariance conditional likelihood",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "testing exchangeability sequential betting group invariance unknown nuisance conditional group orders rank tests likelihood",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "partial likelihood sequential likelihood ratio test nuisance parameters fixed effects logistic betting safe anytime valid",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "Gambling causality sequential testing directed information causal conditioning wealth ratio likelihood",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "EEG blind decoding learning from label proportions calibration free matrix speller P300 domain adaptation test time",
+   "n": 30
+  },
+  {
+   "service": "arxiv",
+   "query": "(ti:\"separable codes\" OR ti:\"signature codes\" OR ti:\"uniquely decodable codes\" OR ti:\"Sidon sets\") AND (all:\"binary\" OR all:\"adder\" OR all:\"superposition\")",
+   "n": 11
+  },
+  {
+   "service": "arxiv",
+   "query": "(ti:\"superimposed codes\" OR ti:\"signature code\" OR ti:\"adder channel\" OR ti:\"uniquely decodable\") AND (all:\"noisy\" OR all:\"errors\" OR all:\"error correcting\")",
+   "n": 23
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"directed information\" OR all:\"causal conditioning\") AND (all:\"gambling\" OR all:\"Kelly\" OR all:\"betting\")",
+   "n": 4
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"e-processes\" OR all:\"anytime-valid testing\" OR all:\"test martingale\") AND (all:\"optimality\" OR all:\"group invariance\" OR all:\"symmetry\" OR all:\"log-optimal\")",
+   "n": 55
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"conditional likelihood\" OR all:\"rank likelihood\" OR all:\"permutation likelihood\") AND (all:\"testing\" OR all:\"sequential\" OR all:\"invariance\")",
+   "n": 55
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"EEG\" OR all:\"brain-computer\") AND (all:\"P300 speller\" OR all:\"decoding attention\") AND (all:\"sequence\" OR all:\"coding\" OR all:\"difference\" OR all:\"paired\")",
+   "n": 6
+  }
+ ],
+ "raw": 607,
+ "unique": 593
+}

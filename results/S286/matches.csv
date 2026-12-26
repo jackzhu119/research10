@@ -1,0 +1,7 @@
+dataset,reference,scripts,cues,target_paths,id_orders,n,stream,mask,first_credit,same_script_and_cue,clock_credit,clock_accuracy
+on004816,other-experiment,14,18,14,14,864,672,864,672.0,14,12.0,0.6666666666666666
+on004816,other-experiment-different-code,3,18,3,3,864,144,864,144.0,3,7.5,0.4166666666666667
+on004816,other-person,2,18,2,2,864,96,864,96.0,2,12.0,0.6666666666666666
+on004817,other-experiment,13,17,13,13,816,624,816,624.0,13,9.0,0.5294117647058824
+on004817,other-experiment-different-code,3,17,3,3,816,144,816,144.0,3,9.0,0.5294117647058824
+on004817,other-person,0,17,0,0,816,0,816,0.0,0,4.5,0.2647058823529412

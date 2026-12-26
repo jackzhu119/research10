@@ -1,0 +1,3 @@
+dataset,rows,streams,phase,exceptions,opposite_parity,physical_repeats,joint,m_equal,chosen,resp,nonnumeric,marks,unique_matches,flag_second_errors,flag_both_errors,chosen_errors,people,min_gap_ms,max_gap_ms,min_mode,max_mode,max_gaps,rounding_ms,orders,cue_orders
+on004816,62208,864,6,0,864,6912,324,1728,3456,2537,831,62208,62208,6912,0,0,18,-4,-4,-4,-4,1,1.1641532182693481e-10,17,2
+on004817,58752,816,8,0,816,6528,312,1632,3264,2584,458,58752,58752,6528,0,0,17,-4,-4,-4,-4,1,2.3283064365386963e-10,17,2
