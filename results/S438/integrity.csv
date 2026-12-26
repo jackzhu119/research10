@@ -1,0 +1,11 @@
+phase,field,records,unique,clusters,repeated,maximum,matching_pairs
+online,eeg,25,25,0,0,1,0
+online,matrix,25,25,0,0,1,0
+online,onsets,25,25,0,0,1,0
+online,stamps,25,25,0,0,1,0
+online,flags,25,25,0,0,1,0
+training,eeg,25,24,1,2,2,1
+training,matrix,25,24,1,2,2,1
+training,onsets,25,24,1,2,2,1
+training,stamps,25,24,1,2,2,1
+training,flags,25,16,2,11,9,37

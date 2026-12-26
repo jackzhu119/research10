@@ -1,0 +1,3 @@
+phase,people,sessions,clean,onsets,segments,bad_segments,remainder,other_codes,complete,longest,samples,targets,offgrid,check_mismatch,unknown_label,valid_eeg,two,one_each,canonical,possible,family_valid,n0,n1,n3plus
+online,25,25,12,13678,1142,23,250,0,1119,12,2423756,2279,0,0,0,1119,1119,1119,0,1119,0,0,0,0
+training,25,25,9,19144,200,45,484,0,1555,96,1156648,3189,0,0,0,1555,1491,1472,0,1491,0,0,29,35

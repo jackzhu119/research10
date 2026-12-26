@@ -1,3 +1,5 @@
 study,condition,study_test,prefix_eligible,median_length,mean_first_set_size
 K,AD,240,240,45.5,6
 K,CB,240,240,82,6
+M,ADdiff,630,629,50,6
+M,CB,630,630,64,6

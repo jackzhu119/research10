@@ -1,0 +1,13 @@
+g,phase,n,field,unique,repeated,maximum,pairs
+bi2012,online,25,full_flags,25,0,1,0
+bi2012,online,25,markers,25,0,1,0
+bi2012,online,25,complete_labels,25,0,1,0
+bi2012,online,25,complete_gaps,25,0,1,0
+bi2012,online,25,post,25,0,1,0
+bi2012,online,25,pre,25,0,1,0
+bi2012,training,25,full_flags,16,11,9,37
+bi2012,training,25,markers,24,2,2,1
+bi2012,training,25,complete_labels,16,11,9,37
+bi2012,training,25,complete_gaps,24,2,2,1
+bi2012,training,25,post,24,2,2,1
+bi2012,training,25,pre,24,2,2,1

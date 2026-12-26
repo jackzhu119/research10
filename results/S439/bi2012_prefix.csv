@@ -1,0 +1,5 @@
+g,phase,subset,people,removed_duplicate_sources,pairs,prefix1,prefix2,prefix6,max_prefix,both_complete,same,matched_length
+bi2012,online,complete_groups,24,0,276,6,6,0,3,0,244,10991
+bi2012,online,clean_files,11,0,55,2,2,0,2,0,55,2183
+bi2012,training,complete_groups,22,2,231,210,190,120,64,28,5008,14161
+bi2012,training,clean_files,8,2,28,28,28,28,64,28,1792,1792

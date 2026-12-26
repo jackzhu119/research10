@@ -1,0 +1,17 @@
+k,key,score_error,changed
+8,uniform_erp,1.33226762955e-15,0
+8,uniform_interactions,0,0
+8,uniform_joint,1.33226762955e-15,0
+8,uniform_negative,1.11022302463e-15,0
+8,half_erp,1.33226762955e-15,0
+8,half_interactions,0,0
+8,half_joint,1.11022302463e-15,0
+8,half_negative,8.881784197e-16,0
+9,uniform_erp,1.33226762955e-15,0
+9,uniform_interactions,0,0
+9,uniform_joint,1.22124532709e-15,0
+9,uniform_negative,1.33226762955e-15,0
+9,half_erp,1.33226762955e-15,0
+9,half_interactions,0,0
+9,half_joint,1.33226762955e-15,0
+9,half_negative,1.11022302463e-15,0

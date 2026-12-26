@@ -1,0 +1,3 @@
+g,phase,people,groups,equal_graph,expected,clock_edges,real_edges,real_false
+bi2012,online,24,1076,1076,8185,8185,8185,0
+bi2012,clean_training,8,512,512,3843,3843,3843,0
