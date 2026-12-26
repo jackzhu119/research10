@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S408",
+ "date_utc": "2026-12-26",
+ "known": "S400 initial nested LCD readout +16.45 points, real-fit clock-noise joint 51.58%, disjoint 23.72%. S387, S390, S402 and S403 first two devices known. The total-versus-candidate lag statistic is identically zero after removing the across-candidate average. This is not itself proof of decontamination.",
+ "prediction": "Consider balanced sets with m flashes per candidate. B_i(u)=A_i(u)−mean_j A_j(u). Under equally spaced independent white samples, E<B_i(u),B_i(u+d)> per coordinate equals L_ii−(2m−I[first=i]−I[last=i])/K+(mK−1)/K², where L_ii counts actual consecutive self transitions. At zero self transitions the unordered pair of endpoints remains detectable in the contrast-only waveforms even though their global sum is identically zero. Proof by exact incidence matrices, including self and repeated endpoint cases, white draws at native fixed and recorded clocks, disjoint windows and measured sums, LCD and BS. Do not assign direction to this score.",
+ "scoring": "Training-free contrast-only score using the actual nominal lag and the frozen S384 Hann taper, plus raw uncentered-time inner products as a fixed-grid check. Evaluate both first and last labels and cue, stratify coincident endpoints, and show pseudorandom chance and subject uncertainty. Include one non-fitted spatially whitened variant on the smoothed contrast bag. If projection erases only one readout, it fails as a general safeguard. K=4,6,12 algebraic controls. No single-trial values under git."
+}
