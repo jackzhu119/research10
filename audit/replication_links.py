@@ -39,3 +39,18 @@ def run():
         t=json.loads(f.read_bytes())
         print(f.stem,[(x['type'],x['attributes'].get('kind'),x['attributes'].get('name','')[:70])for x in t['data']][:14])
 if __name__=='__main__':run()
+
+def author_sources():
+    """Recover the archived JS for inspection, without executing any of it."""
+    info=json.loads((D/'weiss.dat').read_bytes())
+    assert info['sha']=='61c6cf01e64c64c473691029793bfef0a48c6114'
+    for stem in ['config','core','misc']:
+        name=stem+'.js';obj,=[o for o in info['tree']if o['path']=='archive/src/'+name]
+        dest=D/name
+        if not dest.exists():
+            x=requests.get('https://raw.githubusercontent.com/mjaquiery/Weissman-replication/'+
+                  info['sha']+'/'+obj['path'],timeout=45)
+            x.raise_for_status();b=x.content
+        else:b=dest.read_bytes()
+        assert len(b)==obj['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==obj['sha']
+        if not dest.exists():dest.write_bytes(b)
