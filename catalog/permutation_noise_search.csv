@@ -1,0 +1,599 @@
+id,i,rank,title,doi,lead,year
+0,0,1,Calibrated linear unbiased estimators in finite population sampling,10.1016/j.jspi.2009.08.008,Rao,2010
+1,0,2,Some Finite Population Unbiased Ratio and Regression Estimators,10.1080/01621459.1959.10501523,Mickey,1959
+2,0,3,Unbiased Estimators Using Auxiliary Information for the Finite Population Mean Under Two-Phase Sampling,10.1134/s1995080224600122,Nathomthong,2024
+3,0,4,Unbiased Estimators and Sufficient Statistics,10.1137/1119043,Klebanov,1975
+4,0,5,Corrigenda: Some Finite Population Unbiased Ratio and Regression Estimators,10.2307/2281602,Mickey,1960
+5,0,6,The Generalized K-D Statistics in Multivariate Case (Multivariate Polykays),10.21608/esju.1970.430306,Mikhail,1970
+6,0,7,Admissibility of Unbiased Estimators in Finite Population Sampling for Samples of Size at Most two,10.1177/0008068319830107,Sengupta,1983
+7,0,8,"Unbiased estimators of mean, variance and sensitivity level for quantitative characteristics in finite population sampling",10.1007/s00184-009-0234-7,Huang,2009
+8,0,9,Best linear unbiased estimators of population variance in successive sampling,10.3233/mas-2012-0224,Singh,2012
+9,0,10,On unbiased optimal -statistics quantile estimators,10.1016/j.spl.2012.05.027,Li,2012
+10,0,11,Unbiased and almost unbiased ratio estimators of the population mean in ranked set sampling,10.1007/s00362-011-0376-3,Jafari Jozani,2011
+11,0,12,On asymptotically design-unbiased estimators of a finite population mean,10.1093/biomet/78.1.189,DENG,1991
+12,0,13,On Asymptotically Design-Unbiased Estimators of a Finite Population Mean,10.2307/2336909,Deng,1991
+13,0,14,Unbiased Ratio Estimators in Stratified Sampling,10.1080/01621459.1961.10482092,de Paschal,1961
+14,0,15,Sampling Schemes Providing Unbiased Regression Estimators,10.2307/2335335,Singh,1980
+15,0,16,Unbiased Ratio Estimators in Stratified Sampling,10.2307/2282332,de Pascual,1961
+16,0,17,Applications of Multivariate Polykays to the Theory of Unbiased Ratio-Type Estimation,10.2307/2281700,Robson,1957
+17,0,18,Modified product estimators of finite population mean in finite sampling,10.1080/03610929008830414,Liu,1990
+18,0,19,Finite population corrections for multivariate Bayes sampling,10.1016/j.jspi.2012.04.001,Shaw,2012
+19,0,20,Unbiased Simulation Estimators for Multivariate Jump-Diffusions,10.2139/ssrn.3955213,Chen,2021
+20,0,21,Finite Population Sampling with Multivariate Auxiliary Information,10.1080/01621459.1983.10477035,Wright,1983
+21,0,22,Some estimators for a finite population mean under two-stage sampling using multivariate auxiliary information,10.1016/s0096-3003(03)00651-9,Ahmed,2004
+22,0,23,Almost unbiased ratio-cum-product estimators for the finite population mean,10.1007/bf02562658,Singh,1992
+23,0,24,Multisymmetric polynomials in dimension three,10.1016/j.jalgebra.2012.01.016,Domokos,2012
+24,0,25,On Sampling Schemes Providing Unbiased Ratio Estimators,10.1214/aoms/1177703746,Pathak,1964
+25,0,26,Separating invariants for multisymmetric polynomials,10.1090/proc/15292,Lopatin,2020
+26,0,27,Improved Unbiased Estimators in Adaptive Cluster Sampling,10.1111/j.1467-9868.2005.00493.x,Dryver,2004
+27,0,28,Corrigenda: Unbiased Ratio Estimators in Stratified Sampling,10.2307/2282649,de Pascual,1964
+28,0,29,Some unbiased estimators versus mean per unit and ratio estimators in finite population sample surveys,10.1080/03610928608829338,Prasad,1986
+29,0,30,"A unifying framework for $k$-statistics, polykays and their multivariate generalizations",10.3150/07-bej6163,Di Nardo,2008
+30,1,1,The ring of multisymmetric functions,10.5802/aif.2111,Vaccarino,2005
+31,1,2,A minimal Set of Generators for the Ring of multisymmetric Functions,10.5802/aif.2312,Rydh,2007
+32,1,5,Deciding positivity of multisymmetric polynomials,10.1016/j.jsc.2015.10.001,Görlach,2016
+33,1,6,The field of multisymmetric functions,10.1090/s0002-9939-1968-0225774-6,Mattuck,1968
+34,1,7,Shorter Notes: The Field of Multisymmetric Functions,10.2307/2035879,Mattuck,1968
+35,1,8,Higher rank elliptic partition functions and multisymmetric elliptic functions,10.1016/j.nuclphysb.2025.116805,Gerrard,2025
+36,1,9,Multisymmetric structures and non-expected utility,10.1016/0022-2496(92)90028-6,Nakamura,1992
+37,1,10,Applications of Multisymmetric Syzygies in Invariant Theory,10.1007/978-3-319-65874-2_9,Domokos,2017
+38,1,11,Cubature Formulas for Multisymmetric Functions and Applications to Stochastic Partial Differential Equations,10.1137/17m1125418,Heitzinger,2018
+39,1,12,Homogeneous sets in graphs and a chromatic multisymmetric function,10.1016/j.aam.2024.102718,Crew,2024
+40,1,13,Vector Invariants of a Class of Pseudoreflection Groups and Multisymmetric Syzygies,10.5802/jolt.565,M. Domokos,2009
+41,1,14,Polymorphism in Multisymmetric Close Packings of Equal Spheres on a Spherical Surface,10.1023/a:1015859822819,Tarnai,2002
+42,1,15,Spectral density functions of bivariable stable polynomials,10.1007/s11139-021-00446-3,Geronimo,2021
+43,1,16,Polynomials of generators,10.1007/bfb0073425,deLaubenfels,1994
+44,1,17,Number of generators of a module over a ring of polynomials,10.1080/00927878308822951,Roberto Brumati,1983
+45,1,18,Generators of Maximal Ideals in the Ring of Integer-Valued Polynomials,10.1216/rmjm/1181071824,Chapman,1998
+46,1,19,Stable Vector Bundles as Generators of the Chow Ring,10.1007/s10711-005-9024-1,Mistretta,2006
+47,1,20,The convolution ring of arithmetic functions and symmetric polynomials,10.1216/rmj-2013-43-4-1227,Li,2013
+48,1,21,Insights into the Multisymmetric Tailoring of Julichrome Compounds by the Oxygenases JuiN and JuiO: Enzymatic Processing around the Biaryl CC Axis,10.1021/acscatal.2c05964.s001,,None
+49,1,22,Density Functions and Random Number Generators of Alpha-Stable Distributions,10.25080/eykk7863,Tabbara,2026
+50,1,23,Insights into the Multisymmetric Tailoring of Julichrome Compounds by the Oxygenases JuiN and JuiO: Enzymatic Processing around the Biaryl C–C Axis,10.1021/acscatal.2c05964,Tian,2023
+51,1,24,On Hurwitz stable polynomials and strictly positive real transfer functions,10.1109/81.903198,Wang,2001
+52,1,25,The stable ranks for algebras of polynomials and entire functions,10.1007/978-3-030-73872-3_24,Mortini,2021
+53,1,26,Generators of truncated symmetric polynomials,10.1016/j.jpaa.2016.06.008,Galetto,2017
+54,1,27,On stable polynomials,10.21136/am.1989.104347,Nekvinda,1989
+55,1,28,MONOGENICALLY STABLE POLYNOMIALS,10.51286/albjm/1635847634,Jones,2021
+56,1,29,Pharmacokinetic evaluation of stable piecewise cubic polynomials as numerical integration functions,10.1007/bf01062126,Yeh,1989
+57,1,30,Polynomials of generators of integrated semigroups,10.1090/s0002-9939-1989-0975637-7,deLaubenfels,1989
+58,2,1,Invariant and coinvariant spaces for the algebra of symmetric polynomials in non-commuting variables,10.46298/dmtcs.3606,Bergeron,2008
+59,2,2,Invariant and Coinvariant Spaces for the Algebra of Symmetric Polynomials in Non-Commuting Variables,10.37236/438,Bergeron,2010
+60,2,3,Diagonal Coinvariant Spaces,10.1201/b10583-12,,2009
+61,2,4,The diagonal coinvariant ring of a complex reflection group,10.2140/ant.2023.17.2033,Griffeth,2023
+62,2,5,Harmonic and Symmetric Polynomials,10.1007/978-1-4612-1476-2_6,Lang,1999
+63,2,6,"Harmonic Polynomials, Hyperspherical Harmonics, and Sturmians",10.1007/978-94-010-0113-7_11,Avery,2003
+64,2,7,Macdonald polynomials and the space of diagonal harmonics,10.1090/ulect/041/02,Haglund,2007
+65,2,8,Diagonal supersymmetry for coinvariant rings,10.1007/s00029-026-01217-y,Lentfer,2026
+66,2,9,Representations of the symmetric group in the free Lie (super-) algebra and in the space of harmonic polynomials,10.1007/bf01077279,Molev,1986
+67,2,10,"Harmonic polynomials, hyperspherical harmonics, and atomic spectra",10.1016/j.cam.2009.02.057,Avery,2010
+68,2,11,Symmetric polynomials in tropical algebra semirings,10.1016/j.jsc.2018.04.008,Kališnik,2019
+69,2,12,Hecke Algebra Actions on the Coinvariant Algebra,10.1006/jabr.2000.8441,Adin,2000
+70,2,13,"The Weyl algebra, spherical harmonics, and Hahn polynomials",10.4064/bc55-0-15,Gnatowska,2002
+71,2,14,The symmetric group algebra,10.1201/9781351077224-4,Pauncz,2018
+72,2,15,Deformed diagonal harmonic polynomials for complex reflection groups,10.46298/dmtcs.2897,Bergeron,2011
+73,2,16,Generators for the Algebra of Symmetric Polynomials,10.2307/2324964,Mead,1993
+74,2,17,Value Distribution of Biaxially Symmetric Harmonic Polynomials,10.4153/cjm-1976-073-9,D'Archangelo,1976
+75,2,18,Representation theory and the diagonal coinvariant ring of the type B Weyl group,10.1016/j.jpaa.2023.107592,Ajila,2024
+76,2,19,ON AUTOMORPHISMS OF LIE ALGEBRA OF SYMMETRIC POLYNOMIALS,10.33773/jum.1165977,FINDIK,2023
+77,2,20,Spinor-valued and Clifford algebra-valued harmonic polynomials,10.1016/s0393-0440(00)00045-0,Homma,2001
+78,2,21,A factorisation theorem for the coinvariant algebra of a unitary reflection group,10.1007/s00013-020-01436-5,Lehrer,2020
+79,2,22,Multivariate diagonal coinvariant spaces for complex reflection groups,10.1016/j.aim.2013.02.013,Bergeron,2013
+80,2,23,Symmetric multilinear forms and polarization of polynomials,10.1016/j.laa.2009.03.052,Drápal,2009
+81,2,24,Diagonal Algebra,10.1007/978-1-4757-2817-0_4,Dewilde,1998
+82,2,25,A basis for the Y1 subspace of diagonal harmonic polynomials,10.1016/s0012-365x(98)00131-9,Alfano,1998
+83,2,26,Chromatic Polynomials and the Symmetric Group,10.1007/s00373-003-0544-x,Pitteloud,2004
+84,2,27,Skew-symmetric elements in the group algebra of a symmetric group,10.1007/bf01979702,Zyrichev,1984
+85,2,28,Cube group invariant spherical harmonics and Krawtchouk polynomials,10.1007/bf01219088,Dunkl,1981
+86,2,29,The group algebra of the infinite symmetric group,10.1007/bf02761809,Formanek,1976
+87,2,30,33 Approximation of Harmonic Functions by Harmonic Polynomials in Three Space. Spherical Harmonics,10.1016/s0079-8169(08)61536-6,,1975
+88,3,1,Nichols–Woronowicz model of coinvariant algebra of complex reflection groups,10.1016/j.jpaa.2009.06.008,Kirillov,2010
+89,3,2,Harmonic Polynomials Associated With Reflection Groups,10.4153/cmb-2000-057-2,Xu,2000
+90,3,3,The strong Lefschetz property for coinvariant rings of finite reflection groups,10.1016/j.jalgebra.2010.11.007,McDaniel,2011
+91,3,4,Singular polynomials for finite reflection groups,10.1090/s0002-9947-1994-1273532-6,Dunkl,1994
+92,3,5,Singular Polynomials for Finite Reflection Groups,10.2307/2154950,Dunkl,1994
+93,3,9,The Strong Lefschetz Property for Coinvariant Rings of Finite Complex Reflection Groups,10.1080/10586458.2025.2512757,Wachi,2025
+94,3,10,Harmonic polynomials and peak sets of reflection groups,10.1007/bf00147428,Dunkl,1989
+95,3,14,Finite Groups Which Factor as Product of an Alternating Group and a Symmetric Group,10.1081/agb-120027919,Darafsheh,2004
+96,3,15,Finite reflection groups and symmetric extensions of Laplacian,10.4064/sm200423-19-11,Stempak,2021
+97,3,16,Basic sets of invariant polynomials for finite reflection groups,10.1080/00927878808823619,Mehta,1988
+98,3,17,Polynomials with symmetric groups,10.1090/car/035/05,,2018
+99,3,18,THE ALGEBRA OF CONJUGACY CLASSES OF THE WREATH PRODUCT OF A FINITE GROUP WITH THE SYMMETRIC GROUP,10.1216/rmj.2023.53.561,Tout,2023
+100,3,19,POLYNOMIALS WITH SYMMETRIC GROUPS,10.1017/cbo9781614440192.007,,1975
+101,3,20,Group codes generated by finite reflection groups,10.1109/18.485721,Mittelholzer,1996
+102,3,21,Symmetric Polynomials and Groups,10.1007/978-3-032-01658-4_4,Linton,2025
+103,3,22,Some Symmetric Identities Involving the Stirling Polynomials Under the Finite Symmetric Group,10.3390/math6120332,Lim,2018
+104,3,23,On the group pseudo-algebra of finite groups,10.5802/crmath.671,Lewis,2024
+105,3,28,The Formal Affine Demazure Algebra and Real Finite Reflection Groups,10.1007/s10468-022-10158-x,Gandhi,2022
+106,3,29,Some factorizations in the twisted group algebra of symmetric groups,10.3336/gm.51.1.01,,2016
+107,4,1,Enumerating Permutation Polynomials I: Permutations with Non-Maximal Degree,10.1006/ffta.2002.0362,Malvenuto,2002
+108,4,2,Enumerating Permutation Polynomials I: Permutations with Non-Maximal Degree,10.1016/s1071-5797(02)90362-x,Malvenuto,2002
+109,4,3,Enumerating Permutation Polynomials over Finite Fields by Degree,10.1006/ffta.2002.0363,Konyagin,2002
+110,4,4,Enumerating Permutation Polynomials over Finite Fields by Degree,10.1016/s1071-5797(02)90363-1,Konyagin,2002
+111,4,5,Permutation polynomials and group permutation polynomials,10.1017/s0004972700019110,Park,2001
+112,4,6,NORMALIZED PERMUTATION POLYNOMIALS OF DEGREE 6 OVER FINITE FIELDS,10.3176/phys.math.1996.2/3.04,Redi,1996
+113,4,7,Enumerating permutation polynomials over finite fields by degree II,10.1016/j.ffa.2004.12.006,Konyagin,2006
+114,4,8,Invariants and harmonic polynomials,10.1090/surv/083/04,Helgason,2000
+115,4,9,On maximal curves and linearized permutation polynomials over finite fields,10.1016/s0022-4049(00)00112-2,Özbudak,2001
+116,4,10,Corrigendum to “enumerating permutation polynomials—I: Permutations with non-maximal degree”,10.1016/j.ffa.2005.07.005,Malvenuto,2007
+117,4,11,Local Permutation Polynomials of Maximum Degree Over Prime Finite Fields,10.1007/s40840-025-01825-5,Gutierrez,2025
+118,4,12,Maximal harmonic group actions on finite graphs,10.1016/j.disc.2014.12.016,Corry,2015
+119,4,13,Permutation polynomials of Abelian group rings over finite fields,10.1016/0022-4049(93)90148-m,Ashlock,1993
+120,4,14,Rational Invariants of Even Degree Polynomials Under the Orthogonal Group,10.2139/ssrn.5253382,Breloer,2025
+121,4,15,Rational invariants of even degree polynomials under the orthogonal group,10.1016/j.jsc.2026.102637,Breloer,2027
+122,4,16,Permutation and local permutation polynomials of maximum degree,10.1007/s13370-025-01247-3,Gutierrez,2025
+123,4,17,Permutation polynomials of degree 8 over finite fields of characteristic 2,10.1016/j.ffa.2020.101662,Fan,2020
+124,4,18,PERMUTATION POLYNOMIALS OF DEGREE 8 OVER FINITE FIELDS OF ODD CHARACTERISTIC,10.1017/s0004972719000674,FAN,2019
+125,4,19,On Inverses of Permutation Polynomials of Small Degree Over Finite Fields,10.1109/tit.2019.2939113,Zheng,2020
+126,4,20,Orthomorphic Permutation Polynomials of Degree 2d+1 over Finite Field F2n,10.1109/bmei.2009.5304689,Guo,2009
+127,4,21,Permutation polynomials and orthomorphism polynomials of degree six,10.1016/j.ffa.2012.12.003,Shallue,2013
+128,4,22,A classification of permutation polynomials of degree 7 over finite fields,10.1016/j.ffa.2019.05.001,Fan,2019
+129,4,23,Permutation polynomials over finite fields,10.1007/bf02564938,Daqing,1987
+130,4,24,Permutation polynomials over finite rings,10.1016/j.ffa.2017.10.004,Görcsös,2018
+131,4,25,Chapter III Invariants And Harmonic Polynomials,10.1016/s0079-8169(08)61154-x,,1984
+132,4,26,Linearized polynomials and permutation polynomials of finite fields.,10.1307/mmj/1029004595,Evans,1992
+133,4,27,Further results on permutation polynomials and complete permutation polynomials over finite fields,10.3934/math.2021783,Liu,2021
+134,4,28,Counting permutation equivalent degree six binary polynomials invariant under the cyclic group,10.1007/s00200-016-0294-7,Luca,2016
+135,4,29,Some permutation polynomials over finite fields,10.1007/s00200-015-0260-9,Marcos,2015
+136,4,30,Permutation polynomials and finite projective spaces,10.1016/j.ffa.2025.102752,Lin,2026
+137,5,1,Errors corrected — and repeated,10.1080/0031322x.1970.9968898,Hollis,1970
+138,5,2,Extended Corrected-Moments Illumination Estimation,10.2352/issn.2470-1173.2016.20.color-309,Chen,2016
+139,5,3,Corrected Score Estimation of Regression with Autocorrelation Under Measurement Errors,10.1007/978-981-97-7426-5_14,Thomas,2025
+140,5,4,Corrected-loss estimation for quantile regression with covariate measurement errors,10.1093/biomet/ass005,Wang,2012
+141,5,5,Unbiased estimation of fourth-order matrix moments,10.1016/0024-3795(92)90445-g,Koning,1992
+142,5,6,Corrected local polynomial estimation in varying‐coefficient models with measurement errors,10.1002/cjs.5550340303,You,2006
+143,5,7,Using repeated measures to correct correlated measurement errors through orthogonal decomposition,10.1080/03610926.2016.1275693,Yu,2017
+144,5,8,"Unbiased, Smoothing-Corrected Estimation of Oscillators in Psychology",10.4324/9780203864746-15,,2011
+145,5,9,Random Coefficient Repeated Measures Model,10.1002/0470011815.b2a12057,Goldstein,2005
+146,5,10,Random Coefficient Repeated Measures Model,10.1002/9781118445112.stat05807,Goldstein,2014
+147,5,11,A PERMUTATION TEST FOR A REPEATED MEASURES DESIGN,10.4148/2475-7772.1386,Higgins,1993
+148,5,12,Unbiased regression estimation under correlated linkage errors,10.1002/sta4.76,Kim,2015
+149,5,13,Bias-corrected instrumental variable estimation for spatial autoregressive models with measurement errors,10.1016/j.spasta.2024.100878,Luo,2025
+150,5,14,Unbiased Estimation of Generalized Moments of Process Curves,10.1007/978-3-642-59239-3_3,Seidel,1997
+151,5,15,Berkson measurement error in designed repeated measures studies with random coefficients,10.1016/s0378-3758(01)00118-5,Buonaccorsi,2002
+152,5,16,Optimal unbiased estimation of some population central moments,10.1007/s40300-013-0006-z,Ruiz Espejo,2013
+153,5,17,Random Errors of Measurement,10.4324/9781003240181-7,Cooper,2023
+154,5,18,Canonical Moments and Random Spectral Measures,10.1007/s10959-009-0239-1,Gamboa,2009
+155,5,19,Higher moments for random multiplicative measures,10.4171/jfg/20,Falconer,2015
+156,5,20,MEASUREMENT ERRORS IN SHIP REPAIR AND ESTIMATION OF MOMENTS OF SELECTIVE DISTRIBUTION,10.21821/2309-5180-2017-9-4-777-785,,2017
+157,5,21,Unbiased estimation for negative-binomial random walks,10.1007/bf02362547,Balyukina,1995
+158,5,22,FOE estimation: Can image measurement errors be totally “corrected” by the geometric method?,10.1016/j.patcog.2006.07.013,Wu,2007
+159,5,23,Unbiased statistical estimation functions for parameters in presence of nuisance parameters,10.1016/0378-3758(84)90043-0,Chandrasekar,1984
+160,5,24,Unbalanced Repeated Measures with Random Coefficients,10.1002/bimj.4710360704,Wu,1994
+161,5,25,Exact permutation inference for two sample repeated measures data,10.1080/03610929608831834,Reboussin,1996
+162,5,26,Maximum Likelihood Estimation of Variance Components in Repeated Measures Designs Assuming Autoregressive Errors,10.2307/2530665,Mansour,1985
+163,5,27,Unbiased estimation of gross errors in process measurements,10.1002/aic.690380410,Rollins,1992
+164,5,28,Unbiased Estimation of Central Moments by using U-statistics,10.1111/1467-9868.00102,Heffernan,1997
+165,5,29,Unbiased Estimation of Functionals Under Random Censorship,10.14490/jjss.34.153,Suzukawa,2004
+166,5,30,Estimation of Measurement Errors,10.1115/ipc1998-2038,Bhatia,1998
+167,6,1,Deconvolution of repeated measurements corrupted by unknown noise,10.1214/25-ejs2415,Capitao-Miniconi,2025
+168,6,2,Non parametric deconvolution of cumulative distribution function from repeated observations with unknown noise distribution,10.1080/03610926.2023.2298896,Trang,2023
+169,6,3,Deconvolution of Cumulative Distribution Function with Unknown Noise Distribution,10.1007/s10440-020-00343-9,Phuong,2020
+170,6,4,Deconvolution with unknown noise distribution is possible for multivariate signals,10.1214/21-aos2106,Gassiat,2022
+171,6,5,On deconvolution with repeated measurements,10.1214/009053607000000884,Delaigle,2008
+172,6,6,Deconvolution with Unknown Error Distribution,10.1201/9781315101279-12,Delaigle,2021
+173,6,7,Semiparametric deconvolution with unknown noise variance,10.1051/ps:2002015,Matias,2002
+174,6,8,Deconvolution with unknown error distribution,10.1214/08-aos652,Johannes,2009
+175,6,9,Deconvolution of cumulative distribution function from repeated measurements with uniform noises,10.1080/03610918.2026.2703200,Trang,2026
+176,6,10,Multiplicative deconvolution under unknown error distribution,10.1214/24-ejs2314,Brenner Miguel,2024
+177,6,11,Pointwise deconvolution with unknown error distribution,10.1016/j.crma.2010.02.012,Comte,2010
+178,6,12,Wasserstein Deconvolution with Unknown Error Distribution,10.1007/978-3-031-96033-8_54,Scricciolo,2025
+179,6,13,Density deconvolution of a sum variable from noisy data with unknown noise distribution,10.1515/ms-2026-0001,Thuy,2026
+180,6,14,Noise deconvolution for area fraction measurements,10.1179/026708304225010370,Moldovan,2004
+181,6,15,Adapting to unknown noise level in sparse deconvolution,10.1093/imaiai/iaw024,Boyer,2017
+182,6,16,Deconvolution of spherical data corrupted with unknown noise,10.1214/23-ejs2106,Capitao-Miniconi,2023
+183,6,17,Regularizing linear inverse problems under unknown non-Gaussian white noise allowing repeated measurements,10.1093/imanum/drab098,Harrach,2022
+184,6,18,RATIONAL MODEL IDENTIFICATION WITH UNKNOWN NOISE DISTRIBUTION USING BINARY DATA,10.3182/20060329-3-au-2901.00033,Wang,2006
+185,6,19,Sparse free deconvolution under unknown noise level via eigenmatrix,10.1016/j.acha.2025.101802,Ying,2025
+186,6,20,Deconvolution from panel data with unknown error distribution,10.1016/j.jmva.2006.09.012,Neumann,2007
+187,6,21,Deconvolution of ℙ( X Y ) from repeated data samples with unknown noise distributions,10.1080/03610926.2025.2465646,Phuong,2025
+188,6,22,Adaptive deconvolution and system identification using higher order moments,10.1109/spect.1990.205576,Rozario,1990
+189,6,23,"Identification of Unknown, Time‐Varying Forces/Moments in Dynamics and Vibration Problems Using a New Approach To Deconvolution",10.1155/1998/415028,Johnson,1998
+190,6,24,ON THE UNIFORM CONVERGENCE OF DECONVOLUTION ESTIMATORS FROM REPEATED MEASUREMENTS,10.1017/s0266466620000572,Kurisu,2021
+191,6,25,Uniform confidence bands in deconvolution with unknown error distribution,10.1016/j.jeconom.2018.07.001,Kato,2018
+192,6,26,Adaptive quantile estimation in deconvolution with unknown error distribution,10.3150/14-bej626,Dattner,2016
+193,6,27,FASTER UNIFORM CONVERGENCE RATES FOR DECONVOLUTION ESTIMATORS FROM REPEATED MEASUREMENTS,10.1017/s0266466624000379,Chen,2024
+194,6,28,On linearization of nonparametric deconvolution estimators for repeated measurements model,10.1016/j.jmva.2021.104921,Kurisu,2022
+195,6,29,Density deconvolution from repeated measurements without symmetry assumption on the errors,10.1016/j.jmva.2015.04.004,Comte,2015
+196,6,30,Ridge-Parameter Regularization to Deconvolution Problem with Unknown Error Distribution,10.1007/s10013-015-0119-1,Trong,2015
+197,7,1,Differential Geometry of Monogenic Signal Representations,10.1007/978-3-540-78157-8_35,Wietzke,None
+198,7,2,"Divide and Conquer, On Signal, Noise, and the Geometry of Neural Representations",10.4995/thesis/10251/242789,Pascual-Estrugo,None
+199,7,3,Unbiased integration of single cell transcriptome replicates,10.1093/nargab/lqac022,Loza,2022
+200,7,4,Unbiased integration of single cell transcriptome replicates,10.1101/2021.05.05.442380,Lopez,2021
+201,7,5,Implicit Neural Representations for Turbomachinery Geometry,10.1115/gt2026-175374,Sherrington,2026
+202,7,6,Eigenmoments,10.1016/j.patcog.2006.07.003,Yap,2007
+203,7,7,Signal Compression via Neural Implicit Representations,10.1109/icassp43922.2022.9747208,Pistilli,2022
+204,7,8,Signal Processing for Implicit Neural Representations,10.52202/068431-0975,Xu,2022
+205,7,9,A canonical covariance-based method for generalized joint signal representations,10.1109/97.489067,Sayeed,1996
+206,7,10,Systematic Covariance Envelopes from Wasserstein Geometry: Evidence from Language-Model Representations,10.2139/ssrn.7402498,Gawronsky,2026
+207,7,11,The topology and geometry of neural representations,10.1073/pnas.2317881121,Lin,2024
+208,7,12,The global geometry of optimal neural representations,10.64898/2026.11.17.767450,Tian,2026
+209,7,13,Existence of Unbiased Covariance Components Estimators.,10.21236/ada125299,Muller,1982
+210,7,14,Existence of unbiased covariance components estimators,10.1080/02331888508801840,Muller,1985
+211,7,15,Synthetic Aperture Imaging with Neural Signal Representations,10.1109/cisa60639.2024.10576491,Metzler,2024
+212,7,16,Attention modulates the neural geometry of auditory representations,10.1101/2025.10.09.681368,Pedersini,2025
+213,7,17,Optimizing 3D Geometry Reconstruction from Implicit Neural Representations,10.1109/icmla61862.2024.00117,Fan,2024
+214,7,18,Covariance Geometry and Irreversibility Constrain Information Differentiation in Neural Systems,10.21203/rs.3.rs-12060604/v1,Yamaki,2026
+215,7,19,Towards Unbiased Volume Rendering of Neural Implicit Surfaces with Geometry Priors,10.1109/cvpr52729.2023.00424,Zhang,2023
+216,7,20,Discrete Transform Paired Representations,10.1201/9781482276329-8,,2003
+217,7,21,Statistical Inference for Matched Pairs or Paired Replicates Data,10.1007/978-3-319-56072-4_8,Wolfe,2017
+218,7,22,A simple covariance-based characterization of joint signal representations of arbitrary variables,10.1109/tfsa.1996.550085,Sayeed,None
+219,7,23,"CARPool Covariance: Fast, unbiased covariance estimation for large-scale structure observables",10.1093/mnras/stab3097,Chartier,2021
+220,7,24,Learning neural implicit representations with surface signal parameterizations,10.1016/j.cag.2023.06.013,Guan,2023
+221,7,25,Synthetic Neural Circuits Using Current-Domain Signal Representations,10.1162/neco.1989.1.4.489,Andreou,1989
+222,7,26,Unbiased risk estimation method for covariance estimation,10.1051/ps/2013034,Lescornel,2014
+223,7,27,Unsupervised Learning of Efficient Geometry-Aware Neural Articulated Representations,10.1007/978-3-031-19790-1_36,Noguchi,2022
+224,7,28,Neural Geometry Image-Based Representations with Optimal Transport (OT),10.1109/wacv61042.2026.00645,Gao,2026
+225,7,29,Interpretable statistical representations of neural population dynamics and geometry,10.21203/rs.3.rs-2882348/v1,Peach,2023
+226,7,30,Visibility-Based Geometry Pruning of Neural Plenoptic Scene Representations,10.1109/tmm.2025.3618548,Freitas,2026
+227,8,1,Estimating Covariance Matrices at Different Levels in Repeated Measurements,10.5705/ss.202024.0279,Duan,2027
+228,8,2,The bias/variance trade‐off when estimating the MR signal magnitude from the complex average of repeated measurements,10.1002/mrm.22910,Tisdall,2011
+229,8,3,Modelling the Covariance Structure of Repeated Measurements,10.2307/2531770,Geary,1989
+230,8,4,"Estimating the underlying signal waveform, noise covariance and synchronization jitter from unsynchronized measurements",10.1088/0957-0233/19/2/025101,Martinsson,2008
+231,8,5,Estimating Mutual Information and Pearson Correlation on Neural Evoked Responses,10.1007/s12021-026-09784-3,Hukari,2026
+232,8,6,Estimating mutual information and Pearson correlation on neural evoked responses,10.64898/2026.05.21.727057,Hukari,2026
+233,8,7,3E-4 Estimating the Underlying Signal Waveform and Synchronization Jitter from Repeated Measurements,10.1109/ultsym.2006.96,Hagglund,2006
+234,8,8,Modal Correlation Technique for Estimating Inertial Bias Errors in Force Balance Measurements,10.2514/6.2008-1666,Allwine,2008
+235,8,9,Estimating the covariance matrix by signal subspace averaging,10.1109/tassp.1986.1164779,Karasalo,1986
+236,8,10,Estimating the bias of correlation coefficients,10.54302/mausam.v4i4.4836,GRANT,1953
+237,8,11,ESTIMATING CONTENT-ACQUIESCENCE CORRELATION BY COVARIANCE STRUCTURE ANALYSIS,10.1207/s15327906mbr0902_4,BRAMBLE,1974
+238,8,12,Modeling the Covariance and Correlation Matrix of Repeated Measures,10.1002/0470090456.ch20,Boscardin,2004
+239,8,13,Correlation and covariance of satellite scatterometer measurements,10.1109/tgrs.2004.825588,Yoho,2004
+240,8,14,Estimating equations for repeated failure time measurements,10.3233/mas-2008-3208,Zhang,2008
+241,8,15,On estimating systematic errors from repeated measurements,10.1088/0305-4470/25/7/035,Lyons,1992
+242,8,16,Physical correlation of repeated geodetic measurements,10.1016/0264-3707(88)90020-8,Loskutov,1988
+243,8,17,Analysis of Repeated Measurements with Ante‐Dependence Covariance Models,10.1002/bimj.4710390308,Macchiavelli,1997
+244,8,18,Tests for covariance structures with high-dimensional repeated measurements,10.1214/16-aos1481,Zhong,2017
+245,8,19,"MTF measurements, identifying bias, and estimating uncertainty",10.1117/12.2303974,Haefner,2018
+246,8,20,Covariance matrix estimation using repeated measurements when data are incomplete,10.1016/j.amc.2004.06.091,Al-Rawwash,2005
+247,8,21,A Note on Modelling the Covariance Structure of Repeated Measurements,10.2307/2532362,Gill,1992
+248,8,22,Concordance correlation coefficients estimated by generalized estimating equations and variance components for longitudinal repeated measurements,10.1002/sim.7207,Tsai,2017
+249,8,23,"Multivariate Analysis, Part 2: Classification, Covariance Structures, and Repeated Measurements",10.2307/1270779,Shanmugam,1997
+250,8,24,Estimating the Cross-Correlation Properties of Large-Scale Parameters in Multilink Distributed Antenna Systems: Synchronous Measurements Versus Repeated Measurements,10.1109/tvt.2017.2691474,Dahman,2017
+251,8,25,Estimating the proportion of signal variables under arbitrary covariance dependence,10.1214/23-ejs2119,Jeng,2023
+252,8,26,A Comparison of Bias-Corrected Covariance Estimators for Generalized Estimating Equations,10.1080/10543406.2013.813521,Fan,2013
+253,8,27,Estimating correlation and covariance matrices by weighting of market similarity,10.1080/14697688.2011.605075,Münnix,2011
+254,8,28,Analysis of Covariance Structure of Repeated Measurements in Holstein Conformation Traits,10.3168/jds.s0022-0302(91)78455-5,Mansour,1991
+255,8,29,Estimating themissing species bias in plant trait measurements,10.1111/jvs.12292,Sandel,2015
+256,8,30,Reduced bias estimation of variance for repeated measurements model,10.47974/jsms-1084,Mustafa,2024
+257,9,1,Representational structure or task structure? Bias in neural representational similarity analysis and a Bayesian method for reducing bias,10.1371/journal.pcbi.1006299,Cai,2019
+258,9,2,Representational structure or task structure? Bias in neural representational similarity analysis and a Bayesian method for reducing bias,10.1101/347260,Cai,2018
+259,9,3,Variational representational similarity analysis,10.1016/j.neuroimage.2019.06.064,Friston,2019
+260,9,4,Individualizing Representational Similarity Analysis,10.3389/fpsyt.2021.729457,Levine,2021
+261,9,5,A Bayesian method for reducing bias in neural representational similarity analysis,10.1101/073932,Cai,2016
+262,9,6,Trial-level Representational Similarity Analysis,10.7554/elife.106694.1,Huang,2025
+263,9,7,Trial-level Representational Similarity Analysis,10.7554/elife.106694.2,Huang,2026
+264,9,8,Trial-level Representational Similarity Analysis,10.7554/elife.106694,Huang,2026
+265,9,9,Trial-level Representational Similarity Analysis,10.7554/elife.106694.3,Huang,2026
+266,9,10,Trial-level Representational Similarity Analysis,10.1101/2025.03.27.645646,Huang,2025
+267,9,11,A Toolbox for Representational Similarity Analysis,10.1371/journal.pcbi.1003553,Nili,2014
+268,9,12,Figure 6. Cross-temporal generalization of representational similarity.,10.7554/elife.09000.009,,None
+269,9,13,Representational Bias,10.4324/9781315670508-28,,2015
+270,9,14,Obstacles to inferring mechanistic similarity using Representational Similarity Analysis,10.1101/2022.04.05.487135,Dujmović,2022
+271,9,15,Bias correction for eta squared in one-way ANOVA,10.5964/meth.7745,Liu,2022
+272,9,16,Cross‐validated permutation feature importance considering correlation between features,10.1002/ansa.202200018,Kaneko,2022
+273,9,17,Representational Similarity Analyses,10.1016/b978-0-12-812028-6.00027-6,Dimsdale-Zucker,2018
+274,9,18,A Python Toolbox for Representational Similarity Analysis,10.7554/elife.107828,van den Bosch,2025
+275,9,19,eLife Assessment: Trial-level Representational Similarity Analysis,10.7554/elife.106694.1.sa2,Schapiro,2025
+276,9,20,Multiplicative bias correction for scaled inverse Chi-squared kernel estimator,10.29220/csam.2025.32.4.509,Erçelik,2025
+277,9,21,A Python Toolbox for Representational Similarity Analysis,10.1101/2025.05.22.655542,van den Bosch,2025
+278,9,22,A Python Toolbox for Representational Similarity Analysis,10.7554/elife.107828.1,van den Bosch,2025
+279,9,23,eLife Assessment: Trial-level Representational Similarity Analysis,10.7554/elife.106694.3.sa3,Schapiro,2026
+280,9,24,Investigating infant knowledge with representational similarity analysis,10.1017/s0140525x23003187,Ellis,2024
+281,9,25,Author response: Trial-level Representational Similarity Analysis,10.7554/elife.106694.2.sa2,Huang,2026
+282,9,26,eLife Assessment: Trial-level Representational Similarity Analysis,10.7554/elife.106694.2.sa0,Schapiro,2026
+283,9,27,Author response: Trial-level Representational Similarity Analysis,10.7554/elife.106694.3.sa0,Huang,2026
+284,9,28,Permutation-validated principal components analysis of microarray data,10.1186/gb-2002-3-4-research0019,Landgrebe,2002
+285,9,29,Architectural Inductive Bias in Knowledge Distillation: Disentangling Representational Similarity from Performance Transfer,10.1109/codit70676.2026.11631064,Dappa,2026
+286,9,30,When do measured representational distances reflect the neural representational geometry?,10.1101/2024.12.30.630743,Botero,2024
+287,10,1,Unbiased estimators of two second-order moments of the covariance matrix,10.54647/mathematics110384,Wang,2023
+288,10,4,Two Amplitude Spectral Estimators with Rank-Deficient Covariance Matrix,10.1109/icosp.2006.344483,Su,2006
+289,10,5,Best quadratic unbiased estimators of the variance-covariance matrix in normal regression,10.1016/0304-4076(73)90003-1,Balestra,1973
+290,10,6,Linear Spectral Statistics of the Sample Covariance Matrix,10.1002/9781118716779.ch4,,2017
+291,10,7,Alternative HAC Covariance Matrix Estimators with Improved Finite Sample Properties,10.2139/ssrn.2783612,Hartigan,2016
+292,10,8,Alternative HAC covariance matrix estimators with improved finite sample properties,10.1016/j.csda.2017.09.007,Hartigan,2018
+293,10,9,Some Heteroskedasticity-Consistent Covariance Matrix Estimators with Improved Finite Sample Properties,10.4337/9781035363339.00009,MacKinnon,2004
+294,10,10,sandwich: Robust Covariance Matrix Estimators,10.32614/cran.package.sandwich,Zeileis,2004
+295,10,11,ShrinkCovMat: Shrinkage Covariance Matrix Estimators,10.32614/cran.package.shrinkcovmat,Touloumis,2014
+296,10,12,Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties,10.1016/0304-4076(85)90158-7,MacKinnon,1985
+297,10,13,Spectral distribution of the exponentially windowed sample covariance matrix,10.1109/icassp.2012.6288678,Yazdian,2012
+298,10,14,Improved Bounds on Sample Size for Implicit Matrix Trace Estimators,10.1007/s10208-014-9220-1,Roosta-Khorasani,2014
+299,10,15,Unbiased Estimator for a Covariance Matrix Under Two-Step Monotone Incomplete Sample,10.1080/03610926.2012.671881,Tsukada,2014
+300,10,16,Minimax estimators of a covariance matrix,10.1016/0047-259x(92)90108-r,Perron,1992
+301,10,17,Unit Root Testing Using Heteroscedasticity Consistent Covariance Matrix Estimators: Finite- Sample Evidence,10.1080/10800379.2004.12106371,Cook,2004
+302,10,18,Equivariant estimators of the covariance matrix,10.2307/3315567,Perron,1990
+303,10,19,First Passage Time Covariance Matrix Estimators,10.2139/ssrn.3802618,Hong,2021
+304,10,20,Improved heteroscedasticity-consistent covariance matrix estimators,10.1093/biomet/87.4.907,Cribari-Neto,2000
+305,10,21,EEG Signal Processing in MI-BCI Applications With Improved Covariance Matrix Estimators,10.1109/tnsre.2019.2905894,Olias,2019
+306,10,22,Unbiased estimator for a covariance matrix in a three-step monotone incomplete sample,10.1016/j.laa.2019.05.023,Tsukada,2019
+307,10,23,Spectral statistics of high dimensional sample covariance matrix with unbounded population spectral norm,10.3150/21-bej1391,Yin,2022
+308,10,24,A Monte Carlo synthetic sample based performance evaluation method for covariance matrix estimators,10.1080/13504851.2020.1738322,Yuan,2020
+309,10,25,Spectral Norm of Exponentially Weighted Moving Sample Covariance Matrix and Its Application to Sequential Sparse Signal Detection,10.1007/s42519-025-00435-5,Wu,2025
+310,10,27,Unbiased Estimators,10.1533/9780857099471.291,Beaumont,2005
+311,10,28,Asset Allocation Strategies Using Covariance Matrix Estimators,10.2478/auseb-2022-0008,László,2022
+312,10,29,Influence functions for array covariance matrix estimators,10.1109/ssp.2003.1289447,Ollila,None
+313,10,30,Unbiased estimators,10.1007/1-84628-168-7_19,Dekking,2005
+314,11,1,Multiple Kernel Fusion with HSIC Lasso,10.1007/978-3-319-97304-3_19,Wang,2018
+315,11,2,Attention Aware Debiasing for Unbiased Model Prediction,10.1109/iccvw54120.2021.00459,Majumdar,2021
+316,11,3,Unbiased Sample,10.4135/9781412983907.n2024,,2005
+317,11,4,A stationary unbiased finite sample ARCH-LM test procedure,10.1080/00036840802600046,Sjölander,2010
+318,11,5,MDI: A Debiasing Method Combining Unbiased and Biased Data,10.1145/3539618.3591838,Zhao,2023
+319,11,6,HSIC-based kernel independent component analysis for fault monitoring,10.1016/j.chemolab.2018.05.001,Feng,2018
+320,11,7,Diagonal Loading for Finite Sample Size Beamforming: An Asymptotic Approach,10.1002/0471733482.ch4,Mestre,2005
+321,11,8,unbiased sample taking,10.1007/978-3-642-41714-6_210070,,2014
+322,11,9,Unbiased Sample Variance,10.4135/9781412983907.n2025,,2005
+323,11,10,Mutually unbiased coherence of Bell Diagonal States*,10.1088/1402-4896/ad5b8f,Zhao,2024
+324,11,11,Unbiased estimators of finite population variance using auxiliary information in sample surveys,10.1080/03610929208830852,Prasad,1992
+325,11,12,Conditional Adversarial Debiasing: Towards Learning Unbiased Classifiers from Biased Data,10.1007/978-3-030-92659-5_4,Reimers,2021
+326,11,13,On finite sample properties of nonparametric discrete asymmetric kernel estimators,10.1080/02331888.2017.1293060,Senga Kiessé,2017
+327,11,14,Off-diagonal estimates of the Bergman kernel on hyperbolic Riemann surfaces of finite volume,10.1090/proc/14064,Aryasomayajula,2018
+328,11,15,The growth of the bergman kernel on pseudoconvex domains of homogeneous finite diagonal type,10.1017/s0027763000003986,Herbort,1992
+329,11,16,Finite Diagonal Random Matrices,10.1007/s10959-011-0378-z,Bose,2011
+330,11,17,Unbiased multivariate multiscale sample entropy,10.7498/aps.73.20231133,Li,2024
+331,11,18,Unbiased Video Scene Graph Generation via Visual and Semantic Dual Debiasing,10.1109/cvpr52734.2025.01774,Li,2025
+332,11,19,Verifying Alignment Constraints Under Finite-Sample Uncertainty with Inferred Data,10.1145/3846167.3848607,Metevier,2026
+333,11,20,Debiasing LLM Recommendations via Decision-Aware Counterfactual Alignment,10.21203/rs.3.rs-11505733/v1,Zheng,2026
+334,11,21,On Kernel-Target Alignment,10.7551/mitpress/1120.003.0052,Cristianini,2002
+335,11,22,On Kernel Target Alignment,10.1007/3-540-33486-6_8,Cristianini,2006
+336,11,23,Kernel-Distance Target Alignment,10.1007/978-3-662-45646-0_11,Wang,2014
+337,11,24,Kernel-based Template Alignment,10.1109/cvpr.2006.162,Guskov,None
+338,11,25,Kernel Subspace Clustering with Block Diagonal Prior,10.1109/mlbdbi51377.2020.00078,Yang,2020
+339,11,26,FloCoDe: Unbiased Dynamic Scene Graph Generation with Temporal Consistency and Correlation Debiasing,10.1109/cvprw63382.2024.00258,Khandelwal,2024
+340,11,27,Diagonal forms over finite fields,10.1016/0022-314x(74)90007-9,Heisler,1974
+341,11,28,Online Kernel Selection via Incremental Sketched Kernel Alignment,10.24963/ijcai.2018/433,Zhang,2018
+342,11,29,Multiple kernel clustering based on centered kernel alignment,10.1016/j.patcog.2014.05.005,Lu,2014
+343,11,30,Multiple kernel learning with hybrid kernel alignment maximization,10.1016/j.patcog.2017.05.005,Wang,2017
+344,12,1,Matrix correlations for high-dimensional data: the modified RV-coefficient,10.1093/bioinformatics/btn634,Smilde,2008
+345,12,2,Tests of Zero Correlation Using Modified RV Coefficient for High-Dimensional Vectors,10.1007/s42519-019-0043-x,Ahmad,2019
+346,12,3,Ties Adjusted Rank Correlation Coefficient,10.9790/5728-10530917,,2014
+347,12,4,Permutation inference for canonical correlation analysis,10.1016/j.neuroimage.2020.117065,Winkler,2020
+348,12,5,Exploratory Analysis of Multiple Omics Datasets Using the Adjusted RV Coefficient,10.2202/1544-6115.1540,Mayer,2011
+349,12,6,A robust Spearman correlation coefficient permutation test,10.1080/03610926.2022.2121144,Yu,2022
+350,12,7,A permutation test of association between configurations by means of the rv coefficient,10.1080/03610919808813512,Moonseong Heo,1998
+351,12,8,Inference for covariate adjusted regression via varying coefficient models,10.1214/009053606000000083,Şentürk,2006
+352,12,9,The permutation distribution of matrix correlation statistics,10.1142/9789812567673_0015,Barbour,2005
+353,12,10,Covariate Adjusted Correlation Analysis via Varying Coefficient Models,10.1111/j.1467-9469.2005.00450.x,SENTURK,2005
+354,12,11,Table 3: Correlation coefficient matrix.,10.7717/peerj.21199/table-3,,None
+355,12,12,MCCM: Mixed Correlation Coefficient Matrix,10.32614/cran.package.mccm,Liu,2024
+356,12,13,Intrinsically Ties Adjusted Tau (C-Tat) Correlation Coefficient,10.11648/j.ajtas.20130206.26,ANENE,2014
+357,12,14,A robust permutation test for the concordance correlation coefficient,10.1002/pst.2101,Hutson,2021
+358,12,15,RV ‐Coefficient,10.1002/0471667196.ess2325.pub2,,2005
+359,12,16,Correlation Coefficient Inference on Censored Bioassay Data,10.1081/bip-200056552,Li,2005
+360,12,17,Comparison of Randomization method for RV coefficient and Permutation Method for Hotelling T-Squared,10.15764/stsa.2014.02003,,2014
+361,12,18,Bayesian Inference for Kendall’s Rank Correlation Coefficient,10.1080/00031305.2016.1264998,van Doorn,2018
+362,12,19,RV ‐Coefficient,10.1002/0471667196.ess2325,,2004
+363,12,20,Intrinsically Ties Adjusted Partial Tau (C-Tap) Correlation Coefficient,10.11648/j.ajtas.20160505.14,Ikewelugo Cyprian Anaene,2016
+364,12,21,Covariate-adjusted confidence interval for the intraclass correlation coefficient,10.1016/j.cct.2013.07.003,Shoukri,2013
+365,12,22,Robust Permutation Test of Intraclass Correlation Coefficient for Assessing Agreement,10.3390/cancers17162713,Fang,2025
+366,12,23,Permutation Based Inference,10.1002/0470013192.bsa478,Lunneborg,2005
+367,12,24,Permutation Based Inference,10.1002/9781118445112.stat06178,Lunneborg,2014
+368,12,25,Multi-feature Fusion Based on RV Correlation Coefficient for Facial Expression Recognition,10.1088/1742-6596/2562/1/012027,Wang,2023
+369,12,26,Permutation Invariant Gaussian Matrix Models for Financial Correlation Matrices,10.2139/ssrn.4519418,Barnes,2023
+370,12,27,Permutation invariant Gaussian matrix models for financial correlation matrices,10.1016/j.physa.2024.130015,Barnes,2024
+371,12,28,Permutation Matrix,10.1002/0471667196.ess1952,,2004
+372,12,29,Permutation Matrix,10.1002/9781118445112.stat00801,Wansbeek,2014
+373,12,30,Figure 2: Correlation matrix of variables and correlation coefficient distribution.,10.7717/peerj.19473/fig-2,,None
+374,13,3,High dimensional microarray data classification using correlation based feature selection,10.1109/icobe.2012.6179029,Hasan,2012
+375,13,4,Unbiased estimator of correlation coefficient,10.1080/03610926.2020.1743314,Jurková,2020
+376,13,5,High-dimensional Microarray Data Analysis,10.1007/978-981-13-5998-9,Shinmura,2019
+377,13,6,Algorithms for bounded-error correlation of high dimensional data in microarray experiments,10.1109/csb.2003.1227412,Koyuturk,None
+378,13,7,Simple tests on multiple correlation coefficient in high-dimensional normal data,10.1007/s10260-024-00759-9,Abusaleh,2024
+379,13,8,Feature Screening for Ultra-High Dimensional Data Based on Stable Correlation Coefficient,10.12677/aam.2021.1011400,闫,2021
+380,13,9,Unbiased pattern detection in microarray data series,10.1093/bioinformatics/btl121,Ahnert,2006
+381,13,10,A Permutation Test for Multiple Correlation Coefficient in High Dimensional Normal Data,10.61186/jss.17.1.11,Najarzadeh,2023
+382,13,11,Generalized Correlation Coefficient for Non-Parametric Analysis of Microarray Time-Course Data,10.1515/jib-2017-0011,Tan,2017
+383,13,12,Robust Pearson correlation coefficient for imbalanced sample size and high dimensional data set,10.4314/swj.v20i1.17,Okwonu,2024
+384,13,13,TCIC_FS: Total correlation information coefficient-based feature selection method for high-dimensional data,10.1016/j.knosys.2021.107418,Qiu,2021
+385,13,14,Wavelet feature extraction for high-dimensional microarray data,10.1016/j.neucom.2008.04.010,Liu,2009
+386,13,15,A Note on Unbiased Limits for the Correlation Coefficient,10.2307/2332415,David,1937
+387,13,16,An optimal projection test for zero multiple correlation coefficient in high-dimensional normal data,10.1080/03610926.2020.1757111,Najarzadeh,2020
+388,13,18,High dimensional regression coefficient test with high frequency data,10.1016/j.jeconom.2024.105812,Chen,2026
+389,13,19,High Dimensional Regression Coefficient Test with High Frequency Data,10.2139/ssrn.4139323,Chen,2022
+390,13,20,Feature Grouping and Selection on High-Dimensional Microarray Data,10.1109/dmia.2015.18,Garcia-Torres,2015
+391,13,21,Semilinear High-Dimensional Model for Normalization of Microarray Data,10.1198/016214504000001781,Fan,2005
+392,13,23,Sparse Representation for High-dimensional Multiclass Microarray Data Classification,10.1101/2023.12.19.572302,Miri,2023
+393,13,24,HIGH DIMENSIONAL FEATURE SELECTION FOR DISCRIMINANT MICROARRAY DATA ANALYSIS,10.1142/9789812704955_0002,FENG,2003
+394,13,25,(iii) A Note on Unbiased Limits for the Correlation Coefficient,10.1093/biomet/29.1-2.157,DAVID,1937
+395,13,26,Note on unbiased estimation of the squared multiple correlation coefficient,10.1111/j.1467-9574.1962.tb01062.x,Barten,1962
+396,13,27,Sequential Superparamagnetic Clustering for Unbiased Classification of High‐Dimensional Chemical Data.,10.1002/chin.200439204,Ott,2004
+397,13,28,An Unbiased Distance-Based Outlier Detection Approach for High-Dimensional Data,10.1007/978-3-642-20149-3_12,Nguyen,2011
+398,13,29,Evaluation of SMOTE for High-Dimensional Class-Imbalanced Microarray Data,10.1109/icmla.2012.183,Blagus,2012
+399,13,30,Far from Asymptopia: Unbiased High-Dimensional Inference Cannot Assume Unlimited Data,10.3390/e25030434,Abbott,2023
+400,14,1,"Consistency of permutation tests of independence using distance covariance, HSIC and dHSIC",10.1002/sta4.364,Rindt,2021
+401,14,2,Sparse permutation invariant covariance estimation,10.1214/08-ejs176,Rothman,2008
+402,14,4,"Distance Covariance, Independence, and Pairwise Differences",10.1080/00031305.2024.2374966,Raymaekers,2024
+403,14,5,A Permutation Test for Nonindependent Matched Pair Data,10.1177/009286150103500209,Kang,2001
+404,14,7,Detecting independence of random vectors: generalized distance covariance and Gaussian covariance,10.15559/18-vmsta116,Böttcher,2018
+405,14,8,Fairness via independence: a (conditional) distance covariance framework,10.1007/s11222-026-10874-0,Huang,2026
+406,14,9,A permutation-based Bayesian approach for inverse covariance estimation,10.1080/03610926.2019.1590601,Cao,2019
+407,14,10,HIGH-ORDER CONDITIONAL DISTANCE COVARIANCE WITH CONDITIONAL MUTUAL INDEPENDENCE,10.1017/s026996482000039x,Liu,2020
+408,14,11,Testing Mutual Independence in High Dimension via Distance Covariance,10.1111/rssb.12259,Yao,2017
+409,14,12,A Permutation Test for Multivariate Matched-Pair Analyses: Comparisons with Hotelling's Multivariate Matched-Pair T 2 Test,10.2466/pr0.1996.78.3.1003,Mielke,1996
+410,14,13,Unbiased estimation of evolutionary distance between nucleotide sequences.,10.1093/oxfordjournals.molbev.a040031,,1993
+411,14,14,steadyICA: ICA and Tests of Independence via Multivariate Distance Covariance,10.32614/cran.package.steadyica,,2015
+412,14,15,OPTIMAL QUADRATIC UNBIASED ESTIMATION FOR MODELS WITH LINEAR TOEPLITZ COVARIANCE STRUCTURE,10.1080/02331880309260,MARIN,2003
+413,14,16,OPTIMAL QUADRATIC UNBIASED ESTIMATION FOR MODELS WITH LINEAR TOEPLITZ COVARIANCE STRUCTURE,10.1080/02331880290015468,MARIN,2003
+414,14,17,Improved Estimation of the Distance between Covariance Matrices,10.1109/icassp.2019.8682621,Tiomoko,2019
+415,14,18,Design-unbiased estimation for point-to-tree distance sampling,10.1139/x06-038,Kleinn,2006
+416,14,19,Covariance decomposition for distance based species tree estimation,10.1186/s12859-026-06495-z,Aliatimis,2026
+417,14,20,Covariance and Independence,10.1007/978-3-030-93635-8_17,Schinazi,2021
+418,14,21,Unbiased estimation of permutation entropy in EEG analysis for Alzheimer's disease classification,10.1016/j.bspc.2017.08.012,Tylová,2018
+419,14,22,Testing independence for multivariate time series via auto multivariate distance covariance,10.1080/03610926.2024.2338418,Chen,2024
+420,14,23,Best quadratic unbiased estimation in variance-covariance component models2,10.1080/02331887708801367,Drygas,1977
+421,14,24,Unbiased estimation of the OLS covariance matrix when the errors are clustered,10.1007/978-3-031-48385-1_3,Boot,2023
+422,14,25,Unbiased and Minimum-Variance Unbiased Estimation of Estimable Functions for Fixed Linear Models with Arbitrary Covariance Structure,10.1214/aos/1176345467,Harville,1981
+423,14,26,A note on covariance estimation in the unbiased estimator of risk framework,10.1016/j.jspi.2016.02.004,Rajaratnam,2016
+424,14,27,Unbiased estimation of the OLS covariance matrix when the errors are clustered,10.1007/s00181-023-02379-w,Boot,2023
+425,14,28,Exact unbiased covariance estimation for modified least-squares regression with binary outcomes,10.2478/bile-2026-0012,Kitano,2026
+426,14,29,Unbiased Estimation,10.1017/cbo9780511751967.007,,1995
+427,14,30,Unbiased Estimation,10.1007/0-387-22759-8_3,,None
+428,15,1,Randomization-Based Inference,10.1201/9781315164090-6,Proschan,2021
+429,15,2,Counternull: Randomization-Based Inference,10.32614/cran.package.counternull,Yasmine,2021
+430,15,3,Randomization-based inference and the choice of randomization procedures,10.1007/s00362-018-01070-y,Wang,2019
+431,15,4,randomizationInference: Flexible Randomization-Based Inference,10.32614/cran.package.randomizationinference,,2013
+432,15,5,Randomization‐Based Inference for MCP‐Mod,10.1002/sim.70092,Pin,2025
+433,15,6,Randomization-Based Inference Within Principal Strata,10.1198/jasa.2011.tm10356,Nolen,2011
+434,15,7,Randomization Inference with Rainfall Data: Using Historical Weather Patterns for Variance Estimation,10.1017/pan.2017.17,Cooperman,2017
+435,15,8,Randomization Inference,10.12987/9780300255881-013,,2021
+436,15,9,RIIM: Randomization-Based Inference Under Inexact Matching,10.32614/cran.package.riim,Zhu,2025
+437,15,10,Permutation/randomization-based inference for environmental data,10.1007/s10661-016-5090-0,Spicer,2016
+438,15,11,On the Optimality of Randomization in Experimental Design: How to Randomize for Minimax Variance and Design-Based Inference,10.1111/rssb.12412,Kallus,2021
+439,15,12,A Paradox from Randomization-Based Causal Inference,10.1214/16-sts571,Ding,2017
+440,15,13,"Randomization-based, Bayesian inference of causal effects",10.1515/jci-2022-0025,Leavitt,2023
+441,15,14,Introduction to Modern Randomization-Based Design and Analysis for Causal Inference,10.1201/9781003048794,Dasgupta,2026
+442,15,15,ON DESIGN CONSIDERATIONS AND RANDOMIZATION-BASED INFERENCE FOR COMMUNITY INTERVENTION TRIALS,10.1002/(sici)1097-0258(19960615)15:11<1069::aid-sim220>3.0.co;2-q,GAIL,1996
+443,15,16,The Role of Randomization in Model‐Based Inference,10.1111/j.1467-842x.1982.tb00816.x,Thornett,1982
+444,15,17,Randomization-based causal inference from split-plot designs,10.1214/17-aos1605,Zhao,2018
+445,15,18,Simulation-Based Inference: Bootstrapping and Randomization (Free Seminar),10.61700/v6uv8w0bimws21472,Lock,2025
+446,15,19,netmatchRI: Network-Constrained Matching and Randomization-Based Inference,10.32614/cran.package.netmatchri,Dong,2026
+447,15,20,Rejoinder: A Paradox from Randomization-Based Causal Inference,10.1214/17-sts571rej,Ding,2017
+448,15,21,High-dimensional randomization-based inference capitalizing on classical design and modern computing,10.1007/s41237-022-00183-x,Bind,2022
+449,15,22,Randomization‐Based Evaluations,10.1002/9780470316696.ch4,,1987
+450,15,23,Randomization-based defense,10.1016/b978-0-12-824020-5.00024-7,Chen,2023
+451,15,24,Randomization Based Tests,10.1002/9781118445112.stat06181,Ludbrook,2014
+452,15,25,Multiple randomization designs: estimation and inference with interference,10.1093/jrsssb/qkaf073,Masoero,2026
+453,15,26,Randomization‐based statistical inference: A resampling and simulation infrastructure,10.1111/test.12156,Dinov,2018
+454,15,27,Estimation of variance components based on triallel mating design,10.1007/bf00220918,Srinivasan,1993
+455,15,28,Randomization Based Inference for the Drop-The-Loser Rule,10.1007/978-3-319-00218-7_10,Flournoy,2013
+456,15,29,Exploring Stratification Strategies for Population‐ Versus Randomization‐Based Inference,10.1002/pst.2419,Novelli,2024
+457,15,30,Randomization Based Tests,10.1002/0470013192.bsa533,Ludbrook,2005
+458,16,1,Bispectrum Unbiasing for Dilation-Invariant Multi-Reference Alignment,10.1109/tsp.2024.3420930,Yin,2024
+459,16,2,Power Spectrum Unbiasing for Dilation-Invariant Multi-reference Alignment,10.1007/s00041-023-10023-5,Hirn,2023
+460,16,3,Inversion invariant additive subgroups of division rings,10.2140/pjm.2006.227.287,Goldstein,2006
+461,16,4,Convolution based multi-scale envelope inversion,10.1190/igc2017-364,Cui*,2017
+462,16,5,Convolution-based multi-scale envelope inversion,10.1007/s12182-019-00419-8,Liu,2020
+463,16,6,Dihedral Multi-Reference Alignment,10.1109/tit.2022.3146488,Bendory,2022
+464,16,7,Multi-task convolution network for face alignment,10.1088/1742-6596/887/1/012079,Sun,2017
+465,16,8,Invariant subspaces of direct sums of finite convolution operators,10.1007/bf01691915,Hill,1983
+466,16,9,Super-resolution multi-reference alignment,10.1093/imaiai/iaab003,Bendory,2021
+467,16,10,"Finite multiplicity, invariant differential operators and the orbit method",10.1512/iumj.1997.46.1194,Lipsman,1997
+468,16,11,Invariant means and multipliers on convolution quantum group algebras,10.1142/s0129167x23500623,Esfahani,2023
+469,16,12,Invariant-convolution PSI,10.1190/1.1890063,Isom,1990
+470,16,13,Large orbit sizes in finite group actions,10.1016/j.jpaa.2020.106458,Qian,2021
+471,16,14,Invariant convolution algebras,10.1017/s0013091500010099,Baker,1973
+472,16,15,Invariant-Convolution PSI,10.3997/2214-4609.201411862,J. Isom,1990
+473,16,16,Interference alignment at finite SNR for time-invariant channels,10.1109/itw.2011.6089498,Ordentlich,2011
+474,16,17,Gauge-invariant renormalization group at finite temperature,10.1016/s0550-3213(97)00292-7,D'Attanasio,1997
+475,16,18,On Inversion of Convolution Integral Operators on a Finite Interval,10.1007/978-3-0348-7926-2_30,Gohberg,2004
+476,16,19,The Chebotarev Invariant of a Finite Group,10.1080/10586458.2011.565261,Kowalski,2012
+477,16,20,Rectangular Rotational Invariant Estimator for General Additive Noise Matrices,10.1109/isit54713.2023.10206784,Pourkamali,2023
+478,16,21,Multi-variable subordination distributions for free additive convolution,10.1016/j.jfa.2008.12.022,Nica,2009
+479,16,22,"From invariant measures to orbit equivalence, via locally finite groups",10.5802/ahl.165,Melleray,2023
+480,16,23,Multi-scale auto-convolution for affine invariant pattern recognition,10.1109/icpr.2002.1044627,Heikkila,None
+481,16,24,Deep learning restoration of signals with additive and convolution noise,10.1117/12.2585170,Lee,2021
+482,16,25,Full-waveform ambient noise inversion on finite domains,10.1093/gji/ggaf229,Keating,2025
+483,16,26,Rapid Global Finite-Frequency Ambient Noise Source Inversion,10.5194/egusphere-egu2020-7662,Igel,2020
+484,16,27,Smart noise convolution jamming suppression via subspace calibration and alternating inversion,10.1016/j.dt.2026.06.024,Gao,2026
+485,16,28,Inversion of convolution equations on a finite interval and realization triples,10.1007/bf01195294,Kaashoek,1990
+486,16,29,Maximal Invariant Proper Subgroups of a Finite Group,10.1073/pnas.27.12.587,Miller,1941
+487,16,30,Estimation of a fold convolution in additive noise model with compactly supported noise density,10.32508/stdjns.v2i1.678,Phuong,2019
+488,17,1,Noise and intensity invariant moments,10.1016/0167-8655(94)00110-o,Hupkens,1995
+489,17,2,Permutation Recovery from Multiple Measurement Vectors in Unlabeled Sensing,10.1109/isit.2019.8849447,Zhang,2019
+490,17,3,Linear Regression With Shuffled Data: Statistical and Computational Limits of Permutation Recovery,10.1109/tit.2017.2776217,Pananjady,2018
+491,17,4,Shuffled Deep Regression,10.1609/aaai.v38i12.29224,Kohjima,2024
+492,17,5,Shuffled Linear Regression,10.1007/978-981-15-3870-4_5,Shi,2020
+493,17,6,Generalized Shuffled Linear Regression,10.1109/iccv48922.2021.00641,Li,2021
+494,17,7,Permutation invariant lattices,10.1016/j.disc.2015.03.016,Fukshansky,2015
+495,17,8,Permutation invariant SVMs,10.1145/1143844.1143947,Shivaswamy,2006
+496,17,9,Permutation invariant norms,10.1016/0024-3795(93)00198-9,Li,1995
+497,17,10,The Benefits of Diversity: Permutation Recovery in Unlabeled Sensing From Multiple Measurement Vectors,10.1109/tit.2021.3127072,Zhang,2022
+498,17,11,Alternating minimization algorithm for unlabeled sensing and linked linear regression,10.1016/j.sigpro.2025.109927,Abbasi,2025
+499,17,12,Gaussian Processes for Shuffled Regression,10.52202/085713-0609,Kohjima,2025
+500,17,13,Permutation-invariant Holstein-Primakoff spin codes for local and collective noise,10.1103/vrxx-bqlg,Omanakuttan,2026
+501,17,14,Toeplitz Unlabeled Sensing,10.1109/icassp55912.2026.11462693,Hong,2026
+502,17,15,Permutation invariant parking assortments,10.54550/eca2024v4s1r4,,2023
+503,17,16,Permutation invariant graph learning,10.17760/d20581926,Shayestehfard,None
+504,17,17,Permutation invariant boolean states,10.1007/s00012-024-00859-3,Mundici,2024
+505,17,18,Permutation-invariant linear classifiers,10.1007/s10994-024-06561-8,Lausser,2024
+506,17,19,Permutation-invariant quantum codes,10.1103/physreva.90.062317,Ouyang,2014
+507,17,20,Rotation and noise invariant near-infrared face recognition by means of Zernike moments and spectral regression discriminant analysis,10.1117/1.jei.22.1.013030,Farokhi,2013
+508,17,21,Permutation-Invariant Niven Numbers,10.3390/sym18010186,Wu,2026
+509,17,22,Wind Noise Reduction Based on the Double Masking and Permutation-Invariant Training,10.3390/electronics15050978,Liang,2026
+510,17,23,Shuffled Linear Regression with Erroneous Observations,10.1109/ciss.2019.8692838,Saab,2019
+511,17,24,Shuffled Linear Regression via Spectral Matching,10.1109/tsp.2025.3590466,Liu,2025
+512,17,25,Scale invariant forces in one-dimensional shuffled lattices,10.1103/physreve.72.066113,Gabrielli,2005
+513,17,26,Permutation-Invariant Tabular Data Synthesis,10.1109/bigdata55660.2022.10020639,Zhu,2022
+514,17,27,Permutation invariant Gaussian matrix models,10.1016/j.nuclphysb.2019.114682,Ramgoolam,2019
+515,17,28,Most powerful invariant permutation tests,10.1016/0047-259x(92)90043-f,Runger,1992
+516,17,29,Permutation codes invariant under isometries,10.1007/s10623-014-9930-z,Janiszczak,2014
+517,17,30,Permutation Invariant Individual Batch Learning,10.1109/itw55543.2023.10161673,Fogel,2023
+518,18,1,Using Higher Moments to Estimate the Simple Errors-in-Variables Model,10.2307/3087456,Cragg,1997
+519,18,2,Identification based on higher moments,10.47004/wp.cem.2023.0324,,2024
+520,18,3,Identification based on higher moments,10.47004/wp.cem.2024.0324,,2024
+521,18,4,Identification Using Higher-Order Moments Restrictions,10.2139/ssrn.4545374,of Chicago,2023
+522,18,5,Identification Using Higher-Order Moments Restrictions,10.21033/wp-2023-28,Andrade,2023
+523,18,6,Errors-In-Variables regression and the problem of moments,10.1214/11-bjps173,Al-Sharadqah,2013
+524,18,7,Higher moments of Banach space valued random variables,10.1090/memo/1127,Janson,2015
+525,18,8,Identification Based on Higher Moments in Macroeconometrics,10.1146/annurev-economics-070124-051419,Lewis,2025
+526,18,9,"Distributions, Moments, and Errors",10.1007/978-3-030-04544-9_2,Lawrence,2019
+527,18,10,The space $D$ in several variables: random variables and higher moments,10.7146/math.scand.a-128971,Janson,2021
+528,18,11,Higher Current Moments,10.1007/978-1-4419-8291-9_14,Snarskii,2016
+529,18,12,Modeling Higher Moments,10.1007/978-1-84628-696-4_5,,None
+530,18,13,Moments of Random Variables,10.1016/b978-0-12-418660-6.50014-0,,1987
+531,18,14,Moments of Random Variables,10.1201/9781315140421-3,Romano,2017
+532,18,15,Moments of Random Variables,10.1016/b978-0-12-800852-2.00003-1,Ibe,2014
+533,18,16,Moments of Identification,10.4324/9781003539308-12,Zerva,2025
+534,18,17,Regression with errors in variables: estimators based on third order moments,10.1111/j.1467-9574.1987.tb01215.x,van Montfort,1987
+535,18,18,Higher moments of convolutions,10.1016/j.jnt.2012.10.010,Schoen,2013
+536,18,19,Force and moments measurements,10.1201/9781315371733-17,Kotsonis,2017
+537,18,20,Moments for matrix normal variables,10.1080/02331888808802132,Von rosen,1988
+538,18,21,16312 Random variables and moments,10.1515/9783111624976-017,,2026
+539,18,22,Model‐Free Higher Moments,10.1002/9781119202097.ch12,,2012
+540,18,23,Identification of structural vector autoregressions through higher unconditional moments,10.1016/j.jeconom.2020.10.006,Guay,2021
+541,18,25,Control of Errors in the Computation of Moments of Ranked Discrete Variables,10.1137/0903001,Melnick,1982
+542,18,26,Method of Moments Estimation in Linear Regression with Errors in both Variables,10.1080/03610926.2012.698785,Gillard,2014
+543,18,27,Fitting the Errors-in-variables Model Using High-order Cumulants and Moments,10.1177/1536867x1701700107,Erickson,2017
+544,18,28,Variance and higher order signal moments in neutron flux measurements,10.1016/0168-9002(89)90716-x,Bärs,1989
+545,18,29,Higher order moments of order statistics from INID exponential random variables,10.1007/s00362-003-0143-1,Childs,2003
+546,18,30,Higher order moments of order statistics from INID symmetric random variables,10.1007/s00362-005-0289-0,Childs,2006
+547,19,1,Unbiased and efficient estimation of causal treatment effects in crossover trials,10.1002/bimj.202200170,Madsen,2023
+548,19,2,"Simultaneously Model‐Unbiased, Design‐Unbiased Estimation",10.1111/j.0006-341x.2000.00873.x,Gerow,2000
+549,19,3,Exact tests in binary data under an incomplete block crossover design,10.1177/0962280216638382,Lui,2016
+550,19,4,Unbiased Estimation of Gene Diversity in Samples Containing Related Individuals: Exact Variance and Arbitrary Ploidy,10.1534/genetics.110.121756,DeGiorgio,2010
+551,19,5,Exact linear unbiased estimation in survey sampling,10.1016/s0378-3758(00)00325-6,Sugden,2002
+552,19,6,Median-Unbiased Estimation in Fixed-Effects Dynamic Panels,10.2307/20076203,Cermeño,1999
+553,19,7,A Bayesian inference for treatment effects in randomized block design,10.14719/pst.9873,Nivedha,2026
+554,19,8,Randomized unbiased estimation of restricted parameters,10.1007/bf02865903,Sibuya,1963
+555,19,9,An objective Bayesian estimation in a two-period crossover design,10.1080/03610926.2016.1152486,Li,2017
+556,19,10,Low complexity block-based unbiased frequency estimation,10.1109/iscas.2011.5937754,Gonzalez,2011
+557,19,11,Potential additive effects of garcinia cambogia on atorvastatin treated hyperlipidemic patients: randomized crossover clinical study,10.5455/2349-3933.ijam20141121,Alkuraishy,2014
+558,19,12,Missing-Cell Estimates in the Randomized Block Design with Random Effects,10.1080/00031305.1988.10475544,Murray,1988
+559,19,13,Power to Detect Additive Treatment Effects With Randomized Block and Analysis of Covariance Designs,10.1080/00220979909598352,Klockars,1999
+560,19,14,Discussion of “Exact linear unbiased estimation in survey sampling”,10.1016/s0378-3758(01)00270-1,Rao,2002
+561,19,15,Crossover Effects,10.3998/mpub.12581176.cmp.24,,None
+562,19,16,On Unbiased Estimation for Randomized Response Models,10.1080/01621459.1974.10480243,Sen,1974
+563,19,17,Unbiased estimation of the inflationary effects of relative price disturbances,10.1016/0165-1765(85)90254-x,Stockton,1985
+564,19,18,Estimation of Additive Effects from Multiple Sources,10.1080/00022470.1972.10469714,McKee,1972
+565,19,19,Best unbiased estimation of fixed effects in mixed ANOVA models,10.1016/j.jspi.2004.01.014,Wulff,2005
+566,19,20,The estimation of the Sunyaev-Zel'dovich effects with unbiased multifilters,10.1111/j.1365-2966.2004.08555.x,Herranz,2005
+567,19,21,Asymptotically Unbiased Estimation in Generalized Linear Models with Random Effects,10.1111/j.2517-6161.1995.tb02035.x,Kuk,1995
+568,19,22,The unbiased estimation of number and sizes of arbitrary particles,10.1016/8756-3282(85)90382-5,Gundersen,1985
+569,19,23,Randomized Block Design,10.4135/9781412961288.n363,,2010
+570,19,24,The Effects of Regenerative Farming on Human Health: A Randomized Crossover Design Clinical Trial,10.1016/j.cdnut.2024.102287,Cloward,2024
+571,19,25,Randomized Block Design,10.1007/978-1-4419-6247-8_15343,Gooch,2011
+572,19,26,Randomized Block Design,10.1007/978-1-4612-0971-3_12,Saville,1991
+573,19,27,Randomized Block Design,10.1007/978-1-4419-1428-6_5400,,2012
+574,19,28,Randomized Block Design,10.4135/9781071812082.n503,,2022
+575,19,29,Randomized Block Design,10.1007/978-0-387-32833-1_344,,2008
+576,19,30,Randomized Block Design,10.1007/978-1-4614-5690-2_100572,,2014
+577,20,5,Best Linear Unbiased Estimators for Repeated Surveys,10.1111/j.2517-6161.1980.tb01123.x,Jones,1980
+578,20,8,A priori fixed covariance matrices of disturbance estimators,10.1016/0014-2921(72)90030-x,Dubbelman,1972
+579,20,9,Unbiased Estimators,10.1007/978-94-011-2260-3_38,Shiryayev,1992
+580,20,10,Third and Fourth Moment Unbiased Estimators From a Statistical Distribution,10.1002/qre.70038,Maghsoodloo,2025
+581,20,12,A covariance approach to spectral moment estimation,10.1109/tit.1972.1054886,Miller,1972
+582,20,13,Statistics as unbiased estimators: exploring the teaching of standard deviation,10.1080/14794802.2017.1333918,Wasserman,2017
+583,20,14,Unbiased Ratio Estimators,10.1038/174270a0,HARTLEY,1954
+584,20,15,Unbiased point estimators,10.1007/978-94-009-5794-7_3,Beaumont,1980
+585,20,16,Best Unbiased Estimators,10.1007/978-3-030-93635-8_27,Schinazi,2021
+586,20,17,Unbiased product estimators,10.1007/bf01902892,Srivastava,1981
+587,20,19,MEDIAN-UNBIASED ESTIMATORS,10.5109/13011,Birnbaum,1964
+588,20,20,Combining Unbiased Estimators,10.1080/00031305.1994.10476016,Samuel-Cahn,1994
+589,20,21,Median Unbiased Estimators,10.1002/9781118445112.stat01675,Read,2014
+590,20,22,Median Unbiased Estimators,10.1002/0471667196.ess1601.pub2,Read,2005
+591,20,23,Median Unbiased Estimators,10.1002/0471667196.ess1601,Read,2004
+592,20,24,Combining Unbiased Estimators,10.2307/2527580,Seshadri,1963
+593,20,25,Shrinkage estimators for covariance matrices in spectral remote sensing,10.1117/12.3013942,Theiler,2024
+594,20,26,Combining Unbiased Estimators,10.2307/2527652,Graybill,1959
+595,20,27,Unbiased Risk Estimates for Singular Value Thresholding and Spectral Estimators,10.1109/tsp.2013.2270464,Candes,2013
+596,20,29,Comparing Fixed Effects and Covariance Structure Estimators for Panel Data,10.1177/0049124106289109,Ejrnæs,2006
+597,20,30,Approximately unbiased estimators of the inverse variance from sample summary statistics,10.1177/26320843231190024,Balakrishnan,2023

@@ -1,0 +1,93 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "term": "unbiased estimators multisymmetric polynomials multivariate k-statistics polykays finite population sampling",
+   "n": 30
+  },
+  {
+   "term": "multisymmetric functions ring generators stable multisymmetric polynomials Vaccarino",
+   "n": 30
+  },
+  {
+   "term": "harmonic polynomials coinvariant algebra symmetric group diagonal harmonics polarization",
+   "n": 30
+  },
+  {
+   "term": "coinvariant algebra finite reflection groups product harmonic polynomials symmetric group",
+   "n": 30
+  },
+  {
+   "term": "product of harmonic polynomials finite group maximal degree permutation invariants",
+   "n": 30
+  },
+  {
+   "term": "unbiased estimation random permutation nuisance measurement errors repeated measures corrected moments",
+   "n": 30
+  },
+  {
+   "term": "deconvolution repeated measurements Kotlarski moments identification unknown noise distribution",
+   "n": 30
+  },
+  {
+   "term": "paired replicates unbiased covariance eigenmoments neural representations signal geometry",
+   "n": 30
+  },
+  {
+   "term": "estimating signal correlation covariance bias repeated measurements neural responses",
+   "n": 30
+  },
+  {
+   "term": "permutation bias correction cross validated squared distances representational similarity analysis",
+   "n": 30
+  },
+  {
+   "term": "unbiased estimators trace powers covariance matrix sample spectral moments signal",
+   "n": 30
+  },
+  {
+   "term": "unbiased kernel alignment finite sample HSIC centering diagonal debiasing",
+   "n": 30
+  },
+  {
+   "term": "permutation inference RV coefficient modified adjusted matrix correlation",
+   "n": 30
+  },
+  {
+   "term": "unbiased RV coefficient high dimensional data microarray correlation",
+   "n": 30
+  },
+  {
+   "term": "matched pair distance covariance permutation independence unbiased estimation",
+   "n": 30
+  },
+  {
+   "term": "randomization based inference design based estimation variance components blocks randomization",
+   "n": 30
+  },
+  {
+   "term": "finite group convolution inversion additive invariant noise orbit recovery multi-reference alignment",
+   "n": 30
+  },
+  {
+   "term": "permutation invariant moments shuffled regression unlabeled sensing noise",
+   "n": 30
+  },
+  {
+   "term": "higher moments errors in variables repeated measurements moments identification",
+   "n": 30
+  },
+  {
+   "term": "arbitrary additive effects randomized block design crossover period effects exact unbiased estimation",
+   "n": 30
+  },
+  {
+   "term": "spectral moment unbiased estimators V-statistics fixed design repeated observations covariance",
+   "n": 30
+  }
+ ],
+ "engine": "Crossref title",
+ "raw": 630,
+ "unique": 598,
+ "scope": "Focused precedent screen, no claim of priority."
+}
