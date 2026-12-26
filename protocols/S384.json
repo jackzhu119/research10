@@ -1,0 +1,8 @@
+{
+ "experiment_id": "R10-S384",
+ "date_utc": "2026-12-26",
+ "known": "S383 stationary white noise under recorded schedules gives 0.29–0.38 for first identity, exactly equally spaced gives 1.0. No native mean EEG endpoint or smoothed mean result yet. S378 DL and S379 DL EL known.",
+ "hypothesis": "A fixed interval contrast telescopes apart from differences of interior samples at jittered offsets. Filtering time bins *after* candidate averaging reduces these offset errors while leaving candidate access unchanged. If W is a smoother, residual is exactly sum_j (WX(t_j+u) - WX(t_(j-1)+u+d)), j>=2. Residual variance under iid noise can be computed as a squared norm of shifted copies of W. Use this physical argument, no bandwidth search.",
+ "test": "One fixed Hann taper of length d equal to the nominal interval (from S383), unit L2, valid convolution then shared S383 boundary contrast, subtract temporal and channel means. Compare raw, smoothed, and time-reversed endpoints with clean and disjoint Gaussian controls. Four fresh independent streams per native block. Actual clock. No optimization. Same fixed test on all real per-candidate means for every block. Estimate Hilbert-space error ratios under actual clocks. Full EEG may include target attention and onset, do not attribute its mean score to the clock alone.",
+ "controls": "Separate identification of endpoints from target. Evaluate last endpoint as control and BS. As a falsification test, repeated independent artificial null noise may restore endpoint while being a negative control for cue recovery in BS. Check exact invariance to shuffling within bag. No post hoc harmonic selection."
+}
