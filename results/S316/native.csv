@@ -1,0 +1,6 @@
+context,isolated,parallel,strong,weak,possible,nontrivial,nontrivial_possible,units,total_records,rank_min,rank_max,common_min,common_max,nonzero_records,estimable_nonzero_records
+both,2682.1666666666665,0.0,1.0,0.0,1.0,1.0,1.0,6,7,8,10,8,10,7,7
+future,2559.3333333333335,0.0,0.8333333333333334,0.4166666666666667,0.5833333333333334,1.0,0.5833333333333334,6,7,117,138,117,137,7,4
+history,2690.1666666666665,1.0,0.0,0.25,0.75,0.25,0.0,6,7,1,2,1,1,2,0
+none,0.0,0.0,1.0,0.0,1.0,1.0,1.0,6,7,2365,2799,2365,2799,7,7
+past,2559.5,0.0,1.0,0.25,0.75,1.0,0.75,6,7,117,138,117,137,7,5

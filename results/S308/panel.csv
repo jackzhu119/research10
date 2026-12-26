@@ -1,0 +1,6 @@
+group,units,records,total_events,min_features,max_features,min_repeats,max_repeats,least_items,most_items,most_identical,gray,min_period3,max_period3
+angles32,4,4,10884,8930,11302,60.0,100.0,32.0,32.0,0.0,516.0,0.0242424242424242,0.037109375
+images2800,6,7,42660,9039,14062,1.0,3.0,2366.0,2800.0,0.0,2038.0,0.0010604453870625,0.0020408163265306
+images32,4,4,13230,11523,12578,84.0,114.0,32.0,32.0,0.0,478.0,0.03125,1.0
+nist,1,1,300,5,5,,,,,,,,
+things,10,10,160000,17,17,80.0,80.0,,,,,,
