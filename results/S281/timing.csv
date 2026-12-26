@@ -1,0 +1,4 @@
+g,phase,kind,n,split_minus_combined_ticks,same_digits,ticks_left,ticks_right,simultaneous_identical,full_match
+EL,L,primary,1,0,True,44,44,44,1
+AC,L,primary,300,350,True,13499,13499,126,0
+AC,L,aux,300,0,True,13499,13499,13499,300

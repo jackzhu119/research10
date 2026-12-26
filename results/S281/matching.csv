@@ -1,0 +1,4 @@
+group_a,group_b,phase_a,phase_b,same_record_id,pairs,intervals,total_pair_ticks,longest,changing
+AC,AC,C,L,1,300,300,2144650,82120,300
+EL,EL,C,L,1,1,1,14660,14660,1
+TV,TV,B,B,0,3,3,90030,30010,3

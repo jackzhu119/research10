@@ -1,0 +1,9 @@
+group_a,phase_a,group_b,phase_b,pairs,same_person_id,different_pairs,cue_equal,same_gaps
+DL,C,TV,L,5,0,3,5,0
+DL,C,TV,Q,8,0,2,8,0
+DL,Q,TV,Q,1,0,1,1,0
+EL,C,TV,L,7,0,4,7,0
+EL,C,TV,Q,3,0,2,3,0
+EL,Q,TV,L,11,0,3,11,0
+EL,Q,TV,Q,4,0,2,4,0
+TV,L,TV,Q,8,0,3,8,0
