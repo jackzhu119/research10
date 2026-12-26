@@ -1,0 +1,5 @@
+design,n,rank,kernel,cells,identified,balanced_cost,minimum_cost,rectangle
+q2,2,2,0,1,False,,,False
+q3,18,18,0,3,False,,,False
+q4,84,78,6,4,True,17.499999999999993,16.0,True
+q5,260,209,51,4,True,23.833333333333332,16.0,

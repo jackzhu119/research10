@@ -1,0 +1,3 @@
+group,file,bytes,sha256,url,license
+SRO,sro-Complete.csv.gz,815267,15f65a9a3cc9421ecd303fcf0babcad37acaff0e276698a0aa0d5443d4c907aa,https://raw.githubusercontent.com/IanEisenberg/Self_Regulation_Ontology/4e6e837fb5aaca87ed5914fd9be251156f43eec9/Data/Complete_02-16-2019/Individual_Measures/stroop.csv.gz,CC BY 4.0
+SRO,sro-Retest.csv.gz,236822,25ab0bc264c728b01b781c2d4424dc338ef03b74e22e386997e1b58f963dc5f6,https://raw.githubusercontent.com/IanEisenberg/Self_Regulation_Ontology/4e6e837fb5aaca87ed5914fd9be251156f43eec9/Data/Retest_02-16-2019/Individual_Measures/stroop.csv.gz,CC BY 4.0
