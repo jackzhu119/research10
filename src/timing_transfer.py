@@ -20,7 +20,10 @@ def translated(sums):
     a=directed(b,2*d)
     a-=a.mean(0)
     first,last=weights(6)
-    return argprob(a@first),argprob(a@last),r
+    # S396 separately recorded projection of the frozen head.
+    odd=a@(.5*(first-first[::-1]))
+    even=a@(.5*(first+first[::-1]))
+    return argprob(a@first),argprob(a@last),r,odd,even
 
 
 def groups(a):
@@ -92,16 +95,20 @@ def score(g,b,obs,labels,person,group,i):
         R=rng.standard_normal((int(np.ceil(n[-1]+step*399))+2,32))
         white=averages(R,n,u,k,step)
         for name,A in [('real',sums),('shift',origin),('noise',white)]:
-            p,q,rank=translated(A)
+            p,q,rank,odd,even=translated(A)
             # The endpoint and cue are evaluators only.
             a,b0=u[0],u[-1]
             val=dict(**meta,view=name,rank=rank,first=p[a],last=q[b0],
-                     first_chance=1/k,reverse_first=p[b0],reverse_last=q[a])
+                     first_chance=1/k,reverse_first=p[b0],reverse_last=q[a],
+                     odd_first=argprob(odd)[a],odd_last=argprob(-odd)[b0],
+                     even_first=argprob(even)[a],even_last=argprob(even)[b0],
+                     same_endpoint=int(a==b0),odd_margin=odd[a]-odd[b0])
             if meta['valid_cue']:
                 y=labels['cue'][j]
                 row=table[:,y].astype(float)
                 val.update(cue_covered=p@row,actual_contains=row[a],
-                        command_chance=row.mean(),end_contains=row[b0])
+                        command_chance=row.mean(),end_contains=row[b0],
+                        odd_covered=argprob(odd)@row,even_covered=argprob(even)@row)
             res.append(val)
     return res
 
