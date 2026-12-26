@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S294-separation",
+ "date_utc":"2026-12-26",
+ "exposure":"S293b foreign five-channel transfer failure observed. No within-cohort trial-centered fitting done.",
+ "claim_to_check":"For a fixed hidden categorical sequence and unknown column offsets, the squared Frobenius distance from its interaction to the closest opposite-sign interaction with nonnegative unknown scale, per trial in unit response, equals 1-sum(p^2)-p1*(1-p1+p2)^2/(2*(1-p1)), for p1>=p2>=... and p1<1. For fixed unit scale it is 1-sum(p^2)-2*p1*p2. A closest opposite assigns every label except a most frequent one to that most frequent label and assigns the latter to the runner-up. Check both against exhaustive search over all, even non-deterministic-by-label alternatives for T<=8, K<=4. Prove the expression, include identifiability under absolute deterministic perturbations, and distinguish sign estimation from membership recovery.",
+ "simulations":"No tuning. Uneven empirical frequencies, independent heteroskedastic skew, Gaussian independent and shared cell-level errors. Independent replicated cross moments versus plug-in skew. Compare concentrated supports (T-2,1,1), (T/2,T/2-1,1) and balanced 3 or 6 among six choices. A cubic moment and separation distance can vanish at different rates as support shrinks. Analyze efficacy separately from identifiability."
+}
