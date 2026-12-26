@@ -1,0 +1,5 @@
+id,train,test,conditions,features,blocks,per_person,unused_train,nonfinite
+152,528,462,11,10,45,1,0,0
+128,270,370,9,12,15,0,0,0
+54,6238,1559,26,617,59,0,102,0
+195,6600,2200,10,13,32,0,200,0
