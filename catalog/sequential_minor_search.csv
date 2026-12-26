@@ -1,0 +1,410 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,crossref,A Temporally Adaptive Conditional Estimator (TACE) for Cluster-Weighted Conditional Probability with a Permutation-Based Cascade-Detection Test,10.2139/ssrn.6810359,,2026
+1,0,2,crossref,rfvimptest: Sequential Permutation Testing of Random Forest Variable Importance Measures,10.32614/cran.package.rfvimptest,,2022
+2,0,3,crossref,pecora: Permutation Conditional Random Tests,10.32614/cran.package.pecora,,2021
+3,0,4,crossref,Operators Represented by Conditional Expectations and Random Measures,10.1007/s11117-005-4399-7,,2005
+4,0,5,crossref,THE L1-NORM KERNEL ESTIMATOR OF CONDITIONAL MEDIAN FOR STATIONARY PROCESSES,10.1142/9789812772558_0019,,2006
+5,0,6,crossref,A novel unbiased Linkage Disequilibrium estimator through Random Probing,10.64898/2026.09.09.750508,,2026
+6,0,7,crossref,DETERMINING THE UNBIASED ESTIMATOR OF THE POPULATION GEOMETRIC MEASURES OF VARIATION ABOUT THE MEAN,10.31730/osf.io/brvgy,,2021
+7,0,8,crossref,"Effect of Interaction Terms on Recursive Partitioning Techniques (Recursive Partitioning, Unbiased Conditional Inference Trees, Random Forest): Some Experiments with the Icreater Functions",10.2139/ssrn.1906005,,2011
+8,0,9,crossref,Repeated Outcomes Regression Methods,10.1007/978-3-030-61394-5_8,,2021
+9,0,10,crossref,Repeated Outcomes Regression Methods,10.1007/978-3-319-71937-5_8,,2018
+10,0,11,crossref,Unbiased Estimation of Conditional Expectations,10.2307/2525362,,1971
+11,0,12,crossref,Conditional bias adjusted estimator of treatment effect in 2-in-1 adaptive design,10.1080/10543406.2024.2359147,,2024
+12,0,13,crossref,Conditional Process Analysis in Two-Instance Repeated-Measures Designs,10.35542/osf.io/a2hxw,,2019
+13,0,14,crossref,Conditional Process Analysis for Two-Instance Repeated-Measures Designs,10.31234/osf.io/wrtb6,,2023
+14,0,15,crossref,Conditional Expectations and Mean-Square Estimation,10.1117/3.898495.ch35,,None
+15,0,16,crossref,Improved Estimator Using Auxiliary Information in Adaptive Cluster Sampling with Networks Selected Without Replacement,10.3390/sym17030375,,2025
+16,0,17,crossref,"Review for ""A species richness estimator for sample‐based incidence data sampled without replacement""",10.1111/2041-210x.14146/v1/review1,,2022
+17,0,18,crossref,"Review for ""A species richness estimator for sample‐based incidence data sampled without replacement""",10.1111/2041-210x.14146/v1/review2,,2022
+18,0,19,crossref,Consistent and unbiased variable selection under indepedent features using Random Forest permutation importance,10.3150/22-bej1534,,2023
+19,0,20,crossref,Conditional Expectation and Unbiased Sequential Estimation,10.1214/aoms/1177730497,,1947
+20,0,21,crossref,A new numerical method for 1-D backward stochastic differential equations without using conditional expectations,10.1515/rose-2020-2030,,2020
+21,0,22,crossref,"permuco: Permutation Tests for Regression, (Repeated Measures) ANOVA/ANCOVA and Comparison of Signals",10.32614/cran.package.permuco,,2018
+22,0,23,crossref,Ratio Estimator in Adaptive Cluster Sampling without Replacement of Networks,10.1155/2014/726398,,2014
+23,0,24,crossref,Random Coefficient Repeated Measures Model,10.1002/0470011815.b2a12057,,2005
+24,0,25,crossref,Random Coefficient Repeated Measures Model,10.1002/9781118445112.stat05807,,2014
+25,0,26,crossref,A Scalable Unbiased Sampling Method Based on Multi-Peer Adaptive Random Walk,10.3724/sp.j.1001.2009.03206,,2009
+26,0,27,crossref,An Alternative Orthogonal Estimator for Estimating Conditional Marginal Effect,10.2139/ssrn.5413942,,2025
+27,0,28,crossref,Conditional expectations in L p,10.1017/cbo9780511810886.025,,2005
+28,0,29,crossref,Conditional expectations in L 2,10.1017/cbo9780511810886.024,,2005
+29,1,1,crossref,Optimal cross-over designs for total effects under a model with self and mixed carryover effects,10.1016/j.jspi.2013.07.006,,2014
+30,1,2,crossref,Nonparametric Estimation,10.1142/9789812770400_0005,,2007
+31,1,3,crossref,Sharp nonparametric bounds and randomization inference for treatment effects on an ordinal outcome,10.1002/sim.7400,,2017
+32,1,4,crossref,Nonparametric Inference Using Randomization and Permutation Reference Distribution and Their Monte-Carlo Approximation,10.15760/etd.7798,,None
+33,1,5,crossref,Minimum-Variance Unbiased Estimation,10.1201/9780203738641-2,,2017
+34,1,6,crossref,Estimation of Contrasts,10.1142/9789812770400_0021,,2007
+35,1,7,crossref,Estimation of Density Functions,10.1142/9789812770400_0006,,2007
+36,1,8,crossref,On unbiased and improved loss estimation for the mean of a multivariate normal distribution with unknown variance,10.1016/s0378-3758(02)00406-8,,2004
+37,1,9,crossref,RI2by2: Randomization Inference for Treatment Effects on a Binary Outcome,10.32614/cran.package.ri2by2,,2014
+38,1,10,crossref,On best unbiased prediction and its relationships to unbiased estimation,10.1016/s0378-3758(99)00152-4,,2000
+39,1,11,crossref,Best unbiased estimation of fixed effects in mixed ANOVA models,10.1016/j.jspi.2004.01.014,,2005
+40,1,12,crossref,Interval Estimation and Tolerance Limits,10.1142/9789812770400_0004,,2007
+41,1,13,crossref,Constrained estimation and inference,10.1017/cbo9780511845765.012,,2015
+42,1,14,crossref,Nonparametric estimation and inference under shape restrictions,10.1920/wp.cem.2015.6715,,2015
+43,1,15,crossref,Essays in robust estimation and inference in semi- and nonparametric econometrics,10.70675/5ccc5fd7z69cez4d19z8ef9z161cdf1ecce3,,None
+44,1,16,crossref,Nonparametric estimation and inference under shape restrictions,10.1920/wp.cem.2016.2916,,2026
+45,1,17,crossref,drtmle: Doubly-Robust Nonparametric Estimation and Inference,10.32614/cran.package.drtmle,,2017
+46,1,18,crossref,"Randomization-based, Bayesian inference of causal effects",10.1515/jci-2022-0025,,2023
+47,1,19,crossref,Minimum Variance Unbiased Estimation,10.1017/9781107185920.015,,2018
+48,1,20,crossref,Nonparametric Estimation and Inference for Panel Data Models,10.2139/ssrn.3097813,,2018
+49,1,21,crossref,Linear Unbiased Estimation,10.1007/978-1-4613-9578-2_5,,1987
+50,1,22,crossref,Nonparametric estimation of conditional incremental effects,10.1515/jci-2023-0024,,2024
+51,1,23,crossref,Uniformly Minimum Variance Unbiased (UMVU) Estimation,10.1201/9781003049340-8,,2021
+52,1,24,crossref,Nonparametric Inference in Heteroskedastic Regression,10.1007/978-94-011-3222-0_22,,1991
+53,1,25,crossref,Design-based estimation and central limit theorems for local average treatment effects for RCTs,10.1016/j.jspi.2026.106471,,2027
+54,1,26,crossref,Nonparametric Estimation of the Regression,10.1017/cbo9780511805592.012,,2007
+55,1,27,crossref,Density Estimation,10.1201/9781003585770-7,,2026
+56,1,28,crossref,Unbiased Estimation,10.1007/978-981-10-0889-4_2,,2016
+57,1,29,crossref,Randomization Inference,10.12987/9780300255881-013,,2021
+58,1,30,crossref,Analogy by Nonparametric Bayesian Inference Over Relational Systems,10.2139/ssrn.4587397,,2023
+59,2,1,crossref,Covariate‐Adaptive Randomization,10.1002/9781118742112.ch9,,2015
+60,2,2,crossref,Using Surrogates in Covariate-adjusted Response-adaptive Randomization Experiments with Delayed Outcomes,10.52202/079017-2272,,2024
+61,2,3,crossref,Estimation of hurst exponent for sequential monitoring of clinical trials with covariate adaptive randomization,10.1016/j.cct.2022.106887,,2022
+62,2,4,crossref,On Efficient Estimation of Distributional Treatment Effects under Covariate-Adaptive Randomization,10.2139/ssrn.5286083,,2025
+63,2,5,crossref,Covariate–Adaptive Randomization with Unequal Allocation,10.1201/b18640-14,,2015
+64,2,6,crossref,Optimal Model-Based Covariate–Adaptive Randomization Designs,10.1201/b18640-12,,2015
+65,2,7,crossref,Statistical Inference Following Covariate–Adaptive Randomization: Recent Advances,10.1201/b18640-13,,2015
+66,2,8,crossref,graceDR: Dynamic Covariate-Adaptive Randomization for Clinical Trials,10.32614/cran.package.gracedr,,2026
+67,2,9,crossref,Lasso-adjusted treatment effect estimation under covariate-adaptive randomization,10.1093/biomet/asac036,,2022
+68,2,10,crossref,carat: Covariate-Adaptive Randomization for Clinical Trials,10.32614/cran.package.carat,,2020
+69,2,11,crossref,Longitudinal Covariate-Adjusted Response–Adaptive Randomization: Impact of Missing Data,10.1201/b18640-23,,2015
+70,2,12,crossref,Regression-Based Multiple Treatment Effect Estimation under Covariate-Adaptive Randomization,10.1111/biom.13925,,2023
+71,2,13,crossref,Article Commentary: “Adaptive Randomization Method to Prevent Extreme Instances of Group Size and Covariate Imbalance in Stroke Trials”,10.1161/blog.20241008.553436,,2024
+72,2,14,crossref,Covariate-Balanced Bayesian Adaptive Randomization: Achieving Tradeoff between Inferential and Ethical Goals in Small and Moderate Size Trials,10.1201/b18640-25,,2015
+73,2,15,crossref,Improved estimation of average treatment effects under covariate‐adaptive randomization methods,10.1111/stan.12319,,2023
+74,2,16,crossref,Efficient Covariate-adaptive Randomization in Clinical Trials with Smallest Selection Bias,10.5705/ss.202025.0290,,2027
+75,2,17,crossref,Density and treatment effect estimation under covariate-adaptive randomization with heavy-tailed outcomes,10.1093/biomtc/ujag159,,2026
+76,2,18,crossref,Inference for two-stage experiments under covariate-adaptive randomization,10.1016/j.jeconom.2026.106189,,2026
+77,2,19,crossref,A general form of covariate adjustment in clinical trials under covariate-adaptive randomization,10.1093/biomet/asaf029,,2025
+78,2,20,crossref,SEAMLESS PHASE II/III CLINICAL TRIALS WITH COVARIATE ADAPTIVE RANDOMIZATION,10.5705/ss.202019.0354,,2022
+79,2,21,crossref,Model-robust Inference for Seamless Ii/iii Trials with Covariate Adaptive Randomization,10.5705/ss.202025.0427,,2027
+80,2,22,crossref,The pursuit of balance: An overview of covariate-adaptive randomization techniques in clinical trials,10.1016/j.cct.2015.07.011,,2015
+81,2,23,crossref,Covariate‐adaptive randomization with variable selection in clinical trials,10.1002/sta4.461,,2022
+82,2,24,crossref,Valid Test for Multi-arm Trials with Generalized Linear Models Under Covariate-adaptive Randomization,10.5705/ss.202025.0243,,2027
+83,2,25,crossref,Dynamic Subgroup Identification in Covariate-adjusted Response-adaptive Randomization Experiments,10.52202/079017-2708,,2024
+84,2,26,crossref,On flexible covariate adjustment under covariate-constrained randomization,10.1177/17407745261423479,,2026
+85,2,27,crossref,Leveraging machine learning: Covariate-adjusted Bayesian adaptive randomization and subgroup discovery in multi-arm survival trials,10.1016/j.cct.2024.107547,,2024
+86,2,28,crossref,A unifying framework for standard and covariate-adaptive randomization procedures based on minimizing suitable imbalance functions,10.1016/j.cct.2013.09.017,,2013
+87,2,29,crossref,Comparison of baseline covariate adjustment methods for restricted mean survival time,10.1016/j.cct.2024.107440,,2024
+88,3,1,crossref,Causal Effect Estimation Under Networked Interference Without Networked Unconfoundedness Assumption_supp1-3741691.pdf,10.1109/tpami.2026.3741691/mm1,,None
+89,3,2,crossref,Causal Inference under Algorithmic Interference: Identification and Estimation without SUTVA in Platform Economies,10.33138/2957-0506.2026.7.501,,2026
+90,3,3,crossref,spaci: Causal Effect Estimation Under Spatial Confounding and Interference,10.32614/cran.package.spaci,,2026
+91,3,4,crossref,A Method of Minimizing the Variance of the Horvitz-Thompson Estimator in Selection with Unequal Probabilities without Replacement / Ein Verfahren zur Minimierung der Varianz des Horvitz-Thompson Schätzers bei Auswahl mit unterschiedlichen Wahrscheinlichkeiten ohne Zurücklegen,10.1515/jbnst-1996-0605,,1996
+92,3,5,crossref,Improving causal effect estimation in multi-ancestry multivariable Mendelian randomization with transfer learning,10.1101/2025.07.11.664423,,2025
+93,3,6,crossref,Randomization tests of causal effects under interference,10.1093/biomet/asy072,,2019
+94,3,7,crossref,Horvitz-Thompson Estimation,10.1201/9781003606147-2,,2025
+95,3,8,crossref,"STEPHEN BURGESS, SIMON G. THOMPSON. Mendelian Randomization: Methods for Using Genetic Variants in Causal Estimation. Boca Raton: CRC Press",10.1111/biom.12674,,2017
+96,3,9,crossref,Treatment Evaluation under Interference Effects,10.7551/mitpress/14934.003.0012,,2023
+97,3,10,crossref,"Minima, Zero-points, Saddle-points and Singularities of the Variance of the Horvitz-Thompson Estimator in Selection With Unequal Probabilities Without Replacement / Minima, Nullpunkte, Sattelpunkte und Singularitäten der Varianz des Horvitz-Thompson Schätzers bei Auswahl mit unterschiedlichen Wahrscheinlichkeiten ohne Zurücklegen",10.1515/jbnst-1999-1-213,,1999
+98,3,11,crossref,Causal effect estimation under network interference with mean-field methods,10.1214/25-aos2547,,2025
+99,3,12,crossref,Sequential Causal Effect Estimation by Jointly Modeling the Unmeasured Confounders and Instrumental Variables_supp1-3510734.pdf,10.1109/tkde.2024.3510734/mm1,,None
+100,3,13,crossref,"Comparison of Horvitz and Thompson Estimator with that of Rao, Hartley and Cochran Estimator in PPS without Replacement Scheme",10.4172/2155-6180.1000222,,2015
+101,3,14,crossref,"Three‐period, two‐treatment crossover design under long‐term carryover effect",10.1111/stan.12110,,2017
+102,3,15,crossref,Causal Effect Estimation Under Networked Interference Without Networked Unconfoundedness Assumption,10.1109/tpami.2026.3741691,,2027
+103,3,16,crossref,Estimation of treatment effects in matching marketplaces under interference,10.12681/eadd/59163,,None
+104,3,18,crossref,Causal Effect Estimation under Interference on Hypergraphs,10.1145/3609468.3609472,,2023
+105,3,19,crossref,What is Mendelian randomization?,10.1201/b18084-7,,2015
+106,3,20,crossref,Examples of Mendelian randomization analysis,10.1201/b18084-10,,2015
+107,3,21,crossref,Improved estimation of the sensitive proportion using a new randomization technique and the Horvitz–Thompson type estimator,10.19139/soic-2310-5070-1807,,2024
+108,3,22,crossref,Mendelian Randomization Mixed-Scale Treatment Effect Robust Identification and Estimation for Causal Inference,10.1111/biom.13735,,2022
+109,3,24,crossref,Assumptions for causal inference,10.1201/b18084-8,,2015
+110,3,25,crossref,New $G$-formula for the sequential causal effect and blip effect of treatment in sequential causal inference,10.1214/18-aos1795,,2020
+111,3,26,crossref,Detecting treatment interference under K-nearest-neighbors interference,10.1515/jci-2023-0029,,2024
+112,3,27,crossref,Generalizability of estimates from Mendelian randomization,10.1201/b18084-11,,2015
+113,3,28,crossref,Efficient Switchback Experiments with Surrogate Variables: Estimation and Experimental Design,10.2139/ssrn.4436643,,2023
+114,3,29,crossref,rddinterf: Estimation of Causal Effects in Regression Discontinuity Designs Under Interference,10.32614/cran.package.rddinterf,,2026
+115,3,30,crossref,A Generalization of Sampling Without Replacement from a Finite Universe,10.1080/01621459.1952.10483446,,1952
+116,4,1,crossref,The Nuisance Tangent Space and Its Orthogonal Complement,10.1007/0-387-37345-4_8,,2006
+117,4,2,crossref,Split-Gate Memtransistors for Energy-Efficient Adaptive Reinforcement Learning,10.1021/acsnano.6c04411.s001,,None
+118,4,3,crossref,"Sequential Learning : Bandits, Statistics and Reinforcement",10.70675/aad07afbzf982z4f74z83e1zfcb9ed885e8f,,None
+119,4,4,crossref,Human-Centered Cloud Automated Provisioning with Deep Reinforcement Learning for Adaptive Computing,10.21203/rs.3.rs-10657353/v1,,2026
+120,4,5,crossref,Reinforcement learning in multidimensional continuous action spaces,10.1109/adprl.2011.5967381,,2011
+121,4,6,crossref,Data Efficient Deep Reinforcement Learning With Action-Ranked Temporal Difference Learning_supp1-3369641.pdf,10.1109/tetci.2024.3369641/mm1,,None
+122,4,7,crossref,Action-Level Backdoor Attacks against Deep Reinforcement Learning Systems via Adaptive Reward Exploration_supp1-3729515.pdf,10.1109/tifs.2026.3729515/mm1,,None
+123,4,8,crossref,Transformer-Based Action Prediction for Efficient Mutual Modeling in Multi-Agent Reinforcement Learning,10.5220/0014309000004052,,2026
+124,4,9,crossref,Genetic Multi-Armed Bandits: A Reinforcement Learning Inspired Approach for Simulation Optimization_supp1-3524505.pdf,10.1109/tevc.2024.3524505/mm1,,None
+125,4,10,crossref,Convergent reinforcement learning control with neural networks and continuous action search,10.1109/adprl.2014.7010612,,2014
+126,4,11,crossref,Reinforcement Learning: N-Armed Bandits and Episodes,10.1007/978-3-030-81935-4_17,,2012
+127,4,12,crossref,A data-based online reinforcement learning algorithm with high-efficient exploration,10.1109/adprl.2014.7010631,,2014
+128,4,13,crossref,Efficient Reinforcement Learning of Task Planners for Robotic Palletization through Iterative Action Masking Learning_supp1-3440731.mp4,10.1109/lra.2024.3440731/mm1,,None
+129,4,14,crossref,"Exploring Decision-Making in Reinforcement Learning: Bandits with Knapsacks, Multi-Agent Systems, and Continuous Control",10.14711/thesis-hdl151278,,None
+130,4,15,crossref,Learning continuous-action control policies,10.1109/adprl.2009.4927541,,2009
+131,4,16,crossref,Efficient Job Shop Scheduling via Graph based Deep Reinforcement Learning with Adaptive Multi-Action Selection,10.1109/case59546.2024.10711747,,2024
+132,4,17,crossref,The application of continuous action reinforcement learning automata to adaptive PID tuning,10.1049/ic:20000343,,2000
+133,4,18,crossref,Adaptive Action Supervision in Reinforcement Learning from Real-World Multi-Agent Demonstrations,10.5220/0012261100003636,,2024
+134,4,19,crossref,Baseline Response Levels are a Nuisance in Infant Contingency Learning,10.1002/icd.1896,,2014
+135,4,20,crossref,Reinforcement learning to train Ms. Pac-Man using higher-order action-relative inputs,10.1109/adprl.2013.6615002,,2013
+136,4,21,crossref,A reinforcement learning algorithm for restless bandits,10.1109/indiancc.2018.8307959,,2018
+137,4,22,crossref,Action-Regularized Reinforcement Learning for Adaptive Optics in Optical Satellite Communication,10.1364/opticaopen.30043543,,2025
+138,4,23,crossref,Action-Regularized Reinforcement Learning for Adaptive Optics in Optical Satellite Communication,10.1364/opticaopen.30043543.v1,,2025
+139,4,24,crossref,Action-Regularized Reinforcement Learning for Adaptive Optics in Optical Satellite Communication,10.1364/opticaopen.30043543.v2,,2025
+140,4,25,crossref,Real-Time Scheduling for Flexible Job Shop With AGVs Using Multiagent Reinforcement Learning and Efficient Action Decoding_supp1-3520381.docx,10.1109/tsmc.2024.3520381/mm1,,None
+141,4,26,crossref,Explainable Human Centered Offline Reinforcement Learning for Adaptive Academic Conversational Interaction,10.1109/icwr69602.2026.11513315,,2026
+142,4,27,crossref,"Table 2: Comparison of FOIS scores, Rosenbek scores, VDS scores, and enteral feeding status between the favorable and unfavorable prognosis groups at baseline and post-treatment time points.",10.7717/peerj.20046/table-2,,None
+143,4,28,crossref,"EduAgent-RL: A Human-Centered Multi-Agent Reinforcement Learning Framework for Personalized Learning, Adaptive Feedback, and Student Performance Prediction",10.7753/ijcatr1511.1006,,2026
+144,4,29,crossref,Empirical Studies in Action Selection with Reinforcement Learning,10.1177/1059712306076253,,2007
+145,4,30,crossref,Boosting Feedback Efficiency of Interactive Reinforcement Learning by Adaptive Learning from Scores,10.1109/iros55552.2023.10341990,,2023
+146,5,1,crossref,Conditional Structure and Ordering of Generalized Helmert Contrasts for Multinomial Counts,10.21203/rs.3.rs-12090568/v1,,2026
+147,5,2,crossref,Mutlak Yöneltmenin Doğrudan Çözümü İçin Gauss-Helmert Modeli,10.53030/tufod.1385445,,2023
+148,5,3,crossref,Experiments,10.1007/978-3-540-77723-6_12,,None
+149,5,4,crossref,Helmert-Transformation,10.1007/978-3-663-06859-4_20,,1984
+150,5,5,crossref,Contribution to the Geometry of the Helmert Transformation,10.1007/3-540-33767-9_25,,None
+151,5,6,crossref,Analyzing the Effects of Tectonic Movements with Helmert Transformation Parameters,10.1007/1345_2026_380,,2026
+152,5,7,crossref,2d Helmert and Affine Coordinate Transformation Using the Least Squares Method: Trabzon Province in Turkey,10.21203/rs.3.rs-3082466/v1,,2023
+153,5,8,crossref,The Helmert transformation: a proposal for the problem of post-transformation corrections,10.24425/agg.2022.141920,,2023
+154,5,9,crossref,Effects of DSIP in Man,10.1159/000117964,,2008
+155,5,10,crossref,Closed-form and iterative weighted least squares solutions of Helmert transformation parameters,10.2478/jogs-2013-0002,,2013
+156,5,11,crossref,Effects of DSIP on Narcolepsy,10.1159/000115713,,2008
+157,5,12,crossref,Adjusting a 2D Helmert transformation within a Gauss–Helmert Model with a singular dispersion matrix where BQ is of smaller rank than B,10.1007/s40328-016-0184-2,,2016
+158,5,13,crossref,HELMERT TRANSFORMATION ON THE CASE OF GAUSS-KR&Uuml;GER AND UTM,10.7251/stp2014288s,,2019
+159,5,14,crossref,Deformation analysis with the Helmert transformation,10.15292/geodetski-vestnik.2012.01.027-040,,2012
+160,5,15,crossref,Confidence regions in Helmert transformation,10.1007/bf02585752,,1966
+161,5,16,crossref,Mobile 3D visual search using the Helmert transformation of stereo features,10.1109/icip.2013.6738716,,2013
+162,5,17,crossref,Relative-Order Abstractions for the Pancake Problem,10.3233/978-1-60750-606-5-745,,2010
+163,5,18,crossref,On optimal crossover designs when carryover effects are proportional to direct effects,10.1093/biomet/93.3.613,,2006
+164,5,19,crossref,"Hoven, Helmert Frans van den, (born 25 April 1923), Knight, Order of Netherlands Lion, 1978; Commander, Order of Orange Nassau, 1984; Hon. KBE 1980. Chairman, Unilever NV, 1975–84; Vice-Chairman, Unilever Ltd, 1975–84",10.1093/ww/9780199540884.013.u20880,,2007
+165,5,20,crossref,"Hoven, Helmert Frans van den, (born 25 April 1923), Knight, Order of Netherlands Lion, 1978; Commander, Order of Orange Nassau, 1984; Hon. KBE 1980. Chairman, Unilever NV, 1975–84; Vice-Chairman, Unilever Ltd, 1975–84",10.1093/ww/9780199540884.013.20880,,2007
+166,5,21,crossref,Helmert Transformation Problem. From Euler Angles Method to Quaternion Algebra,10.3390/ijgi9090494,,2020
+167,5,22,crossref,Reduced-Dynamic Precise Orbit Determination for Low Earth Orbiters Based on Helmert Transformation,10.2478/v10018-0008-008-x,,2007
+168,5,23,crossref,A Practical Quality Index for the Applied Helmert Transformation,10.1061/(asce)su.1943-5428.0000161,,2016
+169,5,24,crossref,A dual quaternion algorithm of the Helmert transformation problem,10.1186/s40623-018-0792-x,,2018
+170,5,25,crossref,Weak Nonlinearity in a Model Which Arises from the Helmert Transformation,10.1023/a:1026098228348,,2003
+171,5,26,crossref,Unraveling the Environment Influence in Bistable Spin-Crossover Particles Using Magnetometric and Calorimetric First-Order Reverse Curves,10.1021/acs.jpcc.9b00768.s001,,None
+172,5,27,crossref,Study on systematic errors of BDS-3 broadcast ephemeris and their effects with Helmert transformation,10.1186/s43020-023-00107-4,,2023
+173,5,28,crossref,Using the Helmert-Transformation to Reduce Dimensionality in a Mixed Model: Application to a Wage Equation with Worker and Firm Heterogeneity,10.2139/ssrn.1893927,,2011
+174,5,29,crossref,Helmert variance component estimation for mixed additive and multiplicative random error model,10.1088/1402-4896/ad648c,,2024
+175,5,30,crossref,The direct topographical correction in gravimetric geoid determination by the Stokes-Helmert method,10.1007/s001900000110,,2000
+176,6,2,crossref,The associated random walk and martingales in random walks with stationary increments,10.1017/cbo9781139107174.016,,2010
+177,6,3,crossref,Martingale characterization of random processes by independent increments,10.1007/bf00968491,,1978
+178,6,4,crossref,Martingales on Random Sets and the Strong Martingale Property,10.1214/ejp.v5-57,,2000
+179,6,5,crossref,8. Applications of martingales,10.1515/9783110944686-009,,1997
+180,6,6,crossref,CLT for linear random fields with martingale increments,10.1007/s10986-012-9152-x,,2012
+181,6,7,crossref,Weighted Unbiased Estimator,10.1007/springerreference_2822,,None
+182,6,8,crossref,Martingale Characterizations,10.1201/9780203739839-7,,2024
+183,6,9,crossref,Martingale convergence theorems,10.1017/cbo9780511810886.020,,2005
+184,6,10,crossref,"Review for ""Linear tracking sequential hybrid power system state estimator""",10.1002/2050-7038.13193/v1/review2,,2021
+185,6,11,crossref,The Upcrossings Inequality and (Sub)Martingale Convergence,10.1007/978-3-030-78939-8_12,,2021
+186,6,12,crossref,Discrete-Time Martingales,10.1201/9781315117768-6,,2021
+187,6,13,crossref,"Review for ""Linear tracking sequential hybrid power system state estimator""",10.1002/2050-7038.13193/v2/review1,,2021
+188,6,14,crossref,Minimum Variance Versus Unbiased Estimator,10.4135/9781529697148,,2024
+189,6,16,crossref,BMO Martingales,10.1007/978-3-322-99266-6_4,,1993
+190,6,17,crossref,Appendix S1B: Newly proposed estimator is nearly unbiased estimator in homogeneous model,10.7717/peerj.14540/supp-2,,None
+191,6,18,crossref,Continuous-Time Martingales,10.1201/9781315117768-7,,2021
+192,6,20,crossref,Regular Martingales,10.1007/978-3-322-99266-6_7,,1993
+193,6,21,crossref,"14. Martingales and Processes with Stationary, Independent Increments",10.1137/1.9781611971286.ch14,,1992
+194,6,22,crossref,Framework of the Formal Equivalence Between Orthonormal Sub-Martingales and Orthogonal Martingale,10.2139/ssrn.5653470,,2025
+195,6,23,crossref,LARGE DEVIATION FOR MARTINGALES WITH INDEPENDENT AND HOMOGENEOUS INCREMENTS,10.1515/9783112319024-012,,1990
+196,6,24,crossref,Martingale Central Limit Theorems,10.1201/9780203739839-12,,2024
+197,6,25,crossref,Convergence of Locally Square Integrable Martingales to a Continuous Local Martingale,10.9734/bpi/mono/978-93-89816-44-0,,2020
+198,6,26,crossref,An Unbiased Tissue Attenuation Coefficient Estimator Using Microbubble Echoes with Harmonic Ratio Compensation,10.1109/icbeb.2012.64,,2012
+199,6,27,crossref,"Martingales in Practice, Part I: When Is a Process Really a Martingale?",10.2139/ssrn.7567199,,2026
+200,6,28,crossref,On martingale measures for stochastic processes with independent increments,10.4213/tvp599,,1999
+201,6,29,crossref,"Decision letter for ""Linear tracking sequential hybrid power system state estimator""",10.1002/2050-7038.13193/v2/decision1,,2021
+202,6,30,crossref,H p (p ≥ 1) Martingales,10.1007/978-3-322-99266-6_2,,1993
+203,7,1,crossref,Table 1. Changes in representational distance (cross-validated LDC) with conditioning: relationship to overall generalization stimulus (GS) avoidance.,10.7554/elife.34779.011,,None
+204,7,2,crossref,Source code 1. Matlab code for data analysis.,10.7554/elife.39061.014,,None
+205,7,3,crossref,Representational structure or task structure? Bias in neural representational similarity analysis and a Bayesian method for reducing bias,10.1101/347260,,2018
+206,7,4,crossref,Decision letter: Increasing stimulus similarity drives nonmonotonic representational change in hippocampus,10.7554/elife.68344.sa1,,2021
+207,7,5,crossref,Author response: Increasing stimulus similarity drives nonmonotonic representational change in hippocampus,10.7554/elife.68344.sa2,,2021
+208,7,6,crossref,Increasing stimulus similarity drives nonmonotonic representational change in hippocampus,10.1101/2021.03.13.435275,,2021
+209,7,7,crossref,Increasing stimulus similarity drives nonmonotonic representational change in hippocampus,10.7554/elife.68344,,2022
+210,7,8,crossref,cvCovEst: Cross-Validated Covariance Matrix Estimation,10.32614/cran.package.cvcovest,,2021
+211,7,9,crossref,Representational structure or task structure? Bias in neural representational similarity analysis and a Bayesian method for reducing bias,10.1371/journal.pcbi.1006299,,2019
+212,7,10,crossref,Human EEG Alignment in Standard and Adversarially Trained ResNets: Representational Similarity Analysis at Matched Corruption-Induced Drift,10.64898/2026.12.04.771501,,2026
+213,7,11,crossref,Pre-stimulus EEG oscillations and ERP components in CPT and N-back performance,10.1037/e636952013-660,,2013
+214,7,12,crossref,(Not Finding a) Sequential Order Bias in Elite Level Gymnastics,10.1002/soej.12002,,2015
+215,7,13,crossref,Stimulus Certainty Modulates Similarity-Induced Memory Bias and Swaps,10.31234/osf.io/qd7kr_v1,,2026
+216,7,14,crossref,Representational similarity analysis of EEG reveals multiple spatiotemporal dynamics of selective attention,10.64898/2026.06.18.733142,,2026
+217,7,15,crossref,A Bayesian method for reducing bias in neural representational similarity analysis,10.1101/073932,,2016
+218,7,16,crossref,STIMULUS OVERLAP AND FORM SIMILARITY UNDER SUPRATHRESHOLD CONDITIONS,10.2466/pms.14.3.487-498,,1962
+219,7,17,crossref,Searchlight-based multi-voxel pattern analysis of fMRI by cross-validated MANOVA,10.1016/j.neuroimage.2013.11.043,,2014
+220,7,18,crossref,Assessing Linear FAME-Property Relationships in Heterogeneous Biodiesel Databases: A Sequential Cross-Validated Subset-Selection Approach,10.1021/acsomega.6c06466.s002,,None
+221,7,19,crossref,Assessing Linear FAME-Property Relationships in Heterogeneous Biodiesel Databases: A Sequential Cross-Validated Subset-Selection Approach,10.1021/acsomega.6c06466.s001,,None
+222,7,20,crossref,"Stimulus bias, asymmetric similarity, and classification",10.1016/0010-0285(91)90004-8,,1991
+223,7,21,crossref,Quantifying Structured Narrative Overlap: An Event-Level Approach to Cross-Text Similarity,10.21203/rs.3.rs-9598688/v1,,2026
+224,7,22,crossref,Cross-Representational Interactions: Interface and Overlap Mechanisms,10.3389/fpsyg.2016.02028,,2017
+225,7,23,crossref,fMRI representational similarity analysis reveals graded preferences for chromatic and achromatic stimulus contrast across human visual cortex,10.1016/j.neuroimage.2020.116780,,2020
+226,7,24,crossref,Investigating the Impact of Habitual Sleep Quality on Episodic Memory Performance: An EEG-Based Representational Similarity Analysis,10.1101/2024.11.08.622661,,2024
+227,7,25,crossref,Neural Representational Similarity for Concepts in Contextual Understanding: An EEG Study,10.14326/abe.15.188,,2026
+228,7,26,crossref,Pre-activation of orthography and phonology during Chinese reading: Evidence from EEG representational similarity analysis,10.1016/j.neuroimage.2026.122048,,2026
+229,7,27,crossref,ERP representational similarity analysis reveals the prediction of semantic features in minimal phrasal contexts,10.1016/j.bandl.2025.105546,,2025
+230,7,28,crossref,"Predictive EEG Signatures of Alzheimer's Disease: A Cross-Validated, Cross-Method Analysis Using ANCOVA Filtering and Sparse Logistic Regression",10.21203/rs.3.rs-11390599/v1,,2026
+231,7,29,crossref,EEG alpha phase at stimulus onset significantly affects the amplitude of the P3 ERP component,10.1016/s0013-4694(97)88479-2,,1997
+232,7,30,crossref,(Not Finding a) Sequential Order Bias in Elite Level Gymnastics,10.2139/ssrn.2230038,,2013
+233,8,2,crossref,Exploring Cross- and Within-Modality Representational Similarities in Fmri-Autoencoders Using Pwcca and Rsa,10.2139/ssrn.5181603,,2025
+234,8,3,crossref,Deep Representational Similarity Learning for Analyzing Neural Signatures in Task-based fMRI Dataset,10.37473/dac/10.1007/s12021-020-09494-4,,None
+235,8,4,crossref,Optimal spatial regularisation of autocorrelation estimates in fMRI analysis,10.1016/j.neuroimage.2004.07.048,,2004
+236,8,5,crossref,Deep Representational Similarity Learning for Analyzing Neural Signatures in Task-based fMRI Dataset,10.37473/fic/10.1007/s12021-020-09494-4,,None
+237,8,6,crossref,Measuring prefrontal representational geometry: fMRI adaptation vs pattern analysis,10.32470/ccn.2019.1162-0,,2019
+238,8,7,crossref,"MNE-RSA: Representational Similarity Analysis on EEG, MEG and fMRI data",10.21105/joss.09148,,2025
+239,8,8,crossref,Representational similarity encoding for fMRI: Pattern-based synthesis to predict brain activity using stimulus-model-similarities,10.1016/j.neuroimage.2015.12.035,,2016
+240,8,9,crossref,"Representational models: A common framework for understanding encoding, pattern-component, and representational-similarity analysis",10.1101/071472,,2016
+241,8,10,crossref,Framed RSA: Representational comparisons that honor both geometry and population-mean response preferences,10.1101/2025.07.10.664257,,2025
+242,8,11,crossref,A Simulation and Open-Data Workflow for Detecting Temporal Confounding in Repeated-Stimulus fMRI Pattern Similarity,10.3390/biomedinformatics6040045,,2026
+243,8,12,crossref,Beyond Geometry: Comparing the Temporal Structure of Computation in Neural Circuits with Dynamic Mode Representational Similarity Analysis,10.32470/ccn.2023.1356-0,,2023
+244,8,13,crossref,"New developments in machine learning: Representational similarity analysis, hyperalignment, and their applications",10.1016/b978-0-443-40582-2.00009-0,,2026
+245,8,14,crossref,Spatial spreading of representational geometry through source estimation of magnetoencephalography signals,10.1109/prni.2017.7981509,,2017
+246,8,15,crossref,Figure 4—source data 1. Pattern similarity estimates.,10.7554/elife.05025.015,,None
+247,8,16,crossref,Framed RSA: honoring representational geometry and regional-mean response preferences,10.1167/jov.25.9.2761,,2025
+248,8,17,crossref,Spatial–Temporal Prototype-Enhanced Attention Network for fMRI brain disease classification,10.1016/j.patcog.2026.114844,,2027
+249,8,18,crossref,Memory scanning for temporal order and spatial location: An fMRI study,10.1016/s0168-0102(00)81462-5,,2000
+250,8,19,crossref,Riemannian Geometry Boosts Representational Similarity Analyses of Dense Neural Time Series,10.1101/232710,,2017
+251,8,20,crossref,Representational similarity analyses in simultaneous EEG-fMRI measurements reveal the spatio-temporal trajectories of reconstructed episodic memories,10.32470/ccn.2019.1156-0,,2019
+252,8,21,crossref,Task-Dependent Effects of Channel Density on Multivariate Pattern Analysis and Spatial Representational Similarity Analysis: Evidence from Three EEG Datasets,10.64898/2026.01.26.701731,,2026
+253,8,22,crossref,Spatial-Temporal Analysis of Point Distribution Pattern of Schools Using Spatial Autocorrelation Indices in Bojnourd City,10.3390/su12187755,,2020
+254,8,23,crossref,Efficient Regularization of Temporal Autocorrelation Estimates in fMRI Data,10.1007/978-3-319-02913-9_23,,2014
+255,8,24,crossref,Representational similarity analysis — relating hi-res fMRI to other modalities and to computational models,10.1167/7.15.44,,2007
+256,8,25,crossref,"Noise, Selection, and the Illusion of Bias: Why Unbiased Estimates Produce Systematic Cost Overruns",10.2139/ssrn.6429358,,2026
+257,8,26,crossref,Effect of temporal autocorrelation due to physiological noise and stimulus paradigm on voxel-level false-positive rates in fMRI,10.1002/(sici)1097-0193(1998)6:4<239::aid-hbm4>3.0.co;2-4,,1998
+258,8,27,crossref,Figure 4—source data 1. Z-values of correlations between pattern similarity change in the entorhinal subregions and ordinal temporal and Euclidean spatial distances.,10.7554/elife.45333.018,,None
+259,8,28,crossref,Adaptive pedestrian tracking via patch-based features and spatial–temporal similarity measurement,10.1016/j.patcog.2015.11.017,,2016
+260,8,29,crossref,Beyond Spatial Geometry: Multi-Relational Trajectory Similarity Learning via Temporal and Semantic-aware Graph Contrasts,10.2139/ssrn.6928672,,2026
+261,8,30,crossref,Stability of representational geometry across a wide range of fMRI activity levels,10.1101/266585,,2018
+262,9,1,crossref,Repeated-Measures and Randomized Block Designs,10.1201/9781420011814-12,,2007
+263,9,2,crossref,Unreplicated Factorial Designs – Randomized Block and Simple Repeated Measures,10.1002/9781444319620.ch13,,2010
+264,9,3,crossref,Permutation Tests for Effects in Unbalanced Repeated Measures Factorial Designs,10.1007/978-3-642-57576-1_20,,2001
+265,9,4,crossref,Analysis of multiple-period group randomized trials: random coefficients model or repeated measures ANOVA?,10.1186/s13063-022-06917-2,,2022
+266,9,5,crossref,Nonparametric tests for random effects in the balanced incomplete block design,10.1016/s0167-7152(02)00043-3,,2002
+267,9,6,crossref,Missing-Cell Estimates in the Randomized Block Design with Random Effects,10.1080/00031305.1988.10475544,,1988
+268,9,7,crossref,Unbiased Estimator,10.4135/9781412961288.n483,,2010
+269,9,8,crossref,Nonlinear Random-Effects Mixture Models for Repeated Measures,10.1007/s11336-013-9358-9,,2014
+270,9,9,crossref,Analysis of Variance,10.1002/9781119549963.ch6,,2020
+271,9,10,crossref,Unbiased Estimator,10.4135/9781071812082.n658,,2022
+272,9,12,crossref,Use of Summary Measures to Adjust for Informative Missingness in Repeated Measures Data with Random Effects,10.1111/j.0006-341x.1999.00075.x,,1999
+273,9,13,crossref,Repeated Measures Design with Generalized Linear Mixed Models for Randomized Controlled Trials,10.1201/9781315152097,,2017
+274,9,15,crossref,Predictive Model Selection for Repeated Measures Random Effects Models Using Bayes Factors,10.2307/2533960,,1997
+275,9,16,crossref,Unbiased CCE estimator for Interactive Fixed Effects panels,10.1016/j.econlet.2018.11.029,,2019
+276,9,17,crossref,Completely Randomized Factorial Design with Three or More Treatments and Randomized Block Factorial Design,10.4135/9781483384733.n10,,2013
+277,9,18,crossref,Estimation of random effects in the balanced one-way classification,10.31274/rtd-180813-11830,,None
+278,9,19,crossref,Variation in parameters (‘random effects’) and model comparison,10.4324/9781003285878-6,,2023
+279,9,20,crossref,On visualizing phonetic data from repeated measures experiments with multiple random effects,10.1016/j.wocn.2018.05.002,,2018
+280,9,21,crossref,Approximate Design Theory for a Simple Block Design with Random Block Effects,10.1007/978-1-4615-7353-1_2,,1985
+281,9,22,crossref,Table 1: Main effects observed in one-way repeated measures ANOVA using SPM.,10.7717/peerj.21787/table-1,,None
+282,9,23,crossref,Preference for balanced scorecard measures : the effects of compensation and strategy formulation,10.5353/th_b4218223,,None
+283,9,24,crossref,rewie: Data Preparation and Diagnostics for Random Effects Within Estimator,10.32614/cran.package.rewie,,2020
+284,9,25,crossref,A PERMUTATION TEST FOR A REPEATED MEASURES DESIGN,10.4148/2475-7772.1386,,1993
+285,9,26,crossref,The Analysis of a Randomized Complete Block Design when Observations are Subject to Arbitrary Right Censorship.,10.21236/ada088181,,1979
+286,9,27,crossref,"Distinguishing Age, Period, and Cohort Effects",10.4135/9781412983396.n2,,1997
+287,9,28,crossref,Completely Random and Randomized Complete Block Design,10.1002/9780470385012.ch3,,2004
+288,9,29,crossref,Random-effects models for multivariate repeated measures,10.1177/0962280206075305,,2007
+289,9,30,crossref,On summary measures analysis of the linear mixed effects model for repeated measures when data are not missing completely at random,10.1002/(sici)1097-0258(19990915/30)18:17/18<2465::aid-sim269>3.3.co;2-u,,1999
+290,10,1,crossref,Estimation of time-varying causal effects with multivariable Mendelian randomization: some cautionary notes,10.1101/2022.03.16.22272492,,2022
+291,10,2,crossref,Randomization-based Z -estimation for evaluating average and individual treatment effects,10.1093/biomet/asaf002,,2025
+292,10,3,crossref,Estimation of time-varying treatment effects using marginal structural models dependent on partial treatment history,10.1515/jci-2025-0036,,2026
+293,10,4,crossref,Estimating curvilinear time-varying treatment effects: combining g-estimation of structural nested mean models with time-varying effect models for longitudinal causal inference,10.31234/osf.io/7grc3,,2023
+294,10,5,crossref,Estimation of causal effects of a time-varying exposure at multiple time points through Multivariable Mendelian randomization,10.1101/2022.01.04.22268740,,2022
+295,10,6,crossref,Estimation of time-varying causal effects with multivariable Mendelian randomization: the importance of model specification,10.1093/ije/dyae100,,2024
+296,10,7,crossref,Estimation of time-varying causal effects with multivariable Mendelian randomization: some cautionary notes,10.1093/ije/dyac240,,2023
+297,10,8,crossref,Leveraging family history data to disentangle time-varying effects on disease risk using lifecourse Mendelian randomization,10.21203/rs.3.rs-1862835/v1,,2022
+298,10,9,crossref,Multiple conditional randomization tests for lagged and spillover treatment effects,10.1093/biomet/asae042,,2024
+299,10,10,crossref,Estimating Individual Treatment Effects with Time-Varying Confounders,10.1109/icdm50108.2020.00047,,2020
+300,10,11,crossref,Estimation of time-varying average treatment effects using panel data when unobserved fixed effects affect potential outcomes differently,10.1016/j.econlet.2016.07.021,,2016
+301,10,12,crossref,Editor's evaluation: Time-varying and tissue-dependent effects of adiposity on leptin levels: A Mendelian randomization study,10.7554/elife.84646.sa0,,2023
+302,10,13,crossref,Conditional Denoising Diffusion-Based Channel Estimation for Fast Time-Varying Mimo-Ofdm Systems,10.2139/ssrn.4973643,,2024
+303,10,14,crossref,Effects of Readiness Deprivation on Takeover With Varying Time Budget in Conditional Automated Driving Scenarios_supp1-3595269.docx,10.1109/thms.2025.3595269/mm2,,None
+304,10,15,crossref,Effects of Readiness Deprivation on Takeover With Varying Time Budget in Conditional Automated Driving Scenarios_supp2-3595269.docx,10.1109/thms.2025.3595269/mm1,,None
+305,10,16,crossref,Consistent Estimation of Dynamic Panel Data Models with Time-Varying Individual Effects,10.2307/20076374,,2003
+306,10,17,crossref,Group Sequential Testing for Cluster Randomized Trials with Time-to-Event Endpoint,10.1201/9781003221951-13,,2024
+307,10,18,crossref,Quasi-maximum likelihood estimation of short panel data models with time-varying individual effects,10.1007/s00184-021-00825-2,,2021
+308,10,19,crossref,Causal forest estimation of heterogeneous and time-varying environmental policy effects,10.2139/ssrn.3049044,,2017
+309,10,20,crossref,Estimation of causal effects of a time-varying exposure at multiple time points through multivariable mendelian randomization,10.1371/journal.pgen.1010290,,2022
+310,10,21,crossref,Estimating curvilinear time-varying treatment effects: Combining g-estimation of structural nested mean models with time-varying effect models for longitudinal causal inference.,10.1037/met0000637,,2026
+311,10,22,crossref,Sieve Estimation of Time-Varying Factor Loadings: Estimating the Conditional CAPM,10.2139/ssrn.3122671,,2018
+312,10,23,crossref,Robust Estimation in Conditional Moment Models with Time-Varying Parameters,10.2139/ssrn.6933237,,2026
+313,10,24,crossref,A Time-Varying True Individual Effects Model with Endogenous Regressors,10.2139/ssrn.2721864,,2016
+314,10,25,crossref,hdcate: Estimation of Conditional Average Treatment Effects with High-Dimensional Data,10.32614/cran.package.hdcate,,2022
+315,10,26,crossref,"Efron’s Biased Coin Design Revisited: Statistical Properties, Randomization-Based Inference and Sequential Monitoring",10.1201/b18640-7,,2015
+316,10,27,crossref,GMM estimation of linear panel data models with time-varying individual effects,10.1016/s0304-4076(00)00083-x,,2001
+317,10,29,crossref,Time-varying and tissue-dependent effects of adiposity on leptin levels: a Mendelian randomization study,10.1101/2022.11.29.22282906,,2022
+318,10,30,crossref,Estimating time-varying treatment effects in longitudinal studies,10.31234/osf.io/8sc74,,2022
+319,11,1,crossref,wrswoR: Weighted Random Sampling without Replacement,10.32614/cran.package.wrswor,,2016
+320,11,2,crossref,Finite Probability Models and Random Sampling,10.1142/9789813202054_0003,,2019
+321,11,3,crossref,Sampling Finite Populations,10.1533/9780857099471.302,,2005
+322,11,4,crossref,Modified Ratio Estimator of Finite Population Total in Stratified Random Sampling Under Non-Response,10.7176/mtm/9-7-08,,2019
+323,11,5,crossref,Probability Inequalities for the Sum of Random Variables When Sampling Without Replacement,10.5539/ijsp.v2n4p75,,2013
+324,11,6,crossref,On Random Sampling Without Replacement from a Finite Population,10.1023/a:1014693702392,,2001
+325,11,7,crossref,Extended Glivenko—Cantelli theorem for simple random sampling without replacement from a finite population,10.1080/03610926.2023.2238233,,2023
+326,11,8,crossref,"Uniform and Mallows random permutations : inversions, levels & sampling",10.22215/etd/2012-09586,,None
+327,11,9,crossref,Estimating a Finite Population Mean under Random Non-Response in Two Stage Cluster Sampling with Replacement,10.4236/ojs.2017.75059,,2017
+328,11,10,crossref,A New Class of Quantile Regression Ratio-Type Estimators for Finite Population Mean in Stratified Random Sampling,10.3390/axioms12070713,,2023
+329,11,11,crossref,"Log-ratio type estimation for the finite population mean under simple random sampling without replacement with theory, simulation and application",10.1038/s41598-025-29127-7,,2025
+330,11,12,crossref,Combination of Probability Random Sampling Method with Non Probability Random Sampling Method (Sampling Versus Sampling Methods),10.15406/bbij.2017.05.00148,,2017
+331,11,13,crossref,Central limit theorem for variable size simple random sampling from a finite population,10.2172/6138951,,1986
+332,11,14,crossref,Moments Without Tears in Simple Random Sampling from a Finite Population,10.2307/2334297,,1974
+333,11,15,crossref,Sampling Random Variables,10.1142/9789812831613_0003,,1995
+334,11,16,crossref,Estimating a finite population mean under random non response in two stage cluster sampling with replacement,10.1088/1742-6596/1132/1/012071,,2018
+335,11,17,crossref,Simple Random Sampling without Replacement,10.1007/978-3-642-71581-5_1,,1986
+336,11,18,crossref,Use of Some Known Values of Population Parameters for Estimating the Finite Population Mean for Random Non-response in Survey Sampling,10.7726/jac.2015.1004,,2015
+337,11,19,crossref,Sampling and Modeling Random Fields,10.1142/9789812831613_0008,,1995
+338,11,20,crossref,An Alternative Hybrid Estimator of Finite Population Mean in Simple Random Sampling,10.9734/ajpas/2021/v15i430379,,2021
+339,11,21,crossref,Enhanced upper confidence limits via randomized tests in random sampling without replacement,10.1017/apr.2025.10029,,2025
+340,11,22,crossref,Moments without tears in simple random sampling from a finite population,10.1093/biomet/61.1.151,,1974
+341,11,23,crossref,Random permutations without macroscopic cycles,10.1214/19-aap1538,,2020
+342,11,24,crossref,Random point-measures with non-random dual predictable projections,10.2307/1426100,,1977
+343,11,25,crossref,Asymptotic Normality in the Scheme of Simple Random Sampling without Replacement,10.1137/1123007,,1978
+344,11,26,crossref,Exponential estimators of finite population variance in simple random sampling,10.1063/1.4912847,,2015
+345,11,27,crossref,Estimation of finite population variance using random non-response in survey sampling,10.1007/bf02742876,,1998
+346,11,28,crossref,Figure 1: Survival curves after inverse probability of treatment weighting.,10.7717/peerj.2053/fig-1,,None
+347,11,29,crossref,Application of Weighting with Probability Sampling and Nonresponse,10.1002/0471467979.ch7,,2003
+348,11,30,crossref,RANDOM PERMUTATIONS AND THE EWENS SAMPLING FORMULA IN GENETICS,10.1515/9783112313480-006,,1999
+349,12,1,crossref,CLIP-OGD: An Experimental Design for Adaptive Neyman Allocation in Sequential Experiments,10.52202/075280-1400,,2023
+350,12,2,crossref,Finite-sample results for lasso and stepwise Neyman-orthogonal Poisson estimators,10.1080/07474938.2022.2091363,,2022
+351,12,3,crossref,Sequential Adaptive Estimators in Nonparametric Autoregressive Models,10.1080/07474946.2011.563715,,2011
+352,12,4,crossref,Supplemental Material for Wired Actions: Anticipatory Kinematic Interference During a Dyadic Sequential Motor Interaction Task,10.1037/xge0001003.supp,,2020
+353,12,5,crossref,Sequential Adaptive Priors for Orthogonal Functions *,10.21203/rs.3.rs-8641060/v1,,2026
+354,12,6,crossref,Wired actions: Anticipatory kinematic interference during a dyadic sequential motor interaction task.,10.1037/xge0001003,,2021
+355,12,7,crossref,FORWARD ORTHOGONAL DEVIATIONS GMM AND THE ABSENCE OF LARGE-SAMPLE BIAS,10.1017/s0266466626100711,,2026
+356,12,8,crossref,Table 2: Means and standard deviations for assessment of postpartum stigma by experimental condition.,10.7717/peerj.5893/table-2,,None
+357,12,9,crossref,Adaptive behavior in optimal sequential search.,10.1037/xge0001287,,2023
+358,12,10,crossref,A General Multi-Treatment Adaptive Design for Multivariate Responses,10.1081/sqa-200056191,,2005
+359,12,11,crossref,Estimating the Difference of Two Normal Means,10.1201/9781420010022-18,,2008
+360,12,12,crossref,Estimating the Difference of Two Normal Means,10.1201/9781420010022.ch13,,2008
+361,12,13,crossref,Sequential experimental design for parameter estimation: analysis of relative deviations,10.1016/0009-2509(91)85016-q,,1991
+362,12,14,crossref,Sequential shrinkage estimation of the difference between two multivariate normal means,10.1080/07474948708836135,,1987
+363,12,15,crossref,Quantifying the Advantages of Forward Orthogonal Deviations for Long Time Series,10.1007/s10614-019-09907-w,,2019
+364,12,16,crossref,Adaptive Group Sequential Design,10.1201/9781584887775-9,,2006
+365,12,17,crossref,Orthogonalization based adaptive interference suppression for direct-sequence code-division multiple-access systems,10.1109/26.536914,,1996
+366,12,18,crossref,Adaptive Group Sequential Design,10.1201/b11505-9,,2011
+367,12,19,crossref,Sequential estimation of the difference of means of two negative exponential populations,10.1080/07474948808836149,,1988
+368,12,20,crossref,Confidence intervals and point estimators for a normal mean under purely sequential strategies involving Gini’s mean difference and mean absolute deviation,10.1080/07474946.2017.1319684,,2017
+369,12,21,crossref,Exact Distributions of Sequential Threshold Estimators,10.1214/lnms/1215456192,,1998
+370,12,22,crossref,Approximation of Löwdin orthogonalization to a spectrally efficient orthogonal overlapping PPM design for UWB impulse radio,10.1016/j.sigpro.2011.09.006,,2012
+371,12,23,crossref,Interference-Constrained Power Adaptive Decode-and-Forward Relaying Policy: Design and Performance Analysis,10.1109/ants50601.2020.9342802,,2020
+372,12,24,crossref,"Using the First Difference, Forward Orthogonal Deviations, and System GMM Techniques to Measure the Impact of Environmental, Social and Governance Performance on Financial Risks for Companies listed on the S&P EGX/ESG index",10.19139/soic-2310-5070-3636,,2026
+373,12,25,crossref,Table 1: The means and standard deviations of time and maximum torque measured during canal shaping in the experimental groups.,10.7717/peerj.15830/table-1,,None
+374,12,26,crossref,Covariance and variance evaluations of two estimators for drug–placebo difference in a trial with sequential parallel design,10.1080/03610926.2016.1205613,,2017
+375,12,27,crossref,Table 2: Results of the orthogonal experimental design.,10.7717/peerj.19207/table-2,,None
+376,12,28,crossref,Exact Evaluation of Two-Stage Procedures for Estimating the Difference Between Two Normal Means,10.1080/07474946.2013.774603,,2013
+377,12,29,crossref,Adaptive Nonlinear Digital Interference Cancellation with Two-Dimensional Orthogonalization for Co-site radios,10.1109/iws52775.2021.9499639,,2021
+378,12,30,crossref,A Lower Bound for Sequential Estimators,10.1109/camsap.2007.4498019,,2007
+379,13,1,crossref,"Table 2: Procrustes MANOVA statistics based on a randomized residual permutation procedure (RRPP) with 10,000 random permutations.",10.7717/peerj.19439/table-2,,None
+380,13,2,crossref,A Polytopal Model of the Group of Signed Permutations with Determinant 1,10.46569/jh3442839,,None
+381,13,3,crossref,Regular representation,10.1007/978-3-031-77437-9_5,,2025
+382,13,4,crossref,Representation Theory of the Permutation Group,10.1142/9789814295697_0005,,1989
+383,13,5,crossref,Representation Theory of the Permutation Group,10.1142/9789812777119_0005,,2002
+384,13,6,crossref,Standard Bases for Tensor Products of Exterior Powers,10.1007/s10468-019-09869-5,,2019
+385,13,7,crossref,Pattern avoidance in compositions and powers of permutations,10.46298/dmtcs.17199,,2026
+386,13,8,crossref,Group Theory - Lecture 5: Representation Theory of Permutation Group,10.1007/978-3-031-77437-9,,2025
+387,13,9,crossref,Permutations avoiding the complement of a regular permutation group,10.47443/dml.2023.141,,2023
+388,13,10,crossref,Group algebra,10.1007/978-3-031-77437-9_7,,2025
+389,13,11,crossref,On the symmetric and exterior powers of Young permutation modules,10.1016/j.jalgebra.2020.09.036,,2021
+390,13,12,crossref,Irreducible Representation (IR) and vector space,10.1007/978-3-031-77437-9_2,,2025
+391,13,13,crossref,Characters,10.1007/978-3-031-77437-9_3,,2025
+392,13,14,crossref,Permutation Group and the Determinant,10.1007/978-3-031-22422-5_14,,2022
+393,13,15,crossref,Character table,10.1007/978-3-031-77437-9_8,,2025
+394,13,16,crossref,Criteria for irreducibility,10.1007/978-3-031-77437-9_4,,2025
+395,13,17,crossref,Wonderful orthogonality theorem,10.1007/978-3-031-77437-9_1,,2025
+396,13,18,crossref,Permutations and Permutation Matrices,10.1007/978-0-8176-4738-4_3,,None
+397,13,19,crossref,"Asymptotics for minimal overlapping patterns for generalized Euler permutations, standard tableaux of rectangular shape, and column strict arrays",10.46298/dmtcs.1315,,2016
+398,13,20,crossref,Number of Irreducible Representations,10.1007/978-3-031-77437-9_6,,2025
+399,13,21,crossref,Invertible exterior powers,10.1007/s10468-025-10374-1,,2026
+400,13,22,crossref,Housing the Powers,10.1093/oso/9780192862549.003.0002,,2022
+401,13,23,crossref,THE REPRESENTATION INDEPENDENT PROPAGATOR FOR A GENERAL LIE GROUP,10.1142/9789812816597_0005,,1998
+402,13,24,crossref,"Table 4: Pairwise least squares mean distances and P -values based on 10,000 random permutations using a randomized residual permutation procedure (RRPP) associated with the Procrustes MANOVA in Table 2.",10.7717/peerj.19439/table-4,,None
+403,13,25,crossref,Exterior powers of the reflection representation in Springer theory,10.1007/s00031-011-9148-3,,2011
+404,13,26,crossref,Exterior Powers of the Adjoint Representation,10.4153/cjm-1997-007-1,,1997
+405,13,27,crossref,Figure S3: Permutation test on inter-group (Broca-Control) differences of partial correlation coefficients: module-independent graph measures,10.7717/peerj.10057/supp-6,,None
+406,13,28,crossref,Binomial moments of Dolbeault zeta functions for high powers of a positive line bundle: metric dependence,10.33774/coe-2026-m07v3,,2026
+407,13,29,crossref,A Remark on Decompositions of the Permutation Representation of a Permutation Group,10.1017/s0027763000011053,,1963
+408,13,30,crossref,ON THE REPRESENTATION OF A GROUP OF FINITE ORDER AS A PERMUTATION-GROUP,10.1017/cbo9781139237253.014,,2012

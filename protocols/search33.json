@@ -1,0 +1,79 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "engine": "crossref",
+   "query": "random permutation repeated measures without replacement adaptive carryover treatment effect sequential unbiased estimator conditional expectations",
+   "n": 29
+  },
+  {
+   "engine": "crossref",
+   "query": "nonparametric inference inference carryover effects cross over design unknown history treatment period contrast unbiased estimation randomization",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "unbiased estimation interference martingale randomization trials delayed effects effect adaptive covariate baseline time series experiments",
+   "n": 29
+  },
+  {
+   "engine": "crossref",
+   "query": "causal effect estimation under interference sequential randomization treatment design without replacement Horvitz Thompson switchback temporal carryover",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "orthogonal scores semiparametric efficient adaptive treatment assignments reinforcement learning action centered bandits nuisance baseline carryover",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Helmert contrasts reverse Helmert transformation carryover crossover experiments first-order direct effects random permutation treatments",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "unbiased determinant estimator martingales exterior power compensation martingale increments compound matrix sequential random permutation",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "cross validated MANOVA sequential stimulus order confounded EEG ERP representational similarity bias covariance overlap convolution deconvolution",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "noise unbiased representational geometry randomization order temporal autocorrelation estimates spatial pattern similarity fMRI RSA",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "balanced randomized block design arbitrary period effects direct effects of treatments repeated measures unbiased estimator random permutation",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "conditional randomization carryover effects history design based estimation time varying individual treatment effects randomized sequential assignments",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "inverse probability weighting random permutations predictable finite population random order sampling without replacement treatment position response regression",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "sequential orthogonalization difference in means forward orthogonal deviations estimators Neyman experimental design adaptive general interference history",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "independent permutations randomized design serial dependence permutation group exterior powers compound determinant moments standard representation",
+   "n": 30
+  }
+ ],
+ "purpose": "Targeted check, neither exhaustive nor a basis for priority claims.",
+ "limit": 30,
+ "raw": 418,
+ "unique": 409
+}
