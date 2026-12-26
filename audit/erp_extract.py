@@ -101,6 +101,89 @@ def parse_edf(blob):
     return signal,obs,labels
 
 
+
+def parse_ep(blob):
+    """Hoffmann 2008. One instructed item per native file. Do not infer from a flash."""
+    import datetime as dt
+    import io
+    z=loadmat(io.BytesIO(blob))
+    tick=[]
+    for r in z['events']:
+        t=dt.datetime(*r.astype(int),int(r[-1]*1e3)%1000*1000)
+        if not tick:ref=t
+        tick.append(int((t-ref).total_seconds()*2048)+int(.4*2048))
+    tick=np.array(tick)
+    assert (np.diff(tick)>0).all()
+    ids=z['stimuli'].ravel().astype(int)-1
+    y=int(z['target'].item())-1
+    assert np.array_equal(ids+1,z['stimuli'].ravel()) and len(ids)==len(tick)
+    assert ids.min()>=0 and ids.max()<6 and 0<=y<6
+    m=np.eye(6,dtype=np.uint8)[ids]
+    raw=z['data']
+    assert raw.shape[0]==34
+    near=np.flatnonzero(np.any(raw!=0,axis=0))
+    names="Fp1 AF3 F7 F3 FC1 FC5 T7 C3 CP1 CP5 P7 P3 Pz PO3 O1 Oz O2 PO4 P4 P8 CP6 CP2 C4 T8 FC6 FC2 F4 F8 AF4 Fp2 Fz Cz".split()
+    keep=('Fz','Cz','P3','Pz','P4','PO3','PO4','Oz')
+    signal=(raw[[names.index(a)for a in keep]]-raw[32:].mean(0))[...,:near[-1]+1].T
+    ok='usable' if set(ids)==set(range(6)) else 'absent_identity'
+    obs=dict(tick=tick,mask=m,trial=np.zeros(len(tick),int),shape=np.array([1,6]),
+             rate=2048,channels=keep)
+    labels=dict(cue=np.array([y]),selected=np.array([-1]),flags=m[:,y],
+        status=np.array([ok]),events=np.array([len(tick)]))
+    return signal,obs,labels
+
+
+def read_dat(blob):
+    fields=dict(re.findall(r'(\w+)=\s*(\S+)',blob.split(b'\n',1)[0].decode('latin1')))
+    assert fields['DataFormat']=='float32'
+    n=int(fields['SourceCh'])
+    h=int(fields['HeaderLen'])
+    width=int(fields['StatevectorLen'])
+    dtype=np.dtype([('x','<f4',n),('state','u1',width)])
+    block=np.frombuffer(blob,dtype=dtype,offset=h)
+    doc=blob[:h].decode('latin1')
+    assert re.search(r'SamplingRate=\s*256',doc)
+    state={}
+    for k,b,p,s in re.findall(r'(?m)^(\w+)\s+(\d+)\s+\d+\s+(\d+)\s+(\d+)\s*$',doc):
+        if k not in ['PhaseInSequence','StimulusBegin','StimulusType','StimulusCode','SelectedTarget']:continue
+        b,p,s=map(int,(b,p,s))
+        raw=block['state'][:,p:p+(b+s+7)//8].astype('int64')
+        state[k]=((raw@(1<<(np.arange(raw.shape[1])*8)))>>s)&((1<<b)-1)
+    assert n==32
+    return block['x'],state
+
+
+def parse_speier(blob):
+    x,state=read_dat(blob)
+    tick=np.flatnonzero(np.diff(state['StimulusBegin'],prepend=0)>0)
+    assert len(tick)>0
+    code=state['StimulusCode'][tick]
+    assert code.min()>=1 and code.max()<=12
+    # Command coordinates are defined by the two group indices, not text letters.
+    ids=np.arange(36)
+    mask=np.stack([(ids%6+1==j)|(ids//6+7==j) for j in code]).astype(np.uint8)
+    phase=state['PhaseInSequence']
+    flags=state['StimulusType'][tick]
+    begin=np.flatnonzero(np.diff((phase==2).astype(int),prepend=0)==1)
+    end=np.flatnonzero(np.diff((phase==2).astype(int),append=0)==-1)+1
+    assert len(begin)==len(end)>0
+    trial=np.full(len(tick),-1,int)
+    cue=[];reasons=[];events=[]
+    for j,(a,b) in enumerate(zip(begin,end)):
+        ix=(tick>=a)&(tick<b)
+        trial[ix]=j
+        events.append(ix.sum())
+        possible=np.flatnonzero((mask[ix]==flags[ix,None]).all(0))
+        cue.append(possible[0] if len(possible)==1 else -1)
+        reasons.append('usable' if len(possible)==1 else 'nonunique_or_conflicting_flags')
+    names="Fpz Fz FC1 FCz FC2 FC4 FC6 C4 C6 CP4 CP6 FC3 FC5 C3 C5 CP3 CP5 CP1 P1 Cz CPz Pz POz CP2 P2 PO7 PO3 O1 Oz O2 PO4 PO8".split()
+    keep=('Fz','Cz','P1','Pz','P2','PO7','PO8','Oz')
+    signal=x[:,[names.index(a) for a in keep]]
+    obs=dict(tick=tick,mask=mask,trial=trial,shape=np.array([6,6]),rate=256,channels=keep)
+    labels=dict(cue=np.array(cue),selected=np.full(len(cue),-1),flags=flags,status=np.array(reasons),
+                events=np.array(events))
+    return signal,obs,labels
+
 def eeg_view(signal,obs):
     """50 ms boxcar means over [-200,600) ms. Mark unsupported epochs separately."""
     t=obs['tick']

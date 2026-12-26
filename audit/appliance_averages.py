@@ -60,7 +60,11 @@ def run(g,mirror=None):
         frames=[f for f in parse(v)[0] if f.eligible]
         assert len(frames)==1
         f=frames[0]
-        b=source(meta[key],mirror)
+        try:
+            b=source(meta[key],mirror)
+        except (requests.RequestException,ValueError):
+            print('source unavailable, needs verified private mirror',key,flush=True)
+            return
         assert v['source'][13]==digest(b)
         assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==v['source'][14]
         mat=loadmat(io.BytesIO(b),variable_names=['sig_vec','trigger'])
@@ -75,7 +79,7 @@ def run(g,mirror=None):
         with np.load(tmp)as q:assert np.array_equal(q['sums'],A)
         tmp.replace(path)
     keys=sorted(key for key,v in records.items() if key[4]=='Q' and any(f.eligible for f in parse(v)[0]))
-    with ThreadPoolExecutor(5) as pool:list(pool.map(one,keys))
+    with ThreadPoolExecutor(4) as pool:list(pool.map(one,keys))
     assert len(list(out.glob('*.npz')))==len(keys)
     print(g,len(keys),sum(p.stat().st_size for p in out.glob('*.npz')),flush=True)
 
