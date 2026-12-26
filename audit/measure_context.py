@@ -144,6 +144,9 @@ def run(g,j):
     assert a.min()>=0 and a.max()<=k
     n,b=aligned(a,k)
     info=dict(group=g,number=j,conditions=k,comparable=n,same_previous=b,**graph(a,k))
+    if k==2800:
+        from context_bound import run as bound
+        bound(g,j,order,y,BASE)
     if k==32:
         ix=np.array_split(np.arange(len(a)),3)
         q=[block(a[t],y[t],k)for t in ix]
