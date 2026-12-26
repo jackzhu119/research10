@@ -97,6 +97,8 @@ def run(g, files, retire=False):
         total['streams']+=len(checked)
         total['blocks']+=len(rows_out)
         if retire:
+            from appliance_epoch_bag import extract
+            extract(g,p,records)
             assert p.parent==CACHE and not p.is_symlink()
             p.unlink()
     return dict(total)
