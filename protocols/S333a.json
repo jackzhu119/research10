@@ -1,0 +1,6 @@
+{
+ "experiment_id":"R10-S333a",
+ "date_utc":"2026-12-26",
+ "exposure":"Order metadata only before any S333 or S329 waveform estimates. Original study describes two sessions of three 864-trial blocks each, pauses every 36 trials. In 702 conservative 72-label panels, only 300 distinct orders overall. Within each person's two sessions 81 test panels repeat an entire training order in three people. The other seven show no full panel reuse across sessions. Post epochs include non-causal filtering.",
+ "sensitivity":"Preserve S333 original ten participants and split, no removal in primary. For the forward chronological split repeat it after removing from the test only every panel with the exact order of a training panel for that person. Report how many people and panels remain, without filling any empty test. Also summarize the seven with no original reuse and all repeated test panels separately. Do not treat disappearance of a participant or precision changes as evidence for a mechanism. Compare the full-panel and nine-slot scores descriptively. No new hypothesis tests."
+}
