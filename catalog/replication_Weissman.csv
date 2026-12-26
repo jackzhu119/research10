@@ -1,0 +1,17 @@
+source,node,name,size,sha256,date,public_url,verified
+Weissman,9knds,primeprobe_data.tsv,11072950,5a448e991533c6bc798f3e6a20ff03fe929ed9dda9ada2e736f02247a69d844a,2019-05-28T18:38:46.754050,https://osf.io/download/uje8w/,True
+Weissman,9knds,flanker_data.tsv,7901488,8c5e39f60e97de96f9e8ba75e0e5774fe1878e55f1640df03a194edf4d368fc6,2019-05-28T18:38:22.910288,https://osf.io/download/2c7fv/,True
+Weissman,9knds,stroop_data.tsv,8319219,ead439a7e594c06e5f0afdbd86b309de8d76494094bc5ddde659dc30cfd804e7,2019-05-28T18:39:30.432654,https://osf.io/download/gdhuw/,True
+Weissman,9knds,simon_data.tsv,8830063,6ae69ec479a3a8a96870c28dc44c040eba02ae3ab10f93f23d94b44c099dbc08,2019-05-28T18:39:09.405725,https://osf.io/download/3z7b9/,True
+Weissman,9knds,primeprobe_Rt_data.tsv,13613007,ef1fc5e65e238640c7cbf7ec5fe7874c6e113671efd172afb04a9b021b2ee116,2020-11-10T16:43:51.051835,https://osf.io/download/uwxsf/,True
+Weissman,9knds,primeprobe_Acc_data.tsv,14532373,c472d26e2ef681ec63d50c2ccff986bdaddd7625b69b9965f5c8076b3f1fc396,2020-11-10T16:43:55.086749,https://osf.io/download/c5s74/,True
+Weissman,9knds,primeprobe_Acc_Exploratory_data.tsv,14054030,74daed3046e75184b64a09d47b170367d5acf5421e81c6eeb1c244d1b23893da,2020-11-10T16:43:55.774917,https://osf.io/download/2v9zy/,True
+Weissman,9knds,flanker_Acc_data.tsv,11271198,104efc957adafcdb88a00b6fb6134039ce34d1a02981bb8f8fa3809d6e32b0ed,2020-11-10T16:42:15.148214,https://osf.io/download/js849/,True
+Weissman,9knds,flanker_Rt_data.tsv,10407751,be58423ef128f3f1b1d5d5f0ccb20f6102235872c502f2866907e1de5fa99282,2020-11-10T16:42:11.177223,https://osf.io/download/46bcz/,True
+Weissman,9knds,flanker_Acc_Exploratory_data.tsv,10813423,028a8ecf4c7e43eed75a3e22fa521abccfdaa8a37c117e0393027db8737249b7,2020-11-10T16:42:14.957286,https://osf.io/download/m3v7u/,True
+Weissman,9knds,stroop_Rt_data.tsv,11158589,13cfb1645aab2988b762b303c14905ee5916c9eed82964e1f0a046aaebf17665,2020-11-10T16:45:56.042811,https://osf.io/download/b2qtx/,True
+Weissman,9knds,stroop_Acc_data.tsv,11689481,af4213bad4768422fedf91e6e57df39952e172420d378389a58ac9724821a71d,2020-11-10T16:45:55.651469,https://osf.io/download/vsgyw/,True
+Weissman,9knds,stroop_Acc_Exploratory_data.tsv,11429613,6db55c0ce24da08c10b96604f54766efa6b38dff9a533ad1c100ce99408b5dbb,2020-11-10T16:45:55.709754,https://osf.io/download/6np9t/,True
+Weissman,9knds,simon_Acc_data.tsv,11209251,a16f49ca5f0401b2d508356463e9ff1372424e6f2de18d86137ae221ef824781,2020-11-10T16:44:29.837448,https://osf.io/download/jx3vc/,True
+Weissman,9knds,simon_Rt_data.tsv,10383173,dab4bb09bcbe0d0abfa7bf28099493a6cb1878e69139cc480825c47b13f63034,2020-11-10T16:44:28.567005,https://osf.io/download/5cygd/,True
+Weissman,9knds,simon_Acc_Exploratory_data.tsv,10768593,70d2db3aa59560929abe3c38e62f99f113c45f7bb7b8cdfb201f9a6f940c0988,2020-11-10T16:44:29.643315,https://osf.io/download/rh2q6/,True

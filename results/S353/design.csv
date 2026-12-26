@@ -1,0 +1,5 @@
+task,records,labels,test,blocks,trial_keys,published,nonpositive,timeouts,clock_decrease,duplicate_scripts
+flanker,128,128,41472,512,41472,125,1,0,1,0
+stroop,135,135,43740,540,43740,130,0,0,0,0
+simon,127,125,41148,508,41148,119,0,0,0,0
+primeprobe,128,126,49664,512,49664,115,0,2487,0,0

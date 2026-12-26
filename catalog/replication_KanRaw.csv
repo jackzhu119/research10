@@ -1,0 +1,4 @@
+source,node,name,size,sha256,date,public_url,verified
+KanRaw,c9vmx,Kan_Raw_Exp1_data.tsv,264787578,6b23689f3bd7db216913f392f43ba69b669d6683ada4692eb7905fb556abb514,2020-09-28T08:01:02.153264,https://osf.io/download/45py8/,True
+KanRaw,c9vmx,Kan_Raw_Exp2_data.tsv,45841446,bace77f8a92712d35848c073918bc65b361b2ab3e4b5a97c41c5a330891e9ff4,2020-09-28T08:02:33.415874,https://osf.io/download/kd3yn/,True
+KanRaw,c9vmx,Kan_Raw_Exp3_data.tsv,21501316,c7a1b99e0e519f0db95c34439a35094379b058581bfb03bfb46d530bef6e4928,2020-09-28T08:03:24.379804,https://osf.io/download/df347/,True

@@ -1,0 +1,9 @@
+source,node,name,size,sha256,date,public_url,verified
+KanProcessed,dnh7u,Kan_Processed_Exp1_OutcomeNeutral_Sentence_data.tsv,56582,5e75434b87860a60bc889fca13d8bff03d1ab3d2d1994b0bf3ab83ebdd91907d,2021-02-01T18:10:13.834818,https://osf.io/download/c8gny/,True
+KanProcessed,dnh7u,Kan_Processed_Exp1_Main_Rt_data.tsv,579453,97b4e1ed753f0c5526706c63d718239f2ad2afdcf71f9fe2b807afd8299e84ac,2021-02-01T18:09:30.388156,https://osf.io/download/3eacj/,True
+KanProcessed,dnh7u,Kan_Processed_Exp1_Main_Acc_data.tsv,272241,fbdc1a5af713ac1358c04752bbb7a76a055226ba32e7866994f1d1f53c359c06,2021-02-01T18:09:17.814261,https://osf.io/download/8q9w5/,True
+KanProcessed,dnh7u,Kan_Processed_Exp1_Sensitivity_Sentence_data.tsv,56883,005544445ceebe5297a1779169673dd9c135a6238d0187231ff7485e9b4df194,2021-02-01T18:08:54.918998,https://osf.io/download/rbzus/,True
+KanProcessed,dnh7u,Kan_Processed_Exp2_Main_Acc_data.tsv,607404,b123ee57473242775895e12efa460ef93d199154df22ecc09ef2c2a35d9fbbcd,2021-02-01T19:08:16.494491,https://osf.io/download/w3s54/,True
+KanProcessed,dnh7u,Kan_Processed_Exp2_Main_Rt_data.tsv,954127,6f42a37024972244363d90d950ef9668f03042bca151730ab20c1c394dadab81,2021-02-01T19:08:23.183997,https://osf.io/download/45wch/,True
+KanProcessed,dnh7u,Kan_Processed_Exp3_Main_Rt_data.tsv,471899,fe98af321f38c1cb0d5297020b05d056b57497694b565641aa08e95bd8f026e1,2021-02-01T19:08:38.532714,https://osf.io/download/k6de7/,True
+KanProcessed,dnh7u,Kan_Processed_Exp3_Main_Acc_data.tsv,287732,2316d034d2b7394127683b1dd4469e1b8a45e1ddca7881151241d5f42001d833,2021-02-01T19:08:33.749380,https://osf.io/download/ujvwt/,True
