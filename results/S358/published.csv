@@ -1,0 +1,7 @@
+experiment,mask,labels,trials,ink,word,combinations,nominal_disagree,word_match_levels,physical_residuals,nominal_levels
+1,Rt,132,4738,3,6,12,0,1,0,1
+1,Acc,132,5544,3,6,12,0,1,0,1
+2,Rt,163,6447,3,7,13,67,1,0,2
+2,Acc,163,8087,3,7,13,79,1,0,2
+3,Rt,80,3256,3,7,13,34,1,0,2
+3,Acc,80,4044,3,7,13,39,1,0,2

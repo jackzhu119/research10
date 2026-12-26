@@ -1,0 +1,89 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "term": "Logarithmic Regret in Multisecretary and Online Linear Programs",
+   "n": 30
+  },
+  {
+   "term": "Online Selection of Randomly Arriving Candidates",
+   "n": 30
+  },
+  {
+   "term": "optimal sequential selection random variables uniform logarithmic regret",
+   "n": 30
+  },
+  {
+   "term": "dynamic stochastic knapsack logarithmic regret",
+   "n": 30
+  },
+  {
+   "term": "certainty equivalent policy regret revenue management continuous demand constant regret",
+   "n": 30
+  },
+  {
+   "term": "regularized online allocation target inventory randomization regret",
+   "n": 30
+  },
+  {
+   "term": "sequential assignment problem fluid diffusion correction",
+   "n": 30
+  },
+  {
+   "term": "online resource allocation regularity logarithmic regret",
+   "n": 30
+  },
+  {
+   "term": "small regret dynamic pricing re solving heuristic constant regret",
+   "n": 30
+  },
+  {
+   "term": "balanced randomization selection bias dynamic programming predictability",
+   "n": 30
+  },
+  {
+   "term": "optimal restricted randomization entropy treatment allocation exact balance",
+   "n": 30
+  },
+  {
+   "term": "probability matching allocation randomness balance sequential clinical trials",
+   "error": "HTTPError"
+  },
+  {
+   "term": "asymptotic optimality randomized sampling without replacement prediction",
+   "n": 30
+  },
+  {
+   "term": "online allocation multiple resources logarithmic regret stochastic matching dynamic programming",
+   "error": "HTTPError"
+  },
+  {
+   "term": "Bayes selector multisecretary regret Arlotto Bray",
+   "n": 30
+  },
+  {
+   "term": "optimal finite horizon dynamic resource allocation certainty equivalent approximation",
+   "n": 30
+  },
+  {
+   "term": "logarithmic regret online packing dual heuristic certainty equivalent",
+   "n": 30
+  },
+  {
+   "term": "online decision threshold hiring uniform distribution optimal policy Bruss",
+   "n": 30
+  },
+  {
+   "term": "Harmonic mean propensity score generalized overlap weights multiple treatments",
+   "error": "HTTPError"
+  },
+  {
+   "term": "distributional strong approximation bounded losses online stochastic assignment",
+   "n": 30
+  }
+ ],
+ "engine": "Crossref title",
+ "raw": 510,
+ "unique": 456,
+ "scope": "Focused precedent screen, no claim of priority."
+}

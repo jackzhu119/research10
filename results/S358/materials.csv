@@ -1,0 +1,14 @@
+experiment,script,displays,adjacent,disagreements
+1,trial_loop,120,66,0
+2,trial_loop,124,50,2
+2,trial_loop_1,124,75,2
+2,trial_loop_2,124,79,2
+2,trial_loop_3,124,78,2
+2,trial_loop_4,124,81,2
+2,trial_loop_5,124,79,2
+3,trial_loop,124,50,2
+3,trial_loop1,124,75,2
+3,trial_loop2,124,79,2
+3,trial_loop3,124,78,2
+3,trial_loop4,124,81,2
+3,trial_loop5,124,79,2

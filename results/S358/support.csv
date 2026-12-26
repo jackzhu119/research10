@@ -1,0 +1,4 @@
+experiment,files,lab_numbers,raw_rows,stimuli,variants,scripts,matched,adjacent,nonadjacent,trials,ink,word,combinations,nominal_disagree,word_match_levels,physical_residuals,nominal_levels
+1,153,152,196146,18360,1,1,153,10098,8109,18360,3,6,12,0,1,0,1
+2,178,116,48238,22072,6,6,178,13205,8689,22072,3,7,13,356,1,0,2
+3,94,57,25474,11656,6,6,94,6897,4665,11656,3,7,13,188,1,0,2

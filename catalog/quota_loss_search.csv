@@ -1,0 +1,457 @@
+id,i,rank,title,doi,lead,year
+0,0,1,Logarithmic Regret in Multisecretary and Online Linear Programs with Continuous Valuations,10.1287/opre.2022.0036,Bray,2025
+1,0,2,Logarithmic regret in online linear quadratic control using Riccati updates,10.1007/s00498-022-00323-4,Akbari,2022
+2,0,3,Logarithmic regret algorithms for online convex optimization,10.1007/s10994-007-5016-8,Hazan,2007
+3,0,4,Logarithmic Regret Algorithms for Online Convex Optimization,10.1007/11776420_37,Hazan,2006
+4,0,5,Uniformly Bounded Regret in the Multisecretary Problem,10.1287/stsy.2018.0028,Arlotto,2019
+5,0,6,Logarithmic Online Regret Bounds for Undiscounted Reinforcement Learning,10.7551/mitpress/7503.003.0011,Auer,2007
+6,0,7,Does the Multisecretary Problem Always Have Bounded Regret?,10.2139/ssrn.3497056,Bray,2019
+7,0,8,"Online Inverse Linear Optimization: Efficient Logarithmic-Regret Algorithm, Robustness to Suboptimality, and Lower Bound",10.52202/085713-2854,Sakaue,2025
+8,0,9,Two Algorithms with Logarithmic Regret for Online Portfolio Selection,10.1007/978-3-030-03766-6_45,Lee,2018
+9,0,10,Online Learning of the Kalman Filter With Logarithmic Regret,10.1109/tac.2022.3207670,Tsiamis,2023
+10,0,11,No-regret Algorithms for Online Convex Programs,10.7551/mitpress/7503.003.0066,Gordon,2007
+11,0,12,Logarithmic Regret for Linear Markov Decision Processes with Adversarial Corruptions,10.1609/aaai.v39i21.34436,Zhao,2025
+12,0,13,Online Linear Quadratic Tracking With Regret Guarantees,10.1109/lcsys.2023.3345809,Karapetyan,2023
+13,0,14,Logarithmic Regret and Polynomial Scaling in Online Multi-Step-Ahead Prediction,10.1109/lcsys.2025.3646707,Qian,2025
+14,0,15,Local Anti-Concentration Class: Logarithmic Regret for Greedy Linear Contextual Bandit,10.52202/079017-2465,Kim,2024
+15,0,16,SAdaBoundNc: an adaptive subgradient online learning algorithm with logarithmic regret bounds,10.1007/s00521-022-08082-8,Wang,2022
+16,0,17,Logarithmic Regret for Distributed Online Subgradient Method over Unbalanced Directed Networks,10.1587/transfun.2020eap1111,YAMASHITA,2021
+17,0,18,AN ONLINE PORTFOLIO SELECTION ALGORITHM WITH REGRET LOGARITHMIC IN PRICE VARIATION,10.1111/mafi.12006,Hazan,2012
+18,0,19,Achieving Logarithmic Regret via Hints in Online Learning of Noisy LQR Systems,10.1109/cdc51059.2022.9992636,Akbari,2022
+19,0,20,Geometry of Online Packing Linear Programs,10.1007/978-3-642-31594-7_59,Molinaro,2012
+20,0,21,Finite-Time Logarithmic Bayes Regret Upper Bounds,10.52202/075280-0192,Atsidakou,2023
+21,0,22,Online Regret Measure,10.1037/t50932-000,Dhir,2016
+22,0,23,Online Likelihood Estimation of Near-critical Hawkes Processes: Logarithmic Regret and Loss of Identifiability,10.2139/ssrn.7676119,Desai,2026
+23,0,24,On Logarithmic Regret for Bandits with Knapsacks,10.1109/ciss50987.2021.9400269,Ren,2021
+24,0,25,"Online Linear Programming: Dual Convergence, New Algorithms, and Regret Bounds",10.1287/opre.2021.2164,Li,2022
+25,0,26,"Pessimistic, optimistic, and minimax regret approaches for linear programs under uncertainty",10.1007/s10700-013-9171-z,Thipwiwatpotjana,2013
+26,0,27,Logarithmic Regret for Episodic Continuous-Time Linear-Quadratic Reinforcement Learning Over a Finite-Time Horizon,10.2139/ssrn.3848428,Basei,2021
+27,0,28,The Geometry of Online Packing Linear Programs,10.1287/moor.2013.0612,Molinaro,2014
+28,0,29,Robust regret for uncertain linear programs with application to co-production models,10.1016/j.ejor.2013.01.014,Ng,2013
+29,0,30,Reinforcement Learning with Logarithmic Regret and Policy Switches,10.52202/068431-2612,Velegkas,2022
+30,1,1,Learning from randomly arriving agents,10.1109/allerton.2017.8262737,Le,2017
+31,1,2,Optimal Contracts with Randomly Arriving Tasks,10.1093/ej/ueaa125,Bird,2020
+32,1,3,Sequential auctions with randomly arriving buyers,10.1016/j.geb.2010.12.010,Said,2011
+33,1,4,Dynamic Equilibrium with Randomly Arriving Players,10.1007/s13235-020-00354-z,Bernhard,2020
+34,1,5,Sharing a resource with randomly arriving foragers,10.1016/j.mbs.2016.01.004,Bernhard,2016
+35,1,6,Resource Planning for Randomly Arriving Stochastic Jobs,10.1287/mnsc.21.8.931,Lyons,1975
+36,1,7,On Optimal Packing of Randomly Arriving Objects,10.1287/moor.16.1.176,Courcoubetis,1991
+37,1,8,On Dynamic Games with Randomly Arriving Players,10.1007/s13235-016-0197-z,Bernhard,2016
+38,1,9,CFAR integration processors in randomly arriving impulse interference,10.1109/7.303750,Himonas,1994
+39,1,10,Timely Lossless Source Coding for Randomly Arriving Symbols,10.1109/itw.2018.8613380,Zhong,2018
+40,1,11,Sequential First-Price Auction with Randomly Arriving Buyers,10.21078/jssi-2018-029-06,Liu,2018
+41,1,12,Search Model for a Randomly Arriving and Disappearing Target,10.1080/02522667.1995.10699245,Nakai,1995
+42,1,13,Cyclostationarity-Based Detection of Randomly Arriving or Departing Signals,10.1016/s1665-6423(14)71668-2,Lee,2014
+43,1,14,Excision CFAR BI detector in randomly arriving impulse interference,10.1109/radar.2005.1435964,Garvanov,None
+44,1,15,Netted radar Hough detector in randomly arriving impulse interference,10.1049/cp:20070610,Kabakchiev,2007
+45,1,16,Analysis of containment structures for randomly arriving transient loads,10.1016/0141-0296(79)90047-6,Singh,1979
+46,1,17,A prognostic model for degrading systems with randomly arriving shocks,10.1109/phm.2016.7819779,Si,2016
+47,1,18,Rank CFAR Detector in Presence of Randomly Arriving Impulse Interference,10.1109/icr.2006.343245,Garvanov,2006
+48,1,19,Conventional Hough detector in presence of randomly arriving impulse interference,10.1109/irs.2015.7226256,Doukovska,2015
+49,1,20,Optimal Minimal-Contact Routing of Randomly Arriving Agents Through Connected Networks,10.1109/wsc52266.2021.9715313,Sen,2021
+50,1,21,Optimal Search Model with Compulsory Stop for a Randomly Arriving Target,10.1080/02522667.1990.10699039,Nakai,1990
+51,1,22,Performance of Hough Detectors in Presence of Randomly Arriving Impulse Interference,10.1109/irs.2006.4338099,Doukovska,2006
+52,1,23,Multisensor Detection in Randomly Arriving Impulse Interference Using the Hough Transform,10.5772/7180,Kabakchiev,2010
+53,1,24,Selection of Candidates,10.2118/9781613997741-vol_1_13,Holditch,2020
+54,1,25,Branding candidates online,10.4337/9781789901825.00013,Torres-Spelliscy,2019
+55,1,26,A Heuristic for Inserting Randomly Arriving Jobs Into an Existing Hoist Schedule,10.1109/tase.2017.2749429,Yan,2018
+56,1,27,Multi-Antenna Spectrum Sensing with Randomly Arriving Primary Users for UAV Communication,10.1109/icc45855.2022.9838275,Liu,2022
+57,1,28,Real-Time Variable-to-Fixed Lossless Source Coding of Randomly Arriving Symbols,10.1109/itw46852.2021.9457588,Abend,2021
+58,1,29,Measuring the shape of randomly arriving pulses shorter than the acquisition step,10.1088/0957-0233/15/12/002,Stoyanov,2004
+59,1,30,A differential equation model of search for randomly arriving and departing targets,10.1002/nav.3800280306,Chelst,1981
+60,2,1,Optimal Sequential selection of n random variables under a constraint,10.1017/s0021900200028734,Chen,1984
+61,2,2,Optimal Sequential selection of n random variables under a constraint,10.2307/3213615,Chen,1984
+62,2,3,Optimal rules for the sequential selection of uniform spacings,10.1080/17442508.2020.1755286,Lin,2020
+63,2,4,Generating Uniform Random Variables,10.1201/9780203758229-3,Morgan,2018
+64,2,5,Generating Uniform Random Variables,10.1007/978-1-4899-3282-2_3,Morgan,1984
+65,2,7,Uniform nonintegrability of random variables,10.1007/s11464-017-0623-6,Hu,2017
+66,2,8,Uniform approximation by random variables,10.1216/rmj-1984-14-2-373,Andrus,1984
+67,2,9,Sums of standard uniform random variables,10.1017/jpr.2019.52,Mao,2019
+68,2,10,Sum of N Uniform Random Variables,10.1016/b978-0-12-418660-6.50013-9,,1987
+69,2,11,Uniform Integrability for Fuzzy Random Variables,10.22457/ijfma.v14n1a18,Manora,2017
+70,2,12,Product of independent uniform random variables,10.1016/j.spl.2009.09.004,Dettmann,2009
+71,2,13,On uniform integrability of random variables,10.1016/j.spl.2005.04.046,Majerek,2005
+72,2,14,Optimal Sequential Selection of a Monotone Sequence From a Random Sample,10.1214/aop/1176994265,Samuels,1981
+73,2,15,Optimal Sequential Selection of a Unimodal Subsequence of a Random Sequence,10.1017/s0963548311000411,ARLOTTO,2011
+74,2,16,Probability Inequalities for Sequential Random Variables,10.1017/9781009093057.014,,2023
+75,2,18,On c-optimal random variables,10.1016/0167-7152(95)00078-x,Rüschendorf,1996
+76,2,19,Regret lower bounds for budget-constrained sequential method selection,10.2139/ssrn.7274314,Laitinen-Fredriksson Lundström-Imanov,2026
+77,2,20,Logarithmic averages of stable random variables are asymptotically normal,10.1016/s0304-4149(98)00034-9,Berkes,1998
+78,2,21,Non-uniform Bounds for Independent Random Variables,10.1007/978-3-642-15007-4_8,Chen,2011
+79,2,22,Particular Methods For Non-uniform Random Variables,10.1201/9780203758229-4,Morgan,2018
+80,2,23,Sum of squares of uniform random variables,10.1016/j.spl.2017.05.018,Weissman,2017
+81,2,24,Best predictors in logarithmic distance between positive random variables,10.2478/jamsi-2019-0006,Gzyl,2019
+82,2,25,On the significands of uniform random variables,10.1017/jpr.2018.23,Berger,2018
+83,2,26,A Normalizing Logarithmic Transformation for Inverse Gaussian Random Variables,10.1080/00401706.1978.10489648,Whitmore,1978
+84,2,27,Particular Methods for Non-Uniform Random Variables,10.1007/978-1-4899-3282-2_4,Morgan,1984
+85,2,28,General Methods For Non-uniform Random Variables,10.1201/9780203758229-5,Morgan,2018
+86,2,29,General Methods for Non-Uniform Random Variables,10.1007/978-1-4899-3282-2_5,Morgan,1984
+87,2,30,Some characterizations involving uniform and powers of uniform random variables,10.1080/02331880801987836,Arnold,2008
+88,3,1,Logarithmic Regret in the Dynamic and Stochastic Knapsack Problem with Equal Rewards,10.1287/stsy.2019.0055,Arlotto,2020
+89,3,2,The Dynamic and Stochastic Knapsack Problem,10.1287/opre.46.1.17,Kleywegt,1998
+90,3,3,The Stochastic and Dynamic Knapsack Model,10.7551/mitpress/10136.003.0007,,2014
+91,3,4,The Stochastic and Dynamic Knapsack Model,10.7551/mitpress/9780262028400.003.0004,Gershkov,2015
+92,3,5,Dynamic Policy Selection for a Stochastic-Dynamic Knapsack Problem,10.1007/978-3-030-18500-8_40,Hermanns,2019
+93,3,6,Stochastic Knapsack,10.1007/978-1-4939-2864-4_537,Nagarajan,2016
+94,3,7,Stochastic Knapsack,10.1007/978-3-642-27848-8_537-1,Nagarajan,2014
+95,3,8,Dynamic Allocation of Reusable Resources: Logarithmic Regret in Overloaded Networks,10.1287/opre.2022.0429,Xie,2025
+96,3,9,Optimal Mechanism in a Dynamic Stochastic Knapsack Environment,10.1609/aaai.v38i9.28840,Jung,2024
+97,3,10,The Dynamic and Stochastic Knapsack Problem with Deadlines,10.1287/mnsc.42.12.1706,Papastavrou,1996
+98,3,11,The Stochastic Knapsack,10.1007/978-1-4471-2126-8_2,Ross,1995
+99,3,12,The Stochastic Knapsack Problem,10.1007/978-3-642-73778-7_168,Stougie,1988
+100,3,13,The Dynamic and Stochastic Knapsack Problem with Random Sized Items,10.1287/opre.49.1.26.11185,Kleywegt,2001
+101,3,14,The Stochastic Knapsack Revisited: Switch-Over Policies and Dynamic Pricing,10.1287/opre.1080.0555,Lin,2008
+102,3,15,The stochastic knapsack problem,10.1109/cdc.1988.194387,Ross,None
+103,3,16,STATIC STOCHASTIC KNAPSACK PROBLEMS,10.1017/s0269964815000170,Chen,2015
+104,3,17,The stochastic knapsack problem,10.1109/26.31166,Ross,1989
+105,3,18,The Generalized Stochastic Knapsack,10.1007/978-1-4471-2126-8_3,Ross,1995
+106,3,19,"An approximate dynamic programming approach to solving a dynamic, stochastic multiple knapsack problem",10.1111/j.1475-3995.2008.00679.x,Perry,2009
+107,3,20,Resource capacity allocation to stochastic dynamic competitors: knapsack problem for perishable items and index-knapsack heuristic,10.1007/s10479-013-1312-9,Jacko,2013
+108,3,23,Quantum Speedups of Optimizing Approximately Convex Functions with Applications to Logarithmic Regret Stochastic Convex Bandits,10.52202/068431-0228,Li,2022
+109,3,25,The Master-Slave Stochastic Knapsack Modelling for Fully Dynamic Spectrum Allocation,10.1007/978-3-642-30493-4_46,Zhang,2012
+110,3,27,The Master-Slave Stochastic Knapsack Modeling for Fully Dynamic Spectrum Allocation,10.1007/s11036-012-0385-z,Zhang,2012
+111,3,28,Relaxation Analysis for the Dynamic Knapsack Problem with Stochastic Item Sizes,10.1137/16m1101209,Blado,2019
+112,3,29,"Stochastic dominance, regret dominance and regret-theoretic dominance",10.1007/s40070-013-0018-1,Tan,2013
+113,3,30,Stochastic Aspects of Knapsack Problems,10.1007/978-3-540-24777-7_14,Kellerer,2004
+114,4,1,Constant Regret Resolving Heuristics for Price-Based Revenue Management,10.1287/opre.2021.2219,Wang,2022
+115,4,2,Constant Regret in Network Revenue Management with Multinomial Logit Choice,10.2139/ssrn.7831502,Li,2026
+116,4,3,Revenue management with minimax regret negotiations,10.1016/j.omega.2015.09.009,Ayvaz-Cavdaroglu,2016
+117,4,4,Adaptive Robust Revenue Management with Adjustable Regret,10.2139/ssrn.4403276,Lan,2023
+118,4,5,An Exponential Lower Bound on the Regret Constant in Network Revenue Management,10.2139/ssrn.7452419,Zhang,2026
+119,4,6,Network Revenue Management with Nonparametric Demand Learning: T-Regret and Polynomial Dimension Dependency,10.1287/moor.2022.0086,Miao,2026
+120,4,7,Network Revenue Management with Nonparametric Demand Learning: \sqrt{T}-regret and Polynomial Dimension Dependency,10.2139/ssrn.3948140,Miao,2021
+121,4,8,Constant Regret Primal-Dual Policy for Multiway Dynamic Matching,10.1287/mnsc.2023.01668,Wei,2026
+122,4,9,Regret Analysis of Certainty Equivalence Policies in Continuous-Time Linear-Quadratic Systems,10.1109/icstcc55426.2022.9931839,Shirani Faradonbeh,2022
+123,4,10,Stochastic regret minimization for revenue management problems with nonstationary demands,10.1002/nav.21704,Zhang,2016
+124,4,11,Constant Regret Primal-Dual Policy for Multi-way Dynamic Matching,10.1145/3606376.3593532,Wei,2023
+125,4,12,Constant Regret Primal-Dual Policy for Multi-way Dynamic Matching,10.1145/3578338.3593532,Wei,2023
+126,4,13,Constant Regret Primal-Dual Policy for Multi-Way Dynamic Matching,10.2139/ssrn.4357216,Wei,2023
+127,4,14,REGRET-BASED CONTINUOUS-TIME DYNAMICS,10.1142/9789814390705_0005,Hart,2013
+128,4,15,Regret-based continuous-time dynamics,10.1016/s0899-8256(03)00178-7,Hart,2003
+129,4,16,"Regret, Oh Damned Regret",10.4324/9781315801353-19,Thone,2020
+130,4,17,Lightweight Continuous-Regret Policy Distillation for Adaptive Scientific Evidence Retrieval,10.21203/rs.3.rs-11430197/v1,Liu,2026
+131,4,18,Returns Policy and Anticipated Regret,10.1111/jems.12620,Liu,2024
+132,4,19,Dynamic Matching: Characterizing and Achieving Constant Regret,10.2139/ssrn.3824407,Kerimov,2021
+133,4,20,Dynamic Matching: Characterizing and Achieving Constant Regret,10.1287/mnsc.2021.01215,Kerimov,2024
+134,4,21,Regret,10.1038/sj.bdj.4800220,Green,1999
+135,4,22,Regret,10.32388/o7c09t,,2022
+136,4,23,Regret,10.14321/jj.9345419.37,,2024
+137,4,24,Regret,10.4135/9781506307633.n680,,2018
+138,4,25,Regret,10.5749/9781452968384-049,Lulich,2010
+139,4,26,Regret,10.4135/9781452257044.n237,,2013
+140,4,27,Regret,10.1002/0471667196.ess2230.pub2,Degroot,2005
+141,4,28,Regret,10.1002/9781444367072.wbiee743.pub2,Baron,2019
+142,4,29,Regret,10.2307/3853319,Coyle,2002
+143,4,30,regret,10.2307/jj.2131135.25,,2023
+144,5,1,Regularized Online Allocation Problems: Fairness and Beyond,10.1287/msom.2022.0212,Balseiro,2025
+145,5,2,Regret Avoidance and Randomization,10.1257/rct.11064-1.0,Buckenmaier,2023
+146,5,3,Regret Avoidance and Randomization,10.1257/rct.11064,Buckenmaier,2023
+147,5,4,Optimal Regularized Online Allocation by Adaptive Re-Solving,10.1287/opre.2022.0486,Ma,2025
+148,5,5,Online Allocation and Pricing: Constant Regret via Bellman Inequalities,10.1287/opre.2020.2061,Vera,2021
+149,5,6,Regret and preferences for randomization,10.1257/rct.15997,Loewenfeld,2025
+150,5,7,Constant Regret via GPG Transfer in Nonstationary Online Resource Allocation,10.2139/ssrn.7545626,Zhang,2026
+151,5,8,Regret and preferences for randomization,10.1257/rct.15997-1.0,Loewenfeld,2025
+152,5,9,Regret and preferences for randomization,10.1257/rct.15997-1.1,Loewenfeld,2025
+153,5,10,Online Demand Fulfillment Problem with Initial Inventory Placement: A Regret Analysis,10.2139/ssrn.4666493,Arlotto,2023
+154,5,11,Randomization/Allocation,10.1201/9781315164090-5,Proschan,2021
+155,5,12,Online Demand Fulfillment Problem with Initial Inventory Placement: A Regret Analysis,10.1287/opre.2024.0983,Arlotto,2026
+156,5,13,No-Regret Shannon Entropy Regularized Neural Contextual Bandit Online Learning for Robotic Grasping,10.1109/iros45743.2020.9341123,Lee,2020
+157,5,14,Online Shipping Container Pricing Strategy Achieving Vanishing Regret with Limited Inventory,10.1109/icde55515.2023.00392,Gao,2023
+158,5,15,Erratum to “Online Allocation and Pricing: Constant Regret via Bellman Inequalities”,10.1287/opre.2025.1668,Vera,2026
+159,5,17,Managerial Regret and Inventory Pricing,10.1287/mnsc.2021.4073,Li,2022
+160,5,18,Managerial Regret and Inventory Pricing,10.2139/ssrn.3726966,Li,2020
+161,5,19,Precise Regularized Minimax Regret With Unbounded Weights,10.1109/tit.2025.3604599,Drmota,2025
+162,5,20,Intertemporal Demand Allocation for Inventory Control in Online Marketplaces,10.2139/ssrn.6531479,Caldentey,2026
+163,5,21,Product image allocation and inventory control of online stores,10.1108/k-11-2013-0256,Chen,2014
+164,5,22,Online Allocation of Retail Food Donations with Inventory Balancing,10.2139/ssrn.7775239,Lowrey,2026
+165,5,23,A First-Order Learning Algorithm for Online Resource Allocation with Constant Regret,10.2139/ssrn.7414358,Li,2026
+166,5,24,Cap-and-Penalize: Competitive Mechanisms for Multi-Phase Regularized Online Allocation,10.24963/ijcai.2025/414,Alaviyar,2025
+167,5,25,Online Regret Experience Measure,10.1037/t53548-000,Dhir,2016
+168,5,26,Random allocation and dynamic allocation randomization,10.17085/apm.2017.12.3.201,Kang,2017
+169,5,27,"Multiproduct Inventory Systems with Upgrading: Replenishment, Allocation, and Online Learning",10.2139/ssrn.4781604,Tang,2024
+170,5,28,"Multiproduct Inventory Systems with Upgrading: Replenishment, Allocation, and Online Learning",10.1287/msom.2024.0974,Tang,2026
+171,5,29,"Randomization, Allocation, and Blinding",10.1016/b978-0-12-391911-3.00006-2,Brody,2012
+172,5,30,Adaptive Randomization and Allocation,10.1201/b11099-6,,2011
+173,6,1,Doubly Stochastic Sequential Assignment Problem,10.1002/nav.21682,Khatibi,2016
+174,6,2,A Sequential Stochastic Assignment Problem,10.1287/mnsc.18.7.349,Derman,1972
+175,6,3,Generalized Sequential Stochastic Assignment Problem,10.1287/stsy.2018.0017,Khatibi,2018
+176,6,4,A SEQUENTIAL STOCHASTIC ASSIGNMENT PROBLEM,10.21236/ad0712118,Lieberman,1970
+177,6,5,STOCHASTIC SEQUENTIAL ASSIGNMENT PROBLEM WITH ARRIVALS,10.1017/s0269964811000143,Righter,2011
+178,6,6,Sequential Stochastic Assignment Problem With Rejection,10.1080/02522667.1981.10698699,Nakai,1981
+179,6,7,STOCHASTIC SEQUENTIAL ASSIGNMENT PROBLEM WITH THRESHOLD CRITERIA,10.1017/s0269964813000028,Baharian,2013
+180,6,8,Extensions of the sequential stochastic assignment problem,10.1007/s00186-015-0516-y,Khatibi,2015
+181,6,9,Multiprocessor scheduling and the sequential assignment problem,10.1090/conm/125/1160614,Righter,1992
+182,6,10,The Stochastic Sequential Assignment Problem With Random Deadlines,10.1017/s0269964800000395,Righter,1987
+183,6,11,A TIME SEQUENTIAL GAME RELATED TO THE SEQUENTIAL STOCHASTIC ASSIGNMENT PROBLEM,10.15807/jorsj.25.129,Nakai,1982
+184,6,12,Limiting behavior of the stochastic sequential assignment problem,10.1002/nav.21536,Baharian,2013
+185,6,13,THE SEQUENTIAL STOCHASTIC ASSIGNMENT PROBLEM WITH POSTPONEMENT OPTIONS,10.1017/s0269964812000289,Feng,2012
+186,6,14,Phase transition in a sequential assignment problem on graphs,10.1214/16-aap1250,Járai,2017
+187,6,15,On the State Assignment Problem for Sequential Machines. I,10.1109/tec.1961.5219184,Hartmanis,1961
+188,6,16,The sequential stochastic assignment problem with random success rates,10.1080/0740817x.2014.882530,Khatibi,2014
+189,6,17,A sequential pursuer-target assignment problem under external disturbances,10.1109/cdc.2013.6760500,Wei Sun,2013
+190,6,18,Asymptotic Optimal Policies for the Stochastic Sequential Assignment Problem,10.1287/mnsc.19.1.46,Albright,1972
+191,6,19,On the State Assignment Problem for Sequential Machines II,10.1109/tec.1961.5219265,Stearns,1961
+192,6,20,Deferred Correction for a Fluid–Fluid Interaction Problem,10.1201/9781003355977-6,Labovsky,2025
+193,6,21,Correction of spin diffusion during iterative automated NOE assignment,10.1016/j.jmr.2004.01.010,Linge,2004
+194,6,22,Clustering of sequential repeated superresolution localizations via linear assignment problem,10.1016/j.bpj.2021.11.709,Schodt,2022
+195,6,23,A sequential dual simplex algorithm for the linear assignment problem,10.1016/0167-6377(88)90082-x,Akgül,1988
+196,6,24,Limiting Behavior of the Target-Dependent Stochastic Sequential Assignment Problem,10.1017/s0021900200011906,Baharian,2014
+197,6,25,Limiting Behavior of the Target-Dependent Stochastic Sequential Assignment Problem,10.1239/jap/1421763320,Baharian,2014
+198,6,26,Optimal Sequential Assignment,10.1287/moor.11.4.619,Kennedy,1986
+199,6,27,Sequential stochastic assignment problem with time-dependent random success rates,10.1017/jpr.2016.64,Baharian,2016
+200,6,28,A sequential dual simplex algorithm for the linear assignment problem,10.1016/0167-6377(89)90012-6,Akgül,1989
+201,6,29,"Correction [to ""Some techniques of state assignment for synchronous sequential machines""]",10.1109/pgec.1965.264055,Burke,1965
+202,6,30,Sequential and Parallel Path-Relinking Algorithms for the Quadratic Assignment Problem,10.1109/mis.2005.74,James,2005
+203,7,4,Minmax regret linear resource allocation problems,10.1016/s0167-6377(03)00091-9,Averbakh,2004
+204,7,8,No-regret Algorithms for Fair Resource Allocation,10.52202/075280-2086,Sinha,2023
+205,7,11,Dynamic Fluid Policy for Online Resource Allocation: Logarithmic Correction and Constant Optimality Gap,10.2139/ssrn.7515319,Chen,2026
+206,7,13,Towards no regret with no service outages in online resource allocation for edge computing,10.1109/icc45855.2022.9839038,Chouayakh,2022
+207,7,19,Distributed no-regret edge resource allocation with limited communication,10.1109/pimrc56721.2023.10293854,Kriouile,2023
+208,7,21,Online Resource Allocation with Predictions,10.21872/annual2025_7038,,None
+209,7,22,Online Resource Allocation with Samples,10.2139/ssrn.4054796,Golrezaei,2022
+210,7,24,Dynamic Resource Allocation: The Geometry and Robustness of Constant Regret,10.1287/moor.2020.0334,Vera,2025
+211,7,25,Online Resource Allocation under Horizon Uncertainty,10.1145/3606376.3593559,Balseiro,2023
+212,7,26,Mechanism Design for Online Resource Allocation,10.1145/3392142,Tan,2020
+213,7,27,Byzantine-Resilient Decentralized Online Resource Allocation,10.1109/tsp.2026.3722788,Wang,2026
+214,7,28,Online Resource Allocation with Limited Flexibility,10.2139/ssrn.2794679,Asadpour,2016
+215,7,29,Online Resource Allocation with Matching Constraints,10.65109/zglv4908,Dickerson,2019
+216,7,30,Online resource allocation in Markov Chains,10.1145/3543507.3583428,Jia,2023
+217,8,1,Altruistic Dynamic Pricing with Customer Regret,10.1111/j.1467-9442.2010.01620.x,Rotemberg,2010
+218,8,2,Multi-attribute Regret-Based Dynamic Pricing,10.1007/978-3-642-15237-5_6,Jumadinova,2010
+219,8,3,Altruistic Dynamic Pricing with Customer Regret,10.3386/w14933,Rotemberg,2009
+220,8,4,Dynamic Pricing to Minimize Maximum Regret,10.1111/poms.12608,Chen,2017
+221,8,8,Dynamic Regret Reduces to Kernelized Static Regret,10.52202/085713-5757,Jacobsen,2025
+222,8,9,Regret-CAPM: A Model of Regret and Asset Pricing,10.2139/ssrn.3089538,Qin,2017
+223,8,10,Dynamic Regret Avoidance,10.2139/ssrn.2922256,Fioretti,2017
+224,8,11,Dynamic Regret Avoidance,10.1257/mic.20180260,Fioretti,2022
+225,8,12,Intertemporal Pricing Under Minimax Regret,10.1287/opre.2016.1548,Caldentey,2017
+226,8,13,Intertemporal Pricing under Minimax Regret,10.2139/ssrn.2357083,Caldentey,2013
+227,8,18,Game Solving and Regret Minimization,10.1017/9781009711265.006,,2026
+228,8,19,Dynamic Consistency and Regret,10.1016/j.jebo.2019.09.014,Caliendo,2020
+229,8,20,Dynamic Consistency and Regret,10.2139/ssrn.2428465,Caliendo,2014
+230,8,21,When Learning is Unfair: Equitable Regret in Online Dynamic Pricing,10.2139/ssrn.6461458,SU,2026
+231,8,23,Pricing Exotic Derivatives Using Regret Minimization,10.1007/978-3-642-24829-0_24,Gofer,2011
+232,8,26,Robust Multidimensional Pricing: Separation Without Regret,10.2139/ssrn.3219680,Kocyigit,2018
+233,8,27,"Learning, regret minimization and option pricing",10.1145/1324249.1324252,Mansour,2007
+234,8,29,Regret-based capital asset pricing model,10.1016/j.jbankfin.2020.105784,Qin,2020
+235,8,30,Robust multidimensional pricing: separation without regret,10.1007/s10107-021-01615-4,Koçyiğit,2021
+236,9,1,Dynamic balanced randomization for clinical trials,10.1002/sim.4780122410,Signorini,1993
+237,9,2,Quantification methods were developed for selection bias by predictability of allocations with unequal block randomization,10.1016/j.jclinepi.2005.04.008,DUPINSPRIET,2005
+238,9,3,Dynamic Selection of Bias,10.1007/978-1-4899-7687-1_100128,,2017
+239,9,4,Generalized Maximum Entropy Estimation of Dynamic Programming Models with Sample Selection Bias,10.1007/bf03354610,Papalia,2003
+240,9,5,A Dynamic Programming Offloading Algorithm Using Biased Randomization,10.1109/cloud.2016.0145,Shahzad,2016
+241,9,6,Randomization‐based inference in the presence of selection bias,10.1002/sim.8898,Uschner,2021
+242,9,7,Inference for Blocked Randomization under a Selection Bias Model,10.1111/biom.12334,Kennes,2015
+243,9,8,Measurable Selection and Dynamic Programming,10.1287/moor.1.3.267,Evstigneev,1976
+244,9,9,Using instruments for selection to adjust for selection bias in Mendelian randomization,10.1002/sim.10173,Gkatzionis,2024
+245,9,10,Adaptive dynamic programming with balanced weights seeking strategy,10.1109/adprl.2011.5967373,Fu,2011
+246,9,11,Selection bias when inferring the effect direction in Mendelian randomization,10.1002/gepi.22452,Lutz,2022
+247,9,12,"Selection bias, allocation concealment and randomization design in clinical trials",10.1016/j.cct.2013.07.005,Zhao,2013
+248,9,13,Optimal robotic path planning using dynamic programming and randomization,10.1016/0094-5765(94)00158-i,Sallaberger,1995
+249,9,14,Post-randomization bias,10.1080/10669817.2020.1739153,Cook,2020
+250,9,15,Feature Selection for Neuro‐Dynamic Programming,10.1002/9781118453988.ch24,Huang,2012
+251,9,16,Randomization Programming Code,10.32388/a59i5m,,2020
+252,9,17,A MAXIMAL PREDICTABILITY PORTFOLIO USING DYNAMIC FACTOR SELECTION STRATEGY,10.1142/s0219024910005802,KONNO,2010
+253,9,18,Efficient Covariate-adaptive Randomization in Clinical Trials with Smallest Selection Bias,10.5705/ss.202025.0290,Zhang,2027
+254,9,19,Selection bias in Mendelian randomization studies with adjustment for medication use,10.64898/2026.09.16.26363225,Shi,2026
+255,9,20,Randomization-Based Dynamic Programming Offloading Algorithm for Mobile Fog Computing,10.1155/2021/4348511,Bai,2021
+256,9,21,Randomization of Neighbour Balanced Designs,10.1002/(sici)1521-4036(200001)42:1<111::aid-bimj111>3.0.co;2-l,Kunert,2000
+257,9,22,Selection-Bias-Corrected Visualization via Dynamic Reweighting,10.1109/tvcg.2020.3030455,Borland,2021
+258,9,23,Optimal selection and sorting via dynamic programming,10.1145/2444016.2493373,Hofri,2013
+259,9,24,A DYNAMIC PROGRAMMING MODEL FOR PERIODICAL SELECTION,10.1111/j.1540-5915.1973.tb00987.x,Rothstein,1973
+260,9,25,Lifetime Portfolio Selection By Dynamic Stochastic Programming,10.2307/1926559,Samuelson,1969
+261,9,26,Optimal Web Services Selection Using Dynamic Programming,10.1109/iscc.2006.116,Yan Gao,2006
+262,9,27,"Randomization, bias, and blinding",10.1016/b978-0-443-13627-6.00016-0,Peepliwal,2024
+263,9,28,LIFETIME PORTFOLIO SELECTION BY DYNAMIC STOCHASTIC PROGRAMMING,10.1016/b978-0-12-780850-5.50044-7,Samuelson,1975
+264,9,29,Dynamic Mean-Variance Portfolio Selection with Return and Risk Predictability,10.1109/ccdc58219.2023.10327227,Li,2023
+265,9,30,Lifetime Portfolio Selection by Dynamic Stochastic Programming,10.1142/9789814293501_0031,Samuelson,2011
+266,10,1,Guessing strategies for treatment prediction under restricted randomization with unequal allocation,10.1016/j.cct.2017.05.009,Zhao,2017
+267,10,2,Constructing exact significance tests with restricted randomization rules,10.1093/biomet/75.2.295,MEHTA,1988
+268,10,3,Constructing Exact Significance Tests with Restricted Randomization Rules,10.2307/2336177,Mehta,1988
+269,10,4,allocation: Exact Optimal Allocation Algorithms for Stratified Sampling,10.32614/cran.package.allocation,Raim,2025
+270,10,5,Maximum Entropy Constrained Balance Randomization for Clinical Trials,10.2307/2530018,Klotz,1978
+271,10,6,Restricted randomization,10.1093/biomet/70.1.183,BAILEY,1983
+272,10,7,Restricted Randomization,10.2307/2335956,Bailey,1983
+273,10,9,Randomization by minimization for unbalanced treatment allocation,10.1002/sim.3710,Han,2009
+274,10,10,Exact optimal sample allocation: More efficient than Neyman,10.1016/j.spl.2017.04.026,Wright,2017
+275,10,11,Adaptive Exact Penalty Design for Optimal Resource Allocation,10.1109/tnnls.2021.3105385,Lian,2023
+276,10,12,Exact Randomization Technique,10.1002/9780470057339.vae051,Moir,2001
+277,10,13,Exact Randomization Technique,10.1002/9780470057339.vae051.pub2,Moir,2012
+278,10,14,Minimal Sufficient Balance Randomization and Site-Specific Treatment Allocation Imbalance in Multicenter Acute Stroke Trials,10.1161/strokeaha.126.055315,Biziaev,2026
+279,10,15,Response-Adaptive Randomization Designs Based on Optimal Allocation Proportions,10.1007/978-3-031-65948-5_12,Pin,2024
+280,10,16,Exact Randomization Technique,10.1002/9781118445112.stat07380,Moir,2014
+281,10,17,Allocation Predictability of Individual Assignments in Restricted Randomization Designs for Two‐Arm Equal Allocation Trials,10.1002/sim.10343,Zhao,2025
+282,10,18,A comparative study of restricted randomization procedures for multiarm trials with equal or unequal treatment allocation ratios,10.1002/sim.7817,Ryeznik,2018
+283,10,19,Restricted Randomization in Practice,10.1002/9781118742112.ch8,,2015
+284,10,20,Quantitative comparison of randomization designs in sequential clinical trials based on treatment balance and allocation randomness,10.1002/pst.493,Zhao,2011
+285,10,21,Restricted Randomization versus Blocking,10.2307/1402933,Bailey,1985
+286,10,22,Randomization: Complete vs. Restricted,10.1002/9781118422878.ch52,,2012
+287,10,23,Quantifying the exact allocation ratios in randomized clinical trials with biased coin randomization,10.1016/j.cmpb.2012.03.013,Lin,2012
+288,10,24,$K$-Treatment Comparisons with Restricted Randomization Rules in Clinical Trials,10.1214/aos/1176349854,Wei,1986
+289,10,25,"Randomization, balance, and the validity and efficiency of design-adaptive allocation methods",10.1016/s0378-3758(00)00228-7,Aickin,2001
+290,10,26,Restricted Randomization: Pros and Cautions,10.1201/9781315305110-5,Chipman,2017
+291,10,27,Optimal Exact Control Allocation for Under-Actuated Multirotor Aerial Vehicles,10.1109/lcsys.2021.3110490,Bezerra,2022
+292,10,28,Entropy Weight Allocation: Positive-unlabeled Learning via Optimal Transport,10.1137/1.9781611977172.5,Gu,2022
+293,10,29,The “best balance” allocation led to optimal balance in cluster-controlled trials,10.1016/j.jclinepi.2011.05.006,de Hoop,2012
+294,12,1,On Thompson Sampling and Asymptotic Optimality,10.24963/ijcai.2017/688,Leike,2017
+295,12,2,Sampling without Replacement,10.1002/0471667196.ess2338,,2004
+296,12,3,Sampling without Replacement,10.1201/b11493-5,Rabinowitz,2018
+297,12,4,Sampling Without Replacement,10.4135/9781412963947.n516,,2008
+298,12,5,Sampling Without Replacement,10.1002/9781118445112.stat00737,,2014
+299,12,6,Sampling Without Replacement,10.1002/0471667196.ess2338.pub2,,2005
+300,12,7,An Asymptotic Variance Formula for Sampling Without Replacement with Unequal Probabilities,10.21608/esju.1972.315779,Hanif,1972
+301,12,8,Asymptotic Normality in the Scheme of Simple Random Sampling without Replacement,10.1137/1123007,Ivchenko,1978
+302,12,9,"Asymptotic Theory for Successive Sampling with Varying Probabilities Without Replacement, II",10.1214/aoms/1177692543,Rosen,1972
+303,12,10,"Asymptotic Theory for Successive Sampling with Varying Probabilities Without Replacement, I",10.1214/aoms/1177692620,Rosen,1972
+304,12,11,Weighted sampling without replacement,10.1214/17-bjps359,Ben-Hamou,2018
+305,12,12,INVERSE SAMPLING WITHOUT REPLACEMENT,10.1111/j.1467-842x.1969.tb00103.x,Chikkagoudar,1969
+306,12,13,A Note on the Asymptotic Equivalence of Sampling with and Without Replacement,10.1214/aos/1176342770,Kallenberg,1974
+307,12,14,Robust Sampling-based Motion Planning with Asymptotic Optimality Guarantees,10.2514/6.2013-5097,Luders,2013
+308,12,15,Asymptotic optimality of rank tests for randomized blocks,10.1080/03610929008830454,Tardif,1990
+309,12,16,Asymptotic Optimality,10.1007/978-1-4419-5823-5_53,Heyde,2010
+310,12,17,Sampling With and Without Replacement,10.1002/0470011815.b2a16065,Hsia,2005
+311,12,18,Asymptotic Optimality,10.1007/0-387-22728-8_6,,None
+312,12,19,Simple Random Sampling without Replacement,10.1007/978-3-642-71581-5_1,de Vries,1986
+313,12,20,Sampling With and Without Replacement,10.1002/9781118445112.stat05717,Hsia,2014
+314,12,21,Asymptotic Optimality,10.1007/978-1-4757-2769-2_6,Lehmann,1983
+315,12,22,Asymptotic Optimality,10.1007/978-1-4615-8071-3_6,Lehmann,1991
+316,12,23,On inverse sampling without replacement,10.1007/s00362-009-0209-9,Espejo,2009
+317,12,24,Sampling With (or Without) Replacement,10.4135/9781412983907.n1738,,2005
+318,12,25,Sampling With (Or Without) Replacement,10.4135/9781412950589.n887,,2004
+319,12,26,On inverse sampling without replacement,10.1007/s00362-006-0376-x,Espejo,2008
+320,12,27,Modified sampling scheme in inverse sampling without replacement,10.1109/icnit.2010.5508445,Sangngam,2010
+321,12,28,On Asymptotic Optimality Property of a Sampling based Motion Planner,10.23919/ecc57647.2023.10178400,Bera,2023
+322,12,29,Enhanced upper confidence limits via randomized tests in random sampling without replacement,10.1017/apr.2025.10029,Li,2025
+323,12,30,Asymptotic optimality of double sampling plans employing generalized regression estimators,10.1016/0378-3758(90)90125-e,Mukerjee,1990
+324,14,4,Asymptotically minimax regret by Bayes mixtures,10.1109/isit.1998.708923,Takeuchi,None
+325,14,6,"Mainardi, Arlotto",10.1515/emo.9.013,Rossi,None
+326,14,7,On the bounded regret of empirical bayes estimators,10.1080/03610928608829257,Yu,1986
+327,14,8,On the Bounded Regret of Empirical Bayes Estimators.,10.21236/ada169108,Yu,1985
+328,14,9,Asymptotically minimax regret by Bayes mixtures for non-exponential families,10.1109/itw.2013.6691254,Takeuchi,2013
+329,14,10,Improved Bayes Regret Bounds for Multi-Task Hierarchical Bayesian Bandit Algorithms,10.52202/079017-2323,Guan,2024
+330,14,11,FATHER ARLOTTO AND A FAT WOODCARVER,10.1086/sou.30.2.23208568,Land,2011
+331,14,12,In memoriam Jacques Arlotto,10.3917/entre.144.0007,Pacitto,2015
+332,14,13,Ili Piovano Arlotto 1396-1484,10.1525/9780520310186-004,,1964
+333,14,14,Bray,10.1163/2405-8262_rgg4_sim_02343,,None
+334,14,15,The Empirical Bayes Envelope and Regret Minimization in Competitive Markov Decision Processes,10.1287/moor.28.2.327.14483,Mannor,2003
+335,14,16,bray,10.5040/9781350601529.1795,,2023
+336,14,17,Bray,10.1093/nq/s7-x.238.48f,Hall,1890
+337,14,18,Bray--Johnson,10.2307/1915350,,1913
+338,14,19,Thomas Bray,10.2307/1920545,McCulloch,1956
+339,14,20,Liz bray,10.7748/nm.12.7.9.s10,,2005
+340,14,21,"Bray, Thomas",10.5040/9798216366218.art315,Harrold,2016
+341,14,22,Seeing Barbara Bray: Marek Kędzierski on Barbara Bray – Barbara Bray on Samuel Beckett,10.3366/jobs.2023.0391,Kędzierski,2023
+342,14,23,"Hammond, Bray",10.1093/anb/9780198606697.article.1400256,Johnson,2000
+343,14,24,"bray, n.²",10.1093/oed/4951983451,,2023
+344,14,25,"Bray, Thomas",10.1093/ref:odnb/3297,Cooper,2004
+345,14,26,Bray head,10.1093/nq/s7-iv.94.307i,Griffinhoofe,1887
+346,14,27,selector,10.1002/9783527809080.cataz14875,,2020
+347,14,28,selector,10.1007/1-4020-0613-6_16881,Weik,2000
+348,14,29,"Bray, Gabriel",10.1093/benz/9780199773787.article.b00025879,,2011
+349,14,30,Lake Bray,10.2307/j.ctv1xx9b0v.45,,2015
+350,15,1,Approximation algorithms for dynamic resource allocation,10.1016/j.orl.2005.02.006,Farias,2006
+351,15,2,Optimal finite horizon approximation of unstable linear systems,10.2514/3.19973,Guillaume,1985
+352,15,3,A Nonlinear Certainty Equivalent Approximation Method for Dynamic Stochastic Problems,10.3386/w21590,Cai,2015
+353,15,4,A nonlinear certainty equivalent approximation method for dynamic stochastic problems,10.3982/qe533,Cai,2017
+354,15,5,Sliding‐horizon optimal and certainty‐equivalent controllers for stabilizing stochastic‐parameter systems,10.1002/oca.4660080403,Yaz,1987
+355,15,6,A Discrete Dynamic Programming Approximation to the Multiobjective Deterministic Finite Horizon Optimal Control Problem,10.1137/080720723,Guigue,2009
+356,15,7,Optimal Allocation for a Class of Finite Horizon Processes,10.1287/mnsc.15.11.728,Seelenfreund,1969
+357,15,8,Resource allocation in satellite networks: certainty equivalent approaches versus sensitivity estimation algorithms,10.1002/dac.739,Davoli,2006
+358,15,9,Resource allocation in satellite networks: certainty equivalent approaches versus sensitivity estimation algorithms,10.1002/dac.686,Davoli,2005
+359,15,10,Optimal dynamic resource allocation to prevent defaults,10.1016/j.orl.2016.04.008,Ayesta,2016
+360,15,11,Optimal allocation of inspection effort over a finite planning horizon,10.1080/07408170208928888,KOGAN,2002
+361,15,12,A Simple but Powerful Simulated Certainty Equivalent Approximation Method for Dynamic Stochastic Problems,10.3386/w28502,Cai,2021
+362,15,13,A simple but powerful simulated certainty equivalent approximation method for dynamic stochastic problems,10.3982/qe1835,Cai,2023
+363,15,14,A Simple but Powerful Simulated Certainty Equivalent Approximation Method for Dynamic Stochastic Problems,10.2139/ssrn.3795021,Cai,2021
+364,15,15,Optimal Harvesting: Finite Horizon,10.1142/9789811210211_0003,,2020
+365,15,16,Optimal Network Resource Allocation Under Dynamic User Demand,10.3233/faia251540,Feng,2025
+366,15,17,ceRtainty: Certainty Equivalent,10.32614/cran.package.certainty,Soto-Caro,2019
+367,15,18,Delay-Optimal Resource Allocation for OFDMA Systems via Stochastic Approximation,10.1109/glocom.2009.5426048,Lau,2009
+368,15,19,Optimal Resource Allocation,10.1007/978-1-4612-0509-8_12,Whittle,2000
+369,15,20,Optimal Resource Allocation,10.1002/9781118400715,,2013
+370,15,21,A Receding Horizon Genetic Algorithm for Dynamic Resource Allocation: A Case Study on Optimal Positioning of Tugs,10.1007/978-3-642-27534-0_9,Bye,2012
+371,15,22,Dynamic allocation policies for the finite horizon one armed bandit problem,10.1080/07362999808809563,Burnetas,1998
+372,15,23,Dynamic Optimal Reinsurance and Dividend Payout in Finite Time Horizon,10.1287/moor.2022.1276,Guan,2023
+373,15,24,Finite-Horizon Dynamic Programming,10.1017/cbo9780511804526.012,,1996
+374,15,25,Analytic Solutions for Infinite Horizon Stochastic Optimal Control Problems via Finite Horizon Approximation: A Practical Guide,10.2139/ssrn.1374216,Ewald,2009
+375,15,26,Resource allocation in dynamic PERT networks with finite capacity,10.1016/j.ejor.2011.07.006,Yaghoubi,2011
+376,15,28,Analytic solutions for infinite horizon stochastic optimal control problems via finite horizon approximation: A practical guide,10.1016/j.mathsocsci.2011.03.001,Ewald,2011
+377,15,29,Online Resource Allocation under Horizon Uncertainty,10.1145/3578338.3593559,Balseiro,2023
+378,15,30,Optimal taxation and finite horizon,10.1016/j.econlet.2005.08.032,Mathieu-Bolh,2006
+379,16,7,Heuristic deep reinforcement learning for online packing,10.1117/12.3011479,Yang,2023
+380,16,9,Certainty Equivalent,10.1007/springerreference_985,,None
+381,16,10,Certainty Equivalent,10.1007/0-387-26336-5_347,,None
+382,16,11,Certainty Equivalent,10.4135/9781412971980.n34,,2009
+383,16,12,Certainty Equivalent,10.1057/978-1-349-95121-5_369-1,Freixas,1987
+384,16,13,Certainty Equivalent,10.1002/9781118785317.weom080114,McAuliffe,2015
+385,16,14,Certainty Equivalent,10.1007/978-1-349-20568-4_6,Freixas,1990
+386,16,20,Certainty Equivalent Wealth,10.3840/000683,,2007
+387,16,21,On certainty equivalent,10.1007/bf02086524,Cigola,1992
+388,16,22,CONDITIONAL CERTAINTY EQUIVALENT,10.1142/9789814407892_0013,FRITTELLI,2012
+389,16,23,CONDITIONAL CERTAINTY EQUIVALENT,10.1142/s0219024911006255,FRITTELLI,2011
+390,16,24,Heuristic generation via parameter tuning for online bin packing,10.1109/eals.2014.7009510,Yarimcam,2014
+391,16,25,CERTAINTY EQUIVALENT (CEV),10.1007/springerreference_6472,,None
+392,16,26,Certainty Equivalent Wealth,10.3840/07000683,,2007
+393,16,27,CERTAINTY EQUIVALENT (CEV),10.1007/1-4020-0612-8_133,Swamidass,2000
+394,16,28,A Novel Heuristic Algorithm for Online 3D Bin Packing,10.23919/iccas52745.2021.9649790,Nguyen,2021
+395,16,30,Transformer-based placement heuristic for online 2D strip packing problem,10.1016/j.cie.2025.111464,Kaleta,2025
+396,17,1,The Optimal Work-Rest Decision as a Threshold Policy,10.2139/ssrn.5747122,Tony Paul,2025
+397,17,2,Online Reinforcement Learning of Optimal Threshold Policies for Markov Decision Processes,10.1109/tac.2021.3108121,Roy,2022
+398,17,3,Optimal threshold of error decision related to non-uniform phase distribution QAM signals generated from MZM based on OCS,10.1016/j.optcom.2017.10.057,Han,2018
+399,17,4,Hiring Decision Experiment,10.1257/rct.19780,Chenye,2026
+400,17,5,Hiring Decision Experiment,10.1257/rct.19780-1.0,Chenye,2026
+401,17,6,Quota Hiring Policy,10.1007/978-3-032-11375-7_573,Bhandari,2026
+402,17,7,Hiring Decision Scale,10.1037/t36737-000,Nadler,2014
+403,17,8,An optimal repartitioning decision policy,10.1145/21850.253429,Nicol,1985
+404,17,9,Quota Hiring Policy,10.1007/978-3-031-40858-8_573-1,Bhandari,2025
+405,17,10,QUOTA HIRING POLICY,10.4135/9781412950510.n663,,2006
+406,17,11,Uniform Threshold Intensity Distribution-Based Quantitative Multivariate Imaging Cytometry,10.1021/ac800452x,Naoghare,2008
+407,17,12,Reply to Bruss,10.1086/605288,Cosgrove,2009
+408,17,13,Online Product Hiring System,10.22214/ijraset.2021.36608,Fernandes,2021
+409,17,14,Uniform Pricing as an Optimal Spatial Pricing Policy,10.2307/2552946,Norman,1981
+410,17,15,online-posts-threaten-hiring,10.1177/237455680204.n9,,None
+411,17,16,Understanding Hiring Decision-Making,10.1257/rct.3831-1.0,Pedulla,2019
+412,17,17,A VENDOR-BUYER OPTIMAL CONSIGNMENT POLICY FOR A SEASONAL PRODUCT WITH UNIFORM DISTRIBUTION OF DEMAND,10.22452/mjs.vol33no2.7,Islam,2014
+413,17,18,Optimal Threshold Policy for Sequential Weapon Target Assignment,10.1016/j.ifacol.2016.09.002,Kalyanam,2016
+414,17,19,Understanding Hiring Decision-Making,10.1257/rct.3831,Pedulla,2019
+415,17,20,BRUSS-SOPHIENWALDE,10.1353/document.2275,Orski,2009
+416,17,21,The Hiring Decision Checklist,10.1007/978-1-4842-1133-5_7,Tyler,2015
+417,17,22,Understanding Hiring Decision-Making,10.1257/rct.3831-2.0,Pedulla,2019
+418,17,23,Optimal preemptive semi-online scheduling on two uniform processors,10.1016/j.ipl.2004.09.003,Du,2004
+419,17,24,Online Policy Distillation with Decision-Attention,10.1109/ijcnn60899.2024.10651412,Yu,2024
+420,17,25,Functional or Symbolic? Human Oversight of AI Hiring Agents: Evidence from an Online Experiment with Hiring Decision-Makers,10.2139/ssrn.7808020,Burger,2026
+421,17,26,Optimal decision making for online referral marketing,10.1016/j.dss.2011.09.004,Guo,2012
+422,17,27,Optimal decision threshold for eigenvalue-based spectrum sensing techniques,10.1109/icassp.2014.6855105,He,2014
+423,17,28,Uniform Temperature Distribution Induced by an Optimal Domain Shape,10.1007/978-3-031-97857-9_6,Ceretani,2026
+424,17,29,The construction of an optimal linear threshold decision rule,10.1016/0041-5553(80)90317-1,Zelichenko,1980
+425,17,30,Optimal Hiring of Cloud Servers,10.1007/978-3-319-10885-8_1,McGough,2014
+426,19,1,The strong approximation property and the weak bounded approximation property,10.1016/j.jfa.2013.12.016,Kim,2014
+427,19,2,Stochastic Approximation on a Bounded Convex Set,10.1007/978-1-4612-5612-0_3,Dupač,1983
+428,19,3,The Online Stochastic Generalized Assignment Problem,10.1007/978-3-642-40328-6_2,Alaei,2013
+429,19,4,Strong approximation of vector-valued stochastic integrals,10.1016/0167-7152(91)90078-6,Gerencsér,1991
+430,19,5,Strong approximation of continuous time stochastic processes,10.1016/0047-259x(89)90063-8,Eberlein,1989
+431,19,6,Strong Convergence of a Stochastic Approximation Algorithm,10.1214/aos/1176344212,Ljung,1978
+432,19,7,Approximation in Preemptive Stochastic Online Scheduling,10.1007/11841036_47,Megow,2006
+433,19,8,Numerical approximation of stochastic conservation laws on bounded domains,10.1051/m2an/2016020,Bauzet,2016
+434,19,9,Randomized Approximation and Online Algorithms for Assignment Problems,10.53846/goediss-5126,,None
+435,19,10,Incorporating personalization and bounded rationality into stochastic transit assignment model,10.1016/j.trc.2021.103127,Jiang,2021
+436,19,11,Stochastic Traffic-Assignment with Multi-modes Based on Bounded Rationality,10.1007/978-981-13-7542-2_5,Zuo,2019
+437,19,12,Strong representation of an adaptive stochastic approximation procedure,10.1016/0304-4149(86)90019-0,Schwabe,1986
+438,19,13,On strong causal binomial approximation for stochastic processes,10.3934/dcdsb.2014.19.1549,Dokuchaev,2014
+439,19,14,An Approximation Algorithm for Bounded Task Assignment Problem in Spatial Crowdsourcing,10.1109/tmc.2020.2984380,Bhatti,2021
+440,19,15,Bounds on strong unicity for Chebyshev approximation with bounded coefficients,10.1002/mana.201900439,Sipoş,2021
+441,19,16,Online Stochastic Weighted Matching: Improved Approximation Algorithms,10.1007/978-3-642-25510-6_15,Haeupler,2011
+442,19,17,A Strong Approximation Theorem for Stochastic Recursive Algorithms,10.1023/a:1022630321574,Borkar,1999
+443,19,18,Robust Online Reputation Mechanism by Stochastic Approximation,10.1007/978-3-540-32274-0_15,Sakai,2005
+444,19,19,Approximation results for preemptive stochastic online scheduling,10.26481/umamet.2006053,N.,2006
+445,19,20,Online Multi-Robot Task Assignment with Stochastic Blockages,10.1109/cdc51059.2022.9993099,Wilde,2022
+446,19,21,Combined Method of Strong Approximation of Multiple Stochastic Integrals,10.1615/jautomatinfscien.v34.i8.40,Kuznetsov,2002
+447,19,22,Strong and Weak Approximation of Semilinear Stochastic Evolution Equations,10.1007/978-3-319-02231-4,Kruse,2014
+448,19,23,Strong Predictor-Corrector Approximation for Stochastic Delay Differential Equations,10.4208/jcm.1507-m4505,Niu,2021
+449,19,24,An analytical approximation of strong nonlinear effects in bounded sound beams,10.1121/1.401899,Coulouvrat,1991
+450,19,25,Strong uniqueness of generalized polynomial of best approximation having bounded coefficients,10.1007/bf02080200,Xu,1991
+451,19,26,Numerical approximation of the stochastic heat equation with a distributional reaction term,10.1093/imanum/drag007,Goudenège,2026
+452,19,27,Online Learning Under a Separable Stochastic Approximation Framework,10.1109/tpami.2024.3495783,Gan,2025
+453,19,28,Online Learning by Stochastic Approximation for Background Modeling,10.1201/b17223-11,López-Rubio,2014
+454,19,29,Sharp Concentration Analysis of Online Stochastic Approximation Algorithms,10.1109/tit.2026.3702077,Zhang,2026
+455,19,30,Online Learning by Stochastic Approximation for Background Modeling,10.1201/b17223-15,,2014
