@@ -1,0 +1,6 @@
+{
+ "experiment_id": "R10-S393",
+ "date_utc": "2026-12-26",
+ "known": "S389 conditional held-person fixed predictions compared with circular shifts. If the predictions use other held-person labels the subject statistics can be dependent. Huebner conditional equivalence observed. This is a design and dependence check, not an independent confirmatory analysis.",
+ "test": "For each of S386 preselected families controlling for dependence, refit held-person lookups after shifting every held transcript independently within person. For calibration-only order, first and first-axis keep train fixed. Shift-based p, 10,000 draws and Holm across all 45. Exhaust enumerations if smaller. Include conditional repeated-order match after controlling for local ordinal and a same-sequence donor conditioned on differing ordinals. Report support and differences without borrowing a query label for prediction. Zero variation counts as nonidentifying. Shifts give reference distributions, not randomization-inference claims about observational data."
+}
