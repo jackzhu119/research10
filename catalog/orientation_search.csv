@@ -1,0 +1,546 @@
+id,index,rank,engine,title,doi,pmc,year,arxiv
+0,0,1,epmc,Hybrid EEG Feature Fusion Framework for Accurate Autism Spectrum Disorder Diagnosis Using Ensemble Learning.,10.1109/jbhi.2026.3694093,,2026,
+1,0,2,epmc,Multi-Channel Fusion Deep Wavelet Spectrum Network for Epileptic Signal Classification.,10.1109/jbhi.2025.3610433,,2026,
+2,0,3,epmc,Low-Rank Tensor Decomposition for Cross-Bispectral Analysis of EEG Data,10.64898/2025.12.21.695795,,2025,
+3,0,4,epmc,Multimodal neurocognitive assessment of internet gaming disorder using ERP and fNIRS during an oddball paradigm: A machine learning-based classification.,10.1016/j.bbr.2026.116192,,2026,
+4,0,5,epmc,A Real-Time Epilepsy Detection Method Using Embedded Zero Tree Wavelet Approach and Support Vector Machine.,10.1155/bn/5916201,PMC12404839,2025,
+5,0,6,epmc,A study of different cognitive states for meditators and non-meditators with the use of multiple classification indices derived from the PSD of EEG data and lessons learned about cognitive states and the nature of intelligence in minds and machines.,10.3389/fnsys.2025.1718733,PMC12876257,2025,
+6,0,7,epmc,Translational approach for dementia subtype classification using convolutional neural network based on EEG connectome dynamics.,10.1038/s41598-025-02018-7,PMC12089592,2025,
+7,0,8,epmc,Optimization and validation of multiscale feature selection for EEG-based recognition of drivers' negative emotions.,10.1080/15389588.2025.2591089,,2026,
+8,0,9,epmc,An EEG-based analysis of the effects of different music genres on driving stress.,10.3389/fnhum.2025.1560920,PMC11961950,2025,
+9,0,10,epmc,A study on the mitigating effect of different music types on motion sickness based on EEG analysis.,10.3389/fnhum.2025.1636109,PMC12440958,2025,
+10,0,11,epmc,An adaptive joint CCA-ICA method for ocular artifact removal and its application to emotion classification.,10.1016/j.jneumeth.2023.109841,,2023,
+11,0,12,epmc,Correlation-Filter-Based Channel and Feature Selection Framework for Hybrid EEG-fNIRS BCI Applications.,10.1109/jbhi.2023.3294586,,2024,
+12,0,13,epmc,Research on auditory and olfactory regulation methods for abnormal driver emotions based on EEG signals.,10.3389/fnhum.2025.1615346,PMC12206752,2025,
+13,0,14,epmc,Variational mode decomposition-based EEG analysis for the classification of disorders of consciousness.,10.3389/fnins.2024.1340528,PMC10876804,2024,
+14,0,15,epmc,Automated Detection of Seizure Types from the Higher-Order Moments of Maximal Overlap Wavelet Distribution.,10.3390/diagnostics13040621,PMC9955002,2023,
+15,0,16,epmc,Automated diagnosis of EEG abnormalities with different classification techniques.,10.1007/s11517-023-02843-w,,2023,
+16,0,17,epmc,EEG Microstate Features as an Automatic Recognition Model of High-Density Epileptic EEG Using Support Vector Machine.,10.3390/brainsci12121731,PMC9775561,2022,
+17,0,18,epmc,Automatic Recognition of High-Density Epileptic EEG Using Support Vector Machine and Gradient-Boosting Decision Tree.,10.3390/brainsci12091197,PMC9497056,2022,
+18,0,19,epmc,Diagnosis of Autism Spectrum Disorder by Dynamic Local Graph-Theory Indicators Based on Electroencephalogram.,10.31083/j.jin2305095,,2024,
+19,0,20,epmc,Discrimination of secondary hypsarrhythmias to Zika virus congenital syndrome and west syndrome based on joint moments and entropy measurements.,10.1038/s41598-022-11395-2,PMC9072419,2022,
+20,0,21,epmc,Epileptic Tissue Localization through Skewness-Based Functional Connectivity in the High-Frequency Band of Intracranial EEG.,10.3390/bioengineering10040461,PMC10136084,2023,
+21,0,22,epmc,Exploring EEG Characteristics to Identify Emotional Reactions under Videogame Scenarios.,10.3390/brainsci11030378,PMC8002589,2021,
+22,0,23,epmc,Probability mapping based artifact detection and removal from single-channel EEG signals for brain-computer interface applications.,10.1016/j.jneumeth.2021.109249,,2021,
+23,0,24,epmc,The Ensemble Machine Learning-Based Classification of Motor Imagery Tasks in Brain-Computer Interface.,10.1155/2021/1970769,PMC8595002,2021,
+24,0,25,epmc,Fluctuations of sensorimotor processing in migraine: a controlled longitudinal study of beta event related desynchronization.,10.1186/s10194-019-1026-8,PMC6734210,2019,
+25,0,26,epmc,A novel multi-modal machine learning based approach for automatic classification of EEG recordings in dementia.,10.1016/j.neunet.2019.12.006,,2020,
+26,0,27,epmc,EMD-Based Temporal and Spectral Features for the Classification of EEG Signals Using Supervised Learning.,10.1109/tnsre.2015.2441835,,2016,
+27,0,28,epmc,Physiological Sensors Based Emotion Recognition While Experiencing Tactile Enhanced Multimedia.,10.3390/s20144037,PMC7411620,2020,
+28,0,29,epmc,Space-time recurrences for functional connectivity evaluation and feature extraction in motor imagery brain-computer interfaces.,10.1007/s11517-019-01989-w,,2019,
+29,0,30,epmc,A Comprehensive Machine-Learning-Based Software Pipeline to Classify EEG Signals: A Case Study on PNES vs. Control Subjects.,10.3390/s20041235,PMC7071461,2020,
+30,0,31,epmc,Detection of focal electroencephalogram signals using higher-order moments in EMD-TKEO domain.,10.1049/htl.2018.5036,PMC6595538,2019,
+31,0,32,epmc,Simultaneous ocular and muscle artifact removal from EEG data by exploiting diverse statistics.,10.1016/j.compbiomed.2017.06.013,,2017,
+32,0,33,epmc,Comparative analysis of different characteristics of automatic sleep stages.,10.1016/j.cmpb.2019.04.004,,2019,
+33,0,34,epmc,Blind separation and localization of correlated P300 subcomponents from single trial recordings using extended PARAFAC2 tensor model.,10.1109/iembs.2011.6091758,,2011,
+34,0,35,epmc,Hidden discriminative features extraction for supervised high-order time series modeling.,10.1016/j.compbiomed.2016.08.018,,2016,
+35,0,36,epmc,Vowel Imagery Decoding toward Silent Speech BCI Using Extreme Learning Machine with Electroencephalogram.,10.1155/2016/2618265,PMC5206788,2016,
+36,0,37,epmc,Greater robustness of second order statistics than higher order statistics algorithms to distortions of the mixing matrix in blind source separation of human EEG: implications for single-subject and group analyses.,10.1016/j.neuroimage.2012.11.015,,2013,
+37,0,38,epmc,EEG artifact removal-state-of-the-art and guidelines.,10.1088/1741-2560/12/3/031001,,2015,
+38,0,39,epmc,Single-channel EEG sleep stage classification based on a streamlined set of statistical features in wavelet domain.,10.1007/s11517-016-1519-4,,2017,
+39,0,40,epmc,Detection of seizure and epilepsy using higher order statistics in the EMD domain.,10.1109/jbhi.2012.2237409,,2013,
+40,0,41,epmc,Classification of convulsive psychogenic non-epileptic seizures using muscle transforms obtained from accelerometry signal.,10.1109/embc.2015.7318429,,2015,
+41,0,42,epmc,Prognostic value of EEG indexes for the Glasgow outcome scale of comatose patients in the acute phase.,10.1007/s10877-013-9544-4,,2014,
+42,0,43,epmc,On the blind source separation of human electroencephalogram by approximate joint diagonalization of second order statistics.,10.1016/j.clinph.2008.09.007,,2008,
+43,0,44,epmc,Bispectrum-based feature extraction technique for devising a practical brain-computer interface.,10.1088/1741-2560/8/2/025014,,2011,
+44,0,45,epmc,Seizure recognition on epilepsy feature tensor.,10.1109/iembs.2007.4353280,,2007,
+45,0,46,epmc,A comparative study of automatic techniques for ocular artifact reduction in spontaneous EEG signals based on clinical target variables: a simulation case.,10.1016/j.compbiomed.2007.12.001,,2008,
+46,0,47,epmc,fNIRS-based brain-computer interfaces: a review.,10.3389/fnhum.2015.00003,PMC4309034,2015,
+47,0,48,epmc,Moment analysis of EEG amplitude histograms and spectral analysis: relative classification of several behavioral tasks.,10.2466/pms.1993.76.3.859,,1993,
+48,0,49,epmc,"Bicoherence of intracranial EEG in sleep, wakefulness and seizures.",10.1016/s0013-4694(97)00087-4,,1997,
+49,1,1,epmc,Weighted Blind Source Separation Can Decompose the Frequency Mismatch Response by Deviant Concatenation: An MEG Study.,10.3389/fneur.2022.762497,PMC8916481,2022,
+50,1,2,epmc,Time course of brain activity during change blindness and change awareness: performance is predicted by neural events before change onset.,10.1162/jocn.2006.18.12.2108,,2006,
+51,2,1,epmc,Identifying Common Semantics Across Modalities via Contrastive Latent Alignment,10.20944/preprints202507.0008.v1,,2025,
+52,3,1,crossref,Symmetric polynomials,10.1007/978-3-031-77434-8_2,,2025,
+53,3,2,crossref,Moment Polytopes of Projective G-Varieties and Tensor Products of Symmetric Group Representations,10.5802/jolt.281,,2002,
+54,3,3,crossref,THE SYMMETRIC GROUP AND THE FULL LINEAR GROUP,10.2307/j.ctv3hh48t.8,,None,
+55,3,4,crossref,Chapter IV. The Symmetric Group and The Full Linear Group,10.1515/9781400883905-006,,1947,
+56,3,5,crossref,Construction and classification of group invariant Butson Hadamard matrices,10.32657/10356/145710,,None,
+57,3,6,crossref,On induced permutation matrices and the symmetric group,10.1017/s0013091500008208,,1936,
+58,3,7,crossref,Permutation groups through invariant relations and invariant functions [83],10.1515/9783110863383.237,,None,
+59,3,8,crossref,Isotropic invariants of a completely symmetric third-order tensor,10.1063/1.4895466,,2014,
+60,3,9,crossref,Numerical Analysis of Dihedral Group Invariant Systems,10.1201/9781032670386-6,,2024,
+61,3,10,crossref,Complete Class Results for the Moment Matrices of Designs Over Permutation-Invariant Sets,10.1214/aos/1176324454,,1995,
+62,3,11,crossref,Direct product of matrices,10.1007/978-3-031-77576-5_1,,2025,
+63,3,12,crossref,Quantum Rotation Matrices,10.1142/9789812830807_0005,,1995,
+64,3,13,crossref,Fast computation of the centralizer of a permutation group in the symmetric group,10.1016/j.jsc.2023.102287,,2024,
+65,3,14,crossref,The permutation group of affine-invariant codes,10.1109/isit.1995.550478,,None,
+66,3,15,crossref,Orbit coherence in permutation groups,10.1515/jgt-2013-0029,,2014,
+67,3,16,crossref,High-Performance GOCE Gravity Field Recovery from Gravity Gradient Tensor Invariants and Kinematic Orbit Information,10.1007/3-540-29522-4_17,,None,
+68,3,17,crossref,On the separation of eigenvalues by the permutation group,10.2478/spma-2014-0006,,2014,
+69,3,18,crossref,"On Steinhaus Sets, Orbit Trees and Universal Properties of Various Subgroups in the Permutation Group of Natural Numbers",10.12794/metadc149691,,None,
+70,3,19,crossref,On vector invariants of the symmetric group,10.1515/dma.1996.6.2.135,,1996,
+71,3,20,crossref,Invariants of affine group schemes,10.1090/conm/088/999981,,1989,
+72,3,21,crossref,Invariant Algebraic Methods and Symmetric Analysis of Cooperative Phenomena,10.1201/9781003580850-14,,2024,
+73,3,22,crossref,Invariants of the general linear group,10.1007/978-3-211-77417-5_4,,None,
+74,3,23,crossref,Permutation groups with small orbit growth,10.1515/jgth-2018-0220,,2021,
+75,3,24,crossref,Contraction algorithms for third-order reduced density matrices: Symmetric group approach,10.1007/bf01165563,,1993,
+76,3,25,crossref,The algebra of two symmetric matrices: Proving completeness and deriving syzygies for a set of invariants of the Riemann tensor,10.1063/1.532828,,1999,
+77,3,26,crossref,Permutation Invariant Gaussian Matrix Models for Financial Correlation Matrices,10.2139/ssrn.4519418,,2023,
+78,3,27,crossref,Orbits and Invariants of Third-Order Cubic Matrices with Symmetric Fibers,10.1023/a:1020572026013,,2002,
+79,3,28,crossref,"The invariants of the nondegenerate representations of the group of the pseudo — orthogonal matrices SO(P,1)",10.1007/3-540-12291-5_12,,None,
+80,3,29,crossref,Group Theory - Lecture 3: Permutation Group,10.1007/978-3-031-77434-8,,2025,
+81,3,30,crossref,On permutation modules and decomposition numbers of the symmetric group,10.1016/j.jalgebra.2014.09.019,,2015,
+82,4,1,crossref,Unbiased weighted variance and skewness estimators for overlapping returns,10.1186/s41937-018-0023-1,,2018,
+83,4,2,crossref,Wavelet density deconvolution estimations with heteroscedastic measurement errors,10.1016/j.spl.2017.10.016,,2018,
+84,4,3,crossref,Hypothesis testing in an errors‐in‐variables model with heteroscedastic measurement errors,10.1002/sim.3343,,2008,
+85,4,4,crossref,Estimating and clustering curves in the presence of heteroscedastic errors,10.1080/10485250802348742,,2008,
+86,4,5,crossref,Almost Unbiased Ratio Cum Product Estimator for Finite Population Mean with Known Coefficient of Skewness,10.24321/2455.7021.201701,,2017,
+87,4,6,crossref,Strong consistency for heteroscedastic semiparametric errors-in-variables models with dependent errors,10.1080/03610926.2026.2759304,,2026,
+88,4,7,crossref,Analysis of fixed effects linear models under heteroscedastic errors,10.1016/s0167-7152(97)00143-0,,1998,
+89,4,8,crossref,Parametric inference of autoregressive heteroscedastic models with errors in variables,10.1016/j.spl.2017.07.011,,2017,
+90,4,9,crossref,Statistical estimation for heteroscedastic semiparametric regression model with random errors,10.1080/10485252.2020.1834553,,2020,
+91,4,10,crossref,A note on using the empirical moment generating function to estimate the variance of nonparametric trend estimates from independent time series replicates,10.1080/03610918.2018.1516291,,2018,
+92,4,11,crossref,Asymptotic properties of estimators in heteroscedastic partially linear EV models with ANA errors,10.1080/02331888.2026.2707316,,2026,
+93,4,12,crossref,Wavelet estimations for heteroscedastic super smooth errors,10.1080/03610926.2018.1465086,,2018,
+94,4,13,crossref,A Regression Technique Accounting for Heteroscedastic and Asymmetric Errors,10.2307/1400643,,1997,
+95,4,14,crossref,A jackknifed ridge estimator in the linear regression model with heteroscedastic or correlated errors,10.1016/j.spl.2008.05.039,,2008,
+96,4,15,crossref,Statistical inference for partially linear stochastic models with heteroscedastic errors,10.1016/j.csda.2013.04.004,,2013,
+97,4,16,crossref,Berry-Esseen bounds of wavelet estimator in a heteroscedastic nonparametric model with repeated measurements based on φ -mixing errors,10.1080/02331888.2026.2747655,,2026,
+98,4,17,crossref,Bootstrap estimation of biasing parameter in ridge regression with heteroscedastic errors,10.1080/03610918.2025.2571973,,2025,
+99,4,18,crossref,Detecting early or late changes in linear models with heteroscedastic errors,10.1111/sjos.12507,,2020,
+100,4,19,crossref,"Minimax A‐, c‐, and I‐optimal regression designs for models with heteroscedastic errors",10.1002/cjs.11674,,2021,
+101,4,20,crossref,Robust extrapolation designs and weights for biased regression models with heteroscedastic errors,10.2307/3316129,,1999,
+102,4,21,crossref,Asymptotic normality of variance estimator in a heteroscedastic model with dependent errors,10.1080/10485252.2011.552721,,2011,
+103,4,22,crossref,Negative moment bounds for sample autocovariance matrices of stationary processes driven by conditional heteroscedastic errors and their applications,10.1214/26-ejs2495,,2026,
+104,4,23,crossref,Asymptotic normality of wavelet estimators in heteroscedastic time varying-coefficient errors-in-variables model,10.1080/10485252.2026.2644955,,2026,
+105,4,24,crossref,Simultaneous Inference on All Linear Combinations of Means with Heteroscedastic Errors,10.1155/2011/484272,,2011,
+106,4,25,crossref,On estimation in simple linear relationships with heteroscedastic measurement errors,10.1080/03610918.2025.2593931,,2025,
+107,4,26,crossref,"Bayesian semiparametric mixture Tobit models with left censoring, skewness, and covariate measurement errors",10.1002/sim.5799,,2013,
+108,4,27,crossref,Estimating smooth distribution function in the presence of heteroscedastic measurement errors,10.1016/j.csda.2009.08.012,,2010,
+109,4,28,crossref,Influence Assessment in an Heteroscedastic Errors-in-Variables Model,10.1080/03610926.2010.543301,,2012,
+110,4,29,crossref,Optimal designs for additive mixture model with heteroscedastic errors,10.1080/03610926.2015.1129414,,2016,
+111,4,30,crossref,JACKKNIFING STOCHASTIC RESTRICTED RIDGE ESTIMATOR WITH HETEROSCEDASTIC ERRORS,10.1142/9789814417983_0004,,2013,
+112,5,1,crossref,LeaveOutKSS: Leave-Out Variance Component Estimation for Two-Way Fixed Effects Models,10.32614/cran.package.leaveoutkss,,2026,
+113,5,2,crossref,Unbiased estimator for the variance of the leave-one-out cross-validation estimator for a Bayesian normal model with fixed variance,10.1080/03610926.2021.2021240,,2022,
+114,5,3,crossref,Minimum Variance Versus Unbiased Estimator,10.4135/9781529697148,,2024,
+115,5,4,crossref,Robustness of the best linear unbiased estimator and predictor in linear regression models,10.21136/am.1990.104398,,1990,
+116,5,5,crossref,Unbiased and Minimum-Variance Unbiased Estimation of Estimable Functions for Fixed Linear Models with Arbitrary Covariance Structure,10.1214/aos/1176345467,,1981,
+117,5,6,crossref,Variance approximations for estimators of fixed and random effects in mixed linear models,10.31274/rtd-180816-5198,,None,
+118,5,7,crossref,The estimated causal effect on the variance based on the front-door criterion in Gaussian linear structural equation models: an unbiased estimator with the exact variance,10.1007/s00362-023-01401-8,,2023,
+119,5,8,crossref,Estimation of Random Effects in Mixed Models: Best Linear Unbiased Predictors,10.1002/9780470035986.ch5,,2006,
+120,5,9,crossref,Estimation of random effects in mixed models: Best Linear Unbiased Predictors (BLUPs),10.1002/9781118861769.ch5,,2014,
+121,5,10,crossref,A Best Linear Unbiased Estimator of Rβ with a Scalar Variance Matrix,10.1017/s0266466600005569,,1990,
+122,5,11,crossref,"Moments of Truth: Forecasting the Mean, Variance, and Skewness of Asset Returns",10.2139/ssrn.3385279,,2019,
+123,5,12,crossref,An unbiased estimator of the causal effect on the variance based on the back-door criterion in Gaussian linear structural equation models,10.1016/j.jmva.2023.105201,,2023,
+124,5,13,crossref,Linear Fixed Effects Models,10.4135/9781412993869.d4,,2009,
+125,5,14,crossref,Minimum Variance Unbiased ( MVU ) Estimator,10.1002/9781118445112.stat05910,,2014,
+126,5,15,crossref,Minimum Variance Unbiased ( MVU ) Estimator,10.1002/0470011815.b2a15091,,2005,
+127,5,16,crossref,Unbiased CCE estimator for Interactive Fixed Effects panels,10.1016/j.econlet.2018.11.029,,2019,
+128,5,17,crossref,A Best Linear Unbiased Estimator of Rβ with α Scalar Variance Matrix,10.1017/s0266466600010938,,1992,
+129,5,18,crossref,"Variance, Standard Deviation, Skewness, and Kurtosis. Moments",10.1016/b978-0-08-026260-4.50010-7,,1987,
+130,5,19,crossref,"On Bessel’s Correction: Unbiased Sample Variance, the “Bariance“, and a Novel Runtime-Optimized Estimator",10.32388/3gjgna.2,,2025,
+131,5,21,crossref,Figure 3—figure supplement 1. Robust linear models reliable quantify the differential interactions.,10.7554/elife.40174.015,,None,
+132,5,22,crossref,Unbiased Weighted Variance and Skewness Estimators for Overlapping Returns,10.2139/ssrn.2999673,,2017,
+133,5,23,crossref,Best Linear Unbiased Estimator (BLUE),10.4135/9781412983907.n152,,2005,
+134,5,24,crossref,"On equality of ordinary least squares estimator, best linear unbiased estimator and best linear unbiased predictor in the general linear model",10.1016/j.jspi.2008.08.015,,2009,
+135,5,25,crossref,Uncorrelated Residuals Formed from the Linear Model,10.1002/9780470377994.ch10,,2008,
+136,5,26,crossref,On unbiased estimation in variance component models,10.31274/rtd-180817-608,,None,
+137,5,27,crossref,On modified minimum variance quadratic unbiased estimation (MIVQUE) of variance components in mixed linear models,10.3233/mas-2012-0225,,2012,
+138,5,28,crossref,A bound for the Euclidean norm of the difference between the best linear unbiased estimator and a linear unbiased estimator,10.1007/s00190-002-0262-9,,2002,
+139,5,29,crossref,A Penalized Spline Estimator for Fixed Effects Panel Data Models,10.2139/ssrn.2754212,,2016,
+140,5,30,crossref,The Minimum Proportional-Variance Unbiased Linear Estimator of β and Simultaneous Confidence Intervals,10.2307/2285617,,1976,
+141,6,1,crossref,Fast estimation of higher-order moments using sign bit and reference signals,10.1109/dspws.1996.555524,,None,
+142,6,2,crossref,Blind deconvolution of non-linear random signals,10.1109/host.1993.264566,,None,
+143,6,3,crossref,Identification Using Higher-Order Moments Restrictions,10.21033/wp-2023-28,,2023,
+144,6,4,crossref,Blind linear equalization of PPM signals using third-order moments,10.1109/twc.2010.04.091025,,2010,
+145,6,5,crossref,Blind system identification using fourth order spectral analysis of complex signals,10.1109/host.1997.613513,,None,
+146,6,6,crossref,"Ambiguity function, polynomial phase signals and higher-order cyclostationarity",10.1109/host.1993.264573,,None,
+147,6,7,crossref,Hedge Funds Portfolio Selection with Higher-Order Moments: A Non-Parametric Mean-Variance-Skewness-Kurtosis Efficient Frontier,10.2139/ssrn.676904,,2005,
+148,6,8,crossref,Blind identification of non-linear quadratic systems using higher order cumulants and non-Gaussian input signals,10.1080/03081070701607367,,2008,
+149,6,9,crossref,Blind identification algorithms for co-channel systems using higher-order statistics,10.1109/acssc.1994.471491,,None,
+150,6,10,crossref,Blind Identification Of Independent Components With Higher-order Statistics,10.1109/hosa.1989.735288,,None,
+151,6,11,crossref,Volterra kernels identification using higher order moments for different input signals,10.1109/isccsp.2004.1296578,,2004,
+152,6,12,crossref,LINEAR MULTICHANNEL IDENTIFICATION METHODS BASED ON SECOND ORDER STATISTICS,10.1201/9781315214917-8,,2018,
+153,6,13,crossref,Higher Order Cumulant Maximisation using Non-linear Hebbian and Anti-Hebbian Learning for Adaptive Blind Separation of Source Signals,10.1016/b978-044482587-2/50031-8,,1996,
+154,6,14,crossref,Identification of cubic systems using higher order moments of i.i.d. signals,10.1109/78.398739,,1995,
+155,6,15,crossref,Identification of multichannel linear non-Gaussian processes using higher-order statistics,10.1109/acssc.1995.540809,,None,
+156,6,16,crossref,Blind identification of a linear-quadratic mixture: application to quadratic phase coupling estimation,10.1109/host.1993.264537,,None,
+157,6,17,crossref,Blind identification of a linear-quadratic model using higher-order statistics,10.1109/icassp.1993.319689,,1993,
+158,6,18,crossref,Robust Estimation of Skewness and Kurtosis in Distributions with Infinite Higher Moments,10.2139/ssrn.1582854,,2010,
+159,6,19,crossref,"Some results on multivariate measures of elliptical and skew-elliptical distributions: higher-order moments, skewness and kurtosis",10.3934/math.2023370,,2023,
+160,6,20,crossref,Blind System Identification,10.1007/978-1-4757-2985-6_3,,1999,
+161,6,21,crossref,On the exact recovery of higher-order moments of noisy signals,10.1109/dspws.1996.555519,,None,
+162,6,22,crossref,Matrix algebra for higher order moments,10.1016/j.laa.2005.02.040,,2005,
+163,6,23,crossref,"On Higher-Order Risk Preferences, Skewness and Diversification",10.2139/ssrn.1632063,,2010,
+164,6,24,crossref,Identification Using Higher-Order Moments Restrictions,10.2139/ssrn.4545374,,2023,
+165,6,25,crossref,Exploring lag diversity in the high-order ambiguity function for polynomial phase signals,10.1109/host.1997.613496,,None,
+166,6,26,crossref,Bounds on moments for band-limited signals,10.1109/host.1993.264580,,None,
+167,6,27,crossref,Blind Identification and Equalization of MC-CDMA Systems Using Higher Order Cumulants,10.11601/ijates.v3i1.73,,2014,
+168,6,28,crossref,Denoising Higher-Order Moments for Blind Digital Modulation Identification in Multiple-Antenna Systems,10.1109/lwc.2020.2969157,,2020,
+169,6,29,crossref,Blind deconvolution of polynomial-phase signals using the high-order ambiguity function,10.1016/0165-1684(96)00083-7,,1996,
+170,6,30,crossref,Time- and order- recursive estimation of higher order moments in a linear array,10.1109/iscas.1993.693002,,None,
+171,7,1,crossref,Eigenvalue Problem and Spectral Decomposition of Second-Order Tensors,10.1007/978-3-540-36047-6_4,,None,
+172,7,2,crossref,Tensor-Based Multi-View Spectral Clustering Via Shared Latent Space,10.2139/ssrn.4584061,,2023,
+173,7,3,crossref,Classical latent variable models,10.1201/9780203489437-9,,2004,
+174,7,4,crossref,Implicit High-Order Moment Tensor Estimation and Learning Latent Variable Models,10.1109/focs63196.2025.00064,,2025,
+175,7,5,crossref,Constrained Moment Tensors: Source Models and Case Studies,10.1007/978-3-319-77359-9_9,,2018,
+176,7,6,crossref,Eigenvalue Problem and Spectral Decomposition of Second-Order Tensors,10.1007/978-3-540-93907-8_4,,2009,
+177,7,7,crossref,Eigenvalue Problem and Spectral Decomposition of Second-Order Tensors,10.1007/978-3-642-30879-6_4,,2012,
+178,7,8,crossref,Multi-view Spectral Clustering Based on Low-rank Tensor Decomposition,10.1109/ccdc52312.2021.9602065,,2021,
+179,7,9,crossref,Tensor-based multi-view spectral clustering via shared latent space,10.1016/j.inffus.2024.102405,,2024,
+180,7,10,crossref,Chapter 4: Spectral Hypergraph Theory via Tensors,10.1137/1.9781611974751.ch4,,2017,
+181,7,11,crossref,O-Minus Decomposition for Multi-View Tensor Subspace Clustering_supp1-3293479.pdf,10.1109/tai.2023.3293479/mm1,,None,
+182,7,12,crossref,Elastic Moment Tensor,10.1007/978-0-387-71566-7_10,,None,
+183,7,13,crossref,Chapter 6: Completely Positive Tensors and Copositive Tensors,10.1137/1.9781611974751.ch6,,2017,
+184,7,14,crossref,Chapter 3: Nonnegative Tensors,10.1137/1.9781611974751.ch3,,2017,
+185,7,15,crossref,MoPaD--Moment Tensor Plotting and Decomposition: A Tool for Graphical and Numerical Analysis of Seismic Moment Tensors,10.1785/gssrl.83.3.589,,2012,
+186,7,16,crossref,Eigenvalue Problem and Spectral Decomposition of Second-Order Tensors,10.1007/978-3-031-92357-9_4,,2025,
+187,7,17,crossref,Eigenvalue Problem and Spectral Decomposition of Second-Order Tensors,10.1007/978-3-319-98806-1_4,,2018,
+188,7,18,crossref,Eigenvalue Problem and Spectral Decomposition of Second-Order Tensors,10.1007/978-3-319-16342-0_4,,2015,
+189,7,19,crossref,Chapter 2: Eigenvalues of Tensors,10.1137/1.9781611974751.ch2,,2017,
+190,7,20,crossref,Chapter 5: Positive Semidefinite Tensors,10.1137/1.9781611974751.ch5,,2017,
+191,7,21,crossref,Tensor Decompositions for Learning Latent Variable Models,10.21236/ada604494,,2012,
+192,7,22,crossref,Multi-view latent variable discriminative models for action recognition,10.1109/cvpr.2012.6247918,,2012,
+193,7,23,crossref,Protein Function Prediction Through Multi-view Multi-label Latent Tensor Reconstruction,10.21203/rs.3.rs-3981450/v1,,2024,
+194,7,25,crossref,"Hierarchically Related Nonparametric IRT Models, and Practical Data Analysis Methods",10.4324/9781410602961-9,,2014,
+195,7,26,crossref,Robust Factor Analysis: Methods and Applications,10.4324/9781410602961-15,,2014,
+196,7,27,crossref,Statistical Inference of Moment Structures,10.1016/b978-044452044-9/50014-8,,2007,
+197,7,28,crossref,Classical latent variable models for medical research,10.1177/0962280207081236,,2008,
+198,7,29,crossref,Multi-view Spectral Clustering via Tensor-SVD Decomposition,10.1109/ictai.2017.00081,,2017,
+199,7,30,crossref,Latent Variable Models,10.1017/9781108525947.016,,2019,
+200,8,1,crossref,Heterogeneous Variances in Repeated Measures,10.1002/bimj.4710370503,,1995,
+201,8,2,crossref,Repeated-Measures Bioassay with Correlated Errors and Heterogeneous Variances: A Monte Carlo Study,10.2307/2530560,,1981,
+202,8,3,crossref,The Unbiased Estimation of Heterogeneous Error Variances,10.2307/2332387,,1950,
+203,8,4,crossref,THE UNBIASED ESTIMATION OF HETEROGENEOUS ERROR VARIANCES,10.1093/biomet/37.3-4.347,,1950,
+204,8,5,crossref,The Method of Moments for 3-D Anisotropic Media With Diagonal Tensor Permittivity or Diagonal Tensor Permeability,10.1109/lawp.2026.3691826,,2026,
+205,8,6,crossref,Higher Order Moment Portfolio Optimization with L-Moments,10.2139/ssrn.4393155,,2023,
+206,8,7,crossref,Multi-path time delay estimation based on third order cross-moment,10.1109/icosp.2002.1181038,,None,
+207,8,8,crossref,HIGHER-ORDER ASYMPTOTIC EXPANSIONS OF UNBIASED ESTIMATORS AND THEIR VARIANCES ON THE ONE-PARAMETER EXPONENTIAL FAMILY MODEL,10.14357/19922264150308,,2015,
+208,8,9,crossref,Supplemental Information 7: Tensor quantization third-order exponential regression algorithm,10.7717/peerj-cs.1138/supp-7,,None,
+209,8,10,crossref,Double-Dot Product between Skew-Symmetric Third-Order Tensor and Symmetric Second-Order Tensor,10.1017/9781009043052.016,,2024,
+210,8,11,crossref,Unbiased estimators of two second-order moments of the covariance matrix,10.54647/mathematics110384,,2023,
+211,8,12,crossref,The Generalized Tensor Decomposition with Heterogeneous Tensor Product for Third-Order Tensors,10.1007/s10915-024-02637-8,,2024,
+212,8,13,crossref,Third-order tensor decomposition for search in social tagging systems,10.5353/th_b4516004,,None,
+213,8,14,crossref,Repeated Measures Analysis,10.4324/9780203809716-9,,2013,
+214,8,15,crossref,Repeated Measures Analysis,10.4324/9781410601643-5,,1999,
+215,8,16,crossref,JMH: Joint Model of Heterogeneous Repeated Measures and Survival Data,10.32614/cran.package.jmh,,2023,
+216,8,17,crossref,What repeated measures analysis of variances really tells us,10.4097/kjae.2015.68.4.340,,2015,
+217,8,18,crossref,Analysis of repeated measures under unequal variances,10.1016/j.jmva.2006.01.002,,2007,
+218,8,19,crossref,Comparing treatment variances in repeated measures bioavailability trials,10.1002/(sici)1097-0258(19990515)18:9<1133::aid-sim85>3.3.co;2-j,,1999,
+219,8,20,crossref,Comparing treatment variances in repeated measures bioavailability trials,10.1002/(sici)1097-0258(19990515)18:9<1133::aid-sim85>3.0.co;2-s,,1999,
+220,8,21,crossref,Supplemental Information 2: Main effects of moment of testing in the variables measured in the two-way repeated measures ANOVA.,10.7717/peerj.13733/supp-2,,None,
+221,8,22,crossref,Measures of Association for Cross Classifications. IV: Simplification of Asymptotic Variances,10.1007/978-1-4612-9995-0_4,,1979,
+222,8,23,crossref,ONE-FACTOR REPEATED-MEASURES DESIGNS,10.4324/9780203726631-22,,2013,
+223,8,24,crossref,Figure 1: Diagram of the third-order exponential regression algorithm with block Hankle tensor.,10.7717/peerjcs.1138/fig-1,,None,
+224,8,25,crossref,Cross-entropy based on t-SVD of third order tensor: Applications in object detection,10.1016/j.apm.2026.117318,,2027,
+225,8,26,crossref,p-moment exponential stability of second order differential equations with exponentially distributed moments of impulses,10.22541/au.159912015.50803939,,2020,
+226,8,27,crossref,On the variances of second spatial moments of a nonergodic plume in heterogeneous aquifers,10.1029/97wr01340,,1997,
+227,8,28,crossref,Higher‐order Moments and Beyond,10.1002/9781119201830.ch4,,2012,
+228,8,29,crossref,Repeated Measures Analysis,10.1201/9781439832431.ch6,,1998,
+229,8,30,crossref,Calculation of higher-order moments by higher-order tensor renormalization group,10.1016/j.cpc.2018.10.014,,2019,
+230,9,1,crossref,Novel automatic modulation classification method employing higher-order cumulants and constellation histogram in the presence of CFO,10.1109/siu.2013.6531430,,2013,
+231,9,2,crossref,Higher-order cyclic cumulants for high order modulation classification,10.1109/milcom.2003.1290087,,None,
+232,9,3,crossref,"The Lth and (L+1)th order asymptotic symbol error rate based SNR expressions as a function of modulation scheme, constellation size and diversity order in a Rayleigh fading channel",10.1109/milcom.2009.5379894,,2009,
+233,9,4,crossref,Robust modulation classification for PSK /QAM/ASK using higher-order cumulants,10.1109/icics.2007.4449591,,2007,
+234,9,5,crossref,A robust higher-order cyclic cumulants feature-based vector for QAM classification,10.1109/csndsp.2014.6923865,,2014,
+235,9,6,crossref,A Cnn Approach for Digital Modulation Signal Classification Using Constellation Diagrams at Different Snr Levels,10.2139/ssrn.5275747,,2025,
+236,9,7,crossref,Automatic modulation classification algorithm using higher-order cumulants under real-world channel conditions,10.1109/lcomm.2009.12.091711,,2009,
+237,9,8,crossref,Blind frequency-offset estimator for OFDM with general symbol constellation,10.1049/el:20080578,,2008,
+238,9,9,crossref,Blind estimation using higher-order cumulants,10.1109/iscas.1995.523879,,None,
+239,9,10,crossref,MPSK signals modulation classification using sixth-order cumulants,10.1109/cisp.2010.5648132,,2010,
+240,9,11,crossref,A Robust Blind Neural Equalizer Based on Higher-Order Cumulants,10.1007/978-3-540-36122-0_18,,None,
+241,9,12,crossref,A novel modulation classification method in cognitive radios using higher-order cumulants and denoising stacked sparse autoencoder,10.1109/apsipa.2016.7820860,,2016,
+242,9,13,crossref,Na&#x00EF;ve Bayes classification of adaptive broadband wireless modulation schemes with higher order cumulants,10.1109/icspcs.2008.4813755,,2008,
+243,9,14,crossref,Blind separation of sources using higher-order cumulants,10.1016/s0165-1684(98)00197-2,,1999,
+244,9,15,crossref,Symbol duration blind estimation of OFDM signals with low SNR,10.3724/sp.j.1087.2010.01463,,2010,
+245,9,16,crossref,Automatic Modulation Classification of MPSK signals Using High Order Cumulants,10.1109/icosp.2006.344507,,2006,
+246,9,17,crossref,A Novel Modulation Classification Method Based on High Order Cumulants,10.1109/wicom.2006.157,,2006,
+247,9,18,crossref,Speech analysis and quality enhancement using higher order cumulants.,10.22215/etd/1999-04295,,None,
+248,9,19,crossref,Multi-receiver modulation classification for non-cooperative scenarios based on higher-order cumulants,10.1007/s10470-017-1076-2,,2017,
+249,9,20,crossref,Blind equalization using higher order cumulants and neural network,10.1109/78.330378,,1994,
+250,9,21,crossref,Blind identification of volterra models using minimax optimization with higher order cumulants,10.1109/icosp.2004.1452607,,None,
+251,9,22,crossref,Idiosyncratic Risk and Higher-Order Cumulants,10.2139/ssrn.1747692,,2011,
+252,9,23,crossref,Blind Identification of Second Order Volterra Systems With Complex Random Inputs Using Higher Order Cumulants,10.1109/tsp.2009.2023372,,2009,
+253,9,24,crossref,Blind Decoding of Massive MIMO Uplink Systems Based on the Higher Order Cumulants,10.1007/s11277-018-5883-2,,2018,
+254,9,25,crossref,Automatic classification modulation based on sixth order cumulants of various structures,10.1109/telfor.2011.6143590,,2011,
+255,9,26,crossref,Convolutional neural network based SNR-modulation classification using constellation diagrams in V2V communication,10.1088/1402-4896/aec336,,2026,
+256,9,27,crossref,Multipath channel estimation algorithm for automatic modulation classification using sixth-order cumulants,10.1049/el.2010.1893,,2010,
+257,9,28,crossref,Automatic Modulation Classification of Real Signals in AWGN Channel Based on Sixth-Order Cumulants,10.13164/re.2021.0204,,2021,
+258,9,29,crossref,Automatic modulation classification based on high order cumulants and hierarchical polynomial classifiers,10.1016/j.phycom.2016.08.001,,2016,
+259,9,30,crossref,Automatic Modulation Identification of MPSK Signals Using Differential Signal and its Higher Order Cumulants,10.4028/www.scientific.net/amr.403-408.2547,,2011,
+260,10,1,crossref,An Optimized Error-Correcting Decoding Based on Cyclic Codebook,10.22541/au.173484023.37399383/v1,,2024,
+261,10,2,crossref,Research on blind identification method of error correcting code type,10.1201/9781315210445-76,,2017,
+262,10,3,crossref,error-correcting code,10.1007/springerreference_13811,,None,
+263,10,4,crossref,Research on Blind Identification Method of Error Correcting Code Type,10.1007/s11277-017-4469-8,,2017,
+264,10,5,crossref,Fault‐Tolerant Blind Identification of Initial States for Synchronous Scramblers in Error‐Correcting Code Synchronous Scrambling Systems,10.1049/cmu2.70241,,2026,
+265,10,6,crossref,Decoding the 6-error-correcting Z/sub 4/-linear Calderbank-McGuire code,10.1109/isit.2000.866744,,None,
+266,10,7,crossref,Decoding P300 evoked potentials for Brain Computer Interfaces (BCI) aimed at assisting potential end-users at home,10.35376/10324/16339,,None,
+267,10,8,crossref,Video for Constant-Time BCH Error-Correcting Code,10.1109/iscas45731.2020.9180846/video,,None,
+268,10,9,crossref,Fast spherical code decoding algorithms for the residual codebook in CELP coders,10.1109/scft.1999.781501,,None,
+269,10,10,crossref,A Single Error Correcting Code with One-Step Group Partitioned Decoding Based on Shared Majority-Vote,10.3390/electronics9050709,,2020,
+270,10,11,crossref,Decoding algorithms for quantum error correcting codes,10.15581/10171/69884,,None,
+271,10,12,crossref,Multihopping and Decoding of Error-Correcting Code for Mfsk/fh-Ssma Systems,10.1109/isssta.1992.665682,,None,
+272,10,13,crossref,Tighter decoding reliability bound for Gallager’s error-correcting code,10.1103/physreve.64.046113,,2001,
+273,10,14,crossref,Blind identification of an unknown interleaved convolutional code,10.1109/isit.2015.7282419,,2015,
+274,10,15,crossref,Blind identification of code word length for non-binary error-correcting codes in noisy transmission,10.1186/s13638-015-0294-5,,2015,
+275,10,16,crossref,Decoding Rules for Error Correcting Output Code Ensembles,10.1007/11494683_6,,2005,
+276,10,17,crossref,Turbo product code decoding for concatenated space-time error correcting codes,10.1109/pimrc.2009.5450262,,2009,
+277,10,18,crossref,Soft‐Decision Decoding,10.1002/0470847824.ch7,,2002,
+278,10,19,crossref,An Error Correcting Output Code Algorithm Based on Hierarchical Clustering for Lithology Identification,10.23919/ccc63176.2024.10661547,,2024,
+279,10,20,crossref,Soft‐Decision Decoding,10.1002/0470035706.ch7,,2006,
+280,10,21,crossref,Finite-Size Decoding Guarantees for Stabilizer Quantum Error-Correcting Codes,10.21203/rs.3.rs-8391899/v1,,2025,
+281,10,22,crossref,Periodical Burst Error Correcting Codes With Decoding Error Probability,10.47443/dml.2021.0077,,2021,
+282,10,23,crossref,A Double‐Error‐Correcting BCH Code and a Finite Field of 16 Elements,10.1002/9781118032749.ch3,,1998,
+283,10,24,crossref,Near Optimum Error Correcting Coding and Decoding: TurboCodes,10.1109/9780470546543.ch4,,2009,
+284,10,25,crossref,Soft decision and iterative decoding,10.1017/cbo9780511807077.016,,2003,
+285,10,26,crossref,Turbo Decoding of High Performance Error-Correcting Codes via Belief Propagation,10.21236/ada386835,,1998,
+286,10,27,crossref,CLASP-BCI: Risk-Calibrated Language-Aware Decoding for P300 Spellers,10.1109/icbebh71590.2026.11722346,,2026,
+287,10,28,crossref,Quantum Error-Correcting Code for Burst Error,10.1007/0-306-47114-0_36,,None,
+288,10,29,crossref,A Method for Decoding a Variable-Rate Error-Correcting Code Based on Finite-State Automata,10.1007/s10559-015-9726-9,,2015,
+289,10,30,crossref,Therapeutic Grammar Engineering: Decoding and Correcting the IDR Code to Cure Neurological Diseases,10.2139/ssrn.6582058,,2026,
+290,11,1,crossref,A modified Graham’s convex hull algorithm for finding the connected orthogonal convex hull of a finite planar point set,10.1016/j.amc.2020.125889,,2021,
+291,11,2,crossref,Symmetry axes search of 2D point set based on convex hull technology,10.3724/sp.j.1087.2010.00905,,2010,
+292,11,3,crossref,"Figure 3: Margin hyperplane, support vector, and convex hull.",10.7717/peerj.9920/fig-3,,None,
+293,11,4,crossref,An efficient algorithm for finding the minimum norm point in the convex hull of a finite point set in the plane,10.1016/0167-6377(94)90019-1,,1994,
+294,11,5,crossref,Asymptotic stabilizability of homogeneous polynomial systems of odd degree,10.1016/s0167-6911(02)00248-7,,2003,
+295,11,6,crossref,An interior-point method for minimizing convex functions on the convex hull of a point set,10.1080/02331930701421111,,2007,
+296,11,7,crossref,A Fast Convex Hull Algorithm of Planar Point Set,10.4028/www.scientific.net/amr.706-708.1852,,2013,
+297,11,8,crossref,2. The convex hull of a set. The interior of convex sets,10.1515/9783110460308-003,,2016,
+298,11,9,crossref,Table 3: Performance of SVM with polynomial (Degree 3) kernel.,10.7717/peerj-cs.717/table-3,,None,
+299,11,10,crossref,An Adapted Similarity Kernel and Generalized Convex Hull for Molecular Crystal Structure Prediction,10.1021/acs.cgd.5c01220.s001,,None,
+300,11,11,crossref,Conic Separation of Finite Sets. I: The homogeneous case,10.68381/jca21001,,2014,
+301,11,12,crossref,Improved Algorithm for Computing Convex Hull of Plane Point Set,10.1109/cise.2009.5364467,,2009,
+302,11,13,crossref,The Kernel and Bargaining Set for Convex Games,10.7249/p4642,,1971,
+303,11,14,crossref,Feedback stabilization of homogeneous polynomial systems of odd degree in the plane,10.1016/j.sysconle.2007.04.002,,2007,
+304,11,15,crossref,Conic Separation of Finite Sets. II: The Non-Homogeneous Case,10.68381/jca21044,,2014,
+305,11,16,crossref,Convex hull of a finite set of points in two dimensions,10.1016/0020-0190(78)90021-2,,1978,
+306,11,17,crossref,Maximal Antipodal Subgroups and Covering Homomorphisms with Odd Degree,10.36890/iejg.1436313,,2024,
+307,11,18,crossref,Comments on convex hull of a finite set of points in two dimensions,10.1016/0020-0190(79)90015-2,,1979,
+308,11,19,crossref,Minimization of convex functions on the convex hull of a point set,10.1007/s00186-005-0018-4,,2005,
+309,11,20,crossref,Finding the convex hull of a sorted point set in parallel,10.1016/0020-0190(87)90002-0,,1987,
+310,11,21,crossref,The 2+1-convex hull of a~finite set,10.1515/acv-2023-0077,,2024,
+311,11,22,crossref,An efficient algorith for determining the convex hull of a finite planar set,10.1016/0020-0190(72)90045-2,,1972,
+312,11,23,crossref,Collision Detection of High Density Point Set Based on Convex Hull,10.1109/csse.2008.483,,2008,
+313,11,24,crossref,A Convex Hull Algorithm for Planar Point Set Based on Privacy Protecting,10.1109/etcs.2009.626,,2009,
+314,11,25,crossref,Fast Algorithm for Convex Hull of Planer Point Set,10.12733/jics20101536,,2013,
+315,11,26,crossref,The polynomial hull of a set of finite linear measure in Cn,10.1007/bf02792540,,1986,
+316,11,27,crossref,An Efficient Convex Hull Algorithm for Planar Point Set Based on Recursive Method,10.3724/sp.j.1004.2012.01375,,2012,
+317,11,28,crossref,6. Applications in Convex Optimization,10.1137/1.9781611970791.ch6,,1994,
+318,11,29,crossref,Generalized Trajectory Planning Using Polynomial Functions of Arbitrary Odd Degree,10.3390/engproc2026150043,,2026,
+319,11,30,crossref,Comments on convex hull of a finite set of points in two dimensions,10.1016/0020-0190(79)90056-5,,1979,
+320,12,1,crossref,Skewness-Based Projection Pursuit as an Eigenvector Problem in Scale Mixtures of Skew-Normal Distributions,10.3390/sym13061056,,2021,
+321,12,2,crossref,Skewness and the linear discriminant function,10.1016/j.spl.2012.08.032,,2013,
+322,12,3,crossref,Locality Preserving Multi-Projection Vector Fisher Discriminant Analysis,10.3724/sp.j.1016.2010.00865,,2010,
+323,12,4,crossref,Large-sample properties of unsupervised estimation of the linear discriminant using projection pursuit,10.1214/21-ejs1956,,2021,
+324,12,5,crossref,Continuous Mixtures with Skewness and Heavy Tails,10.1201/9780429055911-10,,2019,
+325,12,6,crossref,Skewness-based projection pursuit: A computational approach,10.1016/j.csda.2017.11.001,,2018,
+326,12,7,crossref,Skewness-Kurtosis Model-Based Projection Pursuit with Application to Summarizing Gene Expression Data,10.3390/math9090954,,2021,
+327,12,8,crossref,"Skewness Projection Pursuit: Past, Present and Future",10.1080/15366367.2026.2685570,,2026,
+328,12,9,crossref,CONSISTENT ESTIMATION OF DISCRIMINANT SPACE IN MIXTURE MODEL BY USING PROJECTION PURSUIT,10.1515/9783112313480-052,,1999,
+329,12,10,crossref,Consistent estimation of discriminant space in mixture model by using projection pursuit,10.1515/9783112314081-052,,1999,
+330,12,11,crossref,Unsupervised feature extraction based on kernel discriminant projection analysis for face recognition,10.1109/anthology.2013.6785009,,2013,
+331,12,12,crossref,Optimal Uncorrelated Unsupervised Discriminant Projection,10.4028/www.scientific.net/amm.701-702.54,,2014,
+332,12,13,crossref,Skewness and kurtosis projection pursuit for the multivariate extended skew-normal and skew-Student distributions,10.1016/j.jmva.2025.105533,,2026,
+333,12,14,crossref,Projection pursuit discriminant analysis,10.1016/0167-9473(94)00035-h,,1995,
+334,12,15,crossref,Study on Discriminant Matrices of Commonly-used Fisher Discriminant Functions,10.3724/sp.j.1004.2010.01361,,2010,
+335,12,16,crossref,Fisher Discriminant Analysis (Linear Discriminant Analysis),10.1002/9780471650126.dob0238.pub2,,2004,
+336,12,17,crossref,Robust discriminant analysis using multi-directional projection pursuit,10.1016/j.patrec.2020.09.013,,2020,
+337,12,18,crossref,Two-Dimensional Orthogonal Unsupervised Discriminant Projection,10.4028/www.scientific.net/amr.542-543.1343,,2012,
+338,12,19,crossref,Probabilistic Fisher discriminant analysis: A robust and flexible alternative to Fisher discriminant analysis,10.1016/j.neucom.2011.11.027,,2012,
+339,12,20,crossref,Unsupervised dictionary learning with Fisher discriminant for clustering,10.1016/j.neucom.2016.01.076,,2016,
+340,12,21,crossref,Unsupervised Discriminant Projection Analysis for Feature Extr,10.1109/icpr.2006.1143,,2006,
+341,12,22,crossref,Aircraft classification method based on the kurtosis – skewness feature and wavelet decomposition and linear discriminant analysis,10.1049/joe.2019.0679,,2019,
+342,12,23,crossref,From Projection Pursuit and CART to Adaptive Discriminant Analysis?,10.1109/tnn.2005.844900,,2005,
+343,12,24,crossref,A New Local Discriminant Projection Method,10.3724/sp.j.1016.2011.02243,,2011,
+344,12,25,crossref,Table 1: Fisher discriminant ratio for each input variable.,10.7717/peerj-cs.3367/table-1,,None,
+345,12,26,crossref,New Theory of Discriminant Analysis,10.1007/978-981-10-2164-0_1,,2016,
+346,12,27,crossref,Skewness and Co-Skewness in Bond Returns,10.2139/ssrn.1929245,,2011,
+347,12,28,crossref,Robust Linear Discriminant Analysis and the Projection Pursuit Approach,10.1007/978-3-642-57338-5_28,,2003,
+348,12,29,crossref,Projection-optimal tensor local fisher discriminant analysis for image feature extraction,10.1109/icip.2013.6738587,,2013,
+349,12,30,crossref,Data projections by skewness maximization under scale mixtures of skew-normal vectors,10.1007/s11634-020-00388-6,,2020,
+350,13,1,crossref,Transfer Learning for P300 Speller: An Alignment Approach for Cross-Subject P300 Data,10.1109/southeastcon52093.2024.10500162,,2024,
+351,13,2,crossref,Alphabet matrix layout in P300 speller may alter its performance,10.1109/bmeicon.2012.6172025,,2012,
+352,13,3,crossref,"Review for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v1/review1,,2020,
+353,13,4,crossref,"Review for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v2/review1,,2020,
+354,13,5,crossref,Constrained matrix factorization for semi-weakly learning with label proportions,10.1016/j.patcog.2019.01.016,,2019,
+355,13,6,crossref,"Review for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v1/review2,,2020,
+356,13,7,crossref,Learning from label proportions in brain-computer interfaces: Online unsupervised learning with guarantees,10.1371/journal.pone.0175856,,2017,
+357,13,8,crossref,"Decision letter for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v2/decision1,,2020,
+358,13,9,crossref,Mitigating Subgroup Disparities in Multi-Label Speech Emotion Recognition: A Pseudo-Labeling and Unsupervised Learning Approach,10.21437/interspeech.2025-662,,2025,
+359,13,10,crossref,Hierarchical Active Learning with Label Proportions on Data Regions_supp1-3419588.pdf,10.1109/tkde.2024.3419588/mm1,,None,
+360,13,11,crossref,Coadaptation cerveau machine pour une interaction optimale : application au P300-Speller,10.70675/fbba5655z6100z49cfzbfa4zfb1483c82ea6,,None,
+361,13,12,crossref,"Decision letter for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v1/decision1,,2020,
+362,13,13,crossref,Unsupervised learning in a BCI chess application using label proportions and expectation-maximization,10.1080/2326263x.2020.1741072,,2020,
+363,13,14,crossref,P300 Speller Based ALS Detection Using Daubechies Wavelet Transform in Electroencephalograph,10.1109/ecace.2019.8679148,,2019,
+364,13,15,crossref,Learning from Label Proportions by Learning with Label Noise,10.52202/068431-1952,,2022,
+365,13,16,crossref,Rapid Communication with a “P300” Matrix Speller Using Electrocorticographic Signals (ECoG),10.3389/fnins.2011.00005,,2011,
+366,13,17,crossref,Multiple kernel learning based on three discriminant features for a P300 speller BCI,10.1016/j.neucom.2016.09.053,,2017,
+367,13,18,crossref,Lightweight Learning From Label Proportions On Satellite Imagery,10.36227/techrxiv.23552727,,2023,
+368,13,19,crossref,A Bootstrapping Method for Improving the Classification Performance in the P300 Speller,10.17488/rmib.41.1.3,,None,
+369,13,20,crossref,The P300 ‘face’ speller is resistant to cognitive decline in ALS,10.1080/2326263x.2017.1338013,,2017,
+370,13,21,crossref,Non-negative Matrix Factorization Based Learning from Label Proportions for Vehicle Loan Default Detection,10.1016/j.procs.2019.12.063,,2019,
+371,13,22,crossref,Lightweight Learning From Label Proportions On Satellite Imagery,10.36227/techrxiv.23552727.v1,,2023,
+372,13,23,crossref,Blind Image Denoising using Supervised and Unsupervised Learning,10.33915/etd.7577,,None,
+373,13,24,crossref,An online semi-supervised P300 speller based on extreme learning machine,10.1016/j.neucom.2016.12.098,,2017,
+374,13,25,crossref,Postprocessing of P300 Speller Output with a Large Language Model,10.64898/2026.06.24.734268,,2026,
+375,13,26,crossref,P300-Based Speller Brain-Computer Interface,10.5772/7483,,2009,
+376,13,27,crossref,LABEL PROPAGATION FOR LEARNING WITH LABEL PROPORTIONS,10.1109/mlsp.2018.8517083,,2018,
+377,13,28,crossref,Atcrn:Attention-Guided Temporal Convolutional Remix Network for P300 Speller,10.2139/ssrn.5380012,,2025,
+378,13,29,crossref,Blind index coding over wireless channels: the value of repetition coding,10.1109/icc.2015.7248630,,2015,
+379,13,30,crossref,Impact of Mental Fatigue during Repetitive Exercises of a Visual P300 Speller,10.5220/0008870901560163,,2020,
+380,14,1,crossref,"Robust Low-Rank Tensor Completion Based on Tensor Ring Rank via $\ell _{p,\epsilon }$-Norm",10.1109/tsp.2021.3085116,,2021,
+381,14,2,crossref,Robust low tubal rank tensor completion via factor tensor norm minimization,10.1016/j.patcog.2022.109169,,2023,
+382,14,3,crossref,Robust low-rank tensor completion via transformed tensor nuclear norm with total variation regularization,10.1016/j.neucom.2020.12.110,,2021,
+383,14,4,crossref,Robust Low-Rank Tensor Minimization via a New Tensor Spectral $k$ -Support Norm,10.1109/tip.2019.2946445,,2020,
+384,14,5,crossref,Robust Tensor Completion via Gradient Tensor Nuclear - Norm for Traffic Data Recovery_supp1-3659755.pdf,10.1109/tits.2026.3659755/mm1,,None,
+385,14,6,crossref,Hyperspectral Image Denoising Using Global Weighted Tensor Norm Minimum and Nonlocal Low-Rank Approximation,10.3390/rs11192281,,2019,
+386,14,7,crossref,Robust low-rank tensor approximations using group sparsity,10.70675/a0c07f11zad1cz4c70za5d4z91bb8694c12c,,None,
+387,14,8,crossref,Robust penalized rank-one tensor approximation,10.1007/s00180-026-01815-6,,2026,
+388,14,9,crossref,Low-Rank Tensor Estimation via Generalized Norm/Quasi-Norm Difference Regularization,10.1109/bigcom.2018.00030,,2018,
+389,14,10,crossref,Correction to “Low‐Rank Tensor Completion via Tensor Joint Rank With Logarithmic Composite Norm”,10.1002/nla.70015,,2025,
+390,14,11,crossref,A cross fourth order moment minimum norm method for chirp time delay estimation,10.1109/icma.2009.5246690,,2009,
+391,14,12,crossref,Robust Estimation of One Real Parameter When Nuisance Parameters are Present,10.1007/978-94-009-7013-7_7,,1983,
+392,14,13,crossref,Some results concerning rank-one truncated steepest descent directions in tensor spaces,10.1109/sampta.2015.7148924,,2015,
+393,14,14,crossref,Robust rank-one matrix completion with rank estimation,10.1016/j.patcog.2023.109637,,2023,
+394,14,15,crossref,SURE Based Truncated Tensor Nuclear Norm Regularization for Low Rank Tensor Completion,10.23919/eusipco47968.2020.9287726,,2021,
+395,14,16,crossref,Low‐Rank Tensor Completion via Tensor Joint Rank With Logarithmic Composite Norm,10.1002/nla.70011,,2025,
+396,14,17,crossref,Subspace screening rule for low-rank tensor completion with tensor nuclear norm,10.1016/j.neucom.2025.129474,,2025,
+397,14,18,crossref,Tensor p-shrinkage nuclear norm for low-rank tensor completion,10.1016/j.neucom.2020.01.009,,2020,
+398,14,19,crossref,Figure 2: A example of a rank-one tensor.,10.7717/peerj-cs.1851/fig-2,,None,
+399,14,20,crossref,High-Order Robust Tensor Completion by Learnable Tensor Nuclear Norm and Tensor Dictionary Learning,10.2139/ssrn.7656179,,2026,
+400,14,21,crossref,The minimum-norm least-squares solution of a linear system and symmetric rank-one updates,10.13001/1081-3810.1451,,2011,
+401,14,22,crossref,Tensor Rank Estimation and Completion via CP-based Nuclear Norm,10.1145/3132847.3132945,,2017,
+402,14,23,crossref,Multi-rank Scaled Subgradient Descent for Robust Tensor Sensing_supp1-3731909.pdf,10.1109/lsp.2026.3731909/mm1,,None,
+403,14,24,crossref,Minimum-norm cortical source estimation in layered head models is robust against skull conductivity error,10.1016/j.neuroimage.2013.04.086,,2013,
+404,14,25,crossref,Robust principal component analysis based on tensor train rank and Schatten p-norm,10.1007/s00371-022-02699-5,,2022,
+405,14,26,crossref,Adaptive Rank Estimation Based Tensor Factorization Algorithm for Low-Rank Tensor Completion,10.23919/chicc.2019.8865482,,2019,
+406,14,27,crossref,Robust Tensor Completion Via Spatial-Spectral Constrained Deep Low-Rank Tensor Factorization for Hyperspectral Image Recovery_supp1-3521382.pdf,10.1109/lsp.2024.3521382/mm2,,None,
+407,14,28,crossref,Robust Tensor Completion Via Spatial-Spectral Constrained Deep Low-Rank Tensor Factorization for Hyperspectral Image Recovery_supp2-3521382.pdf,10.1109/lsp.2024.3521382/mm1,,None,
+408,14,29,crossref,"Fast decomposition, rank estimation and performance bounds for tensor modeling",10.70675/78c1971bz6009z491ez8359zd2008aefeba0,,None,
+409,14,30,crossref,Tensor-based methods for multidimensional data : learning and rank estimation,10.70675/5ed9e0b3z1081z4ab2zab1dz590ab9fd8128,,None,
+410,15,1,arxiv,Nonlinear Multiview Analysis: Identifiability and Neural Network-assisted Implementation,10.1109/tsp.2020.2986351,,2019,1909.09177v2
+411,15,2,arxiv,Understanding Latent Correlation-Based Multiview Learning and Self-Supervision: An Identifiability Perspective,,,2021,2106.07115v3
+412,15,3,arxiv,Integrating Multi-view Analysis: Multi-view Mixture-of-Expert for Textual Personality Detection,,,2024,2408.08551v1
+413,15,4,arxiv,Bayesian outcome-guided multi-view mixture models with applications in molecular precision medicine,,,2023,2303.00318v1
+414,15,5,arxiv,Provable Subspace Identification of Nonlinear Multi-view CCA,,,2026,2602.23785v2
+415,15,6,arxiv,Characterization of Hemodynamic Signal by Learning Multi-View Relationships,,,2017,1709.05602v2
+416,15,7,arxiv,Multi-View Causal Representation Learning with Partial Observability,,,2023,2311.04056v2
+417,15,8,arxiv,Mixture of multilayer stochastic block models for multiview clustering,,,2024,2401.04682v1
+418,15,9,arxiv,Identifying Dependent Components from Multi-domain Linear Mixtures,,,2026,2610.28330v1
+419,15,10,arxiv,Analyzing Tensor Power Method Dynamics in Overcomplete Regime,,,2014,1411.1488v2
+420,15,11,arxiv,Robust Multi-view Co-expression Network Inference,,,2024,2409.19991v1
+421,15,12,arxiv,Multi-View Independent Component Analysis with Shared and Individual Sources,,,2022,2210.02083v2
+422,15,13,arxiv,KRAFTY: Khatri-Rao Framework for Joint Cluster Recovery,,,2026,2603.04608v1
+423,15,14,arxiv,Towards One-for-All Anomaly Detection for Tabular Data,,,2026,2603.14407v2
+424,15,15,arxiv,Supervised Integrative Biclustering with applications to Alzheimer's Disease,,,2025,2505.04830v1
+425,15,16,arxiv,Dynamic Point Maps: A Versatile Representation for Dynamic 3D Reconstruction,,,2025,2503.16318v1
+426,15,17,arxiv,What VGGT Knows About Overlap: Probing Geometric Foundation Models for Co-Visibility,,,2026,2607.09503v1
+427,15,18,arxiv,NormLift: From Lifted Features To Semantic Reliability In 3D Gaussian Splatting,,,2026,2609.18898v2
+428,16,1,arxiv,Deep Neural-network Prior for Orbit Recovery from Method of Moments,10.1016/j.cam.2024.115782,,2023,2304.14604v2
+429,16,2,arxiv,Invariant theory for quantum Weyl algebras under finite group action,,,2015,1501.07881v1
+430,16,3,arxiv,Algorithms from Invariants: Smoothed Analysis of Orbit Recovery over $SO(3)$,,,2021,2106.02680v3
+431,16,4,arxiv,Provable orbit recovery over SO(3) from the non-uniform second moment,,,2026,2602.20590v1
+432,16,5,arxiv,Orbit recovery under the rigid motions group,,,2025,2512.07405v1
+433,16,6,arxiv,Beyond Frequency Marching: Orbit Recovery in Dihedral and Projected Multireference Alignment,,,2026,2606.11701v1
+434,16,7,arxiv,Maximal Moments and Uniform Modulus of Continuity for Stable Random Fields,,,2017,1709.07135v3
+435,16,8,arxiv,Invariant theory and scaling algorithms for maximum likelihood estimation,10.1137/20m1328932,,2020,2003.13662v4
+436,16,9,arxiv,Estimation in the group action channel,,,2018,1801.04366v1
+437,16,10,arxiv,Stability conditions in geometric invariant theory,,,2022,2207.04766v3
+438,16,11,arxiv,"J-holomorphic curves, moment maps, and invariants of Hamiltonian group actions",,,1999,math/9909122v1
+439,16,12,arxiv,Geometric Invariant Theory based on Weil Divisors,,,2003,math/0301204v2
+440,16,13,arxiv,Equivariant and invariant theory of nets of conics,,,2011,1110.5061v2
+441,16,14,arxiv,A quantum analogue of the first fundamental theorem of invariant theory,10.1007/s00220-010-1143-3,,2009,0908.1425v1
+442,16,15,arxiv,Machine learning and invariant theory,10.1090/noti2760,,2022,2209.14991v3
+443,16,16,arxiv,Constructing quotients of algebraic varieties by linear algebraic group actions,,,2015,1512.02997v2
+444,16,17,arxiv,Group Actions in Deformation Quantisation,,,2019,1904.12930v1
+445,16,18,arxiv,Invariant Theory of Finite Group Actions on Down-Up Algebras,,,2013,1308.0579v1
+446,16,19,arxiv,Strict Quantization for Compact Pseudo-Kähler Manifolds and Group Actions,10.3842/sigma.2025.048,,2024,2410.03322v2
+447,16,20,arxiv,Moduli spaces and geometric invariant theory: old and new perspectives,,,2023,2302.14499v1
+448,16,21,arxiv,A group action principle for Nambu dynamics of spin degrees of freedom,10.1007/978-981-13-2179-5_32,,2018,1801.03405v1
+449,16,22,arxiv,On the realizability of group actions,,,2015,1511.06322v1
+450,16,23,arxiv,Group actions on central simple algebras: a geometric approach,10.1016/j.jalgebra.2005.09.022,,2004,math/0408420v2
+451,16,24,arxiv,Towards non-reductive geometric invariant theory,,,2007,math/0703131v1
+452,16,25,arxiv,Variation of Geometric Invariant Theory Quotients,,,1994,alg-geom/9402008v4
+453,16,26,arxiv,Do absolutely irreducible group actions have odd dimensional fixed point spaces?,,,2010,1011.3986v1
+454,16,27,arxiv,"Skew Invariant Theory of Symplectic Groups, Pluri-Hodge Groups and 3-Manifold Invariants",,,2008,0810.0195v1
+455,16,28,arxiv,The generalized method of moments is (almost) statistically efficient in low-SNR Gaussian latent-variable models,,,2026,2605.30095v2
+456,16,29,arxiv,The symplectic vortex equations and invariants of Hamiltonian group actions,,,2001,math/0111176v2
+457,16,30,arxiv,On Generalized Moment Maps for Symplectic Compact Group Actions,,,2003,math/0304487v1
+458,16,31,arxiv,Free group actions on varieties and the category of modular Galois Extensions for finite p-groups,,,2014,1403.6037v1
+459,16,32,arxiv,Filtered moment graph sheaves,,,2015,1508.05579v1
+460,16,33,arxiv,Weak Moment Maps in Multisymplectic Geometry,,,2018,1807.01641v1
+461,16,34,arxiv,Assignments and Abstract Moment Maps,,,1999,math/9904117v3
+462,16,35,arxiv,"Symplectic Geometries on $T^*\widetilde{G}$, Hamiltonian Group Actions and Integrable Systems",10.1016/0393-0440(94)00027-2,,1992,hep-th/9210095v2
+463,16,36,arxiv,Equivariant Morse theory for the norm-square of a moment map on a variety,,,2017,1702.05223v2
+464,16,37,arxiv,Hypertoric manifolds and hyperKähler moment maps,,,2016,1607.04078v1
+465,16,38,arxiv,Homotopy moment maps,,,2013,1304.2051v3
+466,16,39,arxiv,"Statistical Geometry of Group Actions: Symmetry, Transport, Estimation",,,2026,2611.10111v1
+467,16,40,arxiv,Manin pairs and moment maps,,,1999,math/9909176v1
+468,16,41,arxiv,Duistermaat-Heckman distributions for group valued moment maps,,,1999,math/9903087v2
+469,16,42,arxiv,Estimation under group actions: recovering orbits from invariants,10.1016/j.acha.2023.06.001,,2017,1712.10163v4
+470,16,43,arxiv,Degenerate flag varieties: moment graphs and Schröder numbers,10.1007/s10801-012-0397-6,,2012,1206.4178v1
+471,16,44,arxiv,Dihedral multi-reference alignment,,,2021,2107.05262v2
+472,16,45,arxiv,Local moment maps and the splitting of classical multiplets,,,1999,math-ph/9903015v2
+473,16,46,arxiv,Invariant theory of a special group action on irreducible polynomials over finite fields,,,2017,1708.06862v2
+474,16,47,arxiv,On the homotopy decomposition for the quotient of a moment-angle complex and its applications,,,2022,2202.13899v2
+475,16,48,arxiv,A transversality theorem for semi-algebraic sets with application to signal recovery from the second moment and cryo-EM,,,2024,2405.04354v3
+476,16,49,arxiv,Orbit recovery for band-limited functions,,,2023,2306.00155v2
+477,16,50,arxiv,Quantization of Fayet-Iliopoulos Parameters in Supergravity,10.1103/physrevd.83.085010,,2010,1008.0419v2
+478,16,51,arxiv,Matrix Nonlinear Schrödinger Equations and Moment Maps into Loop Algebras${}^†$,10.1063/1.529815,,1992,hep-th/9210071v1
+479,16,52,arxiv,"Dirac geometry, quasi-Poisson actions and D/G-valued moment maps",,,2007,0710.0639v2
+480,16,53,arxiv,Kesten-McKay law for the Markoff surface mod p,,,2018,1811.00113v1
+481,16,54,arxiv,The reflection invariant bispectrum: signal recovery in the dihedral model,,,2024,2408.09599v4
+482,16,55,arxiv,Mutations of noncommutative crepant resolutions in geometric invariant theory,,,2023,2310.11057v2
+483,17,1,arxiv,Unsupervised linear discrimination using skewness,10.1016/j.jmva.2025.105524,,2025,2508.02412v1
+484,17,3,arxiv,Locating and Mitigating Gradient Conflicts in Point Cloud Domain Adaptation via Saliency Map Skewness,,,2025,2504.15796v1
+485,17,4,arxiv,Parsimonious Skew Mixture Models for Model-Based Clustering and Classification,10.1016/j.csda.2013.07.008,,2013,1302.2373v1
+486,17,5,arxiv,RECAL: Reuse of Established CNN classifer Apropos unsupervised Learning paradigm,,,2019,1906.06480v1
+487,17,6,arxiv,Unsupervised Learning via Mixtures of Skewed Distributions with Hypercube Contours,10.1016/j.patrec.2015.02.011,,2014,1403.2285v5
+488,17,7,arxiv,UDA: Unsupervised Debiasing Alignment for Pair-wise LLM-as-a-Judge,,,2025,2508.09724v2
+489,17,8,arxiv,Unsupervised User Stance Detection on Twitter,,,2019,1904.02000v3
+490,17,9,arxiv,Unsupervised Statistical Feature-Guided Diffusion Model for Sensor-based Human Activity Recognition,,,2023,2306.05285v2
+491,17,10,arxiv,A multivariate unsupervised lognormal-GPD mixture for dependent losses,,,2026,2611.02148v1
+492,17,11,arxiv,Modeling and estimating skewed and heavy-tailed populations via unsupervised mixture models,10.1007/s11634-026-00703-7.,,2025,2505.22507v2
+493,17,12,arxiv,FedHUG: Federated Heterogeneous Unsupervised Generalization for Remote Physiological Measurements,,,2025,2510.12132v3
+494,17,13,arxiv,ECAP: Extensive Cut-and-Paste Augmentation for Unsupervised Domain Adaptive Semantic Segmentation,10.1109/icip51287.2024.10647390,,2024,2403.03854v1
+495,17,14,arxiv,An Unsupervised Approach to Detect Spam Campaigns that Use Botnets on Twitter,,,2018,1804.05232v1
+496,17,15,arxiv,A Latent Space Correlation-Aware Autoencoder for Anomaly Detection in Skewed Data,,,2023,2301.00462v3
+497,17,16,arxiv,Sparse semiparametric discriminant analysis for high-dimensional zero-inflated data,,,2022,2208.03734v1
+498,17,17,arxiv,Statistical methods applied to composition studies of ultrahigh energy cosmic rays,10.1016/j.astropartphys.2007.07.003,,2007,astro-ph/0703582v1
+499,17,18,arxiv,Nonparametric Mean and Variance Adaptive Classification Rule for High-Dimensional Data with Heteroscedastic Variances,,,2024,2401.08975v1
+500,17,19,arxiv,The Deleuzian Representation Hypothesis,,,2025,2512.19734v1
+501,17,20,arxiv,AI Giving Back to Statistics? Discovery of the Coordinate System of Univariate Distributions by Beta Variational Autoencoder,,,2020,2004.02687v1
+502,17,21,arxiv,Out-of-distribution multi-view auto-encoders for prostate cancer lesion detection,,,2023,2308.06481v1
+503,17,22,arxiv,Geometric Analysis of Self-Supervised Vision Representations for Semantic Image Retrieval,10.1109/clei71791.2026.11808766,,2026,2604.24469v1
+504,17,23,arxiv,A Bayesian Nonparametric model for textural pattern heterogeneity,,,2020,2011.05548v1
+505,17,24,arxiv,SOMtime the World Ain$'$t Fair: Violating Fairness Using Self-Organizing Maps,,,2026,2602.18201v2
+506,17,25,arxiv,Discriminant Analysis in stationary time series based on robust cepstral coefficients,,,2024,2408.11012v1
+507,17,26,arxiv,Revisiting Lexicon Evaluation in Unsupervised Word Discovery,,,2026,2606.06183v2
+508,17,27,arxiv,Dual-Tree Wavelet Scattering Network with Parametric Log Transformation for Object Classification,,,2017,1702.03267v1
+509,17,28,arxiv,HYPA: Efficient Detection of Path Anomalies in Time Series Data on Networks,10.1137/1.9781611976236.52,,2019,1905.10580v2
+510,17,29,arxiv,Fairness-aware Anomaly Detection via Fair Projection,,,2025,2505.11132v1
+511,17,30,arxiv,Constraining Variational Inference with Geometric Jensen-Shannon Divergence,,,2020,2006.10599v3
+512,17,31,arxiv,Inductive Geometric Matrix Midranges,10.1016/j.ifacol.2021.06.120,,2020,2006.01508v3
+513,17,32,arxiv,Band selection with Higher Order Multivariate Cumulants for small target detection in hyperspectral images,,,2018,1808.03513v1
+514,17,33,arxiv,Enhancing Fairness in Unsupervised Graph Anomaly Detection through Disentanglement,,,2024,2406.00987v2
+515,17,34,arxiv,Unbiased Image Synthesis via Manifold Guidance in Diffusion Models,,,2023,2307.08199v3
+516,17,35,arxiv,RepBin: Constraint-based Graph Representation Learning for Metagenomic Binning,,,2021,2112.11696v1
+517,17,36,arxiv,Plane-extraction from depth-data using a Gaussian mixture regression model,10.1016/j.patrec.2018.03.024,,2017,1710.01925v4
+518,17,37,arxiv,pFedBBN: A Personalized Federated Test-Time Adaptation with Balanced Batch Normalization for Class-Imbalanced Data,,,2025,2511.18066v1
+519,17,38,arxiv,Unsupervised Identification and Removal of Spurious Correlations During Fine-Tuning,,,2026,2605.27676v2
+520,17,39,arxiv,DI2: prior-free and multi-item discretization ofbiomedical data and its applications,,,2021,2103.04356v1
+521,17,40,arxiv,Recurrences reveal shared causal drivers of complex time series,,,2023,2301.13516v3
+522,17,41,arxiv,Data Pruning in Generative Diffusion Models,,,2024,2411.12523v3
+523,17,42,arxiv,Inferring response times of perceptual decisions with Poisson variational autoencoders,,,2025,2511.11480v2
+524,17,43,arxiv,Sensitivity Limits and Operational Threshold Calibration for DINOv2-based Gravitational-Wave Glitch Characterization: A Strain-Domain Mock Data Challenge on LIGO O4a,,,2026,2606.06237v1
+525,17,44,arxiv,From Image- to Pixel-level: Label-efficient Hyperspectral Image Reconstruction,,,2025,2503.06852v1
+526,17,45,arxiv,RAFT: Reward rAnked FineTuning for Generative Foundation Model Alignment,,,2023,2304.06767v4
+527,17,46,arxiv,Rectifying Geometric Misalignment: Online Source-Free Adaptation for Class-Imbalanced EEG,,,2026,2608.05315v1
+528,17,47,arxiv,"Evolving Machine Learning in Non-Stationary Environments: A Unified Survey of Drift, Forgetting, and Adaptation",,,2025,2505.17902v3
+529,17,48,arxiv,Learning Multimodal Behaviors from Scratch with Diffusion Policy Gradient,,,2024,2406.00681v1
+530,17,49,arxiv,Entropy Minimization without Model Collapse: Mitigating Prediction Bias in Medical Imaging,,,2026,2606.02339v2
+531,17,50,arxiv,Doing More with Less: Overcoming Data Scarcity for POI Recommendation via Cross-Region Transfer,10.1145/3511711,,2022,2201.06095v1
+532,17,51,arxiv,Mirage: Model-Agnostic Graph Distillation for Graph Classification,,,2023,2310.09486v4
+533,17,52,arxiv,Domain Adaptive Video Semantic Segmentation via Cross-Domain Moving Object Mixing,,,2022,2211.02307v2
+534,17,53,arxiv,Physics-informed spectral approximation of Koopman operators,,,2024,2408.05663v4
+535,17,54,arxiv,One VLM to Keep it Learning: Generation and Balancing for Data-free Continual Visual Question Answering,,,2024,2411.02210v2
+536,17,55,arxiv,Fair Federated Data Clustering through Personalization: Bridging the Gap between Diverse Data Distributions,,,2024,2407.04302v2
+537,18,1,arxiv,Moment Estimation for Nonparametric Mixture Models Through Implicit Tensor Decomposition,,,2022,2210.14386v3
+538,18,2,arxiv,Diagonally-Weighted Generalized Method of Moments Estimation for Gaussian Mixture Modeling,,,2025,2507.20459v2
+539,18,3,arxiv,Tensor Moments of Gaussian Mixture Models: Theory and Applications,,,2022,2202.06930v2
+540,18,4,arxiv,Optimal estimation of high-dimensional location Gaussian mixtures,,,2020,2002.05818v2
+541,18,5,arxiv,Implicit High-Order Moment Tensor Estimation and Learning Latent Variable Models,,,2024,2411.15669v2
+542,18,6,arxiv,Random tensor theory: extending random matrix theory to random product states,10.1007/s00220-011-1411-x,,2009,0910.0472v2
+543,18,7,arxiv,Breaking the gridlock in Mixture-of-Experts: Consistent and Efficient Algorithms,,,2018,1802.07417v3
+544,18,8,arxiv,Guaranteed Scalable Learning of Latent Tree Models,,,2014,1406.4566v4

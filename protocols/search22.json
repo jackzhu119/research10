@@ -1,0 +1,113 @@
+{
+ "date_utc": "2026-12-26",
+ "purpose": "Targeted prior-art check. No inference of absence or priority.",
+ "limits": {
+  "epmc": 100,
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "counts": [
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(EEG OR P300 OR \"ERP speller\") AND TITLE_ABS:(\"third-order\" OR \"third order\" OR \"skewness\" OR \"sign ambiguity\" OR \"higher-order statistics\" OR \"third moment\") AND TITLE_ABS:(\"classification\" OR \"unsupervised\" OR \"orientation\" OR \"blind\")",
+   "n": 49
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(P300 OR \"event-related potential\") AND TITLE_ABS:(\"unsupervised\" OR \"calibration-free\" OR \"blind\") AND TITLE_ABS:(\"codebook\" OR \"code word\" OR \"target distribution\" OR \"stimulus sequence\" OR \"permutation\")",
+   "n": 2
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"independent views\" OR \"multi-view\" OR \"multiview\") AND TITLE_ABS:(\"identifiability\" OR \"moments\") AND TITLE_ABS:(\"mixture model\" OR \"label noise\" OR \"weak supervision\")",
+   "n": 1
+  },
+  {
+   "service": "crossref",
+   "query": "third moment permutation matrices invariant tensor orbit recovery group invariants symmetric group identification",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "debias skewness heteroscedastic errors unbiased third central moment independent replicates k statistics U statistics",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "linear models unbiased estimator third moments fixed effects variance residuals skewness KSS leave out",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "permutation linear assignment higher order moments sign ambiguity skewness hidden signals blind identification",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "classical tensor decomposition latent variable models multi-view mixtures spectral methods grouped samples moment tensors",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "cross-fitted moments centered heterogeneous variances diagonal deletion third order unbiased moment tensor repeated measures",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unsupervised symbol synchronisation modulation classification blind SNR estimator known constellation sign ambiguity higher order cumulants",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "blind decoding unknown messages error correcting code moments BCI P300 unsupervised codebook target identification",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "homogeneous polynomial separation antipodal finite point set Veronese convex hull odd degree positive margin kernel",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unsupervised discriminant projection pursuit skewness mixtures skewness maximization unbalanced mixture fisher discriminant",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "coding and labeling blind matrix speller P300 unsupervised ALS repetition learning label proportions",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "identifiability rank one tensor independent views moment estimation nuisance robust directions minimum norm",
+   "n": 30
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"multi-view\" OR all:\"multiview\") AND (all:\"identifiability\" OR all:\"moment tensor\") AND all:\"mixture\"",
+   "n": 18
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"group action\" OR all:\"orbit recovery\") AND (all:\"moments\" OR all:\"invariant theory\")",
+   "n": 55
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"skewness\" OR all:\"third moment\") AND (all:\"unsupervised\" OR all:\"blind identification\" OR all:\"linear discriminant\")",
+   "n": 55
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"third-order\" OR all:\"tensor\") AND (all:\"method of moments\" OR all:\"cross moments\") AND all:\"mixture\"",
+   "n": 8
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"unbiased\" OR all:\"leave-out\") AND (all:\"third moment\" OR all:\"higher-order moments\") AND (all:\"heteroskedastic\" OR all:\"linear regression\")",
+   "n": 0
+  }
+ ],
+ "raw": 548,
+ "unique": 545
+}
