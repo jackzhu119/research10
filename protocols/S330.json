@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S330",
+ "date_utc":"2026-12-26",
+ "exposure":"S282 catalog, S308 preprocessed THINGS, S322 structures, S329 protocol and event checks, S327-8 theory. Scanned 14 additional candidate manifests and a table per source. No new raw outcomes. on007964 appears to have one event per concept in 30 streams with varied exemplars. on004252 appears to use two displays per item, with 8 orientations. nm000232 is the source cohort for earlier THINGS and is not a new population. nm000263 has six BIDS classes, original item identities uncertain. Kim2025 paper confirms random presentation, but the released epochs are class-organized. The derivative has just one order in 240 tables. Do not treat it as a true randomization record.",
+ "screen":"Acquire complete event tables and native headers for the four promising sources. Keep the original 200-image test task only for THINGS. Verify source bytes, labels, timing, stimulus-to-item consistency, insertion, source exclusions, repeat order and rank. Use original native signals where released, never infer order by reshaping a class-sorted export. Analyze documented underlying assignments and limitations. Use a separate frozen plan before testing new response results.",
+ "storage":"Checksummed study data and per-record outputs in private Drive. Public repository receives only acquisition code, aggregate checks, limitations and data-source metadata. No records treated as additional people if collected from the same subjects."
+}
