@@ -1,0 +1,9 @@
+{
+ "experiment_id": "R10-S376",
+ "date_utc": "2026-12-26",
+ "scope": "Priority change. Pause S375. Revisit recorded order and EEG in the 4-option appliances. No manuscript editing.",
+ "known": "S277-281 established exact first marker agreement, order generator signatures, cross-file overlap and BIDS mapping. Native clock support, training coverage, author README and paper methods known. No new EEG scores seen. Known positive is a discovery, not a prospective replication.",
+ "population": "Primary use Lee et al. 10.3389/fnhum.2024.1320457 author MAT. DL/EL combined calibration, TV individual calibration, Q Testing all three. Exclude replicated calibration streams. Native Q requires 11 then exactly one cue digit before 12 then ten full permutations before 13. Audit nonconforming blocks separately. BS Q negative comparator with 6 options, AC combined calibration only. Never impute AC labels or infer a missing cue from the first digit.",
+ "features": "Restore only verified private Drive volumes. Verify native source plus decoded array identity against independent prior read. 500 Hz. Extract flash-locked and instruction-locked 50 ms mean bins from -500 through <1000 ms. Mark absolute clock, identify first, verify coverage, retain timing only outside blind EEG. Route EEG features by flash identity only at scoring. Do not treat marker logs as independent photodiode measurements. Treat label as instructed code, not action or reported behavioral success.",
+ "separation": "Order scorer has only post-12 identity sequence and block boundaries, never the instruction, file name, preceding screen markers or target/nontarget. Calibration labels for supervised models only. BIDS and physical identities distinguished. Independently cross-check first logged ID and complementary recovery. All recordings on Drive. No user data in public repo."
+}
