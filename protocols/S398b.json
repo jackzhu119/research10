@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S398b",
+ "date_utc": "2026-12-26",
+ "known": "Before S398 binned outcomes. Inspection of S379 code: the approximate matcher assumed 1–4 bins (50–200 ms). EP nominal 400 ms is outside that support. All first 72 EP schedules divisible by six. No comparison observed.",
+ "scope": "Retain S379 unchanged as the primary method with its out-of-support limitation explicit. In addition run a single general rule on every study: all positive lags with at least half the samples overlapping (1–8 bins). Do not tune by study or results. Report both including negatives. Test the original exact single-electrode matcher with native Cz for EP and Speier if accessible. It too requires at least half overlap. A small positive timing jitter at 400 ms may disable path reconstruction for entire blocks, not a reason to relax or remove observations.",
+ "controls": "Anonymous input, independent Gaussian pseudo-waveforms and time-reversed epochs. First & last on EEG. Distinguish successful recovery of first from absence of supported first. Report first group membership after the fact. For RC use full command only on availability of a single path; no imputed selection. Common eight electrodes where native montage supports it; disclose nearest alternatives by site. No feedback, phase or patient fields enter matching."
+}
