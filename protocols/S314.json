@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S314",
+ "date_utc":"2026-12-26",
+ "exposure":"S311 63 null and 75 alternative coefficient cases. No counterexample for area in any equal-covariance example. The unequal-view setting showed severe failures. A small additional stress test with rank-one noise and one weak signal coordinate suggested sign reversals for power even with common covariance. For area in the same examples the order-two mixed optimum was very close to -(d-2)/(2d) for the unscaled A-B estimator.",
+ "prediction":"For arbitrary deterministic clean means with independent centered vector-cell errors of one common covariance V, the S311b coefficient uniformly weakly reduces variance of the fixed-panel second elementary coefficient compared with e2 of the centered cross Gram, strictly at rank(V)>=2. No symmetry, Gaussianity or population sampling needed. This need not hold for the ordinary paired power nor for different noise covariances across views.",
+ "plan":"Write the difference Q=L_U-L_B and T=L_A-L_B. Decompose by perturbation order in independent cells. For orders 3 and 4, predict Cov(T_j,Q_j)/Var(Q_j)=(d-2)/(2d-1), d=(n-1)(n-2). For order two, predict a weighted mean of (d-2)/(2d) and 1/2 from symmetric and skew parts in trial indices. Prove directly with expectation under multiaffine terms. Verify tensor identities independently on full- and low-rank cases. Find explicit counterexamples outside the assumptions. No changes to held EEG protocol."
+}
