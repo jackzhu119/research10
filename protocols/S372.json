@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S372",
+ "date_utc":"2026-12-26",
+ "exposure":"S367 marginal results including positive gains in 4:4, 6:3, 5:5, 8:4 and zero gain at 8:2. S371 one-step comparison. No 4:3 seven-symbol values, small trade enumeration or combined constraints yet.",
+ "hypothesis":"For exact binary counts, a strict improvement in equal-weight overlapping pair information preserving all uniform two-position marginal laws exists exactly when the smaller count is at least three and the larger at least four. The exceptional 3:3 case should follow from complement symmetry. A fixed seven-position repair applied after an ordinary uniform prefix when the remaining counts are 4:3 should work at EVERY other feasible inventory. It should yield a positive constant gain at fixed interior asymptotic proportions, though its size is unknown.",
+ "method":"Search the complete finite set of signed strength-two trades on seven positions that swap each of three disjoint pairs. Enumerate a rational interior displacement at half the probability boundary, invariant pair moments, information, predictability and menu coverage. Prove the result with one checkable finite witness or a rational mixture, using all successes for diagnostics. Probe whether the improvement also need not cost guessing accuracy or support. No claim of discovering combinatorial trades. Use better multi-letter designs separately."
+}
