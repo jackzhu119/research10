@@ -59,7 +59,21 @@ def pscore(records,g):
                   active_margin=(center(score)*Y).sum(1)/Y.sum(1),first_margin=center(score)[u,first])))
         if view=='shift':
             # Analytic independent rotation has exactly washed out arbitrary origin choice.
-            np.testing.assert_allclose(inputs['real'][:,0],z[:,0],rtol=1.e-7,atol=1.e-7)
+            a,b=inputs['real'][:,0],z[:,0]
+            # A poorly conditioned sensor Gram makes independent eigensolves
+            # inaccurate. Require an independent SVD replay of every exception.
+            err=abs(a-b).max((1,2))
+            bad=err>1.e-7
+            np.testing.assert_allclose(a[~bad],b[~bad],rtol=1.e-7,atol=1.e-7)
+            for direction in (w,v):
+                np.testing.assert_array_equal((a@direction).argmax(1),(b@direction).argmax(1))
+            if bad.any():
+                assert g=='SP'
+                checked=pd.read_csv(OUT/'conditioning.csv')
+                fails=checked[checked.legacy_error>1.e-7]
+                assert len(fails)==bad.sum()and fails.agreed.all()and fails.svd_error.max()<1.e-7
+                np.testing.assert_allclose(np.sort(err[bad]),np.sort(fails.legacy_error),
+                                           rtol=1.e-8,atol=1.e-15)
     return pd.concat(rows,ignore_index=True)
 
 

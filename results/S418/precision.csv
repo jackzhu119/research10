@@ -1,0 +1,3 @@
+subset,n,maximum_gram_condition,minimum_rank,old_max_error,svd_max_error,between_methods_max,winners_agree
+all_rechecked,30,7660123804.73,31,3.67738184792e-07,6.98996416304e-13,4.25779813185e-07,30
+outside_legacy_absolute,4,7660123804.73,31,3.67738184792e-07,6.98996416304e-13,4.13727350157e-07,4
