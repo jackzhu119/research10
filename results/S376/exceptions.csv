@@ -1,0 +1,5 @@
+g,phase,reason,events,files,independent_cue,first_correct
+DL,Q,partial_sequence,35,1,1,1
+EL,Q,partial_sequence,39,1,1,1
+EL,Q,missing_frame,,1,0,0
+EL,Q,partial_sequence,36,1,1,1
