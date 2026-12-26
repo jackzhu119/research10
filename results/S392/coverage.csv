@@ -1,0 +1,5 @@
+g,phase,condition,subjects,files,blocks,usable,supported,events
+O,Test,CBP,17,85,612,612,46824,46824
+O,Test,SUP,17,82,590,590,37536,37536
+O,Train,CBP,18,90,648,648,77760,77760
+O,Train,SUP,18,90,648,648,77760,77760

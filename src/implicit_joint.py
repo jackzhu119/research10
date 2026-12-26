@@ -87,6 +87,9 @@ def run(g):
             else:
                 w=fit_logit(design,y)
                 h=fit_logit(a,y)
+            pred[str(person)+'_'+kind+'_w']=w
+            pred[str(person)+'_'+kind+'_s']=s
+            pred[str(person)+'_'+kind+'_h']=h
             coef.append(dict(g=g,person=person,own=int(own),kind=kind,train=len(y),eeg_coef=float(w[0]),
                   s_norm=np.linalg.norm(w[1:]),signed=float(w[1]) if len(w)==2 else np.nan,
                   single=float(h[0]) if len(h)==1 else np.nan))
@@ -99,6 +102,9 @@ def run(g):
                 book(rows,outputs,meta,person,yq)
                 for name,score in outputs.items():pred['_'.join([str(person),kind,view,name])]=score
     OUT.mkdir(exist_ok=True)
+    if (OUT/(g+'.npz')).exists():
+        with np.load(OUT/(g+'.npz'))as prev:
+            for name in prev:np.testing.assert_allclose(prev[name],pred[name],atol=1.e-8)
     np.savez_compressed(OUT/(g+'.npz'),**pred)
     df=pd.DataFrame(rows)
     df.to_csv(OUT/(g+'.csv'),index=False)

@@ -1,0 +1,7 @@
+g,stage,condition,people,test_blocks,train_available,two_train_files
+O,leave_file,CBP,18,648,648,648
+O,leave_file,SUP,18,648,648,648
+O,other_session,CBP,18,648,0,0
+O,other_session,SUP,18,648,0,0
+O,test,CBP,17,612,612,612
+O,test,SUP,17,590,590,590

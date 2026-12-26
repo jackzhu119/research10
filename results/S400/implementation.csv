@@ -1,0 +1,3 @@
+car,version,trials,max_covariance_error,max_embedding_error,min_abs_cos
+0,0.7,124,0,0,1
+1,0.7,124,4.32431868091e-14,4.58105775536e-14,1

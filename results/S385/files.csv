@@ -1,0 +1,6 @@
+phase,condition,flag,persons,files,all_flagged,blocks,episodes_with_output,output_agrees,min_events,max_events,min_run,max_run,all_supported,source_reused,source_train_match,order_reused,order_train_match,clock_reused,clock_train_match,wave_reused,wave_train_match,message_reused,message_train_match,selection_reused,selection_train_match
+Test,CBP,0,17,85,0,612,612,0.895424836601,36,120,6,10,85,0,0,85,15,85,15,0,0,85,85,50,45
+Test,SUP,0,16,80,0,576,576,0.864583333333,36,120,1,12,80,0,0,80,5,80,5,0,0,80,80,39,38
+Test,SUP,1,1,2,2,14,14,0.928571428571,120,120,6,7,2,0,0,2,2,2,2,0,0,2,2,1,1
+Train,CBP,0,18,90,0,648,648,0.356481481481,120,120,1,5,90,0,90,90,90,90,90,0,90,90,90,6,90
+Train,SUP,1,18,90,90,648,648,0.501543209877,120,120,1,5,90,0,90,90,90,90,90,0,90,90,90,19,90
