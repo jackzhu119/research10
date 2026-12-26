@@ -1,0 +1,128 @@
+{
+ "date_utc": "2026-12-26",
+ "purpose": "Targeted prior-art check. No inference of absence or priority.",
+ "limits": {
+  "epmc": 100,
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "counts": [
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"oddball\" OR \"ERP CORE\" OR \"P300 speller\") AND TITLE_ABS:(\"predictability\" OR \"stimulus frequencies\" OR \"stimulus sequence\" OR \"non-target probability\" OR \"target probability\" OR \"stimulus probability\" OR \"sequence effects\")",
+   "n": 100
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"categorical oddball\" OR \"visual oddball\" OR \"auditory oddball\" OR \"P300 speller\") AND TITLE_ABS:(\"confound\" OR \"equiprobable\" OR \"counterbalanced\" OR \"fixed count\" OR \"same stimuli\") AND TITLE_ABS:(ERP OR P300 OR P3 OR EEG)",
+   "n": 30
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"allocation concealment\" OR \"permuted block randomization\" OR \"blocked randomization\") AND TITLE_ABS:(\"prediction\" OR \"predictability\" OR \"concealment\" OR \"guessing\")",
+   "n": 100
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"ERP CORE\" OR \"PURSUE\") AND TITLE_ABS:(\"P3b\" OR \"P300\" OR \"ERP CORE\" OR \"event-related potentials\")",
+   "n": 43
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"brain-computer interface\" OR \"electroencephalography\") AND TITLE_ABS:(\"stimulus frequency\" OR \"number of presentations\" OR \"stimulus sequence\") AND TITLE_ABS:(\"information leakage\" OR \"target detection\" OR \"non-target stimuli\")",
+   "n": 1
+  },
+  {
+   "service": "crossref",
+   "query": "planted matching unweighted graph recovery random bipartite exact recovery perfect matching threshold partial entropy",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "planted matching random bipartite graph acyclic directed cycles unique perfect matching threshold exact recovery",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "random digraph acyclic probability cycle Poisson convergence sparse random directed graph subcritical",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "random directed graph independent outdegree acyclic simple cycles probability no cycles inclusion exclusion labeled sinks",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "partial recovery planted perfect matching sparse random graph conditional entropy alternating cycles bipartite",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "entropy number perfect matchings permanent Bregman bound matching privacy assignment anonymity attacking graph",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "assignment disclosure allocation concealment balanced randomization selection bias identifiability predictability block constraints",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "oddball P300 randomization pseudorandomization predictability confounds sequence repetition constraint trial decoding",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "ERP CORE P3 Kappenman letter probabilities experimental design visual oddball frequency target non-target trial assignment",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "inference of hidden target assignment using stimulus frequency counts P300 speller information leakage presentation order",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "conditional law perfect matchings permutation exponential family margins independence likelihood weighted graph",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "anonymity matching constraints entropy degree disclosure contingency tables",
+   "n": 30
+  },
+  {
+   "service": "arxiv",
+   "query": "(ti:\"planted matching\" OR abs:\"planted matching\") AND (all:\"exact recovery\" OR all:\"partial recovery\" OR all:\"perfect matchings\" OR all:\"threshold\")",
+   "n": 11
+  },
+  {
+   "service": "arxiv",
+   "query": "(ti:\"random digraph\" OR ti:\"random directed graph\" OR ti:\"acyclic digraphs\") AND (all:\"acyclic\" OR all:\"cycles\" OR all:\"subcritical\")",
+   "n": 42
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"unique perfect matching\" OR all:\"alternating cycles\") AND (all:\"random graph\" OR all:\"bipartite\" OR all:\"acyclic\")",
+   "n": 31
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"random digraph\" OR all:\"directed random graph\") AND (all:\"outdegree\" OR all:\"out-degree\" OR all:\"given degrees\")",
+   "n": 27
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"oddball\" OR all:\"P300 speller\") AND (all:\"stimulus probability\" OR all:\"leakage\" OR all:\"predictable\" OR all:\"data leakage\")",
+   "n": 23
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"blocked randomization\" OR all:\"permuted blocks\") AND (all:\"selection bias\" OR all:\"predictability\" OR all:\"allocation concealment\")",
+   "n": 2
+  }
+ ],
+ "raw": 770,
+ "unique": 709
+}
