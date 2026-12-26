@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S317a",
+ "date_utc":"2026-12-26",
+ "exposure":"A constructive independent-route solution is available before simulations. For 3 by 3 a signal simplex may have several choices of pivot. We have not evaluated its risk.",
+ "refinement":"To avoid arbitrary dependence on labels, integrate over all feasible spare row and column choices, selected pivots and the transpose where relevant, using the exact solution in crossed_simplex. Average determinants for overlapping alternative routes, not observations across the left and right maps. Compare raw, balanced, ordinary S315 and an ideal estimator using offsets assumed known. Neither unseen measurements nor observed outcomes are used to tune the weights. If error remains too large explore design-only quadratic combinations.",
+ "check":"Test coverage and independence by integer operator identities per subset. Use fixed, deliberately strong and absent offsets with the same noise to check sample invariance. Use skew and unequal-error settings. Verify exact finite-support expectations where tractable. Keep effects and failures. Test on unfamiliar natural measurements only under separately specified designs."
+}
