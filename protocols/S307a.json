@@ -1,0 +1,5 @@
+{
+ "experiment_id":"R10-S307a",
+ "exposure":"The deterministic enumeration of all ordered quadruples falsified the proposed closed form for nonsymmetric two-view Gram matrices before simulation and external response statistics.",
+ "correction":"The clean Gram is symmetric, but the trial cross Gram is not. For distinct rows the summed product G_ij G_kl includes ||G||_F^2 + tr(G^2), not 2 tr(G^2). Thus add n (||C||_F^2 - B) / ((n-1)(n-2)(n-3)) to the S307 formula with C=XY'/n on conditions. The extra numerator is half the squared asymmetry norm. It vanishes exactly on the clean design. Retain the initial residuals and rerun the independent check. The fixed-panel estimand and basis prediction are unchanged."
+}
