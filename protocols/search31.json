@@ -1,0 +1,79 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "engine": "crossref",
+   "query": "minimum norm quadratic unbiased estimation variance components Rao invariant MINQUE MIVQUE linear models nonnormal",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "minimum variance polynomial unbiased estimation regression coefficients least squares estimable functions moments constraints linear models higher order",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "estimation higher moments cumulants MINQUE minimum norm estimators variance components cubic quartic forms mixed models",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "unbiased multilinear estimation minimum variance polynomial functions parameter linear model nonparametric higher order influence functions",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "estimation polynomials of means in linear models unequal errors unbiased estimation determinant generalized variance unbiased parametric model",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "symmetric tensor product unbiased estimation Hoeffding projection zero mean locally minimum variance nonparametric estimators",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "multiaffine estimators orthogonal arrays symmetric invariant optimal unbiased estimation spectral moments crossing design",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "best quadratic unbiased estimator linear models general covariance MINQUE invariant to shifts covariance parameter estimability constraints optimal designs",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "locally minimum variance unbiased estimator Kagan semiparametric product model infinite dimensional tangent space restricted mean higher order U statistics",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "Gupta unbiased estimators variance covariance multivariate linear model invariance MANOVA minimum norm",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "nonparametric unbiased estimator lower bound variance Bhattacharyya inequality local efficiency U-statistics polynomial functional",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "UMVU estimator finite population mean sampling design polynomial estimator linear unbiased covariance MINQUE generalized least squares",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "nonparametric efficiency lower bound estimating matrix rank polynomial moments mean parameters higher order tangent set",
+   "n": 30
+  },
+  {
+   "engine": "crossref",
+   "query": "minimum variance k-statistics polykays polynomial estimates cumulants minimum norm estimation tensor spaces",
+   "n": 30
+  }
+ ],
+ "purpose": "Targeted check, neither exhaustive nor a basis for priority claims.",
+ "limit": 30,
+ "raw": 420,
+ "unique": 332
+}

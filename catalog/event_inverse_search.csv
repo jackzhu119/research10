@@ -1,0 +1,333 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,crossref,On modified minimum variance quadratic unbiased estimation (MIVQUE) of variance components in mixed linear models,10.3233/mas-2012-0225,,2012
+1,0,2,crossref,Minimum Variance Quadratic Unbiased Estimation (MIVQUE) of Variance Components,10.1080/00401706.1978.10489671,,1978
+2,0,3,crossref,Minimum variance quadratic unbiased estimation of variance components,10.1016/0047-259x(71)90019-4,,1971
+3,0,4,crossref,Optimality of balanced designs for minimum norm quadratic unbiased estimation of variance components,10.1007/bf02613519,,1990
+4,0,5,crossref,Assessment of observations using minimum norm quadratic unbiased estimation (minque),10.1139/geomat-1990-0004,,1990
+5,0,6,crossref,Estimation of Components of Variance and Covariance by Symmetric Differences Squared and Minimum Norm Quadratic Unbiased Estimation: a Comparison,10.2527/jas1989.672348x,,1989
+6,0,7,crossref,Exact Optimality of Balanced Designs for Minimum Norm Quadratic Unbiased Estimation of Variance Components in one-way Classified data,10.21608/esju.2004.313771,,2004
+7,0,8,crossref,Minimum variance unbiased invariant estimation of variance components under normality,10.1080/02331880412331328279,,2005
+8,0,9,crossref,The influence of SO4 and NO3 to the acidity (pH) of rainwater using minimum variance quadratic unbiased estimation (MIVQUE) and maximum likelihood methods,10.1063/1.4979455,,2017
+9,0,10,crossref,Invariant nonnegative minimum norm quadratic estimator of variance components and its application,10.1080/02331889208802360,,1992
+10,0,11,crossref,Invariant Quadratic Unbiased Estimation for Variance Components,10.1007/978-1-4615-7397-5_15,,1980
+11,0,12,crossref,Minimum Variance Quadratic Unbiased Estimation for the Variance Components in Simple Linear Regression with Onefold Nested Error,10.1080/03610920600692706,,2006
+12,0,13,crossref,Invariant Quadratic Unbiased Estimation for Two Variance Components,10.1214/aos/1176343586,,1976
+13,0,14,crossref,"Variances of Locally Minimum Variance Quadratic Unbiased Estimators (""MIVQUE's"") of Variance Components",10.2307/1267791,,1981
+14,0,15,crossref,Admissible Nonnegative Invariant Quadratic Estimation in Linear Models with Two Variance Components,10.1007/978-94-011-1004-4_15,,1994
+15,0,16,crossref,Bayes invariant quadratic estimators for variance components in linear models,10.1080/02331937508842292,,1975
+16,0,17,crossref,On invariant quadratic unbiased estimation of variance components,10.1080/03610929108830593,,1991
+17,0,18,crossref,Minimum Norm Invariant Quadratic Estimation of a Covariance Matrix in Linear Model,10.1002/bimj.4710240508,,1982
+18,0,19,crossref,Bayes and best quadratic unbiased estimators for variance components and heteroscedastic variances in linear models,10.1080/02331937408842181,,1974
+19,0,20,crossref,Bayes invariant quadratic estimators for variance components in linear models,10.1080/02331887508801254,,1975
+20,0,21,crossref,Minimum Variance Quadratic Unbiased Estimation Approach in Panel Data Regression Analysis with Two-Way Error Component Estimation Using Biggers Method,10.20956/j.v21i2.37325,,2025
+21,0,22,crossref,Estimation of variance and covariance components—MINQUE theory,10.1016/0047-259x(71)90001-7,,1971
+22,0,23,crossref,Quadratic subspaces and construction of Bayes invariant quadratic estimators of variance components in mixed linear models,10.1007/s00362-006-0021-8,,2006
+23,0,24,crossref,Unbiased minimum-variance linear state estimation,10.1016/0005-1098(87)90037-9,,1987
+24,0,25,crossref,Minimum norm quadratic estimators of variance components,10.1007/bf01893603,,1980
+25,0,26,crossref,Unbiased and Minimum-Variance Unbiased Estimation of Estimable Functions for Fixed Linear Models with Arbitrary Covariance Structure,10.1214/aos/1176345467,,1981
+26,0,27,crossref,On locally optimal invariant unbiased tests for the variance components ratio in mixed linear models,10.1007/s00362-009-0257-1,,2009
+27,0,28,crossref,Quadratic Unbiased Estimation of Variance Components for the One-Way Classification,10.2307/2334424,,1969
+28,0,29,crossref,Corrections: Quadratic Unbiased Estimation of Variance Components for the One-Way Classification,10.2307/2334964,,1970
+29,0,30,crossref,Bates and best quadratic unbiased estimators for variance components and heteroscedastie variances in linear models,10.1080/02331887408801154,,1974
+30,1,2,crossref,Unbiased Least Squares Regression Coefficients for Multiple Linear Regression Mathematical Models,10.1145/3482632.3484099,,2021
+31,1,3,crossref,"From Gauss to Kalman: sequential, linear minimum variance estimation",10.1017/cbo9780511526480.018,,2006
+32,1,4,crossref,Least Squares Polynomial Regression With Constraints: A Computer Program,10.21236/ada563679,,2012
+33,1,5,crossref,Comparison of the Variance of Minimum Variance and Weighted Least Squares Regression Coefficients,10.1214/aoms/1177704021,,1963
+34,1,6,crossref,Least Squares Estimation Subject to Linear Equality Constraints,10.1201/9780203748923-16,,2018
+35,1,7,crossref,"Linear Models, Least Squares, and the Gauss-Markov Theorem",10.1201/9781003597322-8,,2025
+36,1,9,crossref,Penalized least-squares estimation for regression coefficients in high-dimensional partially linear models,10.1016/j.jspi.2011.03.005,,2012
+37,1,10,crossref,Exact unbiased covariance estimation for modified least-squares regression with binary outcomes,10.2478/bile-2026-0012,,2026
+38,1,11,crossref,Least-Squares Regression,10.1016/b978-012508465-9/50005-3,,1996
+39,1,13,crossref,Least-Squares Linear Regression,10.1007/978-3-030-64167-2_2,,2021
+40,1,14,crossref,Estimation of Random Effects in Mixed Models: Best Linear Unbiased Predictors,10.1002/9780470035986.ch5,,2006
+41,1,15,crossref,Linear Regression: Least Squares Estimation,10.1017/9781108659055.009,,2022
+42,1,16,crossref,Weighted Least‐Squares Linear Regression,10.1002/9781119212515.ch8,,2017
+43,1,17,crossref,Least Squares Estimation in Linear Regression Models with Vague Concepts,10.1007/978-3-540-44465-7_50,,2004
+44,1,18,crossref,Estimation of random effects in mixed models: Best Linear Unbiased Predictors (BLUPs),10.1002/9781118861769.ch5,,2014
+45,1,19,crossref,"Review for ""On partial least squares estimation in scalar‐on‐function regression models""",10.1002/cem.3452/v2/review1,,2022
+46,1,20,crossref,"Review for ""On partial least squares estimation in scalar‐on‐function regression models""",10.1002/cem.3452/v1/review2,,2022
+47,1,21,crossref,On Bayes linear unbiased estimation of estimable functions for the singular linear model,10.1360/04ys0043,,2005
+48,1,22,crossref,Least Squares and Minimum MSE Estimators of Variance Components in Mixed Linear Models,10.1002/bimj.4710330805,,1991
+49,1,23,crossref,The Ordinary Least Squares Estimates,10.1007/978-1-4615-7554-2_4,,1986
+50,1,24,crossref,Higher-order asymptotic expansions of the least-squares estimation bias in first-order dynamic regression models,10.1016/j.csda.2010.07.013,,2012
+51,1,25,crossref,"Least‐Squares Estimation: Constraints, Nonlinear Models, and Robust Techniques",10.1002/9780470890042.ch7,,2011
+52,1,27,crossref,emaxnls: Nonlinear Least Squares Estimation for Emax Regression Models,10.32614/cran.package.emaxnls,,2026
+53,1,28,crossref,LEAST SQUARES VERSUS MINIMUM ABSOLUTE DEVIATIONS ESTIMATION IN LINEAR MODELS,10.1111/j.1540-5915.1978.tb01388.x,,1978
+54,1,29,crossref,23. Linear Least Squares with Linear Inequality Constraints,10.1137/1.9781611971217.ch23,,1995
+55,1,30,crossref,Least‐Squares and Minimum‐Variance Estimates for Linear Time‐Invariant Systems,10.1002/0471224197.ch4,,1998
+56,2,3,crossref,Estimation of variance components in mixed linear models,10.21136/am.1992.104497,,1992
+57,2,5,crossref,Asymptotic Behavior of Minque-Type Estimators of Variance Components,10.1214/aos/1176343546,,1976
+58,2,6,crossref,Improved Estimation of Variance Components in Mixed Models,10.21236/ada226854,,1990
+59,2,9,crossref,Stochastic Lanczos estimation of genomic variance components for linear mixed-effects models,10.1101/607168,,2019
+60,2,12,crossref,A Method for Calculating MINQUE Estimators of Variance Components,10.1080/01621459.1983.10477999,,1983
+61,2,13,crossref,REHE: Fast Variance Components Estimation for Linear Mixed Models,10.1101/2021.02.03.429643,,2021
+62,2,14,crossref,Testing Variance Components in Mixed Linear Models,10.1007/springerreference_205670,,None
+63,2,16,crossref,Variance approximations for estimators of fixed and random effects in mixed linear models,10.31274/rtd-180816-5198,,None
+64,2,17,crossref,Estimation of variance components in two nonorthogonal mixed models,10.1002/bimj.19690110502,,1969
+65,2,18,crossref,Distribution-free estimators of variance components for multivariate linear mixed models,10.1080/10485252.2010.507868,,2010
+66,2,19,crossref,Correction to “Estimation of Variance Components in Two Nonorthogonal Mixed Models”,10.1002/bimj.19700120327,,1970
+67,2,20,crossref,"Variance Components Estimation: Mixed Models, Methodologies and Applications",10.1198/tech.2002.s652,,2002
+68,2,21,crossref,Nonnegative estimation of variance components in unbalanced mixed models with two variance components,10.1016/0047-259x(92)90080-y,,1992
+69,2,22,crossref,MINQUE Method Variance Component Estimation for the Mixed Additive and Multiplicative Random Error Model,10.1061/jsued2.sueng-1396,,2023
+70,2,23,crossref,Mixed Models,10.1201/9781482277142-30,,1992
+71,2,25,crossref,Variance Components and Mixed Models,10.1201/b11551-10,,2008
+72,2,27,crossref,A theorem relating minque and unweighted means estimators of variance components in the one-way design,10.1080/03610928208828245,,1982
+73,2,28,crossref,MINIMUM NORM ESTIMATION OF VARIANCE COMPONENTS FOR LIFE INSURANCE DATA,10.1081/sta-100105686,,2001
+74,2,29,crossref,Estimation of Variance Components in Mixed Linear Models,10.1006/jmva.1995.1033,,1995
+75,2,30,crossref,Stochastic Lanczos estimation of genomic variance components for linear mixed-effects models,10.1186/s12859-019-2978-z,,2019
+76,3,2,crossref,Unbiased Minimum Variance Estimation Of Correlation Functions Of Random Signals,10.1109/igarss.1990.688476,,None
+77,3,3,crossref,MINIMUM VARIANCE UNBIASED ESTIMATION (MVUE) OF CLOCK OFFSET,10.1017/cbo9780511627194.006,,2009
+78,3,5,crossref,Minimum generalized variance for a group of linear functions,10.31274/rtd-180813-14887,,None
+79,3,7,crossref,Polynomial functions that preserve commuting pairs of matrices,10.1080/03081087708817181,,1977
+80,3,8,crossref,A characterization of minimum variance unbiased estimators in the general linear model with restrictions on parameter space,10.1080/02331888108801606,,1981
+81,3,9,crossref,H2 Filter Design for Linear Parameter-Varying Systems using Higher-Order Parameter-Dependent Lyapunov Functions,10.1109/acc.2006.1657622,,2006
+82,3,10,crossref,Minimum Variance Unbiased Estimation,10.1002/0471667196.ess7098,,2005
+83,3,11,crossref,Asymptotically Median Unbiased Estimation of Coefficient Variance in a Time Varying Parameter Model,10.3386/t0201,,1996
+84,3,12,crossref,Minimum-Variance Unbiased Estimation,10.1201/9780203738641-2,,2017
+85,3,13,crossref,On the denseness of minimum attaining operator-valued functions,10.1080/03081087.2021.2022085,,2022
+86,3,14,crossref,Concavity of monotone matrix functions of finite order,10.1080/03081089008818003,,1990
+87,3,15,crossref,On Minimum Variance Among Certain Linear Functions of Order Statistics,10.1214/aoms/1177728196,,1956
+88,3,16,crossref,"Vandermonde independent matrices, basic sets, and polynomial matrix functions over a finite field",10.1080/03081088608817731,,1986
+89,3,17,crossref,Minimum Variance Unbiased Estimation,10.1002/0471667196.ess1646,,2004
+90,3,19,crossref,Linear and multilinear spherical maximal functions,10.32469/10355/88913,,None
+91,3,20,crossref,A new approach to Bezout equations derived from multivariate polynomial matrices and real entire functions,10.1080/03081087.2015.1008969,,2015
+92,3,21,crossref,Minimum Variance Unbiased,10.1007/springerreference_205447,,None
+93,3,22,crossref,Linear Spaces and Minimum Variance Unbiased Estimation,10.1214/aoms/1177693418,,1971
+94,3,23,crossref,Minimum Variance Unbiased Estimation ‐ Basic,10.1002/9781118445112.stat02619,,2014
+95,3,24,crossref,Unbiased minimum-variance input and state estimation for linear discrete-time systems,10.1016/j.automatica.2006.08.002,,2007
+96,3,25,crossref,Minimum Variance Unbiased Estimation,10.1017/9781107185920.015,,2018
+97,3,26,crossref,Uniformly Minimum Variance Unbiased (UMVU) Estimation,10.1201/9781003049340-8,,2021
+98,3,27,crossref,MINIMUM VARIANCE UNBIASED ESTIMATION OF THE SCALE PARAMETER OF EXPONENTIAL DISTRIBUTIONS AND RELATED LOGARITHMIC INTEGRALS,10.65023/jherd.v3i1.97,,2018
+99,3,28,crossref,Parameter Estimation with Data-Driven Nonparametric Likelihood Functions,10.3390/e21060559,,2019
+100,3,29,crossref,Robust performance analysis of linear time-invariant parameter-dependent systems using higher-order Lyapunov functions,10.1109/acc.2005.1470025,,None
+101,3,30,crossref,Unbiased minimum-variance state estimation for linear systems with unknown input,10.1016/j.automatica.2008.08.009,,2009
+102,4,1,crossref,Best Linear Unbiased Estimation in Linear Models,10.1007/springerreference_205228,,None
+103,4,2,crossref,On unbiased estimation in variance component models,10.31274/rtd-180817-608,,None
+104,4,3,crossref,Bayes unbiased estimation in a model with two variance components,10.21136/am.1987.104241,,1987
+105,4,5,crossref,Bayes unbiased estimation in a model with three variance components,10.21136/am.1989.104365,,1989
+106,4,11,crossref,The General Solution to Optimal Unbiased Estimation,10.1007/978-1-4615-7554-2_6,,1986
+107,4,14,crossref,The unbiased estimation of the fraction of variance explained by a model,10.1101/2020.10.30.361253,,2020
+108,4,15,crossref,Empirical Best Linear Unbiased Prediction (EBLUP): Basic Models,10.1002/0471722189.ch7,,2003
+109,4,16,crossref,Almost unbiased variance estimation in linear regressions with many covariates,10.1016/j.econlet.2018.05.003,,2018
+110,4,18,crossref,On equivalence problem in linear regression models. II. Unbiased estimation of the covariance matrix scalar factor,10.21136/am.1980.103881,,1980
+111,4,19,crossref,Basic Linear Technique,10.1007/978-1-4615-7554-2_2,,1986
+112,4,20,crossref,Best Linear Unbiased Estimation for the Aitken Model,10.1007/978-3-030-52074-8_11,,2020
+113,4,21,crossref,The Basic Model and The Estimation Problem,10.1007/978-1-4615-7554-2_1,,1986
+114,4,23,crossref,Best Linear Unbiased Estimation for the Aitken Model,10.1007/978-3-030-52063-2_11,,2020
+115,4,25,crossref,Unbiased Estimation of Total Rural Loans Advanced and Incurred in an Indian State Along with Unbiased Estimation of Variance in Estimation,10.1177/0008068317696549,,2017
+116,4,26,crossref,BEST LINEAR UNBIASED ESTIMATION FOR MULTIVARIATE STATIONARY PROCESSES,10.21236/ad0828649,,1968
+117,4,28,crossref,Empirical Best Linear Unbiased Prediction (EBLUP): Basic Area Level Model,10.1002/9781118735855.ch6,,2015
+118,4,29,crossref,Unbiased estimation of the coefficient of determination in linear models: an application to fMRI encoding model comparison,10.1101/2024.03.04.583270,,2024
+119,4,30,crossref,Best Linear Unbiased Estimation in Linear Models,10.1007/978-3-662-69359-9_65,,2025
+120,5,4,crossref,Corrections: On Minimum Variance Unbiased Estimators,10.2307/2684564,,1986
+121,5,5,crossref,Uniformly minimum variance unbiased estimation for symmetric normal distributions,10.1016/0047-259x(90)90037-i,,1990
+122,5,6,crossref,Corrections: On Minimum Variance Unbiased Estimators,10.2307/2684338,,1987
+123,5,7,crossref,Minimum Variance Unbiased Estimators for Poisson Probabilities,10.2307/1266576,,1962
+124,5,8,crossref,ASYMPTOTIC EXPANSIONS OF MEAN ABSOLUTE ERROR OF UNIFORMLY MINIMUM VARIANCE UNBIASED AND MAXIMUM LIKELIHOOD ESTIMATORS ON THE ONE-PARAMETER EXPONENTIAL FAMILY MODEL OF LATTICE DISTRIBUTIONS,10.14357/19922264160309,,2016
+125,5,10,crossref,"Uniformly minimum variance unbiased estimation in various classes of estimators, I.2",10.1080/02331887708801366,,1977
+126,5,11,crossref,On the Computation of Certain Minimum Variance Unbiased Estimators,10.2307/1268666,,1976
+127,5,12,crossref,Sampling theorem and efficiency comparison of three local minimum variance unbiased estimators of the mean and variance of the exponential distribution,10.1080/25742558.2018.1492886,,2018
+128,5,13,crossref,Minimum Variance Unbiased Estimators for Poisson Probabilities,10.1080/00401706.1962.10490021,,1962
+129,5,14,crossref,Uniform minimum variance unbiased estimators for bivariate families,10.1007/bf02613992,,1992
+130,5,17,crossref,Unbiased Range-Preserving Estimators,10.1007/978-1-4612-0865-5_42,,1994
+131,5,18,crossref,Chapter 54: Uniformly Minimum Variance Unbiased Estimators,10.1137/1.9781611975789.ch54,,2019
+132,5,19,crossref,Minimum variance unbiased estimation for the zero class truncated bivariate poisson and logarithmic series distributions,10.1007/bf01915193,,1984
+133,5,23,crossref,Asymptotic Efficiency of Minimum Variance Unbiased Estimators,10.1214/aos/1176343849,,1977
+134,5,24,crossref,On the Computation of Certain Minimum Variance Unbiased Estimators,10.1080/00401706.1976.10489482,,1976
+135,5,25,crossref,On Minimum Variance Unbiased Estimators,10.1080/00031305.1985.10479455,,1985
+136,5,26,crossref,Minimum Variance Versus Unbiased Estimator,10.4135/9781529697148,,2024
+137,5,27,crossref,Uniformly minimum variance unbiased estimators in split plot designs,10.1002/bimj.4710220803,,1980
+138,5,28,crossref,Range Preserving Unbiased Estimators in the Multinomial Case,10.1007/978-1-4612-0865-5_43,,1994
+139,5,29,crossref,Some Easily Found Minimum Variance Unbiased Estimators,10.1080/00031305.1978.10479241,,1978
+140,5,30,crossref,Learning Minimum Variance Unbiased Estimators,10.1109/sam53842.2022.9827845,,2022
+141,6,1,crossref,On admissible invariant estimators of variance components which dominate unbiased invariant estimators,10.1080/02331888708802046,,1987
+142,6,2,crossref,Maximally-Invariant Quadratic Unbiased Estimators,10.2307/2529519,,1976
+143,6,3,crossref,Applications of Unbiased Estimation Theory,10.1007/978-94-011-1970-2_3,,1993
+144,6,4,crossref,On the Optimal Design of the Randomized Unbiased Monte Carlo Estimators,10.2139/ssrn.3362534,,2019
+145,6,5,crossref,BEST UNBIASED INVARIANT QUADRATIC ESTIMATES OF VARIANCE–COMPOMENTS IN ORTHOGONAL SPLIT PLOT DESIGN,10.1016/s0252-9602(18)30585-x,,1983
+146,6,6,crossref,Optimal unbiased estimation of some population central moments,10.1007/s40300-013-0006-z,,2013
+147,6,7,crossref,Formant contour estimation in noise: comparison of a new zero-crossing based method with other spectral estimators,10.1109/icsyse.1989.48701,,1989
+148,6,8,crossref,Orthogonal invariant Fourier-Mellin moments,10.1364/oam.1991.thl1,,1991
+149,6,9,crossref,Unbiased estimators of two second-order moments of the covariance matrix,10.54647/mathematics110384,,2023
+150,6,11,crossref,Erratum to: Optimal unbiased estimation of some population central moments,10.1007/s40300-016-0082-y,,2016
+151,6,12,crossref,Optimal Compound Orthogonal Arrays and Single Arrays for Robust Parameter Design Experiments,10.1198/004017007000000029,,2007
+152,6,13,crossref,On the optimal design of the randomized unbiased Monte Carlo estimators,10.1016/j.orl.2021.05.004,,2021
+153,6,14,crossref,Optimal Weighting of Unbiased Estimators–Solution,10.1017/s0266466600006903,,1996
+154,6,15,crossref,Asymptotically Optimal Estimation Of Ma And Arma Parameters Of Non-gaussian Processes From High-order Moments,10.1109/hosa.1989.748772,,None
+155,6,16,crossref,Techniques for Constructing Unbiased Estimators,10.1007/978-94-011-1970-2_2,,1993
+156,6,17,crossref,Optimal Weighting of Unbiased Estimators,10.1017/s0266466600009464,,1995
+157,6,18,crossref,Unbiased Estimation of Central Moments in Unbalanced Two- and Three-Level Models,10.2139/ssrn.6204447,,2026
+158,6,19,crossref,Best Invariant Unbiased Estimators for the Mean Squared Error of Variance Component Estimators,10.1080/01621459.1986.10478322,,1986
+159,6,20,crossref,Optimal design of frequency-invariant beamformers for circular arrays,10.1109/oceans.2018.8604530,,2018
+160,6,21,crossref,Unbiased Estimators and Their Applications,10.1007/springerreference_205682,,None
+161,6,22,crossref,A New Optimal Orthogonal Additive Randomized Response Model Based on Moments Ratios of Scrambling Variable,10.21467/books.44.9,,2019
+162,6,23,crossref,Distortion invariant pattern recognition using the orthogonal Fourier–Mellin moments,10.1364/oam.1992.ws2,,1992
+163,6,24,crossref,Symmetric Extremal Trajectories in Left-Invariant Optimal Control Problems,10.20537/nd190416,,2019
+164,6,25,crossref,Robust stability of linear time-invariant multiaffine systems,10.23919/ecc.2007.7068776,,2007
+165,6,26,crossref,Errata and comments on “Generic orthogonal moments: Jacobi–Fourier moments for invariant image description”,10.1016/j.patcog.2013.04.011,,2013
+166,6,27,crossref,OPTIMAL UNBIASED LINEAR INTEGRATION OF ESTIMATORS,10.1524/strm.2001.19.4.373,,2001
+167,6,28,crossref,Generic orthogonal moments: Jacobi–Fourier moments for invariant image description,10.1016/j.patcog.2006.07.016,,2007
+168,6,29,crossref,Unbiased Estimation of Generalized Moments of Process Curves,10.1007/978-3-642-59239-3_3,,1997
+169,6,30,crossref,Finding optimal estimators in survey sampling using unbiased estimators of zero,10.1016/s0378-3758(02)00460-3,,2003
+170,7,1,crossref,OPTIMAL QUADRATIC UNBIASED ESTIMATION FOR MODELS WITH LINEAR TOEPLITZ COVARIANCE STRUCTURE,10.1080/02331880290015468,,2003
+171,7,2,crossref,OPTIMAL QUADRATIC UNBIASED ESTIMATION FOR MODELS WITH LINEAR TOEPLITZ COVARIANCE STRUCTURE,10.1080/02331880309260,,2003
+172,7,3,crossref,Best quadratic unbiased estimation in variance-covariance component models2,10.1080/02331887708801367,,1977
+173,7,4,crossref,Optimal covariance control for stochastic linear systems subject to integral quadratic state constraints,10.1109/acc.2016.7526814,,2016
+174,7,5,crossref,Linear and quadratic growth curve models with intraclass covariance structure and related optimal designs,10.1007/bf01894319,,1995
+175,7,6,crossref,Bayes and best quadratic unbiased estimators for parameters of the covariance matrix in a normal linear model,10.1080/02331937408842173,,1974
+176,7,7,crossref,Robustness of the best linear unbiased estimator and predictor in linear regression models,10.21136/am.1990.104398,,1990
+177,7,8,crossref,Fixed horizon linear quadratic optimal covariance steering in continuous time with Hilbert-Schmidt terminal cost,10.31274/td-20260804-57,,None
+178,7,9,crossref,Bates and best quadratic unbiased estimators for parameters of the covariance matrix in a normal linear model,10.1080/02331887408801147,,1974
+179,7,11,crossref,"On equality of ordinary least squares estimator, best linear unbiased estimator and best linear unbiased predictor in the general linear model",10.1016/j.jspi.2008.08.015,,2009
+180,7,12,crossref,UNBIASED ESTIMATOR OF RISK FOR AN ORTHOGONALLY INVARIANT ESTIMATOR OF A COVARIANCE MATRIX,10.14490/jjss1995.25.35,,1995
+181,7,13,crossref,Robust Optimium Invariant Tests of Covariance Structures Useful in Linear Models.,10.21236/ada174659,,1986
+182,7,14,crossref,Consistency of linear and quadratic least squares estimators in regression models with covariance stationary errors,10.21136/am.1991.104452,,1991
+183,7,15,crossref,Best quadratic unbiased estimators of the variance-covariance matrix in normal regression,10.1016/0304-4076(73)90003-1,,1973
+184,7,16,crossref,Optimal Covariance Control for Partially Observed Linear Stochastic Systems Under Chance Constraints,10.2139/ssrn.5213797,,2025
+185,7,17,crossref,Unbiased estimator for a covariance matrix in a three-step monotone incomplete sample,10.1016/j.laa.2019.05.023,,2019
+186,7,18,crossref,D-optimal designs for hierarchical linear models with intraclass covariance structure,10.1007/s00362-019-01139-2,,2019
+187,7,19,crossref,An Orthogonally Invariant Minimax Estimator of the Covariance Matrix of a Multivariate Normal Population,10.21236/ada128843,,1983
+188,7,20,crossref,Optimal designs for multi-group linear mixed models with intraclass covariance structure,10.1007/s00184-025-01016-z,,2026
+189,7,21,crossref,Optimal designs for comparing multivariate linear models with known covariance matrix,10.1214/25-bjps643,,2026
+190,7,22,crossref,The effect of covariance estimator error on cosmological parameter constraints,10.1103/physrevd.88.063537,,2013
+191,7,23,crossref,MINQUE of Variance-Covariance Components in Linear Gauss-Markov Models,10.1061/(asce)su.1943-5428.0000050,,2011
+192,7,24,crossref,Covariance-Invariant Mapping of Data Points to Nonlinear Models,10.22541/au.163791052.21146131/v1,,2021
+193,7,26,crossref,D-optimal Designs for Multiresponse Linear Models with a Qualitative Factor Under General Covariance Structure,10.1007/s10255-023-1089-9,,2023
+194,7,27,crossref,Best linear unbiased estimator of the Rayleigh scale parameter based on fairly large censored samples,10.1016/s0026-2714(97)87797-9,,1997
+195,7,28,crossref,Minimum mean squared error (MSE) adjustment and the optimal Tykhonov–Phillips regularization parameter via reproducing best invariant quadratic uniformly unbiased estimates (repro-BIQUUE),10.1007/s00190-007-0162-0,,2007
+196,7,29,crossref,Best Linear Unbiased Estimator (BLUE),10.4135/9781412983907.n152,,2005
+197,8,2,crossref,Minimum Variance Unbiased ( MVU ) Estimator,10.1002/9781118445112.stat05910,,2014
+198,8,3,crossref,Uniformly minimum variance unbiased estimator of efficiency ratio in estimation of normal population mean,10.1016/0167-7152(90)90081-h,,1990
+199,8,4,crossref,Locally minimum variance unbiased estimator in a discontinuous density function,10.1007/bf02613124,,1987
+200,8,5,crossref,Locally Minimum Variance Unbiased Estimator in a Discontinuous Density Function,10.1142/9789812791221_0025,,2003
+201,8,6,crossref,An Uniformly Minimum Variance Unbiased Point Estimator Using Fuzzy Observations,10.17713/ajs.v36i4.341,,2016
+202,8,8,crossref,Minimum Variance Unbiased ( MVU ) Estimator,10.1002/0470011815.b2a15091,,2005
+203,8,9,crossref,A minimum variance unbiased estimator of finite population variance using auxiliary information,10.59139/stattrans-2025-035,,2025
+204,8,10,crossref,Inadmissibility of the uniformly minimum variance unbiased estimator of the inverse gaussian variance,10.1080/03610929008830330,,1990
+205,8,11,crossref,Almost Unbiased Ratio Cum Product Estimator for Finite Population Mean with Known Coefficient of Skewness,10.24321/2455.7021.201701,,2017
+206,8,12,crossref,Unbiased Variance Estimator of the Randomised Response Techniques for Population Mean,10.54694/stat.2022.38,,2023
+207,8,13,crossref,Minimum Variance Unbiased Estmation ‐ Further Results,10.1002/9781118445112.stat02671,,2014
+208,8,14,crossref,Semiparametric estimation in the normal variance-mean mixture model,10.1080/02331888.2018.1425865,,2018
+209,8,15,crossref,The Semiparametric Normal Variance‐Mean Mixture Model,10.1111/1467-9469.00187,,2000
+210,8,16,crossref,A generalized improvement procedure for variance bounds for minimum variance unbiased estimator in inverse sampling,10.1080/03610928308828571,,1983
+211,8,19,crossref,Projected BIE: a new unbiased minimum variance estimator for the mixed-integer GNSS model,10.1007/s10291-026-02132-7,,2026
+212,8,20,crossref,Computation of the Uniform Minimum Variance Unbiased Estimator of a Normal Mean Following a Group Sequential Trial,10.1006/cbmr.1993.1004,,1993
+213,8,22,crossref,Unbiased estimation of the variance of the Graybill‐Deal estimator of the common mean of several normal populations,10.2307/3315154,,1985
+214,8,23,crossref,Unbiased estimator for the variance of the leave-one-out cross-validation estimator for a Bayesian normal model with fixed variance,10.1080/03610926.2021.2021240,,2022
+215,8,25,crossref,Minimum Variance Linear Unbiased Estimators,10.2991/978-94-91216-83-1_13,,2013
+216,8,26,crossref,Correction: Projected BIE: a new unbiased minimum variance estimator for the mixed-integer GNSS model,10.1007/s10291-026-02134-5,,2026
+217,8,27,crossref,Time-varying Unknown Input Constrained UKF with Unbiased Minimum Variance Estimator for Nonlinear Dynamic Indoor Thermal Profile Estimation_supp1-3606059.pdf,10.1109/tim.2025.3606059/mm1,,None
+218,8,28,crossref,Uniformly Minimum-Variance Unbiased Estimator (UMVUE) for the Gamma Cumulative Distribution Function with Known and Integer Scale Parameter,10.4236/ojs.2022.122011,,2022
+219,8,30,crossref,Linear model averaging by minimizing mean-squared forecast error unbiased estimator,10.3233/mas-160376,,2016
+220,9,1,crossref,Multivariate sensitivity analysis: Minimum variance unbiased estimators of the first-order and total-effect covariance matrices,10.1016/j.ress.2018.06.004,,2019
+221,9,2,crossref,UNIFORMLY MINIMUM VARIANCE UNBIASED ESTIMATORS OF VARIANCES AND COVARIANCES OF MULTIVARIATE NORMAL DISTRIBUTIONS WITH CYCLIC COVARIANCE MATRICES,10.5109/13431,,1993
+222,9,4,crossref,Minimax estimators in the manova model for arbitrary quadratic loss and unknown covariance matrix,10.1016/0047-259x(91)90095-j,,1991
+223,9,5,crossref,Minimum variance quadratic unbiased estimate of a linear function of variances and covariances under Manova model,10.1016/0378-3758(79)90025-9,,1979
+224,9,6,crossref,The Multivariate Analysis of Variance (MANOVA ) Model,10.1201/9781482293272-8,,1996
+225,9,7,crossref,Some Curious Results Using Minimum Variance Linear Unbiased Estimators,10.1080/00031305.1969.10481899,,1969
+226,9,8,crossref,Multivariate Analysis Of Variance And Covariance (MANOVA And MANCOVA),10.4135/9781412950589.n608,,2004
+227,9,16,crossref,Series representation of multivariate and sequential uniformly minimum variance unbiased estimates for exponential families,10.31274/rtd-180815-523,,None
+228,9,18,crossref,Multivariate Analysis of Variance (MANOVA),10.1007/springerreference_205476,,None
+229,9,20,crossref,Existence conditions for the uniformly minimum risk unbiased estimators in a class of linear models,10.1016/s0047-259x(03)00058-7,,2004
+230,9,21,crossref,Unbiased invariant minimum norm estimation in generalized growth curve model,10.1016/j.jmva.2006.05.007,,2006
+231,9,25,crossref,Existence of Unbiased Covariance Components Estimators.,10.21236/ada125299,,1982
+232,9,29,crossref,Uniformly minimum variance nonnegative quadratic unbiased estimation in a generalized growth curve model,10.1016/j.jmva.2008.10.007,,2009
+233,10,1,crossref,An alternative local polynomial estimator for the error-in-variables problem,10.1080/10485252.2017.1303060,,2017
+234,10,3,crossref,Linear minimax efficiency of local polynomial regression smoothers,10.1080/1048525031000120233,,2003
+235,10,4,crossref,BHATTACHARYYA BOUND OF VARIANCES OF UNBIASED ESTIMATORS IN NONREGULAR CASES,10.1515/9783110917819.293,,2003
+236,10,7,crossref,Adaptive likelihood estimator of conditional variance function,10.1080/10485252.2015.1122189,,2015
+237,10,8,crossref,Plug-in bandwidth selector for local polynomial regression estimator with correlated errors,10.1080/10485250310001622848,,2004
+238,10,9,crossref,Lower Bound for the Variance of Unbiased Estimators,10.1007/978-1-4612-2554-6_2,,1995
+239,10,10,crossref,A covariate-matched estimator of the error variance in nonparametric regression,10.1080/10485250802626873,,2009
+240,10,11,crossref,On improving convergence rate of Bernstein polynomial density estimator,10.1080/10485252.2013.827195,,2013
+241,10,12,crossref,A Lower Bound for the Variance of Some Unbiased Sequential Estimates,10.1214/aoms/1177730444,,1947
+242,10,13,crossref,Determination of Cramer-Rao Lower Bound (CRLB) and Minimum Variance Unbiased Estimator of a DC Signal in AWGN Using Laplace Transform,10.4314/tjs.v47i5.8,,2021
+243,10,15,crossref,An integral estimator of residual variance and a measure of explanatory power of covariates in nonparametric regression,10.1080/10485259808832750,,1998
+244,10,16,crossref,Sequential design for local bandwidth response curve estimator,10.1080/10485250008832821,,2000
+245,10,18,crossref,Asymptotic normality of variance estimator in a heteroscedastic model with dependent errors,10.1080/10485252.2011.552721,,2011
+246,10,20,crossref,Unstable volatility: the break-preserving local linear estimator,10.1080/10485252.2012.720981,,2012
+247,10,21,crossref,Asymptotic bias and variance of a kernel-based estimator for the location of a discontinuity,10.1080/10485259708832714,,1997
+248,10,24,crossref,A change-point estimator using local Fourier series,10.1080/10485251003721232,,2010
+249,10,25,crossref,Bahadur representation and its applications for local polynomial estimates in nonparametric M -regression,10.1080/1048525031000089275,,2003
+250,10,26,crossref,Efficiency of convex combinations of pickands estimator of the extreme value index,10.1080/10485259408832606,,1994
+251,10,27,crossref,Bootstrap bandwidth selection method for local linear estimator in exponential family models,10.1080/10485252.2014.885023,,2014
+252,10,28,crossref,The local time density estimator,10.1007/978-1-4612-1718-3_7,,1998
+253,10,29,crossref,A Generalized Polynomial Lower Bound for the Weighted Completion Time Variance in a Single Machine,10.2139/ssrn.7770739,,2026
+254,10,30,crossref,Local polynomial regression with an ordinal covariate,10.1080/10485252.2015.1078462,,2015
+255,11,2,crossref,[The Equality of the Ordinary Least Squares Estimator and the Best Linear Unbiased Estimator]: Comment,10.2307/2685063,,1989
+256,11,3,crossref,The polynomial-based generalized least mean squares estimator for Rician and Rayleigh fading channels,10.1109/vetecf.2004.1404800,,None
+257,11,4,crossref,[The Equality of the Ordinary Least Squares Estimator and the Best Linear Unbiased Estimator]: Comment,10.2307/2685064,,1989
+258,11,5,crossref,Two-Stage Least Squares as a Mean and Covariance Structure Estimator: Reconciling Econometric and Psychometric Formulations,10.31234/osf.io/cf873_v1,,2025
+259,11,6,crossref,Novel Robust Least-Squares Estimator for Linear Dynamic Data Reconciliation,10.1021/acs.iecr.8b04853.s001,,None
+260,11,7,crossref,[The Equality of the Ordinary Least Squares Estimator and the Best Linear Unbiased Estimator]: Reply,10.2307/2685065,,1989
+261,11,8,crossref,Comparison Of Kalman's Estimator With The Polynomial Least-Squares Multiple-Model,10.2139/ssrn.5285101,,2025
+262,11,9,crossref,The Equality of the Ordinary Least Squares Estimator and the Best Linear Unbiased Estimator,10.1080/00031305.1989.10475644,,1989
+263,11,10,crossref,Trimming the Least Squares Estimator in the Linear Model by Using a Preliminary Estimator.,10.21236/ada078115,,1979
+264,11,11,crossref,Smoothed Gradient Least Squares Estimator for Linear Threshold Models,10.2139/ssrn.4464135,,2023
+265,11,12,crossref,Generalized kernel regularized least squares estimator with parametric error covariance,10.1007/s00181-023-02411-z,,2023
+266,11,13,crossref,Generalized Almost Unbiased Estimator of Finite Population Variance under Stratified Random Sampling,10.9734/ajpas/2025/v27i7783,,2025
+267,11,14,crossref,The distribution of a generalized least squares estimator with covariance adjustment,10.1016/0047-259x(86)90080-1,,1986
+268,11,15,crossref,Second-Order Expansion of Mean Squared Error Matrix of Generalized Least Squares Estimator with Estimated Parameters,10.2307/2335884,,1982
+269,11,17,crossref,An extension of a rank criterion for the least squares estimator to be the best linear unbiased estimator,10.1016/0378-3758(77)90015-5,,1977
+270,11,18,crossref,The polynomial-based generalized recursive least squares estimator for Rayleigh fading channels,10.1109/glocom.2003.1258667,,None
+271,11,19,crossref,An Improved Generalized Class of Estimator for Finite Population Mean in Stratified Systematic Sampling using Auxiliary Information,10.52783/cana.v32.5351,,2025
+272,11,20,crossref,Almost Unbiased Ratio cum Product Estimator for Finite Population Mean with Known Median in Simple Random Sampling,10.3126/njs.v1i0.18813,,2017
+273,11,21,crossref,Asymptotic normality of the time‐domain generalized least squares estimator for linear regression models,10.1002/sta4.248,,2019
+274,11,22,crossref,An Unbiased Estimator of Finite Population Mean Using Auxiliary Information,10.2991/jsta.d.201228.001,,2021
+275,11,23,crossref,Generalized Inverse Estimator and comparison with Least Squares Estimator,10.55730/1300-0098.2976,,1998
+276,11,24,crossref,Use of an efficient unbiased estimator for finite population mean,10.1371/journal.pone.0270277,,2022
+277,11,25,crossref,Exponential Type Ratio and Product Estimator of Finite Population Mean in Stratified Sampling,10.17485/ijst/v17i40.2237,,2024
+278,11,26,crossref,A theorem on the covariance matrix of a generalized least squares estimator under an elliptically symmetric error,10.1007/s00362-009-0199-7,,2009
+279,11,27,crossref,Second-order expansion of mean squared error matrix of generalized least squares estimator with estimated parameters,10.1093/biomet/69.1.269,,1982
+280,11,28,crossref,A ratio chain-type exponential estimator for finite population mean using double sampling,10.1186/s40064-016-1717-4,,2016
+281,11,29,crossref,DETERMINING THE UNBIASED ESTIMATOR OF THE POPULATION GEOMETRIC MEASURES OF VARIATION ABOUT THE MEAN,10.31730/osf.io/brvgy,,2021
+282,11,30,crossref,"A Polynomial Least Squares Multiple-Model Estimator: Simple, Optimal, Adaptive, and Practical",10.2139/ssrn.3331948,,2019
+283,12,1,crossref,Nonparametric Estimation of Higher-Order Moments of Technical Efficiency,10.1007/978-0-387-47677-3_7,,2007
+284,12,2,crossref,Estimating Higher-Order Moments Using Symmetric Tensor Decomposition,10.1137/19m1299633,,2020
+285,12,3,crossref,Hedge Fund Portfolio Selection with Higher‐order Moments: A Nonparametric Mean–Variance–Skewness– Kurtosis Efficient Frontier,10.1002/9781119201830.ch3,,2012
+286,12,4,crossref,Stratified Dual-Rank Ranked Set Sampling for Estimating Population Mean,10.62500/icrtsda.1.1.25,,2024
+287,12,5,crossref,Nonparametric portfolio efficiency measurement with higher moments,10.1007/s00181-020-01917-0,,2020
+288,12,6,crossref,Higher-Order Efficiency Conditions Via Higher-Order Tangent Cones,10.1080/01630563.2013.809583,,2013
+289,12,7,crossref,Rank Order Tests,10.1142/9789812770400_0011,,2007
+290,12,8,crossref,Connections on higher order tangent bundles,10.21136/cpm.1981.108487,,1981
+291,12,9,crossref,On the existence of bivariate moments of lower order given the existence of moments of higher order,10.1111/j.1467-9574.1973.tb00215.x,,1973
+292,12,11,crossref,Higher-order moments of generalized polynomial chaos expansions for intrusive and non-intrusive uncertainty quantification,10.2514/6.2017-0597,,2017
+293,12,12,crossref,One-sample Rank Order Tests,10.1142/9789812770400_0013,,2007
+294,12,13,crossref,c-sample Rank Order Tests,10.1142/9789812770400_0016,,2007
+295,12,14,crossref,Higher-order generalized tangent epiderivatives and applications to set-valued optimization,10.1007/s11117-022-00953-7,,2022
+296,12,15,crossref,Estimating Parameters in Truncated Pearson Frequency Distributions without Resort to Higher Moments,10.2307/2333096,,1953
+297,12,16,crossref,On a Lower Bound for the Rank of a Partitioned Square Matrix,10.2307/2003639,,1963
+298,12,17,crossref,Mean square optimal hedges using higher order moments,10.1109/cifer.2003.1196252,,None
+299,12,18,crossref,More than Mean Effects: Modeling the Effect of Climate on the Higher Order Moments of Crop Yields,10.2139/ssrn.1935401,,2011
+300,12,19,crossref,Second-order lower radial tangent derivatives and applications to set-valued optimization,10.1186/s13660-016-1275-x,,2017
+301,12,20,crossref,Nonparametric Tests for Rank Order Dependent Variables,10.4135/9781412983693.n11,,2006
+302,12,21,crossref,Nonparametric lower bounds to mean transit times,10.5194/hess-2017-181,,2017
+303,12,22,crossref,Polynomial method for estimating the lower bound for the cardinality of mixed sumsets,10.1007/s10474-021-01159-1,,2021
+304,12,23,crossref,Multiscale Horizontal Visibility Graph Analysis of Higher-Order Moments for Estimating Statistical Dependency,10.3390/e21101008,,2019
+305,12,24,crossref,Hedge Funds Portfolio Selection with Higher-Order Moments: A Non-Parametric Mean-Variance-Skewness-Kurtosis Efficient Frontier,10.2139/ssrn.676904,,2005
+306,12,25,crossref,Median Based Unit Weibull Distribution (MBUW): Does the Higher Order Probability Weighted Moments (PWM) Add More Information over the Lower Order PWM in Parameter Estimation,10.21203/rs.3.rs-5616395/v1,,2024
+307,12,26,crossref,Optimal classes of estimators for population mean using higher order moments,10.1007/s13370-024-01232-2,,2025
+308,12,27,crossref,Matrix algebra for higher order moments,10.1016/j.laa.2005.02.040,,2005
+309,12,28,crossref,On a lower bound for the rank of a partitioned square matrix,10.1090/s0025-5718-1963-0157981-9,,1963
+310,12,29,crossref,Higher-Order Self-Consistent Field: Efficient Decoupling Algorithms for Finding the Best Rank-One Approximation of Higher-Order Tensors,10.1137/24m1642688,,2025
+311,12,30,crossref,Median Based Unit Weibull Distribution (MBUW): Do the Higher Order Probability Weighted Moments (PWM) Add More Information over the Lower Order PWM in Parameter Estimation,10.20944/preprints202412.0926.v3,,2025
+312,13,3,crossref,Sparse Weighted-Norm Minimum Variance Portfolios,10.2139/ssrn.1950239,,2011
+313,13,7,crossref,Unbiased Estimates with Minimum Variance,10.1214/aoms/1177729799,,1950
+314,13,8,crossref,MINIMUM VARIANCE UNBIASED ESTIMATION OF PROBABILITY DENSITIES,10.1111/j.1467-842x.1980.tb01181.x,,1980
+315,13,9,crossref,Minimum variance unbiased estimation for the lagrange power series distributions,10.1080/02331888908802188,,1989
+316,13,11,crossref,Minimum Norm Estimation Under Parameter Constraints with an Application to Insurance,10.1080/02331889808802637,,1998
+317,13,12,crossref,Theory of minimum variance estimation with applications,10.31274/rtd-180816-4270,,None
+318,13,13,crossref,Recurrence Relation for Minimum Variance Unbiased Estimation of Certain Left-Truncated Poisson Distributions,10.2307/2346610,,1972
+319,13,14,crossref,Minimum variance unblased estimation in the gamma distribution,10.1080/03610927508827301,,1975
+320,13,15,crossref,CONJUGATE ESTIMATION METHOD WITH MINIMUM VARIANCE CONSIDERING SINUSOIDAL INTERFERENCE,10.36227/techrxiv.174857910.03488974/v1,,2025
+321,13,16,crossref,On A Priori Statistics in Minimum-Variance Estimation Problems,10.1115/1.3650483,,1965
+322,13,19,crossref,Amounts of Information and the Minimum Variance Unbiased Estimation,10.1007/978-1-4612-2554-6_3,,1995
+323,13,21,crossref,Uniformly Minimum Variance Estimation in Location Parameter Families,10.1214/aos/1176343127,,1975
+324,13,22,crossref,On Minimum Variance in Nonregular Estimation,10.1214/aoms/1177729691,,1951
+325,13,23,crossref,Minimum-norm estimation for a bi-exponential survival model,10.1016/j.spl.2009.12.022,,2010
+326,13,24,crossref,A method for MEG data that obtains linearly-constrained minimum-variance beamformer solution by minimum-norm least-squares method,10.3389/conf.fnins.2010.06.00056,,2010
+327,13,25,crossref,Some aspects of minimum variance unbiased estimation in presence of ancillary statistics,10.1016/j.spl.2012.02.024,,2012
+328,13,27,crossref,A Property of Minimum Variance Estimates,10.2307/2335918,,1978
+329,13,28,crossref,On uniformly minimum variance unbiased estimation when no complete sufficient statistics exist,10.1007/bf02056900,,1983
+330,13,29,crossref,Nonnegative Minimum Biased Invariant Estimation in Variance Component Models,10.1214/aos/1176345394,,1981
+331,13,30,crossref,On necessary conditions for the weak consistency of minimum L1-norm estimates in linear models,10.1016/s0167-7152(96)00182-4,,1997
