@@ -53,7 +53,8 @@ def verify(path,r):
 
 LOCAL=threading.local()
 def grab(job):
-    base,r=job
+    base,r,stop=job
+    if stop.is_set():return None
     if not hasattr(LOCAL,'session'):LOCAL.session=requests.Session()
     path=base/r['dataset']/r['file']
     if not path.exists():
@@ -66,6 +67,7 @@ def grab(job):
         while n<size:
             j=min(n+16*2**20,size)-1
             for attempt in range(7):
+                if stop.is_set():return None
                 try:
                     with LOCAL.session.get(r['url'],headers={'Accept-Encoding':'identity','Range':f'bytes={n}-{j}'},
                             timeout=(20,120),stream=True)as resp:
@@ -79,7 +81,9 @@ def grab(job):
                         if len(a)!=j+1-n:raise ValueError('truncated')
                         break
                 except (requests.RequestException,ValueError)as exc:
-                    if attempt==6:raise IOError('read failed '+str(exc)[:150])from None
+                    if attempt==6 or (attempt>=2 and getattr(getattr(exc,'response',None),'status_code',0)==503):
+                        stop.set()
+                        raise IOError('retrieval interrupted '+type(exc).__name__)from None
                     time.sleep(min(2**attempt,30))
             with tmp.open('ab')as f:f.write(a)
             n=j+1
@@ -94,8 +98,10 @@ def download(folder,rows,workers=6):
     assert len(rows)==len(set((x['dataset'],x['file'])for x in rows))and len(rows)
     folder.mkdir(exist_ok=True,parents=True)
     with ThreadPoolExecutor(workers)as pool:
-        jobs=[pool.submit(grab,(folder,r))for r in rows]
+        stop=threading.Event()
+        jobs=[pool.submit(grab,(folder,r,stop))for r in rows]
         values=[f.result()for f in as_completed(jobs)]
+    if any(v is None for v in values):raise IOError('retrieval interrupted by network')
     d=pd.DataFrame(values).sort_values(['dataset','file'])
     d.to_csv(folder/'pins.csv',index=False)
     print('verified',len(d),d['size'].sum(),d.dataset.nunique(),flush=True)
