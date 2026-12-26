@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S398",
+ "date_utc": "2026-12-26",
+ "known": "S379 exact and binned overlap in native Lee, S380 and S391 pilot marker counts and EP prefix lengths. No waveform ordering results from EP, SP or PhysioNet in this analysis. A binned chronological challenge needs no additional access to private originals.",
+ "spec": "Use only baseline-corrected 50 ms, eight-electrode, anonymous waveforms. Shuffle using a fresh random permutation for every block, omit any unsupported windows explicitly. S379 binned assignment, unknown order, no target/identity/tick input. Endpoints, entire path, post hoc first-mask membership vs nominal mask mass, recorded chronology and instructed label for single-item EP. For SP optionally recover a 2D command by first pair of intersecting masks. Evaluate against phase-independent noise and time-reversed data. Incomplete exposure, collisions, repeated or unsupported trials always in coverage. Within EP S380 primary closest comparison, SP and O, K, M, L/A if available secondary. Do not claim no leakage on failure of this restricted rule.",
+ "interpretation": "Access to the continuous clock and identifying an instruction are different. A direct falsification is a recovered physical sequence yet absent or reversed cue lift on another task. Presence of shared volunteers prohibits pooled study-level counts. Compare S379 native controls with censored common 8-channel representation as sensitivity where feasible."
+}
