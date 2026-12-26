@@ -1,0 +1,8 @@
+{
+ "experiment_id":"R10-S367",
+ "date_utc":"2026-12-26",
+ "exposure":"At 6:3 the unconstrained S365 full path objective is 4.04746 vs 3.39456 on uniform. Its rare-letter marginal peaked near .426 before falling to .269. Its unrestricted optimum is nonunique on some already uninformative paths. A simple correlated rule achieves 3.69563 and one-step optimum 3.65195. No optimized constrained results inspected.",
+ "question":"How much prospective pair information survives exact counterbalancing across positions, imposing the original adjacent two-letter laws or all positional pair laws? Do schedules with the same marginals differ in the information available before each pair? Does a constraint on the best possible one-step guess rate or lower bound on one-step precision also leave room for improvement?",
+ "tests":"Solve full path programs with each moment set, and with the original shuffle guess rate or precision as the bound rather than free cutoffs. Use all words for binary 6:3, balanced 4:4, 5:5, more imbalanced 8:2, a longer 8:4, and a feasible multi-category illustration. Verify by independent enumeration as well as conic witnesses. Distinguish equality of adjacent from all positional pair counts, conditional vs marginal and response model caveats. Avoid selection by empirical performance.",
+ "mechanism":"Check whether two order laws can match all two-coordinate marginal distributions yet have different conditional interaction information. Identify what order constraints force equality with uniform in the fixed-count design. With fixed average L-word counts, Jensen should block a positive limiting gain for equal counts of each word as under the original shuffle. Do not claim that any behavior would have occurred under alternative schedules."
+}
