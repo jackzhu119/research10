@@ -1,0 +1,101 @@
+id,query,title,year,doi,oa
+0,0,Adjusted Non-Linear Unbiased Estimation of the Location Parameter of a Symmetric Distribution,2008,10.1177/0008068320080106,W2510218120
+1,0,On the non existence of unbiased estimators of risk for spherically symmetric distributions,2014,10.1016/j.spl.2014.03.022,W2071413541
+2,0,A Family of Symmetric Distributions and Best Linear Unbiased Estimators of its Parameters,1973,10.71548/23359,W2252786219
+3,0,Estimation of a Location Parameter with Restrictions or “vague information” for Spherically Symmetric Distributions,2006,10.1007/s10463-005-0001-0,W2150623833
+4,0,Optimum linear unbiased estimation of scale parameter by absolute values of order statistics in symmetric distributions,1991,10.1080/03610919108813001,W1983989477
+5,0,Improving the best linear unbiased estimator for the scale parameter of symmetric distributions by using the absolute value of ranked set samples,2003,10.1080/0266476022000030039,W2029358753
+6,0,A new systematic ranked set-sampling scheme for symmetric distributions,2019,10.1007/s41872-019-00080-5,W2952007553
+7,0,EFFICIENCY OF LINEAR ESTIMATORS UNDER HEAVY-TAILEDNESS: CONVOLUTIONS OF [alpha]-SYMMETRIC DISTRIBUTIONS,2007,10.1017/s0266466607070223,W2070929581
+8,0,RANKED SET SAMPLING FROM LOCATION-SCALE FAMILIES OF SYMMETRIC DISTRIBUTIONS,2001,10.1081/sta-100105690,W2080561285
+9,0,Optimal spacing of the selected sample quantiles for the joint estimation of the location and scale parameters of a symmetric distribution,1998,10.1016/s0378-3758(97)00194-8,W2004515802
+10,0,Best Median-Unbiased Estimation in Linear Regression with Bounded Asymmetric Loss Functions,1987,10.1080/01621459.1987.10478513,W1984648734
+11,0,A New Estimator of the Population Mean: An Application to Bioleaching Studies,2016,10.22237/jmasm/1478002020,W2546894629
+12,0,New modification of ranked set sampling for estimating population mean,2023,10.1080/00949655.2023.2212312,W4376587520
+13,0,Mean Estimation Using Even Order Ranked Set Sampling,2019,,W7217472544
+14,0,Investigating the use of stratified percentile ranked set sampling method for estimating the population mean,2011,10.4067/s0716-09172011000300006,W2154170647
+15,0,Partial stratified ranked set sampling scheme for estimation of population mean and median,2023,10.1371/journal.pone.0275340,W4320857781
+16,0,Estimation of the population mean under imperfect simple Z ranked set sampling,2025,10.1007/s00362-025-01707-9,W4409759705
+17,0,A weak functional framework for applications in statistics,2012,10.1214/11-imscoll807,W1534572430
+18,0,An Improved Charting Scheme to Monitor the Process Mean Using Two Supplementary Variables,2023,10.3390/sym15020482,W4320492750
+19,0,Data based loss estimation of the mean of a spherical distribution with a residual vector,2023,10.1007/s00184-023-00895-4,W4319318316
+20,0,A General Theorem on Decision Theory for Nonnegative Functionals: with Applications,1989,10.1214/aos/1176347275,W1964977805
+21,0,Shrinkage Estimators under Spherical Symmetry for the General Linear Model,1995,10.1006/jmva.1995.1018,W2078615563
+22,0,Some Observations on Robust Estimation,1967,10.1080/01621459.1967.10500924,W2109837871
+23,0,Some variations of ranked set sampling,2008,10.1285/i20705948v1n1p1,W1906757661
+24,0,Limitations of classic statistics and motivation,2023,10.1002/9781119891826.ch1,W4386439695
+25,0,Linear estimation for the extended exponential power distribution,2015,10.1080/00949655.2015.1064927,W2271873763
+26,0,New Improved Ranked Set Sampling Designs with an Application to Real Data,2021,10.32604/cmc.2021.015047,W3133198295
+27,0,On the distribution of the largest part of small integers,2009,,W1523478416
+28,0,Shrinkage estimators under spherically symmetry for the general linear model with respect to general quadratic loss,1992,,W2182295097
+29,0,Double Moving Extremes Ranked Set Sampling Design,2024,10.1007/s10255-024-1104-9,W4390519180
+30,0,On Conditional Expectations of Location Statistics,1960,10.1080/01621459.1960.10483370,W2002242968
+31,0,Estimating a general function of a quadratic function,2006,10.1007/s10463-006-0072-6,W2110078544
+32,0,Topics in minimax shrinkage estimation,2018,10.7282/t3-38mz-d505,W2939486355
+33,0,CONTRIBUTIONS TO A GENERAL ASYMPTOTIC STATISTICAL THEORY,1985,10.1524/strm.1985.3.34.379,W2003022438
+34,0,Linear Pooling of Sample Covariance Matrices,2021,10.1109/tsp.2021.3139207,W3048436498
+35,0,Estimation of Location and Scale Parameters of Lognormal Distribution Using Median with Extreme Ranked Set Sampling,2025,10.1007/s13571-024-00351-x,W4407940500
+36,0,ESTIMATOR THEORY,1984,10.1016/b978-0-08-029148-2.50011-2,W3023460934
+37,0,Caracterização estatística da condutividade hidráulica saturada do solo,2019,10.11606/t.11.2019.tde-20191220-143339,W2995623162
+38,0,La stima del coefficiente di regressione mediante l’indice di cograduazione di Gini,1978,10.1007/bf02642663,W1488429324
+39,0,SOME STATISTICAL CONSIDERATIONS IN MULTIDIMENSIONAL SCALING,1966,10.1002/j.2333-8504.1966.tb00976.x,W2034825075
+40,1,Symmetrically distributed and unbiased estimators in linear models,1982,10.1080/03610928208828266,W2041133451
+41,1,Asymptotic bounds for estimators without limit distribution,2003,10.1007/bf02530487,W1983272733
+42,1,5. Pitman-Closest Estimators,1993,10.1137/1.9781611971576.ch5,W2491739092
+43,1,An Additivity Gap CLT for the Cell-Key Method,2026,10.1007/978-3-032-37883-5_10,W7213263506
+44,2,Deficiencies of u-statistics of degree 2 under symmetric distributions,1989,10.1080/03610928908829884,W2032450524
+45,4,Estimation in uniform distributions using orthogonal polynomials,1999,10.1080/03610929908832349,W2031030632
+46,4,Chebyshev Polynomial Approximations for Characteristic Function Estimation: Some Theoretical Supplements,1989,10.1111/j.2517-6161.1989.tb01765.x,W2526477014
+47,4,Legendre polynomial kernel estimation of a density function with censored observations and an application to clinical trials,2006,10.1002/cpa.20147,W2000482061
+48,4,Chapter 77 Linear Inverse Problems in Structural Econometrics Estimation Based on Spectral Decomposition and Regularization,2007,10.1016/s1573-4412(07)06077-1,W1599067237
+49,4,Common factor detection and estimation,1997,10.1016/s0005-1098(96)00248-8,W1970459133
+50,4,Matchings in Benjamini–Schramm convergent graph sequences,2015,10.1090/tran/6464,W1832318961
+51,4,Loss Bounds and Time Complexity for Speed Priors,2016,10.48550/arxiv.1604.03343,W2341913256
+52,4,Handbook of Econometrics,2007,,W7112387670
+53,4,A Bayesian Approach for Manova Growth Model Analysis,1983,10.2333/bhmk.10.13_47,W1988400467
+54,4,Computationally and Statistically Efficient Common Factor Detection and Estimation with Application in System Identification,1996,10.1016/s1474-6670(17)58353-6,W1606064248
+55,4,Estimation for Univariate and Weighted Linear Models,2006,10.1002/9780470052143.ch11,W1504991399
+56,4,Shuttle Debris Impact Tool Assessment Using the Modern Design of Experiments,2007,10.2514/6.2007-550,W2027980219
+57,4,Testing many constraints in possibly irregular models using incomplete U-statistics,2024,10.1093/jrsssb/qkae022,W4392603119
+58,4,A first course in the design of experiments : a linear models approach,2000,,W582652256
+59,4,Rarity Determines Minimax Rates of Semantic Entropy From Weak Pairwise Judgments With a Known Channel,2026,10.48550/arxiv.2610.17971,W7221784497
+60,4,Exact Quadratic Functional Boosting for IQP Circuit Born Machines,2026,10.48550/arxiv.2612.17060,W7250377016
+61,4,Meaning-Dependent Judge Sensitivity Changes the Minimax Rate of Semantic Entropy,2026,10.20944/preprints202610.2380.v1,W7223574291
+62,4,Correlation studies for B-spline modeled F2 Chapman parameters obtained from FORMOSAT-3/COSMIC data,2014,10.5194/angeo-32-1533-2014,W1988994792
+63,4,A Primer on Linear Models,2009,10.1111/j.1467-985x.2009.00588_6.x,W4251157759
+64,4,Spatial Sampling Design and Soil Science,2011,10.5772/30284,W1576485639
+65,4,"Statistical predictions of groundwater levels and related spatial diagnostics for a hydrogeologic framework of the Chicot aquifer system, southwestern Louisiana, 1983–2023, from the mmlCHICOTla statistical research software",2025,10.5066/p14gfyqr,W7116386565
+66,5,Unbiasedness of two-stage estimation and prediction procedures for mixed linear models,1981,10.1080/03610928108828108,W2075588483
+67,6,Unbiased Estimation of Functionals Under Random Censorship,2004,10.14490/jjss.34.153,W1985035983
+68,7,Cramér-Rao Efficiency and Concentration Bounds for Quantum U-Statistics,2026,10.48550/arxiv.2609.08745,W7211985588
+69,11,On solutions of the Fréchet functional equation,2006,10.1016/j.jmaa.2006.11.002,W2004207633
+70,11,The kernel of the second order Cauchy difference on semigroups,2016,10.1007/s00010-016-0453-8,W2564731819
+71,11,On Solving Nonlinear Equations with a One-Parameter Operator Imbedding,1968,10.1137/0705057,W2058197992
+72,12,DEPENDENCIES OF THE FINITE DIFFERENCE AND SUPERPOSITION COEFFICIENTS OF ONE-DIMENSIONAL GEOMETRIC POINTS FORMATION,2024,10.32347/0131-579x.2023.105.62-80,W4407141731
+73,12,CONTROL OF THE SHAPE OF POLYNOMIAL INTERPOLANTS BY SUPERPOSITION COEFFICIENTS,2026,10.32347/0131-579x.2025.109.55-66,W7148689462
+74,12,THE POLYNOMIAL CURVES SYSTEMATIZATION ACCORDING TO THE FUNCTION OF THE EXTERNAL FORMING LOAD OR THE FINITE DIFFERENCE AMOUNT,2022,10.32347/0131-579x.2022.103.23-27,W4407105688
+75,12,DETERMINATION OF SUPERPOSITION COEFFICIENTS FOR DISCRETE FORMATION OF POLYNOMIAL FUNCTIONAL DEPENDENCIES,2025,10.32347/0131-579x.2024.107.42-53,W4408205098
+76,12,THE SUPERPOSITION COEFFICIENTS OF THE COORDINATES OF FOUR POINTS’ DETERMINATION ON THE TWO VARIABLES POLYNOMIALS EXAMPLE,2024,10.32347/0131-579x.2024.106.67-81,W4407179714
+77,12,"A Difference Operator Approach to Quantum Random Walks: Parseval Identity, Krawtchouk Matrices, and Hermite Limits",2026,10.48550/arxiv.2607.24837,W7171677955
+78,12,THE INFLUENCE OF SUPERPOSITION COEFFICIENTS ON THE DISCRETE FORMATION OF ELEMENTARY FUNCTIONAL DEPENDENCIES,2025,10.33842/2313-125x-2025-30-44-53,W4412484378
+79,12,A harmonic polynomial cell (HPC) method for 3D Laplace equation with application in marine hydrodynamics,2014,10.1016/j.jcp.2014.06.021,W1998153324
+80,12,ALGORITHM FOR DETERMINING THE COORDINATES OF POINTS OF A TWO-DIMENSIONAL FRAME USING THREE-POINT SUPERPOSITION,2026,10.32347/0131-579x.2026.110.70-82,W7163914698
+81,12,Bispectral dual Hahn polynomials with an arbitrary number of continuous parameters,2022,10.1016/j.jat.2022.105811,W3147506526
+82,12,DISCRETE FORMATION OF TWO-DIMENSIONAL FRAMEWORKS USING THREE-POINT SUPERPOSITIONS UNDER RECURRENT CONDITIONS,2026,10.33842/2313-125x-2026-29-56-63,W7162852206
+83,12,$\mathfrak{gl}(3)$ Polynomial Integrable System: Different Faces of the 3-Body/${\mathcal A}_2$ Elliptic Calogero Model,2024,10.3842/sigma.2024.012,W4391511937
+84,12,Structural and Approximational Properties of Functions in the Complex Domain,1978,10.1007/978-3-0348-7180-8_44,W182776090
+85,12,Numerical Solution of Boundary Value Problems for Ordinary Differential Equations,1995,10.1137/1.9781611971231,W1568666422
+86,12,Local solution method for numerical solving of the wave propagation problem,2001,10.1016/s0010-4655(01)00420-9,W2011045309
+87,12,The HEXNEM3 nodal flux expansion method for the hexagonal geometry in the code DYN3D,2018,10.1016/j.anucene.2018.02.037,W2790393340
+88,12,Multivariate Lagrange Interpolation and an Application of Cayley-Bacharach Theorem For it,2006,10.48550/arxiv.math/0608115,W1643101618
+89,12,On a Babcock-Leighton dynamo model with a deep-seated generating layer for the toroidal magnetic field,1995,10.1007/bf00732805,W2034653033
+90,12,Partial differential equations and boundary value problems with Mathematica,2003,,W1237314381
+91,12,Bargmann Zeros as a Diagnostic of the Tunneling Transition in Double-Well Quantum Systems,2026,10.48550/arxiv.2605.25862,W7162395079
+92,12,A Stochastic Modelling of Tidal Current Measurements,1987,10.1007/978-94-009-4792-4_5,W30078428
+93,12,"Green's theorem, Green's functions and Huygens' principle in discrete electromagnetics",2020,10.1049/sbew528e_ch4,W3126461709
+94,12,STRESS FIELDS NEAR HOLES OR CUT-OUTS IN A UNIDIRECTIONAL FIBER REINFORCED COMPOSITE LAMINA,2008,,W586071696
+95,12,DEEP-SEATED GENERATING LAYER FOR THE TOROIDAL MAGNETIC FIELD,1995,,W2518950537
+96,12,BENDING OF A SQUARE PLATE WITH TWO ADJACENT EDGES FREE AND THE OTHERS CLAMPED OR SIMPLY SUPPORTED,1963,10.2514/3.1480,W1991731949
+97,12,Scattering of radiofrequency waves by randomly modulated density interfaces in the edge of fusion plasmas,2021,10.1017/s0022377821000647,W3179479320
+98,12,Fundamentals of differential equations and boundary value problems,2012,,W1983788764
+99,14,An Unbiased Estimator for Powers of the Arithmetic Mean,1961,10.1111/j.2517-6161.1961.tb00399.x,W2905027227

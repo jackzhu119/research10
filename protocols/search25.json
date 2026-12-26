@@ -1,0 +1,85 @@
+{
+ "date_utc": "2026-12-26",
+ "source": "OpenAlex",
+ "field": "title_and_abstract.search",
+ "limit": 100,
+ "queries": [
+  {
+   "q": "(\"unbiased estimators\" OR \"unbiased estimation\") AND (\"symmetric distributions\" OR \"symmetric distribution\") AND (\"functionals\" OR \"mean\" OR \"location parameter\")",
+   "n": 40,
+   "retained": 40
+  },
+  {
+   "q": "(\"unbiased estimation\" OR \"unbiased estimators\") AND (\"symmetric family\" OR \"symmetric about\" OR \"symmetry center\")",
+   "n": 5,
+   "retained": 5
+  },
+  {
+   "q": "(\"U-statistics\" OR \"unbiased estimation\") AND (\"degree\" OR \"powers of the mean\") AND \"symmetric distributions\"",
+   "n": 2,
+   "retained": 2
+  },
+  {
+   "q": "\"unbiased estimation\" AND (\"powers of the mean\" OR \"power of the mean\" OR \"powers of a mean\")",
+   "n": 0,
+   "retained": 0
+  },
+  {
+   "q": "(\"unbiasedly estimable\" OR \"estimability\") AND (\"functional equation\" OR \"polynomial\") AND (\"distribution\" OR \"nonparametric\")",
+   "n": 21,
+   "retained": 21
+  },
+  {
+   "q": "(\"unbiased estimation\" OR \"unbiased estimator\") AND (\"symmetric population\" OR \"symmetric populations\" OR \"symmetrically distributed\") AND (\"moment\" OR \"polynomial\" OR \"functions\")",
+   "n": 1,
+   "retained": 1
+  },
+  {
+   "q": "(\"nonparametric unbiased estimation\" OR \"unbiased estimation of functionals\")",
+   "n": 1,
+   "retained": 1
+  },
+  {
+   "q": "(\"polynomial functional\" OR \"degree of a functional\" OR \"polynomial functionals\") AND (\"unbiased estimation\" OR \"unbiased estimator\")",
+   "n": 1,
+   "retained": 1
+  },
+  {
+   "q": "(\"unbiased estimation\" OR \"unbiased estimator\") AND (\"harmonic polynomial\" OR \"harmonic polynomials\" OR \"trace-free tensor\")",
+   "n": 0,
+   "retained": 0
+  },
+  {
+   "q": "(\"unbiased estimation\" OR \"unbiased estimator\") AND (\"sign symmetry\" OR \"central symmetry\" OR \"centrally symmetric\")",
+   "n": 0,
+   "retained": 0
+  },
+  {
+   "q": "(\"symmetric distributions\" OR \"symmetric distribution\") AND (\"unbiased estimation\" OR \"unbiasedly estimable\") AND (\"mean\" OR \"center\" OR \"moments\")",
+   "n": 1,
+   "retained": 1
+  },
+  {
+   "q": "(\"Fr\u00e9chet\" AND \"functional equation\") AND (\"polynomial\" AND \"differences\")",
+   "n": 3,
+   "retained": 3
+  },
+  {
+   "q": "(\"superposition\" OR \"ridge functions\") AND (\"finite differences\" OR \"difference operators\") AND \"polynomial\"",
+   "n": 27,
+   "retained": 27
+  },
+  {
+   "q": "(\"cubic\" OR \"quintic\") AND \"estimator\" AND (\"symmetric errors\" OR \"symmetric error distribution\") AND (\"unbiased\" OR \"robust\")",
+   "n": 0,
+   "retained": 0
+  },
+  {
+   "q": "(\"unbiased estimator\" OR \"unbiased estimation\") AND (\"powers of the arithmetic mean\" OR \"power of expectation\" OR \"powers of expectation\" OR \"functions of a mean\")",
+   "n": 1,
+   "retained": 1
+  }
+ ],
+ "unique": 100,
+ "purpose": "Targeted prior-art and related methods screen only."
+}

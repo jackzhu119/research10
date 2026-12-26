@@ -1,0 +1,144 @@
+{
+ "date_utc": "2026-12-26",
+ "purpose": "Targeted prior-art check. No inference of absence or priority.",
+ "limits": {
+  "epmc": 100,
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "counts": [
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"unbiased estimation\" OR \"unbiased estimator\") AND TITLE_ABS:(\"symmetric distributions\" OR \"center of symmetry\" OR \"location parameter\" OR \"polynomial functionals\")",
+   "n": 3
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"median polish\" OR \"additive row and column\" OR \"robust two way\" OR \"two-way additive model\") AND TITLE_ABS:(\"outliers\" OR \"sparse\" OR \"contamination\")",
+   "n": 3
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation powers center symmetry symmetric distributions sample mean parameter",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "estimability functions location parameter nonparametric symmetric distributions finite sample unbiased estimates",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation functionals symmetric distributions center of symmetry polynomial degree Hoeffding Halmos",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation polynomial of the mean minimum sample size symmetric family distributions",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "nonparametric unbiased estimation finite differences polynomial functionals distributions symmetry location",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "U-statistics estimating powers mean symmetric distribution moments unbiased estimators",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "symmetrization unbiased estimation polynomial function parameter symmetry invariant statistics symmetric errors location",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "distribution free polynomial functional characterization unbiased estimators Fr\u00e9chet functional equation",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation estimable functional statistical functionals parametric mixtures symmetric distributions completeness",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation location parameters distribution symmetric Pitman Stein estimators",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation mixture models symmetric about unknown point estimation under symmetry UMVU",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "polynomial unbiased estimation moments correction symmetric noise Appell Gaussian Wick powers latent signal",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "Fr\u00e9chet polynomial functional equation differences ridge functions annihilator sums of functions directions",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimator polynomial degree sample complexity statistical functions Halmos Kolmogorov",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "nonparametric unbiased estimation functionals in convex families symmetric distributions Hoeffding",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "sparse gross error identifiability two-way additive effects positive outliers paired median exact recovery",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "robust two-way additive model median polish Tukey median of pairwise differences row column effects",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "asymmetric sparse corruption low rank matrix nonnegative two-way homogeneous additive model error bounds",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "Chebyshev approximation bivariate additive function matrix robust two-way effects max norm tropical approximation outliers",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "maximum mean cycle L infinity rank one robust low rank approximation matrix row column sparse positive corruption",
+   "n": 30
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"unbiased estimation\" OR all:\"estimability\") AND (all:\"symmetric distributions\" OR all:\"symmetric distribution\")",
+   "n": 0,
+   "error": "HTTPError"
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"unbiased estimation\" OR all:\"unbiased estimator\") AND (all:\"polynomial functionals\" OR all:\"function of the mean\" OR all:\"function of expectation\")",
+   "n": 9
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"unbiased\" AND all:\"polynomial\") AND (all:\"nonparametric estimation\" OR all:\"symmetric noise\")",
+   "n": 0
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"median polish\" OR all:\"two-way additive\" OR all:\"nonnegative sparse\") AND (all:\"robust\" OR all:\"outlier\")",
+   "n": 4
+  }
+ ],
+ "raw": 619,
+ "unique": 541
+}
