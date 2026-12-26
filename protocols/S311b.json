@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S311b",
+ "date_utc":"2026-12-26",
+ "exposure":"Direct all-order pair averages for k<=4 agreed on one synthetic panel each. No null or alternative variance experiments for these rules. S310 used nonaveraged rules with high variance.",
+ "analytic":"Any orthogonally invariant, row-permutation symmetric quartic in paired X,Y, shift invariant in both views and affine per vector cell maps injectively under iid PAIRS to a combination a A+(b-c) B+c U for A=(tr C)^2, B=tr(C^2), U=tr(CC') with population cross covariance C. This follows from centering, independence and uniqueness. For symmetric clean cross covariance the target determines a,b. With n>=4, d=(n-1)(n-2) and independent equal-covariance cells at zero signal, predict the variance-minimizing free coefficient c=(a+(d-1)b)/(2d-1). Prove on distinct cell supports, verify by enumeration and compare at alternatives. A trace-square of a cross matrix is different from a trace of its square. For fixed-panel e2, use a=-b=d/(2n^2), for stimulus power a=0,b=1. Check that even symmetrization 1/2 can miss the exact optimum. Do not assume gains off the null.",
+ "tests":"Verify n=4 to 10 at least via exact coefficient tensors, noise simulation and shifts. Evaluate fixed signals and unequal covariance violations. Retain degenerate cases. No scalar learned from outcome data. If useful, derive stronger sufficient conditions without respecifying the held analysis."
+}
