@@ -1,0 +1,123 @@
+{
+ "date_utc": "2026-12-26",
+ "purpose": "Targeted prior-art check. No inference of absence or priority.",
+ "limits": {
+  "epmc": 100,
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "counts": [
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(speller OR ERP OR \"auditory evoked potentials\" OR P300) AND TITLE_ABS:(\"unlabeled\" OR \"unsupervised\" OR \"without calibration\" OR \"label proportions\" OR \"training-free\") AND TITLE_ABS:(auditory OR visual OR \"spelling\")",
+   "n": 29
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(EEG OR BCI OR \"brain-computer interface\") AND TITLE_ABS:(\"stimulus sequence\" OR \"flash sequence\" OR \"target-to-target interval\") AND TITLE_ABS:(decoding OR design OR optimization OR \"random order\")",
+   "n": 8
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"P300 speller\" OR \"auditory speller\" OR AMUSE OR PASS2D) AND TITLE_ABS:(\"calibration\" OR \"unsupervised\" OR \"zero-training\" OR \"adaptive\" OR \"Bayesian\")",
+   "n": 52
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(P300 OR BCI) AND TITLE_ABS:(\"data leakage\" OR \"information leakage\" OR \"subject-independent\" OR \"generalization\") AND TITLE_ABS:(\"speller\" OR \"target order\" OR \"stimulus design\")",
+   "n": 16
+  },
+  {
+   "service": "crossref",
+   "query": "identifiability signed displacement translated simplex categorical latent labels fixed effects nuisance arbitrary proportions",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "symmetric probability simplex third central moment index of qualitative variation three distinct draws Gini Simpson index",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "identification permutation latent target effect two-way fixed effects sparse matrix row column shift",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "shape based classification invariance centered simplex mixture vertices identifiability sign orientation margin unlabeled signal",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "archetypal analysis simplex endmember identification separability unknown translation latent simplex",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "method of moments tensor decomposition partially observed categorical data independent groups identifiability additive noise repeat measurements",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "bias corrected skewness cumulants skewness projection pursuit LDA mixtures empirical unbalanced observations",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "model multiway clustering Gaussian mixture simplex nuisance subspaces common covariance transformed labels translation separation",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unsupervised P300 speller constrained groups symbol probability estimation item bias template adaptive EEG",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "repeat stimulus salience unbiased discriminant ERP P300 unsupervised item effects cognitive brain computer interface",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "AMUSE auditory spelling multi-class spatial auditory ERP P300 transfer learning label-free training online calibration PASS2D",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "matrix classifier stimulus schedule prediction confound leave one participant out speller inadvertent label leakage EEG decoding",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "signed signal recovery from observations orbit recovery translation unknown permutation blind detection independent draws sample complexity",
+   "n": 30
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"unsupervised\" OR all:\"blind\") AND (all:\"P300\" OR all:\"auditory speller\")",
+   "n": 1
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"simplex\" AND all:\"identifiability\") AND (all:\"mixture\" OR all:\"translation\" OR all:\"vertices\")",
+   "n": 55
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"third moment\" OR all:\"skewness\") AND (all:\"Fisher\" OR all:\"discriminant analysis\" OR all:\"projection pursuit\")",
+   "n": 55
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"multi-reference alignment\" OR all:\"orbit recovery\") AND (all:\"moment\" OR all:\"low SNR\")",
+   "n": 25
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"unknown proportions\" OR all:\"additive effects\") AND (all:\"identifiability\" OR all:\"fixed effects\")",
+   "n": 55
+  }
+ ],
+ "raw": 686,
+ "unique": 667
+}

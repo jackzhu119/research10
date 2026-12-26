@@ -1,0 +1,668 @@
+id,index,rank,engine,title,doi,pmc,year,arxiv
+0,0,1,epmc,A Fully Unsupervised Online Classification Algorithm for Event-Related Potential Based Brain-Computer Interfaces.,10.1109/tbme.2026.3663323,,2026,
+1,0,2,epmc,Wearable EEG captures P300-like responses during unsupervised gameplay at home,10.64898/2026.05.10.26352556,,2026,
+2,0,3,epmc,CubePano: LLM-guided Zero-shot 720-degree Panorama Generation,10.21203/rs.3.rs-11926274/v1,,2026,
+3,0,4,epmc,Reconstructing Millimeter-Resolved Cortical and Subcortical Neural Cascades from Simultaneous EEG-fMRI via Scale-Matched Latent Fusion,10.64898/2026.12.03.771202,,2026,
+4,0,5,epmc,Language Model-Guided Classifier Adaptation for Brain-Computer Interfaces for Communication.,10.1109/smc53654.2022.9945561,PMC9910722,2022,
+5,0,6,epmc,Detection of Unfocused EEG Epochs by the Application of Machine Learning Algorithm.,10.3390/s24154829,PMC11314759,2024,
+6,0,7,epmc,Eliminating or Shortening the Calibration for a P300 Brain-Computer Interface Based on a Convolutional Neural Network and Big Electroencephalography Data: An Online Study.,10.1109/tnsre.2023.3259991,,2023,
+7,0,8,epmc,Improving zero-training brain-computer interfaces by mixing model estimators.,10.1088/1741-2552/aa6639,,2017,
+8,0,9,epmc,Introducing block-Toeplitz covariance matrices to remaster linear discriminant analysis for event-related potential brain-computer interfaces.,10.1088/1741-2552/ac9c98,,2022,
+9,0,10,epmc,Learning from label proportions in brain-computer interfaces: Online unsupervised learning with guarantees.,10.1371/journal.pone.0175856,PMC5391120,2017,
+10,0,11,epmc,"Integrating dynamic stopping, transfer learning and language models in an adaptive zero-training ERP speller.",10.1088/1741-2560/11/3/035005,,2014,
+11,0,12,epmc,"A data-driven network decomposition of the temporal, spatial, and spectral dynamics underpinning visual-verbal working memory processes.",10.1038/s42003-023-05448-z,PMC10593846,2023,
+12,0,13,epmc,Improving the Cross-Subject Performance of the ERP-Based Brain-Computer Interface Using Rapid Serial Visual Presentation and Correlation Analysis Rank.,10.3389/fnhum.2020.00296,PMC7412932,2020,
+13,0,14,epmc,"Neuroscience from the comfort of your home: Repeated, self-administered wireless dry EEG measures brain function with high fidelity.",10.3389/fdgth.2022.944753,PMC9372279,2022,
+14,0,15,epmc,From full calibration to zero training for a code-modulated visual evoked potentials for brain-computer interface.,10.1088/1741-2552/abecef,,2021,
+15,0,16,epmc,Neonatal Multisensory Processing in Preterm and Term Infants Predicts Sensory Reactivity and Internalizing Tendencies in Early Childhood.,10.1007/s10548-020-00791-4,PMC7429553,2020,
+16,0,17,epmc,Context-aware adaptive spelling in motor imagery BCI.,10.1088/1741-2560/13/3/036018,,2016,
+17,0,18,epmc,Hierarchical learning of statistical regularities over multiple timescales of sound sequence processing: A dynamic causal modelling study,10.1101/768846,,2019,
+18,0,19,epmc,A novel training-free recognition method for SSVEP-based BCIs using dynamic window strategy.,10.1088/1741-2552/ab914e,,2021,
+19,0,20,epmc,Classifying the auditory P300 using mobile EEG recordings without calibration phase.,10.1109/embc.2015.7318723,,2015,
+20,0,21,epmc,An online semi-supervised brain-computer interface.,10.1109/tbme.2013.2261994,,2013,
+21,0,22,epmc,True zero-training brain-computer interfacing--an online study.,10.1371/journal.pone.0102504,PMC4113217,2014,
+22,0,23,epmc,Implementing a calibration-free SSVEP-based BCI system with 160 targets.,10.1088/1741-2552/ac0bfa,,2021,
+23,0,24,epmc,Spectral Transfer Learning Using Information Geometry for a User-Independent Brain-Computer Interface.,10.3389/fnins.2016.00430,PMC5032911,2016,
+24,0,25,epmc,Transferring Shared Responses Across Electrode Montages for Facilitating Calibration in High-Speed Brain Spellers.,10.1109/embc.2018.8512269,,2018,
+25,0,26,epmc,Signal-Adaptive Denoising Of Event-Related Potentials.,10.1109/embc.2018.8512940,,2018,
+26,0,27,epmc,Unsupervised brain computer interface based on intersubject information and online adaptation.,10.1109/tnsre.2009.2015197,,2009,
+27,0,28,epmc,Evoked potential variability.,10.1016/j.jneumeth.2008.11.021,PMC2670772,2009,
+28,0,29,epmc,"Unsupervised statistical learning underpins computational, behavioural, and neural manifestations of musical expectation.",10.1016/j.neuroimage.2009.12.019,,2010,
+29,1,1,epmc,Optimization of Visual Stimulus Sequence in a Brain-Computer Interface Based on Code Modulated Visual Evoked Potentials.,10.1109/tnsre.2020.3044947,,2020,
+30,1,2,epmc,A Benchmark Dataset for RSVP-Based Brain-Computer Interfaces.,10.3389/fnins.2020.568000,PMC7566171,2020,
+31,1,3,epmc,Code-modulated visual evoked potentials using fast stimulus presentation and spatiotemporal beamformer decoding.,10.1038/s41598-017-15373-x,PMC5678079,2017,
+32,1,4,epmc,Impact of emotionally-charged images and trial order on downstream cognitive processing: An ERP study.,10.1016/j.neuropsychologia.2021.108031,,2021,
+33,1,5,epmc,Scenario Screen: A Dynamic and Context Dependent P300 Stimulator Screen Aimed at Wheelchair Navigation Control.,10.1155/2018/7108906,PMC5832133,2018,
+34,1,6,epmc,New metric for optimizing Continuous Loop Averaging Deconvolution (CLAD) sequences under the 1/f noise model.,10.1371/journal.pone.0175354,PMC5393612,2017,
+35,1,7,epmc,Continuous- and discrete-time stimulus sequences for high stimulus rate paradigm in evoked potential studies.,10.1155/2013/396034,PMC3626223,2013,
+36,1,8,epmc,Millisecond flashes of light phase delay the human circadian clock during sleep.,10.1177/0748730414546532,PMC5056587,2014,
+37,2,2,epmc,Improving Spelling Performance of LLM-Based P300 Speller BCIs Using Circular Nonadjacent Flashing and Cross-Validated Calibration.,10.1109/embc60369.2026.11837832,,2026,
+38,2,3,epmc,Near-optimal P300 speller performance using large language models: A multi-model analysis with performance bounds.,10.1371/journal.pone.0349281,PMC13630319,2026,
+39,2,4,epmc,Limits of Trial-Adaptive Neural–Language Fusion Across Large Language Models in P300 Brain–Computer Interfaces,10.64898/2026.08.30.26361777,,2026,
+40,2,5,epmc,Bayesian Adaptive Stimulus Optimization in P300 Brain Computer Interfaces.,10.1109/tbme.2026.3751654,,2026,
+41,2,6,epmc,"Calibration-derived decoder discriminability is associated with online P300-speller accuracy, but the fitted mapping does not transport across cohorts",10.64898/2026.07.30.26359353,,2026,
+42,2,7,epmc,ChatBCI-Assist: An Intent-Based P300 Speller With A Locally Deployed LLM and Adaptive Stopping Strategy Enabling Record Online Spelling Performance.,10.1109/tbme.2026.3693965,,2026,
+43,2,8,epmc,Supervised Contrastive Learning Enables High Performance P300 Spelling with Minimal Calibration.,10.1109/jbhi.2026.3712320,,2026,
+44,2,9,epmc,Quantifying Large Language Model Influence in Brain Computer Interface Communication for Amyotrophic Lateral Sclerosis,10.64898/2026.08.20.26360941,,2026,
+45,2,10,epmc,Near-Optimal P300 Speller Performance Using Large Language Models: A Multi-Model Analysis with Performance Bounds,10.1101/2025.10.28.685216,,2025,
+46,2,11,epmc,The calibration-to-accuracy mapping in P300 spellers does not transport across cohorts and was not restored by tested alignment or local recalibration.,10.1088/1741-2552/aeb62c,,2026,
+47,2,12,epmc,Distance-based temporal similarity metrics for adaptive channel selection in multi-modal EEG-fNIRS BCI frameworks.,10.1038/s41598-026-44052-z,PMC13125256,2026,
+48,2,13,epmc,The potential of transcranial direct current stimulation to enhance P300-based brain-computer interface speller performance: a feasibility study.,10.1088/1741-2552/aec199,,2026,
+49,2,14,epmc,"Technical system of electroencephalography-based brain-computer interface: Advances, applications, and challenges.",10.4103/nrr.nrr-d-25-00217,PMC13557647,2026,
+50,2,15,epmc,Adaptive P300-Based Brain-Computer Interface for Attention Training: Protocol for a Randomized Controlled Trial.,10.2196/46135,PMC10357369,2023,
+51,2,16,epmc,Subject-Independent Wearable P300 Brain-Computer Interface Based on Convolutional Neural Network and Metric Learning.,10.1109/tnsre.2024.3457502,,2024,
+52,2,18,epmc,Intent Drift in LLM-Assisted BCI Communication: An In-Silico Benchmark Under Simulated Decoder Corruption,10.64898/2026.08.20.26360939,,2026,
+53,2,19,epmc,A Regional Smoothing Block Sparse Bayesian Learning Method With Temporal Correlation for Channel Selection in P300 Speller.,10.3389/fnhum.2022.875851,PMC9231363,2022,
+54,2,20,epmc,Enhancement for P300-speller classification using multi-window discriminative canonical pattern matching.,10.1088/1741-2552/ac028b,,2021,
+55,2,21,epmc,Mitigating the Impact of Psychophysical Effects During Adaptive Stimulus Selection in the P300 Speller Brain-Computer Interface.,10.1109/embc46164.2021.9630048,PMC8762976,2021,
+56,2,23,epmc,Time-varying networks of ERPs in P300-speller paradigms based on spatially and semantically congruent audiovisual bimodality.,10.1088/1741-2552/aba07f,,2020,
+57,2,24,epmc,A Speedy Calibration Method Using Riemannian Geometry Measurement and Other-Subject Samples on A P300 Speller.,10.1109/tnsre.2018.2801887,,2018,
+58,2,25,epmc,Does A Subject Independent Dynamic Stopping Model for P300 Speller Work on Different Flash Durations and Inter Stimulus Intervals?,10.1109/embc.2018.8512602,,2018,
+59,2,26,epmc,Fusion of P300 and eye-tracker data for spelling using BCI2000.,10.1088/1741-2552/aa776b,,2017,
+60,2,27,epmc,Using the detectability index to predict P300 speller performance.,10.1088/1741-2560/13/6/066007,PMC5793925,2016,
+61,2,28,epmc,Detection of user independent single trial ERPs in Brain Computer Interfaces: An adaptive spatial filtering approach.,10.1109/embc.2017.8037301,,2017,
+62,2,29,epmc,Evaluation of color modulation in visual P300-speller using new stimulus patterns.,10.1007/s11571-021-09669-y,PMC8448814,2021,
+63,2,30,epmc,A comparison of classification methods for recognizing single-trial P300 in brain-computer interfaces.,10.1109/embc.2019.8857521,,2019,
+64,2,31,epmc,Adding Real-Time Bayesian Ranks to Error-Related Potential Scores Improves Error Detection and Auto-Correction in a P300 Speller.,10.1109/tnsre.2015.2461495,,2016,
+65,2,32,epmc,Comparison of the ERP-Based BCI Performance Among Chromatic (RGB) Semitransparent Face Patterns.,10.3389/fnins.2020.00054,PMC7006297,2020,
+66,2,33,epmc,The Revisited Frequency-Shift Method for Shear Wave Attenuation Computation and Imaging.,10.1109/tuffc.2022.3166448,,2022,
+67,2,34,epmc,Online denoising of eye-blinks in electroencephalography.,10.1016/j.neucli.2017.10.059,,2017,
+68,2,35,epmc,Adaptive training session for a P300 speller brain-computer interface.,10.1016/j.jphysparis.2011.07.013,,2011,
+69,2,36,epmc,Incorporation of Inter-Subject Information to Improve the Accuracy of Subject-Specific P300 Classifiers.,10.1142/s0129065716500106,,2016,
+70,2,37,epmc,Improving BCI performance through co-adaptation: applications to the P300-speller.,10.1016/j.rehab.2014.10.006,,2015,
+71,2,38,epmc,Grouped Automatic Relevance Determination and Its Application in Channel Selection for P300 BCIs.,10.1109/tnsre.2015.2413943,,2015,
+72,2,39,epmc,xDAWN algorithm to enhance evoked potentials: application to brain-computer interface.,10.1109/tbme.2009.2012869,,2009,
+73,2,40,epmc,A novel selective stimulus presentation for P300 speller.,10.1109/iembs.2011.6091428,,2011,
+74,2,41,epmc,Increasing BCI communication rates with dynamic stopping towards more practical use: an ALS study.,10.1088/1741-2560/12/1/016013,PMC4631027,2015,
+75,2,42,epmc,Partially supervised P300 speller adaptation for eventual stimulus timing optimization: target confidence is superior to error-related potential score as an uncertain label.,10.1088/1741-2560/13/2/026008,,2016,
+76,2,43,epmc,A brain-computer interface controlled mail client.,10.1109/embc.2013.6609963,,2013,
+77,2,44,epmc,Utilizing a language model to improve online dynamic data collection in P300 spellers.,10.1109/tnsre.2014.2321290,PMC8782581,2014,
+78,2,45,epmc,A hybrid brain-computer interface-based mail client.,10.1155/2013/750934,PMC3652178,2013,
+79,2,46,epmc,Classification of EEG signals to identify variations in attention during motor task execution.,10.1016/j.jneumeth.2017.04.008,,2017,
+80,2,47,epmc,Moving Away From Error-Related Potentials to Achieve Spelling Correction in P300 Spellers.,10.1109/tnsre.2014.2374471,PMC5051344,2015,
+81,2,48,epmc,Improving single-trial detection of event-related potentials through artificial deformed signals.,10.1109/embc.2014.6944529,,2014,
+82,2,49,epmc,Subspace estimation approach to P300 detection and application to brain-computer interface.,10.1109/iembs.2007.4353480,,2007,
+83,2,51,epmc,Pushing the P300-based brain-computer interface beyond 100 bpm: extending performance guided constraints into the temporal domain.,10.1088/1741-2560/13/2/026024,,2016,
+84,2,52,epmc,Supervised adaptive downsampling for P300-based brain computer interface.,10.1109/iembs.2009.5334054,,2009,
+85,3,4,epmc,An intelligent EEG-based ensemble framework for communication assistance in Locked-In Syndrome patients.,10.1038/s41598-026-47041-4,PMC13254361,2026,
+86,3,5,epmc,A novel 3D region-based speller paradigm for BCI systems.,10.1038/s41598-026-49989-9,PMC13324327,2026,
+87,3,6,epmc,EvoMoE: Evolutionary Mixture-of-Experts for SSVEP-EEG Classification With User-Independent Training.,10.1109/jbhi.2025.3565882,,2025,
+88,3,7,epmc,Multi-head noise regression for single-channel EEG: estimating ocular and muscle contamination to guide artifact removal.,10.1088/1741-2552/ae541d,,2026,
+89,3,8,epmc,Experimental Validation of the Cumulative MDRM in theP300 Speller Machine.,10.1177/15500594221078166,,2023,
+90,3,9,epmc,Ensemble Learning Approach for Subject-Independent P300 Speller.,10.1109/embc46164.2021.9629679,,2021,
+91,3,10,epmc,LMDA-Net:A lightweight multi-dimensional attention network for general EEG-based brain-computer interfaces and interpretability.,10.1016/j.neuroimage.2023.120209,,2023,
+92,3,12,epmc,Algorithmic clustering based on string compression to extract P300 structure in EEG signals.,10.1016/j.cmpb.2019.03.009,,2019,
+93,3,13,epmc,Combining multiple features for error detection and its application in brain-computer interface.,10.1186/s12938-016-0134-9,PMC4743193,2016,
+94,3,14,epmc,Recursive Bayesian Coding for BCIs.,10.1109/tnsre.2016.2590959,PMC5536189,2017,
+95,3,15,epmc,Generalizing to new subjects in brain-computer interfacing.,10.1109/iembs.2004.1404214,,2004,
+96,3,16,epmc,Unsupervised brain computer interface based on inter-subject information.,10.1109/iembs.2008.4649233,,2008,
+97,4,1,crossref,Figure 3: Performance with different proportions of corrupted labels (TextGCN).,10.7717/peerj-cs.2005/fig-3,,None,
+98,4,2,crossref,Figure 2: Performance with different proportions of corrupted labels (TextCNN).,10.7717/peerj-cs.2005/fig-2,,None,
+99,4,3,crossref,Table 2: Results of linear mixed models containing either interaction terms or only categorical fixed effects.,10.7717/peerj.20667/table-2,,None,
+100,4,4,crossref,Categorical Confusion: Ideological Labels in China,10.2139/ssrn.3699710,,2020,
+101,4,5,crossref,Estimating Latent Categorical Variables,10.4135/9781412984713.n3,,1987,
+102,4,6,crossref,"Table 1: Comparison of datasets in regards to the dataset size and label type (native VAD labels, categorical labels).",10.7717/peerjcs.2104/table-1,,None,
+103,4,7,crossref,Latent failure times,10.1201/9781420035902.ch7,,2001,
+104,4,8,crossref,The Categorical Lucas Rule and the Nuisance and Background Principles Exception,10.31228/osf.io/7hp2k,,2017,
+105,4,9,crossref,Identification analysis in models with unrestricted latent variables: Fixed effects and initial conditions,10.47004/wp.cem.2023.2023,,2023,
+106,4,10,crossref,Latent Variable Interactions with Categorical Indicators: Continuous and Categorical Latent Moderated Structural Equations Approaches,10.31219/osf.io/ntzd2,,2024,
+107,4,11,crossref,Latent Lifetimes: Identifiability Crises,10.1201/b11893-23,,2012,
+108,4,12,crossref,Categorical Data: Proportions,10.1002/9780470496862.ch10,,2009,
+109,4,13,crossref,"Nuisance-aware geometry-reconfigurable cell-free ISAC: identifiability, joint design, and calibration limits",10.55092/aic20260014,,2026,
+110,4,14,crossref,Generic Identifiability of the DINA Model and Blessing of Latent Dependence,10.31234/osf.io/qfkxb,,2022,
+111,4,15,crossref,"Learning Latent Stochastic Dynamics with Side Information: Likelihood, Identifiability and Online Estimation",10.2139/ssrn.7662100,,2026,
+112,4,16,crossref,Desired Group Consensus in Arbitrary Signed Networks,10.36227/techrxiv.172902778.86364181/v1,,2024,
+113,4,17,crossref,Table 2: Parameter estimates (fixed effects) and explained variance proportions of the mixed-effect models of within-individual variation. All p < 0.0001.,10.7717/peerj.11245/table-2,,None,
+114,4,18,crossref,"Sued, Then Signed: Why Labels Are Settling With AI Music Platforms *",10.2139/ssrn.7778043,,2026,
+115,4,19,crossref,Robust Prescribed-Time Coordination Control of Signed Networks With Arbitrary Topologies_supp1-3332650.pdf,10.1109/tnse.2023.3332650/mm1,,None,
+116,4,20,crossref,Deficit Delusion and the Arbitrary Nature of Fiscal Labels,10.7551/mitpress/3223.003.0006,,2003,
+117,4,21,crossref,Latent Dirichlet Analysis of Categorical Survey Expectations,10.3386/w27182,,2020,
+118,4,22,crossref,Identifiability of Hierarchical Latent Attribute Models,10.5705/ss.202021.0350,,2024,
+119,4,23,crossref,Latent variable models for categorical data,10.1007/978-94-009-5564-6_4,,1984,
+120,4,24,crossref,Performance of Latent Growth Model With Categorical Variables,10.3102/ip.23.2016745,,2023,
+121,4,25,crossref,Loglinear Latent Variable Models for Longitudinal Categorical Data,10.1007/978-3-642-11760-2_1,,2010,
+122,4,26,crossref,"An efficient algorithm for generating two-way contingency tables with fixed marginal totals and arbitrary mean proportions, with applications to permutation tests",10.1016/s0167-9473(02)00253-0,,2004,
+123,4,27,crossref,"The gaits, exterior and proportions of the horse / By E. Duhousset ; Translated from the French.",10.5962/bhl.title.25333,,1896,
+124,4,28,crossref,"Supplemental Information 2: Semantic codebook for categorical labels ( e.g ., E/M/L) used in the dataset.",10.7717/peerj-cs.3923/supp-2,,None,
+125,4,29,crossref,Effects of categorical labels on similarity judgments: A critical analysis of similarity-based approaches.,10.1037/a0026075,,2012,
+126,4,30,crossref,Assessing Reliability of Categorical Measurements Using Latent Class Models,10.1016/b978-012724965-0/50011-0,,1996,
+127,5,1,crossref,Relationship between DEF and Gini-Simpson index or MI,10.7554/elife.38619.033,,None,
+128,5,2,crossref,Gini Index,10.1007/springerreference_60933,,None,
+129,5,3,crossref,A methodology to determine the maximum value of weighted Gini–Simpson index,10.1186/s40064-016-2754-8,,2016,
+130,5,4,crossref,The Weighted Gini-Simpson Index: Revitalizing an Old Index of Biodiversity,10.1155/2012/478728,,2012,
+131,5,5,crossref,From Gini index as a Lyapunov functional to convergence in Wasserstein distance,10.1016/j.spl.2026.111001,,2027,
+132,5,6,crossref,"Figure 3: The fraction of samples that is resistant vs the normalized Gini-Simpson Index, with fitted linear model for each dataset.",10.7717/peerj.18178/fig-3,,None,
+133,5,7,crossref,Unveiling Complex Biomarkers in Neurodegenerative Diseases via Robust Penalized FDR with Entropy-based Gini-Simpson Index in Graph Neural Networks,10.2139/ssrn.6202418,,2026,
+134,5,8,crossref,The Gini Index Decomposition and Overlapping Between Population Subgroups,10.1201/9781003143642-4,,2021,
+135,5,9,crossref,A Novel Evaluation Standard Combining Gini-index and Variation Coefficient for Double Plateaus Histogram Equalization,10.21203/rs.3.rs-3603625/v1,,2023,
+136,5,10,crossref,Gini index of regional unemployment rates,10.1787/888933335441,,None,
+137,5,11,crossref,Gini index of regional unemployment rates,10.1787/888933025841,,None,
+138,5,12,crossref,Index,10.4159/harvard.9780674330221.c8,,1946,
+139,5,13,crossref,Gini index of regional unemployment rates,10.1787/888932708788,,None,
+140,5,14,crossref,The He Gini Index: An Overview,10.33140/jerr.03.03.10,,2023,
+141,5,15,crossref,The Rich-Gini-Simpson quadratic index of biodiversity,10.4236/ns.2010.210140,,2010,
+142,5,16,crossref,Non-parametric estimation of Gini index with right censored observations,10.1016/j.spl.2021.109113,,2021,
+143,5,17,crossref,Table 4: Values of the Gini index.,10.7717/peerjcs.1563/table-4,,None,
+144,5,18,crossref,Jackknife empirical likelihood confidence interval for the Gini index,10.1016/j.spl.2015.09.026,,2016,
+145,5,19,crossref,Figure 2.4: Gini index of income inequality,10.1787/888933267381,,None,
+146,5,20,crossref,Figure 2.4: Gini index of income inequality,10.1787/888933258936,,None,
+147,5,21,crossref,The Gini Concentration Index for the Study of Survival,10.1201/9781003143642-6,,2021,
+148,5,22,crossref,Shrinkage Estimation of Gini Index,10.1142/9789812772466_0018,,2006,
+149,5,23,crossref,Figure 2.3. Gini index of income inequalities,10.1787/888932887711,,None,
+150,5,24,crossref,Weighted Gini-Simpson Quadratic Index of Biodiversity for Interdependent Species,10.4236/ns.2014.67044,,2014,
+151,5,25,crossref,Index,10.1017/9781108923408.010,,2021,
+152,5,26,crossref,"Gini index of regional unemployment rates, small regions",10.1787/888932505735,,None,
+153,5,27,crossref,"Gini index of regional unemployment rates, small regions",10.1787/820840076676,,None,
+154,5,28,crossref,Index,10.1002/9781119243830.index,,2021,
+155,5,29,crossref,The moment index of minima,10.1239/jap/1085496588,,2001,
+156,5,30,crossref,"Figure 2.10 Gini index of income inequalities, late 2000s",10.1787/888932492055,,None,
+157,6,1,crossref,Row-column permutation of sparse matrices,10.1093/comjnl/10.3.300,,1967,
+158,6,2,crossref,Co-design of sparse output feedback and row/column-sparse output matrix,10.23919/acc.2017.7963626,,2017,
+159,6,3,crossref,Applying row-column permutation to matrix representations of large citation networks,10.1016/0306-4573(89)90047-2,,1989,
+160,6,4,crossref,"On Event Studies and Distributed-Lags in Two-Way Fixed Effects Models: Identification, Equivalence, and Generalization",10.2139/ssrn.3571164,,2020,
+161,6,5,crossref,Video for Modified Compressed Sparse Row Format for Accelerated FPGA-Based Sparse Matrix Multiplication,10.1109/iscas45731.2020.9181266/video,,None,
+162,6,6,crossref,The Analysis of Variance for the Two-Way Classification Fixed-Effects Model with Observations Within a Row Serially Correlated,10.2307/2334657,,1969,
+163,6,8,crossref,Table 6: Secondary utility check: two-way fixed-effects regressions.,10.7717/peerj-cs.4152/table-6,,None,
+164,6,9,crossref,"Two-Way Fixed Effects, the Two-Way Mundlak Regression, and Difference-in-Differences Estimators",10.2139/ssrn.3906345,,2021,
+165,6,10,crossref,A Dynamic Tabula-Substitution Cryptographic Model Integrating Column-Row Shift Encoding and Adaptive Table Permutation,10.1109/icetems66917.2026.11469188,,2026,
+166,6,11,crossref,Estimation of Heterogeneous Treatment Effects Using Two-Way Fixed Effects,10.2139/ssrn.4380425,,2023,
+167,6,12,crossref,The analysis of variance for the two-way classification fixed-effects model with observations within a row serially correlated,10.1093/biomet/56.3.509,,1969,
+168,6,13,crossref,etwfe: Extended Two-Way Fixed Effects,10.32614/cran.package.etwfe,,2022,
+169,6,14,crossref,Matrix Covariates Regression with Simultaneously Low Rank and Row (Column) Sparse Parameter,10.1109/icicta.2015.139,,2015,
+170,6,15,crossref,Robustness of Two-Way Fixed Effects Estimators to Heterogeneous Treatment Effects,10.2139/ssrn.5370769,,2025,
+171,6,16,crossref,Two-way Fixed Effects Estimators with Heterogeneous Treatment Effects,10.3386/w25904,,2019,
+172,6,17,crossref,An Inverse Problem of Matrix with Fixed Row and Column Sums and its Application,10.1016/j.egypro.2012.02.287,,2012,
+173,6,18,crossref,Simple Diagnostics for Two-Way Fixed Effects,10.36934/wecon:2021-05,,2021,
+174,6,19,crossref,fetwfe: Fused Extended Two-Way Fixed Effects,10.32614/cran.package.fetwfe,,2025,
+175,6,20,crossref,Quantized Simulated Bifurcation Machine with Sparse Tile Row-flag Matrix Format,10.14711/thesis-hdl174586,,None,
+176,6,21,crossref,Basic row-column operations with orthogonally linked sparse matrices for use with FORTRAN,10.2172/7209490,,1977,
+177,6,22,crossref,QR factorization and algorithm for generalized row (column) symmetric matrix,10.3724/sp.j.1087.2012.00990,,2013,
+178,6,23,crossref,Extended Two-Way Fixed Effects Quantile Cointegration Regression and its Application,10.2139/ssrn.4526226,,2023,
+179,6,24,crossref,Using Weights in Two-Way Fixed Effects and Event Study Regressions,10.2139/ssrn.4446264,,2023,
+180,6,25,crossref,Generalizing the column–row matrix decomposition to multi-way arrays,10.1016/j.laa.2010.03.020,,2010,
+181,6,26,crossref,An Efficient Algorithm to Compute Row and Column Counts for Sparse Cholesky Factorization,10.1137/s0895479892236921,,1994,
+182,6,27,crossref,Non-negative matrix factorization with fixed row and column sums,10.1016/j.laa.2007.02.026,,2008,
+183,6,28,crossref,RCLabels: Manipulate Matrix Row and Column Labels with Ease,10.32614/cran.package.rclabels,,2021,
+184,6,29,crossref,An efficient algorithm to compute row and column counts for sparse Cholesky factorization,10.2172/7258591,,1992,
+185,6,30,crossref,Two-Way Fixed Effects and Differences-in-Differences with Heterogeneous Treatment Effects: A Survey,10.3386/w29691,,2022,
+186,7,1,crossref,Identifiability-Guaranteed Simplex-Structured Post-Nonlinear Mixture Learning via Autoencoder,10.1109/tsp.2021.3096806,,2021,
+187,7,2,crossref,Binary Classification Only from Unlabeled Data by Iterative Unlabeled-unlabeled Classification,10.1109/icassp.2019.8683118,,2019,
+188,7,3,crossref,Real-time traffic sign recognition based on shape and color classification,10.1109/siu.2015.7130229,,2015,
+189,7,4,crossref,Classification from positive and unlabeled data based on likelihood invariance for measurement,10.3233/ida-194980,,2021,
+190,7,5,crossref,Modal Frequency Ratios for Vibration-Based Damage Localization: Scaling Invariance and Identifiability Limits,10.20944/preprints202612.0060.v1,,2026,
+191,7,6,crossref,Large Margin Gaussian Mixture Modeling for Phonetic Classification and Recognition,10.1109/icassp.2006.1660008,,None,
+192,7,7,crossref,Energy Based Large Margin Classification of Gaussian Mixture Model,10.4028/www.scientific.net/amr.271-273.1601,,2011,
+193,7,8,crossref,Asymptotic Behavior Of Margin-Based Classification Methods,10.1109/ssp.2018.8450750,,2018,
+194,7,9,crossref,"Bounded Simplex-Structured Matrix Factorization: Algorithms, Identifiability and Applications",10.1109/tsp.2023.3289704,,2023,
+195,7,10,crossref,Orientation invariance and geometric primitives in shape recognition,10.1016/0364-0213(94)90004-3,,1994,
+196,7,11,crossref,Orientation invariance in shape representation,10.1167/7.9.921,,2007,
+197,7,12,crossref,Traffic sign shape classification and localization based on the normalized FFT of the signature of blobs and 2D homographies,10.1016/j.sigpro.2008.06.019,,2008,
+198,7,13,crossref,From separability/identifiability properties of bilinear and linear-quadratic mixture matrix factorization to factorization algorithms,10.1016/j.dsp.2019.01.011,,2019,
+199,7,14,crossref,Identifiability Analysis for Array Shape Self-Calibration Based on Hybrid Cramér-Rao Bound,10.1109/lsp.2014.2306326,,2014,
+200,7,15,crossref,"Plant Leaf Classification using Probabilistic Integration of Shape, Texture and Margin Features",10.2316/p.2013.798-098,,2013,
+201,7,16,crossref,A REMARK ON L2 DISTANCE FUNCTION AND NON-IDENTIFIABILITY PROBLEM OF FINITE MIXTURE DISTRIBUTION MODELS IN MODEL-BASED CLASSIFICATION,10.12739/nwsa.2019.14.4.2a0176,,2019,
+202,7,17,crossref,Distribution based classification using Gaussian mixture models,10.1109/icassp.2002.1004837,,2002,
+203,7,18,crossref,Robust and Efficient Pattern Classification using Large Geometric Margin Minimum Classification Error Training,10.1007/s11265-013-0760-4,,2013,
+204,7,19,crossref,Stable and compact face recognition via unlabeled data driven sparse representation-based classification,10.1016/j.image.2022.116889,,2023,
+205,7,20,crossref,Gaussian mixture model based estimation of the neutral face shape for emotion recognition,10.1016/j.dsp.2014.05.013,,2014,
+206,7,21,crossref,"Efficient Plant Leaf Classification Based on Shape, Texture and Margin Features",10.1166/asl.2018.11792,,2018,
+207,7,22,crossref,Shape and orientation classification of objects based on their electromagnetic signatures using convolutional neural networks,10.36227/techrxiv.24099549.v1,,2023,
+208,7,23,crossref,Shape and orientation classification of objects based on their electromagnetic signatures using convolutional neural networks,10.36227/techrxiv.24099549,,2023,
+209,7,24,crossref,Conditionally optimal classification based on CFAR and invariance property for blind receivers,10.1186/s13634-021-00723-9,,2021,
+210,7,25,crossref,Classification rules in the unknown mixture parameter case: relative value of labeled and unlabeled samples,10.1109/isit.1994.394877,,None,
+211,7,26,crossref,A Novel Chinese Sign Language Recognition Method Based on Keyframe-Centered Clips,10.1109/lsp.2018.2797228,,2018,
+212,7,27,crossref,An Efficient Classification Of Fetal Ultrasound Lung Based Enhanced Biased Maximum Margin Analysis,10.2174/1574362414666191018124256,,2019,
+213,7,28,crossref,Color and shape based traffic sign detection,10.1109/siu.2009.5136365,,2009,
+214,7,29,crossref,Circle-tangent interpolation of vertices for measurement value representation and shape approximation in object video coding,10.1016/s0923-5965(96)00032-x,,1997,
+215,7,30,crossref,Orientation invariance in visual shape perception,10.1167/9.2.14,,2009,
+216,8,1,crossref,Probabilistic Variational Archetypal Learning on the Simplex for Interpretable Medical Image Analysis,10.5220/0015229100004091,,2026,
+217,8,2,crossref,Fully Geometric-Constrained Progressive Endmember Finding: Growing Simplex Volume Analysis,10.1007/978-1-4419-6187-7_10,,2016,
+218,8,3,crossref,Fully Geometric-Constrained Sequential Endmember Finding: Simplex Volume Analysis-Based N-FINDR,10.1007/978-1-4419-6187-7_6,,2016,
+219,8,4,crossref,Hyperspectral Endmember Extraction Using Spatially Weighted Simplex Strategy,10.3390/rs11182147,,2019,
+220,8,5,crossref,Generative Simplex Mapping: Non-Linear Endmember Extraction and Spectral Unmixing for Hyperspectral Imagery,10.20944/preprints202410.1139.v1,,2024,
+221,8,6,crossref,Ciclosporin/ruxolitinib,10.1007/s40278-021-95439-z,,2021,
+222,8,7,crossref,Quadratic Clustering-Based Simplex Volume Maximization for Hyperspectral Endmember Extraction,10.3390/app12147132,,2022,
+223,8,8,crossref,Does an endmember set really yield maximum simplex volume?,10.1109/igarss.2007.4423674,,2007,
+224,8,9,crossref,Latent Herpes Simplex Infection,10.1038/235312b0,,1972,
+225,8,10,crossref,Generative Simplex Mapping: Non-Linear Endmember Extraction and Spectral Unmixing for Hyperspectral Imagery,10.3390/rs16224316,,2024,
+226,8,11,crossref,Unit-Simplex-Inspired Graph Attention Network for Robust Endmember Determination in Hyperspectral Imagery,10.3390/rs18193270,,2026,
+227,8,12,crossref,Geodesic simplex based multiobjective endmember extraction for nonlinear hyperspectral mixtures,10.1016/j.ins.2021.07.009,,2021,
+228,8,13,crossref,Spatial Potential Energy Weighted Maximum Simplex Algorithm for Hyperspectral Endmember Extraction,10.3390/rs14051192,,2022,
+229,8,14,crossref,Guide for Identification of Herpes Simplex Virus or Its DNA,10.1520/e1286-00,,None,
+230,8,15,crossref,Guide for Identification of Herpes Simplex Virus or Its DNA,10.1520/e1286-00r06,,None,
+231,8,16,crossref,Guide for Identification of Herpes Simplex Virus or Its DNA,10.1520/e1286,,None,
+232,8,17,crossref,Guide for Identification of Herpes Simplex Virus or Its DNA,10.1520/e1286-89r94,,None,
+233,8,18,crossref,Latency of Herpes Simplex Virus in Tree Shrew; Generation of Intertypic Recombinants of Herpes Simplex Virus in Vivo,10.1007/978-94-009-5662-9_2,,1984,
+234,8,19,crossref,A High Resolution Melting Point Analysis Based Simplex PCR Assay Enables Reliable Identification of Clinically Relevant Candida Species,10.26226/morressier.5ac39994d462b8028d899c06,,2018,
+235,8,20,crossref,Herpes simplex virus infection in guinea pigs: an animal model for studying latent and recurrent herpes simplex virus infection,10.1128/iai.12.1.162-165.1975,,1975,
+236,8,21,crossref,Fast implementation of linear and nonlinear simplex growing algorithm for hyperspectral endmember extraction,10.1016/j.ijleo.2015.08.020,,2015,
+237,8,26,crossref,An Improved Simplex Maximum Distance Algorithm for Endmember Extraction in Hyperspectral Image,10.1109/prrs.2018.8486201,,2018,
+238,8,28,crossref,Herpes simplex virus in latent infection,10.1038/288212a0,,1980,
+239,8,29,crossref,"Identification, Biological Characteristics, and Active Site Residues of 3Ketosteroid 1Dehydrogenase Homologues from Arthrobacter simplex",10.1021/acs.jafc.0c03360.s001,,None,
+240,8,30,crossref,Efficacy of herpes simplex virus type 1 immunization in protecting against acute and latent infection by herpes simplex virus type 2 in mice,10.1128/iai.16.2.717-719.1977,,1977,
+241,9,1,crossref,Power Spectrum Unmixing via Coupled Tensor Decomposition: Unified Identifiability and Algebraic Solution_supp1-3615251.pdf,10.1109/tsp.2025.3615251/mm1,,None,
+242,9,2,crossref,Structure Is Information: Structural Identifiability Mappings for Machine Learning With Partially Observed Dynamical Systems_supp1-3694145.pdf,10.1109/tcyb.2026.3694145/mm1,,None,
+243,9,3,crossref,Generalized Method of Moments with Partially Missing Data,10.2139/ssrn.6111466,,2026,
+244,9,4,crossref,Tensor decomposition: A versatile method for heterogeneous biological data fusion,10.7490/f1000research.1118345.1,,2020,
+245,9,5,crossref,Comparing two Independent Groups for Ordered Categorical Data,10.1002/9781444300710.ch4,,2008,
+246,9,6,crossref,A tensor-based approach for monitoring partially observed high-dimensional data stream,10.21872/annual2025_6313,,None,
+247,9,7,crossref,Statistical tests for independent groups: categorical data,10.1136/bmj.e344,,2012,
+248,9,8,crossref,Sequential decomposition of discrete-time partially observed mean-field games,10.21203/rs.3.rs-2748784/v1,,2023,
+249,9,9,crossref,kpodclustr: Method for Clustering Partially Observed Data,10.32614/cran.package.kpodclustr,,2014,
+250,9,10,crossref,Identifiability and Estimation of Partially Observed Influence Models,10.1109/lcsys.2022.3184958,,2022,
+251,9,11,crossref,"State-Estimation of Partially-Observed Markov Chains: Decomposition, Convergence, and Component Identification",10.21236/ada050344,,1977,
+252,9,12,crossref,Tensor-Based Temporal Control for Partially Observed High-Dimensional Streaming Data,10.1080/00401706.2023.2271060,,2023,
+253,9,13,crossref,A Semidefinite Relaxation Method for Partially Symmetric Tensor Decomposition,10.1287/moor.2021.1231,,2022,
+254,9,14,crossref,Classical Method of Moments for Partially and Discretely Observed Ergodic Models,10.1023/b:sisp.0000049120.83388.89,,2005,
+255,9,15,crossref,Tensor Train Decomposition,10.1017/9781009471664.011,,2025,
+256,9,16,crossref,Average Fisher information optimization for quantized measurements using additive independent noise,10.1109/siu.2010.5653626,,2010,
+257,9,17,crossref,Novel feature selection method via kernel tensor decomposition for improved multi-omics data analysis,10.1101/2021.05.21.445049,,2021,
+258,9,18,crossref,"Karhunen–Loève Decomposition for Data, Noise, and Model Reduction in Inverse Problems",10.1201/b10918-19,,2011,
+259,9,19,crossref,Learning Dirichlet Processes from Partially Observed Groups,10.1109/icdm.2011.85,,2011,
+260,9,20,crossref,Additive Grothendieck Pretopologies and Presentations of Tensor Categories,10.1007/s10485-023-09722-3,,2023,
+261,9,21,crossref,TNSPC: Learning from Partially Observed Data Using Tensor Network Structured Probabilistic Circuits,10.1109/mlsp62443.2025.11204307,,2025,
+262,9,22,crossref,Identifiability analysis of rotational diffusion tensor and electronic transition moments measured in time-resolved fluorescence depolarization experiment,10.1063/1.4881257,,2014,
+263,9,23,crossref,Partially Observed Systems,10.1007/978-94-011-1020-4_7,,1994,
+264,9,24,crossref,Phenotype Classification using Proteome Data in a Data-Independent Acquisition Tensor Format,10.1021/jasms.0c00254.s001,,None,
+265,9,25,crossref,A novel generalized additive scalar-on-function regression model for partially observed multidimensional functional data: an application to air quality classification,10.21203/rs.3.rs-8007386/v1,,2026,
+266,9,26,crossref,Tensor product of partially-additive monoids,10.1007/bf02575521,,1985,
+267,9,27,crossref,A non-local grouping tensor train decomposition model for travel demand analysis concerning categorical independent variables,10.1016/j.trc.2023.104396,,2023,
+268,9,28,crossref,"Review for ""Tensor Decomposition for Infectious Disease Incidence Data""",10.1111/2041-210x.13480/v1/review2,,2020,
+269,9,29,crossref,"Review for ""Tensor Decomposition for Infectious Disease Incidence Data""",10.1111/2041-210x.13480/v1/review1,,2020,
+270,9,30,crossref,Bayesian modelling of species-environment relationships for partially observed data.,10.70675/582f71f2z4825z4ac7za7edza4a5f5de5282,,None,
+271,10,1,crossref,Skewness-Based Projection Pursuit as an Eigenvector Problem in Scale Mixtures of Skew-Normal Distributions,10.3390/sym13061056,,2021,
+272,10,2,crossref,Skewness-based projection pursuit: A computational approach,10.1016/j.csda.2017.11.001,,2018,
+273,10,3,crossref,Skewness-Kurtosis Model-Based Projection Pursuit with Application to Summarizing Gene Expression Data,10.3390/math9090954,,2021,
+274,10,4,crossref,"Skewness Projection Pursuit: Past, Present and Future",10.1080/15366367.2026.2685570,,2026,
+275,10,5,crossref,"moments: Moments, Cumulants, Skewness, Kurtosis and Related Tests",10.32614/cran.package.moments,,2005,
+276,10,6,crossref,Skewness and kurtosis projection pursuit for the multivariate extended skew-normal and skew-Student distributions,10.1016/j.jmva.2025.105533,,2026,
+277,10,7,crossref,Earnings Skewness and Analyst Forecast Bias,10.2139/ssrn.230772,,2000,
+278,10,8,crossref,A Saddlepoint-Corrected Corrado-Su Model for European Option Pricing with Skewness and Kurtosis,10.2139/ssrn.6677278,,2026,
+279,10,9,crossref,Skewness and Co-Skewness in Bond Returns,10.2139/ssrn.1929245,,2011,
+280,10,10,crossref,"Bias-reduced estimates for skewness, kurtosis, L-skewness and L-kurtosis",10.1016/j.jspi.2011.06.024,,2011,
+281,10,11,crossref,Skewness and Co-Skewness in Bond Returns,10.2139/ssrn.1573316,,2010,
+282,10,12,crossref,On Some Test Statistics for Testing the Population Skewness and Kurtosis: An Empirical Study,10.25148/etd.fidc001189,,None,
+283,10,13,crossref,Multivariate Location-Scale Mixtures of Normals and Mean-Variance-Skewness Portfolio Allocation,10.2139/ssrn.1413060,,2009,
+284,10,14,crossref,Exposure Skewness,10.1002/wilm.10376,,2014,
+285,10,15,crossref,Comparison and Empirical Evaluation of Classical Tests of Skewness versus Bootstrap Tests of Skewness,10.58329/criss.v3i2.130,,2024,
+286,10,16,crossref,Skewness,10.1007/springerreference_205607,,None,
+287,10,17,crossref,Skewness,10.1007/springerreference_2519,,None,
+288,10,18,crossref,Continuous Mixtures with Skewness and Heavy Tails,10.1201/9780429055911-10,,2019,
+289,10,19,crossref,- An Empirical Study of the Impact of Skewness and Kurtosis on Hedging Decisions,10.1201/b19020-9,,2015,
+290,10,20,crossref,Skewness in hedge funds returns: classical skewness coefficients vs Azzalini's skewness parameter,10.1108/17439131011074459,,2010,
+291,10,21,crossref,Coefficient of Skewness,10.1007/springerreference_60828,,None,
+292,10,22,crossref,Skewness and Co-Skewness in Bond Returns,10.2139/ssrn.2627425,,2015,
+293,10,23,crossref,Measure of Skewness,10.1007/springerreference_61023,,None,
+294,10,24,crossref,Skewness and Co-Skewness in Bond Returns,10.2139/ssrn.2024766,,2012,
+295,10,25,crossref,"The Effect of Bias, Variance Estimation, Skewness and Kurtosis of the Empirical Logit on Weighted Least Squares Analyses",10.2307/2336348,,1985,
+296,10,26,crossref,Supplemental Information 12: Skewness.,10.7717/peerj-cs.2672/supp-12,,None,
+297,10,27,crossref,Skewness and Co-Skewness in Bond Returns,10.2139/ssrn.1787767,,2011,
+298,10,28,crossref,Skewness and staging: Does the floor effect induce bias in multilevel AR(1) models?,10.31234/osf.io/myuvr,,2022,
+299,10,29,crossref,"Conglomerate Investment, Skewness, and the CEO Long Shot Bias",10.2139/ssrn.1920836,,2012,
+300,10,30,crossref,Figure 13: Skewness coefficient distribution.,10.7717/peerj-cs.635/fig-13,,None,
+301,11,1,crossref,Figure 3: Two-dimensional projection of the Gaussian mixture model clustering results.,10.7717/peerj.16462/fig-3,,None,
+302,11,2,crossref,Achieving Optimal Clustering in Gaussian Mixture Models with Anisotropic Covariance Structures,10.52202/079017-3610,,2024,
+303,11,3,crossref,Efficient Speaker Verification Using Gaussian Mixture Model Component Clustering,10.2172/1039402,,2012,
+304,11,4,crossref,Tensor envelope mixture model for simultaneous clustering and multiway dimension reduction,10.1111/biom.13486,,2021,
+305,11,5,crossref,GMMC: Gaussian Mixture Model Based Clustering Hierarchy Protocol in Wireless Sensor Network,10.70729/ijser15325,,2015,
+306,11,6,crossref,Gaussian Mixture Model,10.1007/978-3-031-02363-7_11,,2023,
+307,11,7,crossref,Multiway Gaussian Mixture Model Based Multiphase Batch Process Monitoring,10.1021/ie900479g,,2009,
+308,11,8,crossref,pmclust: Parallel Model-Based Clustering using Expectation-Gathering-Maximization Algorithm for Finite Mixture Gaussian Model,10.32614/cran.package.pmclust,,2012,
+309,11,9,crossref,"Review for ""Improving the ripple classification in focal pediatric epilepsy: identifying pathological high-frequency oscillations by gaussian mixture model clustering""",10.1088/1741-2552/ac1d31/v1/review1,,2021,
+310,11,10,crossref,"Review for ""Improving the ripple classification in focal pediatric epilepsy: identifying pathological high-frequency oscillations by gaussian mixture model clustering""",10.1088/1741-2552/ac1d31/v2/review1,,2021,
+311,11,11,crossref,"Review for ""Improving the ripple classification in focal pediatric epilepsy: identifying pathological high-frequency oscillations by gaussian mixture model clustering""",10.1088/1741-2552/ac1d31/v1/review2,,2021,
+312,11,12,crossref,EMCluster: EM Algorithm for Model-Based Clustering of Finite Mixture Gaussian Distribution,10.32614/cran.package.emcluster,,2012,
+313,11,13,crossref,Gaussian Mixture Model–Based Clustering Technique for Electrocardiogram Analysis,10.1201/b10917-9,,2016,
+314,11,14,crossref,A Machine Learning Recommender System Based on Collaborative Filtering Using Gaussian Mixture Model Clustering,10.22541/au.160897179.93005705/v1,,2020,
+315,11,15,crossref,Stratified Multi-Density Spectral Clustering Using Gaussian Mixture Model,10.2139/ssrn.4331043,,2023,
+316,11,16,crossref,Improvement of k-Means Clustering Performance on Disease Clustering using Gaussian Mixture Model,10.33168/jsms.2023.0511,,2023,
+317,11,17,crossref,Measure-Transformed Gaussian Quasi Score Test in the Presence of Nuisance Parameters,10.23919/eusipco.2019.8902512,,2019,
+318,11,18,crossref,Clustering of childhood Diarrhea diseases using gaussian mixture model,10.28919/cmbn/8365,,2024,
+319,11,19,crossref,A Novel Gaussian Mixture Model Clustering with Hierarchical Routing (GMMCHR) for Wireless Sensor Network,10.21203/rs.3.rs-6854625/v1,,2025,
+320,11,20,crossref,A Multiway Gaussian Mixture Model based Adaptive Kernel Partial Least Squares Regression Approach for Inferential Quality Predictions of Batch Processes,10.3182/20120710-4-sg-2026.00086,,2012,
+321,11,21,crossref,Finding Overlapping Rmaps via Gaussian Mixture Model Clustering,10.1101/2021.07.16.452722,,2021,
+322,11,22,crossref,"mclust: Gaussian Mixture Modelling for Model-Based Clustering, Classification, and Density Estimation",10.32614/cran.package.mclust,,1999,
+323,11,23,crossref,Multivariate Data Clustering for the Gaussian Mixture Model,10.15388/informatica.2005.084,,2005,
+324,11,24,crossref,"Evaluating Post-Training Employment Outcomes for Workforce Policy through Clustering: A Comparative Study of K-Means, Hierarchical Clustering, Gaussian Mixture Model, and Fuzzy C-Means",10.30871/jaic.v10i4.13482,,2026,
+325,11,25,crossref,Speech Separation Using Independent Vector Analysis with an Amplitude Variable Gaussian Mixture Model,10.21437/interspeech.2019-2076,,2019,
+326,11,26,crossref,Rapid acoustic model development using Gaussian mixture clustering and language adaptation,10.21437/interspeech.2004-7,,2004,
+327,11,27,crossref,Power Consumption Prediction via Improved Gaussian Mixture Clustering Model for Automatically Clustering,10.1109/iaeac54830.2022.9929702,,2022,
+328,11,28,crossref,"Decision letter for ""Improving the ripple classification in focal pediatric epilepsy: identifying pathological high-frequency oscillations by gaussian mixture model clustering""",10.1088/1741-2552/ac1d31/v1/decision1,,2021,
+329,11,29,crossref,Table 2: Model selection results of Gaussian Mixture Model (GMM) clustering for dorsal and ventral bite marks based on Bayesian Information Criterion (BIC) and Akaike Information Criterion (AIC).,10.7717/peerj.21809/table-2,,None,
+330,11,30,crossref,"Decision letter for ""Improving the ripple classification in focal pediatric epilepsy: identifying pathological high-frequency oscillations by gaussian mixture model clustering""",10.1088/1741-2552/ac1d31/v2/decision1,,2021,
+331,12,1,crossref,On compressed sensing for EEG signals - validation with P300 speller paradigm,10.1109/iccomm.2016.7528296,,2016,
+332,12,2,crossref,Neighborhood based EEG compression method on P300 speller systems,10.1109/ebbt.2018.8391451,,2018,
+333,12,3,crossref,An Enhanced EEG-based P300 Speller using the Kernel ICA,10.2316/p.2014.818-058,,2014,
+334,12,4,crossref,EEG Dataset for RSVP and P300 Speller Brain-Computer Interfaces,10.1038/s41597-022-01509-w,,2022,
+335,12,5,crossref,EEG alphabet speller with Neural Network classifier for P300 signal detection,10.1109/neurel.2018.8587033,,2018,
+336,12,6,crossref,A Comparison among Several P300 Brain-Computer Interface Speller Paradigms,10.1177/155005941104200404,,2011,
+337,12,7,crossref,"Review for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v1/review1,,2020,
+338,12,8,crossref,"Review for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v2/review1,,2020,
+339,12,9,crossref,Ensemble Voting-Based Multichannel EEG Classification in a Subject-Independent P300 Speller,10.3390/app112311252,,2021,
+340,12,10,crossref,"Review for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v1/review2,,2020,
+341,12,11,crossref,Comparison of the Performances of Selected EEG Electrodes with Optimization Algorithms in P300 Based Speller Systems,10.1109/ebbt.2019.8741865,,2019,
+342,12,12,crossref,Impact of P300 Speller Training on Focus and Attention: An EEG Topography Analysis,10.1109/fmlds63805.2024.00026,,2024,
+343,12,13,crossref,"Decision letter for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v2/decision1,,2020,
+344,12,14,crossref,Visual P300 Mind-Speller Brain-Computer Interfaces: A Walk Through the Recent Developments With Special Focus on Classification Algorithms,10.1177/1550059419842753,,2019,
+345,12,15,crossref,A method for optimizing EEG electrode number and configuration for signal acquisition in P300 speller systems,10.1016/j.clinph.2014.09.021,,2015,
+346,12,16,crossref,Score-based adaptive training for P300 speller Brain-Computer Interface,10.1109/icassp.2013.6637829,,2013,
+347,12,17,crossref,"Decision letter for ""Operate P300 speller when performing other task""",10.1088/1741-2552/abb4a6/v1/decision1,,2020,
+348,12,18,crossref,Coadaptation cerveau machine pour une interaction optimale : application au P300-Speller,10.70675/fbba5655z6100z49cfzbfa4zfb1483c82ea6,,None,
+349,12,19,crossref,Applying Auto Regression Techniques on Amyotrophic Lateral Sclerosis Patients EEG Dataset with P300 Speller,10.17485/ijst/2016/v9i48/109165,,2016,
+350,12,20,crossref,A Novel EEG-Based Deep Learning Framework for Enhancing Communication in Locked-In Syndrome Using P300 Speller and Attention Mechanisms,10.3837/tiis.2025.11.006,,2025,
+351,12,21,crossref,"Item Response Theory, Item Calibration, and Proficiency Estimation",10.4324/9781410605931-12,,2000,
+352,12,23,crossref,P300-Based Brain-Computer Interface Speller Performance Estimation with Classifier-Based Latency Estimation,10.3791/64959,,2023,
+353,12,24,crossref,EEG-P300 Extraction using Neural Network based Adaptive Recursive Filter and Adaptive Autoregressive Models,10.2316/p.2011.723-135,,2011,
+354,12,26,crossref,EEG-P300 EXTRACTION USING NEURAL NETWORK BASED ADAPTIVE RECURSIVE FILTER AND ADAPTIVE AUTOREGRESSIVE MODELS,10.2316/p.2010.723-135,,2010,
+355,12,27,crossref,A Bootstrapping Method for Improving the Classification Performance in the P300 Speller,10.17488/rmib.41.1.3,,None,
+356,12,28,crossref,Accuracy of a P300 Speller for People with Motor Impairments: A Comparison,10.1177/155005941104200405,,2011,
+357,12,29,crossref,Implementation of Multiple Groups Estimation,10.1201/9781482276725-28,,2004,
+358,12,30,crossref,Association between EEG spectral power dynamics and event related potential amplitude on a P300 speller,10.1088/2057-1976/aaa15e,,2018,
+359,13,1,crossref,P300 Tabanlı Beyin Bilgisayar Arayüzü Sistemlerinde Uyaranlar Arası Sürenin ve Uyaran Yapısının Performansa Etkisi,10.29130/dubited.562610,,2019,
+360,13,2,crossref,A brain-computer interface speller using peripheral stimulus-based SSVEP and P300,10.1109/iww-bci.2017.7858164,,2017,
+361,13,3,crossref,"Effects of mental workload and fatigue on the P300, alpha and theta band power during operation of an ERP (P300) brain–computer interface",10.1016/j.biopsycho.2014.07.014,,2014,
+362,13,4,crossref,Effects of Spatial Stimulus Overlap in a Visual P300-based Brain-computer Interface,10.1016/j.neuroscience.2020.02.011,,2020,
+363,13,5,crossref,The P300-based brain–computer interface (BCI): Effects of stimulus rate,10.1016/j.clinph.2010.10.029,,2011,
+364,13,6,crossref,Bayesian Adaptive Stimulus Optimization in P300 Brain Computer Interfaces_supp1-3751654.pdf,10.1109/tbme.2026.3751654/mm1,,None,
+365,13,7,crossref,Brain Computer Interface Using P300,10.1201/9781003241386-9,,2022,
+366,13,8,crossref,P300-based Brain-Computer Interface Paradigm Design,10.5772/14858,,2011,
+367,13,9,crossref,"A Review of P300, SSVEP, and Hybrid P300/SSVEP Brain- Computer Interface Systems",10.5772/56135,,2013,
+368,13,10,crossref,Comparison of stimulus types in visual P300 speller of brain-computer interfaces,10.1109/coginf.2010.5599730,,2010,
+369,13,11,crossref,A protocol for stimulus presentation and EEG recording in an auditory ERP-based brain–computer interface using OpenBCI Cyton,10.1016/j.mex.2026.104285,,2027,
+370,13,12,crossref,Effects of text generation on P300 brain-computer interface performance,10.1080/2326263x.2016.1203629,,2016,
+371,13,13,crossref,Effects of daytime light exposure on cognitive brain activity as measured by the ERP P300,10.1016/j.physbeh.2014.10.013,,2015,
+372,13,14,crossref,Ensemble regularized linear discriminant analysis classifier for P300-based brain-computer interface,10.1109/embc.2013.6610479,,2013,
+373,13,15,crossref,P300 speller using a new stimulus presentation paradigm,10.1109/iww-bci.2013.6506644,,2013,
+374,13,16,crossref,P300-based brain-computer interface: The effect of the stimulus position in a stimulus train,10.1134/s0362119712020041,,2012,
+375,13,17,crossref,An optimized facial stimuli paradigm for hybrid SSVEP+P300 brain computer interface,10.1016/j.cogsys.2019.09.014,,2020,
+376,13,18,crossref,Effects of Luminosity Contrast and Stimulus Duration on User Performance and Preference in a P300-Based Brain–Computer Interface,10.1080/10447318.2013.839903,,2013,
+377,13,19,crossref,An auditory P300-based brain-computer interface using Ear-EEG,10.1109/iww-bci.2018.8311519,,2018,
+378,13,20,crossref,An Unsupervised Feature Extraction Method based on CLSTM-AE for Accurate P300 Classification in Brain-Computer Interface Systems,10.31661/jbpe.v0i0.2207-1521,,2023,
+379,13,22,crossref,"Faces, locations, and tools: a proposed two-stimulus P300 brain computer interface",10.1088/1741-2552/aaff22,,2019,
+380,13,23,crossref,A tactile P300 brain-computer interface,10.3389/fnins.2010.00019,,2010,
+381,13,24,crossref,Oculomotor activity parameters of the operator in the P300 brain–computer interface with variating stimulus situations,10.17759/exppsy.2017100109,,2017,
+382,13,25,crossref,Task-Relevant Stimulus Design Improves P300-Based Brain-Computer Interfaces,10.1101/2024.05.01.592004,,2024,
+383,13,26,crossref,A P300 event-related potential brain–computer interface (BCI): The effects of matrix size and inter stimulus interval on performance,10.1016/j.biopsycho.2006.04.007,,2006,
+384,13,27,crossref,EEG Waveform Analysis of P300 ERP with Applications to Brain Computer Interfaces,10.3390/brainsci8110199,,2018,
+385,13,28,crossref,P300-Based Speller Brain-Computer Interface,10.5772/7483,,2009,
+386,13,29,crossref,Subspace-constrained multilinear discriminant analysis for ERP-based brain computer interface classification,10.1109/apsipa.2015.7415409,,2015,
+387,13,30,crossref,P300 ERP System Utilizing Wireless Visual Stimulus Presentation Devices,10.3390/s25123592,,2025,
+388,14,1,crossref,Transfer Learning with Active Sampling for Rapid Training and Calibration in BCI-P300 Across Health States and Multi-centre Data_supp1-3420960.pdf,10.1109/tnsre.2024.3420960/mm1,,None,
+389,14,2,crossref,Novel paradigms for auditory P300 Spellers with spatial hearing: two online studies.,10.3389/conf.fncom.2010.51.00044,,2010,
+390,14,3,crossref,Label training and auditory generalization,10.1016/0023-9690(76)90009-6,,1976,
+391,14,4,crossref,Beyond P300: an auditory ERP paradigm with sequential stimulation,10.3389/conf.fnhum.2015.217.00163,,2015,
+392,14,5,crossref,P827: Beyond P300: an auditory ERP paradigm with sequential stimulation,10.1016/s1388-2457(14)50859-0,,2014,
+393,14,6,crossref,"A low-cost auditory multi-class brain-computer interface based on pitch, spatial and timbre cues",10.7287/peerj.preprints.179v1,,2013,
+394,14,7,crossref,Specific Auditory Training for Children with Dyslexia and Central Auditory Processing Disorder can Improve Spelling Performance,10.11648/j.ijsedu.20140201.14,,2014,
+395,14,8,crossref,Low-level auditory processing correlates with language abilities: An ERP study investigating sequence learning and auditory processing in school-aged children,10.31234/osf.io/e37ar,,2023,
+396,14,9,crossref,AUDITORY TRAINING,10.1016/b978-0-433-23250-6.50011-1,,1970,
+397,14,10,crossref,Introduction to the Special Topic on Auditory Learning and Training,10.1080/25742442.2024.2348242,,2024,
+398,14,11,crossref,Auditory Perception & Cognition Call for Papers: Special Topic Auditory Learning and Training,10.1080/25742442.2023.2199507,,2023,
+399,14,12,crossref,Multi-Transfer Learning Techniques for Detecting Auditory Brainstem Response,10.2139/ssrn.4364361,,2023,
+400,14,13,crossref,Role of P300 auditory event-related potentials in evaluating auditory processing disorders,10.1097/01.hj.0000286422.98827.68,,2005,
+401,14,14,crossref,Comparison of Classifiers for the Transfer Learning of Affective Auditory P300-Based BCIs,10.1109/embc.2019.8856320,,2019,
+402,14,15,crossref,A novel 9-class auditory ERP paradigm driving a predictive text entry system,10.3389/fnins.2011.00099,,2011,
+403,14,16,crossref,Auditory evoked potential P300 characteristics in adults with and without idiopathic bilateral tinnitus,10.18502/avr.v29i4.4641,,2020,
+404,14,17,crossref,Enhancing Auditory Spatial Perception through Music: Interplay between Musical Aptitude and Training,10.18502/avr.v35i3.22181,,2026,
+405,14,18,crossref,An auditory oddball (P300) spelling system for brain‐computer interfaces,10.1111/j.1469-8986.2008.00783.x,,2009,
+406,14,19,crossref,Auditory Spatial Perception: Auditory Localization,10.21236/ada562292,,2012,
+407,14,20,crossref,Optimized Spatial Auditory Cues for Virtual Reality Training Systems,10.1037/e526012006-001,,2005,
+408,14,21,crossref,Auditory Spatial Attention in Depth: Behavioral and ERP Evidence,10.1037/e527312012-487,,2008,
+409,14,22,crossref,Statistical learning and auditory processing in children with music training: An ERP study,10.1016/j.clinph.2017.04.010,,2017,
+410,14,23,crossref,The Efficacy of Transfer of Learning and Retention with Short-Term Auditory Training: Evidences from Auditory Evoked Potential and Behavioral Tests,10.21848/asr.2019.15.4.265,,2019,
+411,14,24,crossref,Auditory Spatial Training-Induced Changes in the Release of Informational Masking in Older Adults,10.18502/avr.v31i4.10735,,2022,
+412,14,25,crossref,Neural Evidence for Suppressed Auditory Processing During Delayed Auditory Feedback Monitoring: ERP and Decoding Evidence,10.2139/ssrn.5287597,,2025,
+413,14,26,crossref,Auditory Cognitive Impairment Reflects Source Localization of the P300 ERP Component in MBI Patients: The sLORETA Investigation,10.31083/jin25906,,2025,
+414,14,28,crossref,Recognition and Classification of Spatial Auditory Evoked P300 EEG Signal,10.1109/iscid.2018.00093,,2018,
+415,14,29,crossref,Language-based auditory training,10.18502/avr.v30i3.6527,,2021,
+416,14,30,crossref,Label-Free Online Training of GNN Surrogates for Transient Heat Transfer with a Moving Heat Source,10.2139/ssrn.7511745,,2026,
+417,15,1,crossref,Table 1: Classification matrix obtained by Leave One Out Cross Validation LDA.,10.7717/peerj.1796/table-1,,None,
+418,15,2,crossref,"When does array moveout help borehole phase picking? A leave-one-site-out, confound-free benchmark of array versus per-trace deep learning",10.31223/x5121s,,2026,
+419,15,3,crossref,Source code 1. Leave-one-out ‘Leave-one-out’ script in R.,10.7554/elife.20470.020,,None,
+420,15,4,crossref,Figure 3: Leave-one-out cross-validated prediction of ureteric length from ulna length.,10.7717/peerj.22117/fig-3,,None,
+421,15,5,crossref,"Review for ""Eccentricity confound in EEG-based visual attention decoding from gaze-fixated neural tracking of motion in natural videos""",10.1088/1741-2552/aea449/v1/review2,,2026,
+422,15,6,crossref,"Review for ""Eccentricity confound in EEG-based visual attention decoding from gaze-fixated neural tracking of motion in natural videos""",10.1088/1741-2552/aea449/v2/review2,,2026,
+423,15,7,crossref,"Review for ""Eccentricity confound in EEG-based visual attention decoding from gaze-fixated neural tracking of motion in natural videos""",10.1088/1741-2552/aea449/v1/review1,,2026,
+424,15,8,crossref,Leakage-audited subject-independent motor-imagery EEG decoding with label-free test-time alignment: a reproducible nested-LOSO benchmark on BCI-IV-2a and PhysioNet,10.2139/ssrn.7197508,,2026,
+425,15,9,crossref,"Review for ""Eccentricity confound in EEG-based visual attention decoding from gaze-fixated neural tracking of motion in natural videos""",10.1088/1741-2552/aea449/v3/review1,,2026,
+426,15,10,crossref,Beyond random-split accuracy: Data-leakage-aware machine learning prediction of asphalt mixture air voids using leave-one-domain-out validation,10.1016/j.conbuildmat.2026.149014,,2026,
+427,15,11,crossref,"Review for ""Eccentricity confound in EEG-based visual attention decoding from gaze-fixated neural tracking of motion in natural videos""",10.1088/1741-2552/aea449/v2/review1,,2026,
+428,15,12,crossref,Leave-one-tissue-out,10.1088/1758-5090/aeb162/data7,,None,
+429,15,13,crossref,What Limits Cross-Chemistry Transfer of Early-Cycle Battery Life Prediction? A Leave-One-Chemistry-Out Benchmark,10.26434/chemrxiv.15012950/v1,,2026,
+430,15,14,crossref,File S3: Leave-one-out sensitivity,10.7717/peerj.22068/supp-3,,None,
+431,15,15,crossref,Uncertainty-Driven Selective Prediction with Auditable Human Deferral for EEG Decoding of Participant-Rated Occupational Risk,10.3390/technologies14100662,,2026,
+432,15,16,crossref,WITHDRAWN: EEG-Conformer for EEG Decoding: A Participant-Wise Evaluation and Ablation Study Across Three Datasets,10.21203/rs.3.rs-11264727/v1,,2026,
+433,15,17,crossref,Figure 9: The confusion matrix of the adopted multi-label classifier.,10.7717/peerj-cs.303/fig-9,,None,
+434,15,18,crossref,WITHDRAWN: EEG-Conformer for EEG Decoding: A Participant-Wise Evaluation and Ablation Study Across Three Datasets,10.21203/rs.3.rs-11264727/v2,,2026,
+435,15,19,crossref,Semi-Supervised Least-Squares Support Vector Classifier based on Virtual Leave One Out Residuals,10.5220/0002196400710080,,2009,
+436,15,20,crossref,Artifact-Aware EEG Processing for Participant-Independent Motor-Imagery Decoding,10.31224/8924,,2026,
+437,15,21,crossref,"Decision letter for ""Eccentricity confound in EEG-based visual attention decoding from gaze-fixated neural tracking of motion in natural videos""",10.1088/1741-2552/aea449/v3/decision1,,2026,
+438,15,22,crossref,Leave-one-out Authentication of Persons Using 40 Hz EEG Oscillations,10.1109/eurcon.2005.1630219,,2005,
+439,15,23,crossref,Supplemental Information 5: Leave-one-out sensitivity analyses,10.7717/peerj.21062/supp-5,,None,
+440,15,24,crossref,File S2: Results of leave-one-out analysis,10.7717/peerj.15085/supp-2,,None,
+441,15,25,crossref,Table 14: Leave-one-out training performance results.,10.7717/peerj-cs.1188/table-14,,None,
+442,15,26,crossref,"Decision letter for ""Eccentricity confound in EEG-based visual attention decoding from gaze-fixated neural tracking of motion in natural videos""",10.1088/1741-2552/aea449/v2/decision1,,2026,
+443,15,27,crossref,Supplemental Information 5: The leave-one-out analysis,10.7717/peerj.21047/supp-5,,None,
+444,15,28,crossref,Supplemental Information 7: Leave-one-out sensitivity analysis.,10.7717/peerj.22020/supp-7,,None,
+445,15,29,crossref,"Decision letter for ""Eccentricity confound in EEG-based visual attention decoding from gaze-fixated neural tracking of motion in natural videos""",10.1088/1741-2552/aea449/v1/decision1,,2026,
+446,15,30,crossref,Figure 6—figure supplement 1. Population decoding of sequence progress using support vector machine classifier.,10.7554/elife.18731.012,,None,
+447,16,1,crossref,Image Recovery from Atmospherically Degraded Images with Unknown Point-Spread Functions,10.1364/srs.1992.wa2,,1992,
+448,16,2,crossref,Blind Global Centrality Recovery From Partial Observations on Multiple Graphs,10.1109/tsp.2026.3742998,,2026,
+449,16,3,crossref,On the Effective Sample Complexity for Exact Sparse Recovery from Sequential Linear Measurements,10.1109/spcom55316.2022.9840826,,2022,
+450,16,4,crossref,Signal and Image Recovery with Scale and Signed Permutation Invariant Sparsity-Promoting Functions,10.4208/ata.2026.deng90.02,,2026,
+451,16,5,crossref,Sparse Signal Recovery from Modulo Observations,10.21203/rs.3.rs-42731/v1,,2020,
+452,16,6,crossref,Signal and Image Recovery with Scale and Signed Permutation Invariant Sparsity-Promoting Functions,10.4208/ata.2025.deng90.02,,2026,
+453,16,7,crossref,Joint blind signal detection and carrier recovery over fading channels,10.1109/icassp.1995.480454,,None,
+454,16,8,crossref,Finite-Sample Recovery of Predictive History Quotients from Independent POMDP Trajectories,10.68852/pf-261114.000001,,2026,
+455,16,9,crossref,Structured Signal Recovery From Quadratic Measurements: Breaking Sample Complexity Barriers via Nonconvex Optimization,10.1109/tit.2019.2891653,,2019,
+456,16,10,crossref,Blind separation of complex I/Q independent sources with phase recovery,10.1109/lsp.2005.845601,,2005,
+457,16,11,crossref,Spectral view of signal recovery,10.1887/0750300582/b391c4,,None,
+458,16,12,crossref,A Joint Detection and Reconstruction Method for Blind Graph Signal Recovery,10.1109/icassp.2018.8461393,,2018,
+459,16,13,crossref,Blind Deblurring and Deconvolution,10.1364/srs.1995.rwa1,,1995,
+460,16,14,crossref,Robust Signal Recovery from Incomplete Observations,10.1109/icip.2006.312579,,2006,
+461,16,15,crossref,Blind secure GSR via smoothness-based adversary mask detection and recovery,10.1016/j.sigpro.2026.110729,,2026,
+462,16,16,crossref,"Joint blind equalization, carrier recovery and timing recovery for high-order QAM signal constellations",10.1109/78.139243,,1992,
+463,16,17,crossref,Blind channel identification and signal recovery by confining a component of the observations into a convex-hull of minimum volume,10.1109/sam.2008.4606922,,2008,
+464,16,18,crossref,Multichannel blind deconvolution of complex I/Q independent sources with phase recovery,10.1109/wcsp.2013.6677166,,2013,
+465,16,19,crossref,Toward a Faster Blind Deconvolution Algorithm,10.1364/srs.2001.swb4,,2001,
+466,16,20,crossref,Joint signal detection and recovery via Blind Signal Separation,10.1109/wcins.2010.5541890,,2010,
+467,16,21,crossref,Recovery from compressed measurements using Sparsity Independent Regularized Pursuit,10.1016/j.sigpro.2020.107508,,2020,
+468,16,22,crossref,Sparse signal recovery from modulo observations,10.1186/s13634-021-00722-w,,2021,
+469,16,23,crossref,Spectral view of signal recovery,10.1201/noe0750300582.ch4,,1990,
+470,16,24,crossref,A Lineariztion Approach for Blind Signal Recovery in Multipath MIMO Systems with Signal Misalignment,10.21203/rs.3.rs-71378/v1,,2020,
+471,16,25,crossref,Independent vector analysis based blind interference reduction and signal recovery for MIMO IoT green communications,10.23919/jcc.2022.07.007,,2022,
+472,16,26,crossref,Multiframe Blind Deconvolution for Object and PSF Recovery for Astronomical Imaging,10.1364/srs.1995.rwa2,,1995,
+473,16,27,crossref,Recovery of Sparse Representations by Polytope Faces Pursuit,10.1007/11679363_26,,2006,
+474,16,28,crossref,A Low-Complexity Biosignal Recovery Algorithm using Compressed Sensing and Independent Component Analysis,10.36227/techrxiv.12923891.v1,,2020,
+475,16,29,crossref,Solar Imaging by Blind Deconvolution of Segments from Multiple frames,10.1364/srs.1995.rtue1,,1995,
+476,16,30,crossref,A low complexity semi-blind channel identification and source recovery method for transmission systems with guard intervals,10.1109/icassp.2004.1326969,,None,
+477,17,1,arxiv,An EEG-based Image Annotation System,,,2017,1711.02383v1
+478,18,2,arxiv,On the identifiability of Dirichlet mixture models,,,2026,2603.21914v1
+479,18,3,arxiv,Simplex Demixing: Disentangling Multiple Light-Flavor Jets at Colliders,,,2026,2607.24921v2
+480,18,4,arxiv,Probabilistic Simplex Component Analysis,10.1109/tsp.2021.3133690,,2021,2103.10027v2
+481,18,5,arxiv,A Fast Hyperplane-Based Minimum-Volume Enclosing Simplex Algorithm for Blind Hyperspectral Unmixing,10.1109/tsp.2015.2508778,,2015,1510.08917v1
+482,18,6,arxiv,Characterizing simplex graphs,,,2025,2503.17160v1
+483,18,7,arxiv,A special simplex in the state space for entangled qudits,10.1088/1751-8113/40/28/s03,,2006,quant-ph/0610100v2
+484,18,8,arxiv,SLIM: Simplex-Lattice Interpolation Merging,,,2026,2610.01037v2
+485,18,9,arxiv,Data-Driven Source Separation Based on Simplex Analysis,,,2018,1802.09221v1
+486,18,10,arxiv,A Spectral Method for Identifiable Grade of Membership Analysis with Binary Responses,10.1007/s11336-024-09951-y,,2023,2305.03149v3
+487,18,11,arxiv,CAST: Causal Anchored Simplex Transport for Distribution-Valued Time Series,,,2026,2605.16919v1
+488,18,12,arxiv,Provable Subspace Identification Under Post-Nonlinear Mixtures,,,2022,2210.07532v1
+489,18,13,arxiv,Handling Missingness and Censoring in Dirichlet Mixture Models,,,2026,2607.27403v1
+490,18,14,arxiv,UCDSC: Open Set UnCertainty aware Deep Simplex Classifier for Medical Image Datasets,,,2025,2511.08196v1
+491,18,15,arxiv,Density estimation for compositional data using nonparametric mixtures,10.1007/s11222-026-11011-7,,2025,2510.07608v2
+492,18,16,arxiv,A Bayesian Adaptive Latent Mixture Model for Zero-Inflated Weighted Brain Connectome Analysis,,,2026,2605.12901v1
+493,18,17,arxiv,Margin-free classification and new class detection using finite Dirichlet mixtures,,,2021,2103.14138v1
+494,18,18,arxiv,Exact Sign Recovery for PCA Connectivity Analysis in Mixture Models,,,2026,2609.23468v3
+495,18,19,arxiv,Handling mild outliers and unobserved values in compositional datasets using finite mixtures of mean-parametrised Dirichlet models,,,2026,2608.23900v1
+496,18,20,arxiv,Structure Learning for Directed Trees with Zero-Inflated Compositional Nodes,,,2026,2605.03178v2
+497,18,21,arxiv,Sparse Multivariate Distribution-to-Distribution Regression via Dependent Mixtures -- A Bayesian Semiparametric Approach,,,2026,2611.36788v1
+498,18,22,arxiv,A statistical interpretation of spectral embedding: the generalised random dot product graph,,,2017,1709.05506v5
+499,18,23,arxiv,Finding Belief Geometries with Sparse Autoencoders,,,2026,2604.02685v1
+500,18,24,arxiv,Mixed Membership Models for Multilevel Functional Data,,,2026,2604.09910v1
+501,18,25,arxiv,Degenerations of real irrational toric varieties,10.1112/jlms/jdv024,,2013,1312.3834v2
+502,18,26,arxiv,Combinatorial metaplexes and centrality indices for identifying higher-order interactions,,,2026,2602.23383v2
+503,18,27,arxiv,Degenerate perturbation theory to quantum search,,,2023,2311.07856v1
+504,18,28,arxiv,"KMS and ground states for the normalized dynamics of the tame $C^*$-algebras $\mathcal{O}_{m,n}$",,,2026,2609.30544v1
+505,18,29,arxiv,Approximations of Lovasz extensions and their induced interaction index,,,2007,0706.3856v1
+506,18,30,arxiv,On the Robustness of Neural Collapse and the Neural Collapse of Robustness,,,2023,2311.07444v2
+507,18,31,arxiv,Exciting games and Monge-Ampère equations,,,2024,2412.01995v2
+508,18,32,arxiv,Characterizing M-estimators using canonical divergences from information geometry,,,2026,2611.18141v1
+509,18,33,arxiv,A new interpretation of Catalan numbers,,,2015,1512.00406v1
+510,18,34,arxiv,On combinatorial aspects of fat Delta,,,2025,2506.01717v1
+511,18,35,arxiv,The threshold for stacked triangulations,,,2021,2112.12780v2
+512,18,36,arxiv,Causal set reconstruction of fixed and variable volume CDT-like cylinders in 1+1 dimensions,,,2026,2612.31963v1
+513,18,37,arxiv,Irrational toric varieties and secondary polytopes,,,2018,1807.05919v3
+514,18,38,arxiv,Error Thresholds for Arbitrary Pauli Noise,10.1137/20m1337375,,2019,1910.00471v3
+515,18,39,arxiv,A Probabilistic Perspective on Wasserstein-Based Evidential Uncertainty for Out-of-Distribution Segmentation,,,2026,2610.10116v1
+516,18,40,arxiv,Walrasian equilibria are almost always finite in number,,,2025,2510.25738v2
+517,18,41,arxiv,Quantifying Networks Complexity from Information Geometry Viewpoint,10.1063/1.4870616,,2013,1310.7825v2
+518,18,42,arxiv,Old and new geometric polyhedra with few vertices,10.1080/09720529.2022.2027603,,2022,2201.02146v1
+519,18,43,arxiv,The Spectral Structure of Latent Treatment Effects,,,2026,2607.10926v2
+520,18,44,arxiv,Hilbert functions over the exterior algebra and f-vectors in higher rank III: Lattice points of the Kozlov polytope,,,2026,2611.26110v1
+521,18,45,arxiv,Gosset Polytopes in Picard groups of del Pezzo Surfaces,,,2009,0905.3025v2
+522,18,46,arxiv,Locality Regularized Reconstruction: Structured Sparsity and Delaunay Triangulations,,,2024,2405.00837v1
+523,18,47,arxiv,Dirichlet-Based Coarse-to-Fine Example Selection For Open-Set Annotation,,,2024,2409.17607v1
+524,18,48,arxiv,Optimizing Mixed Quantum Channels via Projected Gradient Dynamics,10.1007/s11128-025-04995-0,,2025,2506.21830v1
+525,18,49,arxiv,Graph Normalization: Fast Binarizing Dynamics for Differentiable MWIS,,,2026,2605.05330v1
+526,18,50,arxiv,Volume-Refined Achievability and Converse Approximations for Noisy Permutation Channels,,,2026,2605.25699v2
+527,18,51,arxiv,Equations defining probability tree models,10.1016/j.jsc.2019.04.001,,2018,1802.04511v2
+528,18,52,arxiv,Branching and symmetry in hyperbolic distance geometry and statistical comparisons,,,2026,2612.28199v1
+529,18,53,arxiv,Exchange complexes and contractibility of the complex of incompressible Seifert surfaces,,,2026,2609.09224v2
+530,18,54,arxiv,"Proximal Planar Cech Nerves. An Approach to Approximating the Shapes of Irregular, Finite, Bounded Planar Regions",,,2017,1704.05727v4
+531,18,55,arxiv,"Flocks, Games, and Cognition: A Geometric Approach",10.1016/j.sysconle.2023.105488,,2022,2208.03786v1
+532,19,1,arxiv,Large-Sample Properties of Blind Estimation of the Linear Discriminant Using Projection Pursuit,10.1214/21-ejs1956,,2021,2103.04678v1
+533,19,2,arxiv,"Quantiled conditional variance, skewness, and kurtosis by Cornish-Fisher expansion",,,2023,2302.06799v2
+534,19,3,arxiv,Quantum Fisher and Skew information for Unruh accelerated Dirac qubit,10.1140/epjc/s10052-016-4290-7,,2015,1511.03029v1
+535,19,4,arxiv,Skew-symmetric distributions and Fisher information: The double sin of the skew-normal,10.3150/13-bej528,,2012,1209.4177v3
+536,19,5,arxiv,Sparse semiparametric discriminant analysis for high-dimensional zero-inflated data,,,2022,2208.03734v1
+537,19,6,arxiv,On the singularity of the Fisher Information matrix in the sine-skewed family on the d-dimensional torus,,,2026,2603.04369v1
+538,19,7,arxiv,Transformation Discriminant Analysis for Constructing Optimal Biomarker Combinations,,,2024,2402.03004v2
+539,19,8,arxiv,Maximal skewness projections for scale mixtures of skew-normal vectors,,,2018,1806.08144v1
+540,19,9,arxiv,Skew-symmetric distributions and Fisher information -- a tale of two densities,10.3150/12-bej346,,2012,1207.0282v1
+541,19,10,arxiv,"Clustering, Classification, Discriminant Analysis, and Dimension Reduction via Generalized Hyperbolic Mixtures",10.1016/j.csda.2015.10.008,,2013,1308.6315v3
+542,19,11,arxiv,Quantum Fisher information and skew information correlations in dipolar spin system,10.1088/1402-4896/ac2eca,,2020,2011.05879v1
+543,19,12,arxiv,Dynamic Evolution of Quantum Fisher and Skew Information under Decoherence in Three-Qubit X-States,,,2024,2412.01473v1
+544,19,13,arxiv,A simple analytical expression of quantum Fisher and Skew information and their dynamics under decoherence channels,10.1016/j.physa.2023.128479,,2022,2209.15593v2
+545,19,14,arxiv,Arctan-skewing: a new skewing scheme on the hypertorus,,,2026,2610.13310v1
+546,19,15,arxiv,Fisher Information Matrix of General Stable Distributions Close to the Normal Distribution,,,2005,math/0502559v1
+547,19,16,arxiv,Quantile-Based Skewness for Fuzzy Numbers With Probabilistic Foundations: An Application in Portfolio Optimization,,,2026,2602.20183v2
+548,19,17,arxiv,Dynamics of quantum Fisher and Wigner-Yanase skew information following a noisy quench,10.1103/1btj-tnkr,,2025,2507.09659v3
+549,19,18,arxiv,Introduction to quantum Fisher information,10.1142/9789814338745_0015,,2010,1008.2417v1
+550,19,19,arxiv,Discriminant Analysis in stationary time series based on robust cepstral coefficients,,,2024,2408.11012v1
+551,19,20,arxiv,Expected constraints on models of the epoch of reionization with the variance and skewness in redshifted 21cm-line fluctuations,10.1093/pasj/psw059,,2016,1602.02873v3
+552,19,21,arxiv,Skewed exponential pairwise velocities from Gaussian initial conditions,10.1086/311558,,1998,astro-ph/9804277v1
+553,19,22,arxiv,Fisher transformation via Edgeworth expansion,,,2022,2208.05070v1
+554,19,23,arxiv,Determining the Continuous Family of Quantum Fisher Information from Linear Response Theory,10.1103/physreva.94.062316,,2015,1510.04051v2
+555,19,24,arxiv,"Forecasting Value-at-Risk with Time-Varying Variance, Skewness and Kurtosis in an Exponential Weighted Moving Average Framework",,,2012,1206.1380v1
+556,19,25,arxiv,A Pessimistic Approximation for the Fisher Information Measure,10.1109/tsp.2016.2617824,,2015,1508.03878v2
+557,19,26,arxiv,Fisher discord as a quantifier of quantum complexity,,,2025,2510.15375v1
+558,19,27,arxiv,Kicking Quantum Fisher Information out of Equilibrium,,,2025,2503.21905v2
+559,19,28,arxiv,Sufficient statistic and recoverability via Quantum Fisher Information metrics,,,2023,2302.02341v1
+560,19,29,arxiv,Inequalities for quantum skew information,10.1007/s11005-008-0269-0,,2008,0803.1056v2
+561,19,30,arxiv,From quasi-entropy to skew information,,,2007,0712.2881v1
+562,19,31,arxiv,Dynamics of Quantum Coherence and Quantum Fisher Information After Sudden Quench,10.1103/physreva.101.062105,,2020,2002.00230v2
+563,19,32,arxiv,Generalized Wigner-Yanase Skew Information and the Affiliated Inequality,10.1103/physreva.106.052401,,2022,2205.06988v2
+564,19,33,arxiv,On a Finite Population Variation of the Fisher-KPP Equation,10.1016/j.cnsns.2023.107369,,2023,2301.06951v2
+565,19,34,arxiv,Smooth Metric Adjusted Skew Information Rates,10.22331/q-2023-05-22-1012,,2022,2211.12522v3
+566,19,35,arxiv,Stereotype and Skew: Quantifying Gender Bias in Pre-trained and Fine-tuned Language Models,,,2021,2101.09688v2
+567,19,36,arxiv,Convolution Skew-$t$ Distributions,,,2026,2610.41171v1
+568,19,37,arxiv,A note on uncertainty relations of metric-adjusted skew information,10.1007/s11128-023-03865-x,,2022,2203.01109v2
+569,19,38,arxiv,Bayesian Inference for the Multivariate Extended-Skew Normal Distribution,,,2015,1506.05757v1
+570,19,39,arxiv,Skewed Multivariate Birnbaum-Saunders Distributions,,,2012,1204.6286v1
+571,19,40,arxiv,"Sectional curvature of the Fisher-Rao metric: Gaussian models, exponential families and Gaussian mixtures",,,2026,2612.04621v2
+572,19,41,arxiv,Cosmological Information in Skew Spectra of Biased Tracers in Redshift Space,10.1088/1475-7516/2023/03/045,,2022,2210.12743v1
+573,19,42,arxiv,Multiple quantum NMR in solids as a method of determination of Wigner-Yanase skew information,10.1016/j.physleta.2021.127458,,2021,2106.01017v1
+574,19,43,arxiv,State-dependent and state-independent uncertainty relations for skew information and standard deviation,,,2024,2402.03159v3
+575,19,44,arxiv,A Wright-Fisher model with indirect selection,10.1007/s00285-015-0859-2,,2014,1401.4040v2
+576,19,45,arxiv,Uncertainty Relation for the Wigner-Yanase Skew Information and Quantum Sobolev Inequalities,,,2025,2508.15554v1
+577,19,46,arxiv,Hiai--Petz Skew Informations and Sharp Uncertainty Relations for a Single Observable,,,2026,2609.13870v1
+578,19,47,arxiv,Von Mises-Fisher Elliptical Distribution,,,2021,2103.07948v1
+579,19,48,arxiv,$Λ$-Seed-Bank-Wright-Fisher process conditioned on fixation,,,2025,2511.20483v1
+580,19,49,arxiv,Wright-Fisher diffusion with negative mutation rates,10.1214/11-aop704,,2010,1002.0159v4
+581,19,50,arxiv,Capturing Non-Gaussianity of the Large-Scale Structure with Weighted Skew-Spectra,10.1088/1475-7516/2020/04/011,,2019,1911.05763v1
+582,19,51,arxiv,Quantifying nonclassical correlation via the generalized Wigner-Yanase skew information,,,2024,2409.11198v4
+583,19,52,arxiv,Skew-product decomposition of Brownian motion on ellipsoid,,,2022,2203.11638v2
+584,19,53,arxiv,On cross-validated estimation of skew normal model,,,2024,2401.13094v1
+585,19,54,arxiv,Estimating densities with nonlinear support using Fisher-Gaussian kernels,10.1111/rssb.12390,,2019,1907.05918v1
+586,19,55,arxiv,The equilibrium allele frequency distribution for a population with reproductive skew,,,2013,1306.4747v1
+587,20,1,arxiv,A Fast Approximate Maximum Likelihood Estimator for Low SNR Multi-Reference Alignment,,,2026,2601.04831v2
+588,20,2,arxiv,Expectation-maximization for low-SNR multi-reference alignment,,,2025,2505.21435v2
+589,20,3,arxiv,Dihedral multi-reference alignment,,,2021,2107.05262v2
+590,20,4,arxiv,The generalized method of moments for multi-reference alignment,10.1109/tsp.2022.3157483,,2021,2103.02215v2
+591,20,5,arxiv,Moment-based Posterior Sampling for Multi-reference Alignment,,,2025,2510.12651v1
+592,20,6,arxiv,Super-resolution multi-reference alignment,,,2020,2006.15354v2
+593,20,7,arxiv,Distribution-Free Symmetry Detection in Multi-Reference Alignment at Low SNR,,,2026,2611.11872v1
+594,20,8,arxiv,Projected multi-reference alignment,,,2026,2605.25533v1
+595,20,9,arxiv,Provable algorithms for multi-reference alignment over $\SO(2)$,,,2025,2504.19140v2
+596,20,10,arxiv,Deep Neural-network Prior for Orbit Recovery from Method of Moments,10.1016/j.cam.2024.115782,,2023,2304.14604v2
+597,20,11,arxiv,Optimal rates of estimation for multi-reference alignment,,,2017,1702.08546v2
+598,20,12,arxiv,The sample complexity of multi-reference alignment,,,2017,1707.00943v2
+599,20,13,arxiv,Provable orbit recovery over SO(3) from the non-uniform second moment,,,2026,2602.20590v1
+600,20,14,arxiv,Denoiser-based projections for 2-D super-resolution multi-reference alignment,,,2022,2204.04754v3
+601,20,15,arxiv,Sample Complexity Analysis of Multi-Target Detection via Markovian and Hard-Core Multi-Reference Alignment,,,2025,2510.17775v3
+602,20,16,arxiv,Orbit recovery under the rigid motions group,,,2025,2512.07405v1
+603,20,17,arxiv,The sample complexity of sparse multi-reference alignment and single-particle cryo-electron microscopy,,,2022,2210.15727v2
+604,20,18,arxiv,Algorithms from Invariants: Smoothed Analysis of Orbit Recovery over $SO(3)$,,,2021,2106.02680v3
+605,20,19,arxiv,Beyond Frequency Marching: Orbit Recovery in Dihedral and Projected Multireference Alignment,,,2026,2606.11701v1
+606,20,20,arxiv,The generalized method of moments is (almost) statistically efficient in low-SNR Gaussian latent-variable models,,,2026,2605.30095v2
+607,20,21,arxiv,A transversality theorem for semi-algebraic sets with application to signal recovery from the second moment and cryo-EM,,,2024,2405.04354v3
+608,20,22,arxiv,The reflection invariant bispectrum: signal recovery in the dihedral model,,,2024,2408.09599v4
+609,20,23,arxiv,Orbit recovery for band-limited functions,,,2023,2306.00155v2
+610,20,24,arxiv,Estimation in the group action channel,,,2018,1801.04366v1
+611,20,25,arxiv,Phase retrieval with semi-algebraic and ReLU neural network priors,,,2023,2311.08833v2
+612,21,1,arxiv,A Simple Interactive Fixed Effects Estimator for Short Panels,,,2024,2410.12709v1
+613,21,2,arxiv,Explainable Artificial Intelligence for Dependent Features: Additive Effects of Collinearity,,,2024,2411.00846v1
+614,21,3,arxiv,Identifying evolutionary trees and substitution parameters for the general Markov model with invariable sites,,,2007,q-bio/0702050v1
+615,21,4,arxiv,Neural Decomposition: Functional ANOVA with Variational Autoencoders,,,2020,2006.14293v2
+616,21,5,arxiv,Correlated Factor Loadings in Short Panels: A Nonparametric Mundlak Approach,,,2026,2612.28585v1
+617,21,6,arxiv,Robust Priors in Nonlinear Panel Models with Individual and Time Effects,,,2026,2604.03663v1
+618,21,7,arxiv,Lost in translation: On the impact of data coding on penalized regression with interactions,,,2018,1806.03729v1
+619,21,8,arxiv,Additive-Effect Assisted Learning,,,2024,2405.08235v1
+620,21,9,arxiv,CRESTomics: Analyzing Carotid Plaques in the CREST-2 Trial with a New Additive Classification Model,,,2026,2603.04309v1
+621,21,10,arxiv,Predicting Unseen Scientific Interactions: Conditional Flow Models Hallucinate Non-Additive Effects,,,2026,2610.20288v1
+622,21,11,arxiv,Evolutionary Dynamics of Acid Resistance in Tumors: A Mathematical Model,,,2025,2511.05546v2
+623,21,12,arxiv,Learning by Analogy: A Causal Framework for Composition Generalization,,,2025,2512.10669v1
+624,21,13,arxiv,Investigating High-Order Behaviors in Multivariate Cardiovascular Interactions via Nonlinear Prediction and Information-Theoretic Tools,,,2025,2512.12709v1
+625,21,14,arxiv,Universal Difference-in-Differences for Causal Inference in Epidemiology,,,2023,2302.00840v3
+626,21,15,arxiv,GRID-MRI: Resilience Assessment of Power Systems under Coordinated Cyber-Physical Attacks,,,2026,2611.17094v1
+627,21,16,arxiv,Demonstration of all-optical beam steering in modulated photonic lattices,10.1364/ol.31.001498,,2005,physics/0511227v2
+628,21,17,arxiv,Explainability of genotype embedding models through observed cohort paths,,,2026,2611.25681v2
+629,21,18,arxiv,On the Gamma convergence of functionals defined over pairs of measures and energy-measures,10.1007/s00332-020-09623-y,,2019,1909.02979v3
+630,21,19,arxiv,IMEX Interaction-Based Model Explanation,,,2026,2607.14096v1
+631,21,20,arxiv,Clinical research and methodology What usage and what hierarchical order for secondary endpoints?,10.1016/j.therap.2015.11.001,,2024,2409.14770v1
+632,21,21,arxiv,Generalised model of wear in contact problems: the case of oscillatory load,,,2022,2210.04750v1
+633,21,22,arxiv,An Association Test Based on Kernel-Based Neural Networks for Complex Genetic Association Analysis,,,2023,2312.06669v1
+634,21,23,arxiv,Partitioning Strategies for Parallel Computation of Flexible Skylines,,,2025,2501.03850v1
+635,21,24,arxiv,Are There Really Cooper Pairs And Persistent Currents in Aromatic Molecules,,,2013,1310.6930v2
+636,21,25,arxiv,An ubiquitous ~62 Myr periodic fluctuation superimposed on general trends in fossil biodiversity,,,2010,1001.3449v1
+637,21,26,arxiv,Generalizing Couple-Randomized Trials Under Limited Overlap and Missing Partner Linkage,,,2026,2611.32888v1
+638,21,27,arxiv,Nonseparable Multinomial Choice Models in Cross-Section and Panel Data,,,2017,1706.08418v2
+639,21,28,arxiv,Coulomb interaction effects in spin-polarized transport,10.1103/physrevb.65.085109,,2001,cond-mat/0108228v1
+640,21,29,arxiv,Continuum theory of electrostatic-elastic coupling interactions in colloidal crystals,10.1088/1572-9494/ad99af,,2023,2304.07700v2
+641,21,30,arxiv,Clustering in N-Body gravitating systems,10.1016/s0378-4371(01)00670-7,,2001,cond-mat/0111472v1
+642,21,31,arxiv,The Population Genetic Signature of Polygenic Local Adaptation,10.1371/journal.pgen.1004412,,2013,1307.7759v2
+643,21,32,arxiv,Remarks on electrical Penrose process for magnetized Reissner-Nordström black hole,10.1103/8z2v-682p,,2026,2605.20492v2
+644,21,33,arxiv,Curse or Redemption? How Data Heterogeneity Affects the Robustness of Federated Learning,,,2021,2102.00655v1
+645,21,34,arxiv,Convective contributions to the frequencies of solar oscillations,,,1998,astro-ph/9803206v2
+646,21,35,arxiv,The Challenge of Measuring Asteroid Masses with Gaia DR2 astrometry,10.3847/psj/ad0be5,,2023,2312.11642v1
+647,21,36,arxiv,Leveraging Motifs to Model the Temporal Dynamics of Diffusion Networks,,,2019,1902.10366v3
+648,21,37,arxiv,The effect of multiple features on the power spectrum in two-field inflation,10.1088/1475-7516/2022/08/021,,2022,2203.15605v2
+649,21,38,arxiv,Fitting sparse high-dimensional varying-coefficient models with Bayesian regression tree ensembles,,,2025,2510.08204v1
+650,21,39,arxiv,Superconducting diode effect in magnetic superconductors realized by nonreciprocal domain-wall dynamics,10.1103/k96f-s31s,,2026,2606.08999v1
+651,21,40,arxiv,Shape-changing Collisions of Coupled Bright Solitons in Birefringent Optical Fibers,10.1016/s0034-4877(01)80018-5,,2001,nlin/0103012v1
+652,21,41,arxiv,Variable selection for varying multi-index coefficients models with applications to synergistic GxE interactions,,,2022,2209.00541v1
+653,21,42,arxiv,Statistics of carrier-cargo complexes,10.1103/physreve.107.064602,,2023,2303.04005v2
+654,21,43,arxiv,Stochastic gradient descent introduces an effective landscape-dependent regularization favoring flat solutions,10.1103/physrevlett.130.237101,,2022,2206.01246v1
+655,21,44,arxiv,Multi-gravity cosmology beyond pairwise interactions,,,2026,2607.24347v1
+656,21,45,arxiv,SiO: Not the perfect outflow tracer: Outflow studies of the massive star formation region IRAS 19410+2336,10.1051/0004-6361/201526533,,2016,1603.01610v1
+657,21,46,arxiv,Improving Schrödinger Equation Implementations with Gray Code for Adiabatic Quantum Computers,10.1103/prxquantum.3.020356,,2021,2103.08056v4
+658,21,47,arxiv,"Thermodynamic equilibrium of massless fermions with vorticity, chirality and magnetic field",,,2020,2004.08186v1
+659,21,48,arxiv,How galaxy properties vary with filament proximity in the SIMBA simulations,,,2023,2309.03282v2
+660,21,49,arxiv,A mathematical model of HPAI transmission between dairy cattle and wild birds with environmental effects,,,2025,2508.12201v2
+661,21,50,arxiv,The complete micromagnetic characterization of asymmetrically sandwiched ferromagnetic films,,,2017,1706.09322v2
+662,21,51,arxiv,Low-mass lithium-rich AGB stars in the Galactic bulge: evidence for Cool Bottom Processing?,10.1051/0004-6361:20077879,,2007,0707.1380v1
+663,21,52,arxiv,Revisiting the correlation between stellar activity and planetary surface gravity,10.1051/0004-6361/201424902,,2014,1411.1767v1
+664,21,53,arxiv,A Sampling Strategy Benchmark for Machine-Learning-Based Seismic Liquefaction Prediction,,,2025,2512.10431v1
+665,21,54,arxiv,Coriolis darkening in late-type stars II. Effect of self-sustained magnetic fields in stratified convective envelope,,,2024,2403.08405v1
+666,21,55,arxiv,Bayesian Implications of Current LHC and XENON100 Search Limits for the Constrained MSSM,10.1103/physrevd.85.075012,,2011,1111.6098v2
