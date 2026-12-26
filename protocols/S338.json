@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S338",
+ "date_utc":"2026-12-26",
+ "exposure":"S336 296 coefficient tests outside the partial-order theorem, available for checking. S323, S334 and S335. Existing data do not provide known true labels for the underlying response geometry beyond probe controls. No outcome selection.",
+ "hypothesis":"For a fresh uniform order with arbitrary deterministic exposure masks K_t and pathwise shifts D, a full criterion for unbiased kth centered minors can be obtained by projecting onto alternating Gaussian scores. Equivariant rules have a single deterministic coefficient on the chronological kth compound. Conditional averaging over a subgroup fixing every label known to selected nuisance slots tests the full nuisance restrictions. Signed orbits may implement this test without enumerating n! orders. Derive a score lower bound and measured second moment optimum, limiting claims to the appropriate estimator classes.",
+ "tests":"Compare all 1040 small S336 cases including 296 previously uncovered. Check independent solves with arbitrary missing past, directionally sparse and simultaneous visibility, unknown shifts, singular D, against S334 and S335 whenever they apply. Enumerate selected nonlinear histories and measure first and second compound risk, null attainability and counterexamples. No use of observational response magnitudes to choose hypotheses. Do not extend partial-order spectral budgets to masks without proof."
+}
