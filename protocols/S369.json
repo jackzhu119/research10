@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S369",
+ "date_utc":"2026-12-26",
+ "exposure":"S368 quartic formula by algebra. No noise orbit enumeration or higher-order calculation. Fixed-design obstruction S306 and random-pass carryover results S327/328 known. Coinvariant harmonics and stable multisymmetric polynomials are established subjects.",
+ "claim":"Under two independent full permutations of arbitrary fixed additive timeline nuisance, every row-symmetric polynomial of centered fixed item vectors of total degree D<=n should be unbiasedly estimable conditionally on both nuisance arrays. This includes all fixed-panel spectral moments at 2k<=n. Symmetric powers are not assumed iid draws of stimuli. Hypothesis via adjoint injectivity: split item variables into X+Y, quotient by positive pure permutation invariants separately in each array. Stable multisymmetric generators go to disjoint groups of mixed sums. Use harmonic polynomials as individual unbiased estimators and their products across passes. Check sharpness at small n or improve range. Distinguish full-class lower bounds from claims about a particular target.",
+ "tests":"Independent symbolic or finite exact rank audit, direct small permutations, and implementable higher order estimator, including at least degree six. Check scalar vs vector generality, arbitrary translation, all distributions of timeline nuisance and failure under assignment-linked effects. Investigate computational cost, variance and connections to randomization and replicated measurement literature. Avoid priority claims."
+}
