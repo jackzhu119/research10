@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S410",
+ "date_utc": "2026-12-26",
+ "known": "S400 LCD group results and S403 role artifact known. Mechanism study on held models. Freeze first fit and its five person splits. Quantify reliance on the time-antisymmetric part, which cancels all self correlations. No retraining on test data.",
+ "methods": "Rebuild training-fold coefficients and assert agreement with stored untouched decisions. Split empirical w/scale into odd and even components on the original lag grid. Evaluate only EEG, EEG plus odd, plus even, plus both, reverse and zero only odd. Report symmetric Shapley decomposition of accuracy and log gain between the two components using fixed coefficients and four coalitions per observation. Do not describe this decomposition as a fraction due to physiology versus leakage. Include S390 frozen lag and order joint, paired within subject; compare LCD, BS, real-fit noise controls. For S409 probe values hold per-candidate EEG evidence fixed and replace lag input only. Also evaluate full end-to-end waveform transformation if feasible. Uncertainty conditional on the original fitted training folds.",
+ "criterion": "Check exact cancellation and that the two gain allocations sum to the full observed increment, retain degradations, compare accuracy and bits. Test on BS uncoupled negative; do not change which direction counts as improvement after inspection."
+}
