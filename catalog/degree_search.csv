@@ -1,0 +1,400 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,epmc,Optimal design for multivariate response pharmacokinetic models.,10.1007/s10928-006-9009-1,,2006
+1,1,1,epmc,Models with commutative orthogonal block structure: a general condition for commutativity.,10.1080/02664763.2020.1765322,PMC9041981,2020
+2,1,2,epmc,A flexible-hazards cure model with application to patients with soft tissue sarcoma.,10.1002/sim.9588,PMC9691595,2022
+3,1,3,epmc,Cross‐validation of stagewise mixed‐model analysis of Swedish variety trials with winter wheat and spring barley,10.1002/csc2.20177,,2020
+4,1,4,epmc,"Joint frequency offset, time offset, and channel estimation for OFDM/OQAM systems.",10.1186/s13634-017-0526-4,PMC6956907,2018
+5,2,1,epmc,Tapering the sky response for angular power spectrum estimation from low-frequency radio-interferometric data.,10.1093/mnras/stw607,,2016
+6,2,2,epmc,Spectral analysis of point processes: motor unit activity and heart rate analysis.,10.1249/mss.0b013e3181edb674,,2011
+7,2,3,epmc,Approximate minimum bias multichannel spectral estimation for heart rate variability.,10.1007/bf02684191,,1997
+8,3,1,epmc,Iterative image-domain decomposition for dual-energy CT.,10.1118/1.4866386,,2014
+9,4,1,epmc,Nonparametric tests of associations with disease based on U-statistics.,10.1111/ahg.12049,,2014
+10,4,2,epmc,A U-statistics based approach to sample size planning of two-arm trials with discrete outcome criterion aiming to establish either superiority or noninferiority.,10.1002/sim.7183,,2017
+11,4,3,epmc,Performance evaluation of regression splines for propensity score adjustment in post-market safety analysis with multiple treatments.,10.1080/10543406.2019.1657138,,2019
+12,4,4,epmc,[Geostatistical analysis on the spatial pattern of Quercus mongolica population in different communities.],10.13287/j.1001-9332.201805.017,,2018
+13,4,5,epmc,Gene expression in large pedigrees: analytic approaches.,10.1186/s12863-015-0311-z,PMC4895276,2016
+14,4,6,epmc,Nonparametric tests of association of multiple genes with human disease.,10.1086/429838,PMC1199368,2005
+15,5,1,crossref,Existence of Unbiased Covariance Components Estimators.,10.21236/ada125299,,1982
+16,5,2,crossref,Unbiased and Minimum-Variance Unbiased Estimation of Estimable Functions for Fixed Linear Models with Arbitrary Covariance Structure,10.1214/aos/1176345467,,1981
+17,5,3,crossref,On equivalence problem in linear regression models. II. Unbiased estimation of the covariance matrix scalar factor,10.21136/am.1980.103881,,1980
+18,5,4,crossref,Unbiased estimators of two second-order moments of the covariance matrix,10.54647/mathematics110384,,2023
+19,5,5,crossref,Best quadratic unbiased estimators of the variance-covariance matrix in normal regression,10.1016/0304-4076(73)90003-1,,1973
+20,5,6,crossref,Bayes and best quadratic unbiased estimators for parameters of the covariance matrix in a normal linear model,10.1080/02331937408842173,,1974
+21,5,7,crossref,Existence of unbiased covariance components estimators,10.1080/02331888508801840,,1985
+22,5,8,crossref,Asymptotic Distributions of Functions of the Eigenvalues of the Sample Covariance Matrix and Canonical Correlation Matrix in Multivariate Time Series,10.21236/ada170282,,1986
+23,5,9,crossref,"CARPool Covariance: Fast, unbiased covariance estimation for large-scale structure observables",10.1093/mnras/stab3097,,2021
+24,5,10,crossref,Bates and best quadratic unbiased estimators for parameters of the covariance matrix in a normal linear model,10.1080/02331887408801147,,1974
+25,5,11,crossref,Estimation of Components of Variance and Covariance by Symmetric Differences Squared and Minimum Norm Quadratic Unbiased Estimation: a Comparison,10.2527/jas1989.672348x,,1989
+26,5,12,crossref,Exact unbiased covariance estimation for modified least-squares regression with binary outcomes,10.2478/bile-2026-0012,,2026
+27,5,13,crossref,Unbiased estimator for a covariance matrix in a three-step monotone incomplete sample,10.1016/j.laa.2019.05.023,,2019
+28,5,14,crossref,Unbiased estimation of the OLS covariance matrix when the errors are clustered,10.1007/s00181-023-02379-w,,2023
+29,5,15,crossref,Covariance matrix estimation depending on bias correction of the sample eigenvalues for STAP,10.1109/radar.2017.7944217,,2017
+30,5,16,crossref,A method for unbiased parameter estimation by means of the equation error input covariance,10.1037/e506142009-003,,1974
+31,5,17,crossref,Sample covariance matrix eigenvalues based blind SNR estimation,10.1109/i2mtc.2014.6860836,,2014
+32,5,18,crossref,Unbiased Estimator for a Covariance Matrix Under Two-Step Monotone Incomplete Sample,10.1080/03610926.2012.671881,,2014
+33,5,19,crossref,Best quadratic unbiased estimation in variance-covariance component models2,10.1080/02331887708801367,,1977
+34,5,20,crossref,Alternative HAC Covariance Matrix Estimators with Improved Finite Sample Properties,10.2139/ssrn.2783612,,2016
+35,5,21,crossref,Unbiased risk estimation method for covariance estimation,10.1051/ps/2013034,,2014
+36,5,22,crossref,Finite Sample Performance of Traditional Estimators,10.1007/978-3-030-80065-9_3,,2021
+37,5,23,crossref,Applications of Unbiased Estimation Theory,10.1007/978-94-011-1970-2_3,,1993
+38,5,24,crossref,Influence functions for array covariance matrix estimators,10.1109/ssp.2003.1289447,,None
+39,5,25,crossref,Unbiased Simulators for Anaytic Functions and Maximum Unbiased Simulated Likelihood Estimation,10.2139/ssrn.692921,,2005
+40,5,26,crossref,Estimation of Covariance Matrix in Signal Processing When the Noise Covariance Matrix is Arbitrary,10.22237/jmasm/1209615300,,2008
+41,5,27,crossref,Why your model parameter confidences might be too optimistic. Unbiased estimation of the inverse covariance matrix,10.1051/0004-6361:20066170,,2006
+42,5,28,crossref,Leverage and Covariance Matrix Estimation in Finite-Sample IV Regressions,10.2139/ssrn.1662459,,2010
+43,5,29,crossref,OPTIMAL QUADRATIC UNBIASED ESTIMATION FOR MODELS WITH LINEAR TOEPLITZ COVARIANCE STRUCTURE,10.1080/02331880290015468,,2003
+44,5,30,crossref,EMPIRICAL BAYES MINIMAX ESTIMATORS OF MATRIX NORMAL MEANS FOR ARBITRARY QUADRATIC LOSS AND UNKNOWN COVARIANCE MATRIX,10.1524/strm.1993.11.4.317,,1993
+45,6,1,crossref,"Extended generalised variances, with applications",10.3150/16-bej821,,2017
+46,6,2,crossref,Improving on Golden-Section Optimisation for Locally Symmetric Functions,10.1007/978-3-662-12516-8_30,,1995
+47,6,3,crossref,Section — Invariant Numbers and Generalised Golden Section Optimization Algorithms*,10.1007/978-94-011-5020-0_50,,1998
+48,6,4,crossref,"Simplicial variances, potentials and Mahalanobis distances",10.1016/j.jmva.2018.08.002,,2018
+49,6,5,crossref,An exterior algebra approach to generalised variances and cross-covariances,10.1007/s00500-025-10600-4,,2025
+50,6,6,crossref,An Introduction to Dynamical Search,10.1007/978-1-4757-5362-2_4,,2002
+51,6,7,crossref,A Dynamical-System Analysis of the Optimum s-Gradient Algorithm,10.1007/978-0-387-79936-0_3,,2009
+52,6,8,crossref,Studying Convergence of Gradient Algorithms Via Optimal Experimental Design Theory,10.1007/978-0-387-79936-0_2,,2009
+53,6,9,crossref,Screening Methods,10.1002/9781118445112.stat04465,,2014
+54,6,10,crossref,Extremal measures maximizing functionals based on simplicial volumes,10.1007/s00362-016-0767-6,,2016
+55,6,11,crossref,Bregman divergences based on optimal design criteria and simplicial measures of dispersion,10.1007/s00362-018-01082-8,,2019
+56,6,13,crossref,Expectation of Elementary Symmetric Functions of a Wishart Matrix,10.1214/aos/1176342428,,1973
+57,6,14,crossref,Optimal Design and Related Areas in Optimization and Statistics,10.1007/978-0-387-79936-0,,2009
+58,6,15,crossref,Finite Sample Behaviour of an Ergodically Fast Line-Search Algorithm,10.1023/a:1008757012582,,1999
+59,6,16,crossref,Asymptotic behaviour of a family of gradient algorithms in ℝ d and Hilbert spaces,10.1007/s10107-005-0602-7,,2005
+60,6,17,crossref,Unbiased estimation of the mean squared error of the feasible generalised ridge regression estimator,10.1080/03610929108830639,,1991
+61,6,18,crossref,Generalised Covariance Analysis with Unequal Error Variances,10.2307/2528569,,1969
+62,6,19,crossref,Kantorovich-type inequalities for operators via D-optimal design theory,10.1016/j.laa.2005.03.022,,2005
+63,6,20,crossref,Renormalised Steepest Descent in Hilbert Space Converges to a Two-Point Attractor,10.1023/a:1010680020662,,2001
+64,6,22,crossref,On Elementary Symmetric Functions of the Roots of a Multivariate Matrix: Distributions,10.1214/aoms/1177703276,,1964
+65,6,23,crossref,On the mean squared error of the ridge estimator of the covariance and precision matrix,10.1016/j.spl.2016.12.002,,2017
+66,6,24,crossref,Some Convergence Properties of the Steepest Descent Algorithm Revealed by Renormalisation,10.1007/978-1-4613-0279-7_29,,2001
+67,6,25,crossref,Stochastic Analysis of Convergence via Dynamic Representation for a Class of Line-search Algorithms,10.1017/s096354839600288x,,1997
+68,6,26,crossref,The Moments of Elementary Symmetric Functions of the Roots of a Matrix in Multivariate Analysis,10.1214/aoms/1177704853,,1961
+69,6,27,crossref,On the Expected Values of the Elementary Symmetric Functions of a Noncentral Wishart Matrix,10.1214/aoms/1177692728,,1972
+70,6,28,crossref,Mean Squared Error Matrix Comparisons of Some Restricted Almost Unbiased Estimators,10.1080/03610920802531322,,2009
+71,6,29,crossref,3. Schur-convex functions and elementary symmetric function inequalities,10.1515/9783110607840-003,,2019
+72,6,30,crossref,BHATTACHARYYA BOUND OF VARIANCES OF UNBIASED ESTIMATORS IN NONREGULAR CASES,10.1515/9783110917819.293,,2003
+73,7,1,crossref,Unbiased estimation of von Mises functionals,10.1016/0167-7152(87)90106-4,,1987
+74,7,3,crossref,On Bayes linear unbiased estimation of estimable functions for the singular linear model,10.1360/04ys0043,,2005
+75,7,4,crossref,Minimum message length estimation of mixtures of multivariate Gaussian and von Mises-Fisher distributions,10.1007/s10994-015-5493-0,,2015
+76,7,5,crossref,Nonparametric Estimation of Functions Based upon Correlated Observations.,10.21236/ada240830,,1991
+77,7,6,crossref,Bernstein-von Mises I: Functionals,10.1007/978-3-031-74035-0_5,,2024
+78,7,7,crossref,Estimation of Functionals,10.1016/b978-0-12-564020-6.50006-2,,1983
+79,7,8,crossref,Von Mises’ Method,10.1007/978-1-4612-5604-5_2,,1983
+80,7,9,crossref,On Bayes linear unbiased estimation of estimable functions for the singular linear model,10.1007/bf02879072,,2005
+81,7,10,crossref,On the limit distributions of multi-sample von Mises functionals with variable polynomial kernels,10.1007/bf01099131,,1992
+82,7,11,crossref,Estimation of the Concentration Parameter in von Mises-Fisher Distributions,10.2307/2335217,,1978
+83,7,12,crossref,A Polynomial Algorithm for the Degree-Constrained Minimum K-Tree Problem,10.1287/opre.42.4.775,,1994
+84,7,13,crossref,Estimation of Functionals Related to Density,10.1016/b978-0-12-564020-6.50009-8,,1983
+85,7,14,crossref,Unbiased Minimum Variance Estimation Of Correlation Functions Of Random Signals,10.1109/igarss.1990.688476,,None
+86,7,15,crossref,Minimum Variance Unbiased Estimation,10.1002/0471667196.ess7098,,2005
+87,7,16,crossref,Assessment of observations using minimum norm quadratic unbiased estimation (minque),10.1139/geomat-1990-0004,,1990
+88,7,17,crossref,Minimum-Variance Unbiased Estimation,10.1201/9780203738641-2,,2017
+89,7,18,crossref,Nonparametric Estimation Based on Incomplete Observations,10.1007/springerreference_205495,,None
+90,7,19,crossref,Modèles de mélange de von Mises-Fisher,10.70675/695daec8z0ab3z4b53zadf5zd9330b740cdc,,None
+91,7,20,crossref,The Zeta Filter: Attitude Estimation Using Von Mises–Fisher Concentration Dynamics on S3,10.3390/inventions11040076,,2026
+92,7,22,crossref,A Note on the Minimum Variance Unbiased Estimation When the Fisher Information is Infinity,10.1142/9789812791221_0019,,2003
+93,7,23,crossref,Nonparametric Estimation of Estimable Parameter,10.1007/978-981-15-6975-3_3,,2020
+94,7,24,crossref,Minimum Variance Unbiased Estimation and Certain Problems of Additive Number Theory,10.1214/aoms/1177704029,,1963
+95,7,25,crossref,Nonparametric Minimum-Distance Estimation of Simulation Models,10.2139/ssrn.5258376,,2025
+96,7,26,crossref,Nonparametric Minimum-Distance Estimation of Simulation Models,10.2139/ssrn.6450383,,2026
+97,7,27,crossref,Density estimation-based document categorization using von Mises-Fisher kernels,10.1109/ijcnn.2010.5596595,,2010
+98,7,28,crossref,Minimum Variance Unbiased Estimation,10.1002/0471667196.ess1646,,2004
+99,7,29,crossref,Infinite-Dimensional Bernstein–von Mises Theorem,10.1017/9781139029834.013,,2017
+100,7,30,crossref,Remarks on a parameter estimation for von Mises–Fisher distributions,10.1007/s00180-014-0493-2,,2014
+101,8,1,crossref,Uniformly minimum variance unbiased estimation for symmetric normal distributions,10.1016/0047-259x(90)90037-i,,1990
+102,8,2,crossref,Generalized polykays and application to obtaining variances and covariances of components of variation,10.31274/rtd-180814-3605,,None
+103,8,3,crossref,Multivariate and generalized polykays in statistical structures,10.31274/rtd-180816-2078,,None
+104,8,4,crossref,Unbiased invariant minimum norm estimation in generalized growth curve model,10.1016/j.jmva.2006.05.007,,2006
+105,8,5,crossref,Covariances of symmetric statistics,10.1016/0047-259x(92)90054-j,,1992
+106,8,6,crossref,Unbiased Estimates for Products of Moments and Cumulants for Finite Populations,10.3390/math11173720,,2023
+107,8,7,crossref,Uniformly minimum variance nonnegative quadratic unbiased estimation in a generalized growth curve model,10.1016/j.jmva.2008.10.007,,2009
+108,8,8,crossref,The Generalized K-D Statistics in Multivariate Case (Multivariate Polykays),10.21608/esju.1970.430306,,1970
+109,8,9,crossref,Applications of Multivariate Polykays to the Theory of Unbiased Ratio-Type Estimation,10.2307/2281700,,1957
+110,8,10,crossref,Minimal Moments and Cumulants of Symmetric Matrices: An Application to the Wishart Distribution,10.1006/jmva.1995.1072,,1995
+111,8,11,crossref,"A note on relationships between moments, central moments and cumulants from multivariate distributions",10.1016/s0167-7152(98)00027-3,,1998
+112,8,12,crossref,Moments of spherically symmetric kernels for multivariate local regression and density estimation,10.1080/10485250008832813,,2000
+113,8,13,crossref,Minimum Variance Unbiased Estimation ‐ Basic,10.1002/9781118445112.stat02619,,2014
+114,8,14,crossref,Generalized Estimating Equations (GEE) Method: Sample Size Estimation,10.3109/9781439822463.087,,2010
+115,8,15,crossref,"Binomial AR(1) processes: moments, cumulants, and estimation",10.1080/02331888.2011.605893,,2013
+116,8,16,crossref,sample size (minimum),10.4135/9780857020123.n506,,2004
+117,8,17,crossref,Minimum variance quadratic unbiased estimation of variance components,10.1016/0047-259x(71)90019-4,,1971
+118,8,18,crossref,Generalized Estimating Equations (GEE) Method,10.1201/b14674-88,,2012
+119,8,19,crossref,Unbiased Estimation of Generalized Moments of Process Curves,10.1007/978-3-642-59239-3_3,,1997
+120,8,20,crossref,"Generalized Polykays, an Extension of Simple Polykays and Bipolykays",10.1214/aoms/1177699612,,1966
+121,8,21,crossref,Moments and cumulants of the extremes of a sample from a uniform distribution,10.1016/j.spl.2018.10.006,,2019
+122,8,22,crossref,Applications of Multivariate Polykays to the Theory of Unbiased Ratio-Type Estimation,10.1080/01621459.1957.10501407,,1957
+123,8,23,crossref,"Minimum Sample Size, Cochran's Rule For",10.1002/9781118445112.stat01968,,2014
+124,8,24,crossref,Generalized Method‐of‐Moments Estimation,10.1002/9781118445112.stat01443,,2014
+125,8,25,crossref,Minimum-variance unbiased quadratic estimation of covariances of regionalized variables,10.1007/bf01033154,,1985
+126,8,26,crossref,UNIFORMLY MINIMUM VARIANCE UNBIASED ESTIMATORS OF VARIANCES AND COVARIANCES OF MULTIVARIATE NORMAL DISTRIBUTIONS WITH CYCLIC COVARIANCE MATRICES,10.5109/13431,,1993
+127,8,27,crossref,Estimation of the multivariate symmetric stable distribution using the method of moments,10.1080/03610926.2024.2430746,,2024
+128,8,28,crossref,Minimum Sample Size Determination for Generalized Extreme Value Distribution,10.1080/03610918.2010.530368,,2010
+129,8,29,crossref,MINIMUM MEAN SQUARE ERROR UNBIASED ESTIMATION,10.1111/j.1467-842x.1974.tb00921.x,,1974
+130,8,30,crossref,MINIMUM VARIANCE UNBIASED ESTIMATION OF PROBABILITY DENSITIES,10.1111/j.1467-842x.1980.tb01181.x,,1980
+131,9,1,crossref,Sparse Gaussian Graphical Models,10.1002/9781118573617.ch5,,2013
+132,9,2,crossref,Random matrices and covariance estimation,10.1017/9781108627771.006,,2019
+133,9,3,crossref,Discussion of “Estimating structured high-dimensional covariance and precision matrices: Optimal rates and adaptive estimation”,10.1214/15-ejs1018,,2016
+134,9,4,crossref,Discussion of “Estimating structured high-dimensional covariance and precision matrices: Optimal rates and adaptive estimation”,10.1214/15-ejs1081a,,2016
+135,9,5,crossref,Discussion of “Estimating structured high-dimensional covariance and precision matrices: Optimal rates and adaptive estimation”,10.1214/15-ejs1006,,2016
+136,9,6,crossref,Discussion of “Estimating structured high-dimensional covariance and precision matrices: Optimal rates and adaptive estimation”,10.1214/15-ejs1019,,2016
+137,9,7,crossref,Optimal Estimation for a Class of High‐Dimensional Covariance Matrices,10.1111/anzs.70047,,2026
+138,9,8,crossref,Estimating structured high-dimensional covariance and precision matrices: Optimal rates and adaptive estimation,10.1214/15-ejs1081,,2016
+139,9,10,crossref,"Unbiased Stand Alone Optimal Estimation of Measured Position Variance for Targets with Variable and Unknown Mean Paths,",10.21236/ada136862,,1983
+140,9,11,crossref,Rejoinder of “Estimating structured high-dimensional covariance and precision matrices: Optimal rates and adaptive estimation”,10.1214/15-ejs1081rej,,2016
+141,9,12,crossref,Robust Covariance Estimation,10.1017/9781108943161.004,,2023
+142,9,13,crossref,Fixed Precision Estimate of Mean of a Gaussian Sequence with Unknown Covariance Structure,10.1007/978-1-4615-7397-5_26,,1980
+143,9,14,crossref,Spectral Shrinkage in High-Dimensional Statistics: From Random Matrix Theory to Optimal Covariance Estimation,10.36948/ijfmr.2026.v08i04.85840,,2026
+144,9,15,crossref,Covariance Matrices,10.1002/9781118573617.ch3,,2013
+145,9,16,crossref,Efficient High-Dimensional Robust Mean Estimation,10.1017/9781108943161.002,,2023
+146,9,17,crossref,Non-asymptotic rate for high-dimensional covariance estimation with non-independent missing observations,10.1016/j.spl.2019.06.002,,2019
+147,9,18,crossref,OPTIMAL QUADRATIC UNBIASED ESTIMATION FOR MODELS WITH LINEAR TOEPLITZ COVARIANCE STRUCTURE,10.1080/02331880309260,,2003
+148,9,19,crossref,High‐dimensional covariance estimation for Gaussian directed acyclic graph models with given order,10.1002/wics.1468,,2019
+149,9,20,crossref,Joint estimation of the mean and the covariance of a banach valued gaussian vector,10.1080/02331888908802145,,1989
+150,9,21,crossref,On Estimation of the Mean and Covariance Parameter for Gaussian Random Fields,10.1080/02331889808802622,,1998
+151,9,22,crossref,Optimal processors for detection of broadband planewave signals in Gaussian noise of unknown covariance,10.23860/diss-3642,,None
+152,9,23,crossref,Unbiased and upper critical values of mean trace of multivariate beta for testing difference of two covariance matrices or several mean vectors,10.1080/03610917708812030,,1977
+153,9,24,crossref,Estimation of Trace Functionals and Spectral Measures of Covariance Operators in Gaussian Models,10.1007/978-3-032-06057-0_15,,2026
+154,9,25,crossref,Estimating high-dimensional mean-variance portfolio of risky assets,10.14711/thesis-991013106458703412,,None
+155,9,26,crossref,A new estimation with minimum trace of asymptotic covariance matrix for incomplete longitudinal data with a surrogate process,10.1002/sim.5875,,2013
+156,9,27,crossref,Covariance Matrix Estimation (High‐Dimensional),10.1002/9781118445112.stat07373,,2014
+157,9,28,crossref,ON ESTIMATION OF THE POPULATION SPECTRAL DISTRIBUTION FROM A HIGH‐DIMENSIONAL SAMPLE COVARIANCE MATRIX,10.1111/j.1467-842x.2010.00590.x,,2010
+158,9,29,crossref,High‐dimensional covariance matrix estimation using a low‐rank and diagonal decomposition,10.1002/cjs.11532,,2019
+159,9,30,crossref,Factorized estimation of high‐dimensional nonparametric covariance models,10.1111/sjos.12529,,2021
+160,10,1,crossref,Estimation of the Population Spectral Distribution,10.1017/cbo9781107588080.011,,2015
+161,10,2,crossref,Limiting Spectral Distributions,10.1017/cbo9781107588080.003,,2015
+162,10,3,crossref,CLT for Linear Spectral Statistics,10.1017/cbo9781107588080.004,,2015
+163,10,4,crossref,Testing Hypotheses of Equality of Covariance Matrices,10.1017/cbo9781107588080.010,,2015
+164,10,5,crossref,Spectral analysis of high-dimensional sample covariance matrices with missing observations,10.3150/16-bej815,,2017
+165,10,6,crossref,References,10.1017/cbo9781107588080.016,,2015
+166,10,7,crossref,Preface,10.1017/cbo9781107588080.001,,2015
+167,10,8,crossref,Introduction,10.1017/cbo9781107588080.002,,2015
+168,10,9,crossref,Large-Dimensional Spiked Population Models,10.1017/cbo9781107588080.012,,2015
+169,10,10,crossref,Eigenvalue Inequalities,10.1017/cbo9781107588080.015,,2015
+170,10,11,crossref,Regularized Semiparametric Estimation of High Dimensional Dynamic Conditional Covariance Matrices,10.2139/ssrn.3190500,,2018
+171,10,12,crossref,Curvilinear Integrals,10.1017/cbo9781107588080.014,,2015
+172,10,15,crossref,Topics in spectral analysis of large sample covariance matrices,10.32657/10356/181489,,None
+173,10,16,crossref,Classification of Data,10.1017/cbo9781107588080.007,,2015
+174,10,17,crossref,Spectral analysis of large auto-covariance matrices with application to high dimensional time series analysis,10.5353/th_991026388979703414,,None
+175,10,18,crossref,Spectral analysis of normalized sample covariance matrices with large dimension and small sample size,10.32657/10356/54960,,None
+176,10,19,crossref,Eigenvectors of Sample Covariance Matrices,10.1007/978-1-4419-0661-8_10,,2009
+177,10,20,crossref,CLT FOR LINEAR SPECTRAL STATISTICS OF LARGE-DIMENSIONAL SAMPLE COVARIANCE MATRICES,10.1142/9789812793096_0018,,2008
+178,10,23,crossref,Testing the General Linear Hypothesis,10.1017/cbo9781107588080.008,,2015
+179,10,24,crossref,Large Sample Covariance Matrices and High-Dimensional Data Analysis,10.1017/cbo9781107588080,,2015
+180,10,25,crossref,Spiked Eigenvalues of High-Dimensional Separable Sample Covariance Matrices,10.2139/ssrn.3496388,,2019
+181,10,26,crossref,A method for calculating bounds on the asymptotic covariance matrices of generalized method of moments estimators,10.1016/0304-4076(85)90138-1,,1985
+182,10,27,crossref,Finite Sample Properties of GMM estimators and Tests,10.1017/cbo9780511625848.006,,1999
+183,10,28,crossref,Estimation of two high-dimensional covariance matrices and the spectrum of their ratio,10.1016/j.jmva.2018.06.008,,2018
+184,10,29,crossref,Weak Convergence of the Empirical Spectral Distribution of High-Dimensional Band Sample Covariance Matrices,10.1007/s10959-017-0751-7,,2017
+185,11,1,crossref,Revisiting the high-dimensional geometry of population responses in visual cortex,10.1101/2024.02.16.580726,,2024
+186,11,2,crossref,The unbiased estimation of r 2 between two sets of noisy neural responses,10.1101/2021.03.29.437413,,2021
+187,11,3,crossref,"Correction for Pospisil and Pillow, Revisiting the high-dimensional geometry of population responses in the visual cortex",10.1073/pnas.2533074122,,2025
+188,11,4,crossref,Revisiting the high-dimensional geometry of population responses in the visual cortex,10.1073/pnas.2506535122,,2025
+189,11,5,crossref,Identifying signal and noise structure in neural population activity with Gaussian process factor models,10.1101/2020.07.23.217984,,2020
+190,11,6,crossref,Reconstructing signals from noisy data with unknown signal and noise covariance,10.1063/1.4819991,,2013
+191,11,7,crossref,Neural responses to repeated noise structure in sounds are invariant to temporal interruptions,10.1101/2023.02.22.529572,,2023
+192,11,8,crossref,"Divide and Conquer, On Signal, Noise, and the Geometry of Neural Representations",10.4995/thesis/10251/242789,,None
+193,11,9,crossref,A Probabilistic Network Model of Population Responses,10.7551/mitpress/5583.003.0016,,2002
+194,11,10,crossref,Reconstructing signals from noisy data with unknown signal and noise covariance,10.1103/physreve.84.041118,,2011
+195,11,11,crossref,Efficient decoding of large-scale neural population responses with Gaussian-process multiclass regression,10.1101/2021.08.26.457795,,2021
+196,11,12,crossref,Noise-Robust Modes of the Retinal Population Code Have the Geometry of “Ridges” and Correspond to Neuronal Communities,10.1162/neco_a_01011,,2017
+197,11,13,crossref,Likelihood-Based Approaches to Modeling the Neural Code,10.7551/mitpress/1535.003.0007,,2006
+198,11,14,crossref,Likelihood-Based Approaches to Modeling the Neural Code,10.7551/mitpress/9780262042383.003.0003,,2006
+199,11,15,crossref,8 Noise and the covariance matrix,10.1201/b12790-22,,2000
+200,11,16,crossref,Efficient Decoding of Large-Scale Neural Population Responses With Gaussian-Process Multiclass Regression,10.1162/neco_a_01630,,2024
+201,11,17,crossref,"Table 5: Spectrograms analysis of original, noisy speech signal and enhanced signal of ambulance noise.",10.7717/peerjcs.1901/table-5,,None
+202,11,18,crossref,Robust spectrum sensing for unknown heteroscedastic noise via covariance-based convolutional neural network,10.1016/j.sigpro.2025.110254,,2026
+203,11,19,crossref,Accounting for Bias in the Estimation ofr2between Two Sets of Noisy Neural Responses,10.1523/jneurosci.0198-22.2022,,2022
+204,11,20,crossref,An RNN-based noise estimation and likelihood compensation for noisy speech recognition,10.1109/nnsp.1996.548359,,None
+205,11,21,crossref,ARMA Covariance realization from noisy data,10.1109/icassp.1986.1168748,,None
+206,11,22,crossref,Deterministic regression methods for unbiased estimation of time-varying autoregressive parameters from noisy observations,10.1016/j.sigpro.2011.09.020,,2012
+207,11,23,crossref,Acquisition of noise-free and noisy signal: effect of different staring focal-plane-array pixel geometry,10.1109/naecon.1993.290781,,None
+208,11,24,crossref,Decision letter: Modelling the neural code in large populations of correlated neurons,10.7554/elife.64615.sa1,,2021
+209,11,25,crossref,"The Sign Rule and Beyond: Boundary Effects, Flexibility, and Noise Correlations in Neural Population Codes",10.1371/journal.pcbi.1003469,,2014
+210,11,26,crossref,Transparent metrology of signal to noise ratios of noisy band-limited digital signals,10.6028/nbs.tn.1077,,1985
+211,11,27,crossref,Covariance Geometry and Irreversibility Constrain Information Differentiation in Neural Systems,10.21203/rs.3.rs-12060604/v1,,2026
+212,11,28,crossref,Effects of Estimated Noise Covariance Matrix in Optimal Signal Detection.,10.21236/ada162796,,1985
+213,11,29,crossref,Unbiased equation-error based algorithms for efficient system identification using noisy measurements,10.1016/j.sigpro.2006.09.010,,2007
+214,11,30,crossref,"Inferring the eigenvalues of covariance matrices from limited, noisy data",10.1109/78.847792,,2000
+215,12,1,crossref,Functional relationships having many independent variables and errors with multivariate normal distribution,10.1016/0047-259x(75)90030-5,,1975
+216,12,2,crossref,Estimation of the parameters of the multivariate linear errors in variables model,10.31274/rtd-180813-5503,,None
+217,12,3,crossref,ON ERRORS-IN-VARIABLES ESTIMATION WITH UNKNOWN NOISE VARIANCE RATIO,10.3182/20060329-3-au-2901.00021,,2006
+218,12,4,crossref,Correction: Errors-in-Variables Estimation in Multivariate Calibration,10.2307/1270074,,1992
+219,12,5,crossref,Maximum likelihood estimation of a change-point in the distribution of independent random variables: General multiparameter case,10.1016/0047-259x(87)90152-7,,1987
+220,12,6,crossref,Estimation in linear errors-in-variables models with unknown error distribution,10.1093/biomet/asaa025,,2020
+221,12,7,crossref,Errors-in-Variables Estimation in Multivariate Calibration,10.2307/1269413,,1991
+222,12,8,crossref,Unbiased Estimation in the Non-central Chi-Square Distribution,10.1006/jmva.2000.1898,,2000
+223,12,9,crossref,Estimation of error variance in linear regression models with errors having multivariate student-t distribution with unknown degrees of freedom,10.1016/0165-1765(88)90218-2,,1988
+224,12,10,crossref,Maximum likelihood estimation in a multivariate ‘errors in variables’ regression model with unknown error covariance matrix,10.1080/03610927708827517,,1977
+225,12,11,crossref,Multivariate regression estimation with errors-in-variables: Asymptotic normality for mixing processes,10.1016/0047-259x(92)90036-f,,1992
+226,12,12,crossref,On unbiased and improved loss estimation for the mean of a multivariate normal distribution with unknown variance,10.1016/s0378-3758(02)00406-8,,2004
+227,12,13,crossref,Errors-in-Variables Estimation in Multivariate Calibration,10.1080/00401706.1991.10484869,,1991
+228,12,14,crossref,Multivariate L-moments,10.1016/b978-0-323-95908-7.00010-4,,2023
+229,12,15,crossref,Interval Estimation in Structural Errors-in-Variables Model with Partial Replication,10.1006/jmva.1995.1077,,1995
+230,12,16,crossref,Generalized least squares estimation of the functional multivariate linear errors-in-variables model,10.1016/0047-259x(86)90098-9,,1986
+231,12,17,crossref,On Parameter Estimation for Semi-linear Errors-in-Variables Models,10.1006/jmva.1997.1712,,1998
+232,12,18,crossref,Minimum variance unbiased estimation of multivariate modified power series distribution,10.1007/bf02204360,,1978
+233,12,19,crossref,Multivariate calibration of non-replicated measurements for heteroscedastic errors,10.1016/j.chemolab.2006.04.006,,2007
+234,12,20,crossref,BEST LINEAR UNBIASED ESTIMATION FOR MULTIVARIATE STATIONARY PROCESSES,10.21236/ad0828649,,1968
+235,12,21,crossref,Unbiased estimation of gross errors in process measurements,10.1002/aic.690380410,,1992
+236,12,22,crossref,Simultaneous Estimation of Independent Normal Mean Vectors with Unknown Covariance Matrices,10.1006/jmva.1993.1086,,1993
+237,12,23,crossref,Estimation of a semiparametric varying-coefficient partially linear errors-in-variables model,10.1016/j.jmva.2005.03.002,,2006
+238,12,24,crossref,Estimation in mixed effects model with errors in variables,10.1016/j.jmva.2004.04.014,,2004
+239,12,25,crossref,Minimum variance unbiased estimation of left truncated multivariate modified power series distribution,10.1007/bf01893475,,1979
+240,12,26,crossref,Multivariate calibration of non-replicated measurements for the factored noise model,10.1016/j.chemolab.2009.06.005,,2009
+241,12,27,crossref,Sensitivity analysis with dependent random variables : Estimation of the Shapley effects for unknown input distribution and linear Gaussian models,10.70675/2bdcc4b7zdc5cz4ea5z9771z454c0ac9f914,,None
+242,12,28,crossref,Bayesian Wavelet Stein’s Unbiased Risk Estimation of Multivariate Normal Distribution Under Reflected Normal Loss,10.1007/s11009-023-09992-3,,2023
+243,12,29,crossref,Unbiased Errors-In-Variables Estimation Using Generalized Eigensystem Analysis,10.1007/978-3-540-30212-4_4,,2004
+244,12,30,crossref,Consistent estimation in the bilinear multivariate errors-in-variables model,10.1007/s001840200217,,2003
+245,13,1,crossref,Random vectors and covariance matrices - theory,10.1049/pbra023e_ch4,,2012
+246,13,2,crossref,Random vectors and covariance matrices in filter engineering,10.1049/pbra023e_ch5,,2012
+247,13,3,crossref,Moments of the Characteristic Polynomial in the Three Ensembles of Random Matrices,10.1016/s0079-8169(04)80112-0,,2004
+248,13,4,crossref,Random Vectors and Covariance Matrices,10.1017/9781107185920.020,,2018
+249,13,5,crossref,On the precise deviations of the characteristic polynomial of a random matrix,10.1142/s2010326325500194,,2026
+250,13,6,crossref,Spectral analysis of spatial-sign covariance matrices with dependence and weaker moment conditions,10.1142/s2010326326500061,,2026
+251,13,7,crossref,CONVERGENCE RATE OF EXPECTED SPECTRAL DISTRIBUTIONS OF LARGE RANDOM MATRICES PART II: SAMPLE COVARIANCE MATRICES,10.1142/9789812793096_0011,,2008
+252,13,8,crossref,Polynomial generalizations of the sample variance-covariance matrix when pn−1 → 0,10.1142/s2010326316500143,,2016
+253,13,9,crossref,Polynomial Time Algorithms to Approximate Permanents and Mixed Discriminants Within a Simply Exponential Factor,10.1002/(sici)1098-2418(1999010)14:1<29::aid-rsa2>3.0.co;2-x,,1999
+254,13,10,crossref,On the convergence of sums of independent random vectors normed by matrices,10.1515/9783112314197-018,,1990
+255,13,11,crossref,Moments of the derivative of the characteristic polynomial of unitary matrices,10.1142/s2010326325500029,,2025
+256,13,12,crossref,EIGENVALUE VARIANCE BOUNDS FOR WIGNER AND COVARIANCE RANDOM MATRICES,10.1142/s2010326312500074,,2012
+257,13,13,crossref,Improved Test for High-Dimensional Mean Vectors and Covariance Matrices Using Random Projection,10.3390/math13132060,,2025
+258,13,14,crossref,Patterned sparse random matrices: A moment approach,10.1142/s2010326317500113,,2017
+259,13,15,crossref,RANDOM COVARIANCE MATRICES: UNIVERSALITY OF LOCAL STATISTICS OF EIGENVALUES UP TO THE EDGE,10.1142/s2010326311500055,,2012
+260,13,16,crossref,Expected Value: Characteristic Function,10.1117/3.898495.ch7,,None
+261,13,17,crossref,Extremal eigenvalues of random kernel matrices with polynomial scaling,10.1142/s2010326325500200,,2025
+262,13,18,crossref,Convergence Rate of Expected Spectral Distributions of Large Random Matrices. Part II. Sample Covariance Matrices,10.1214/aop/1176989262,,1993
+263,13,19,crossref,Sample covariance random matrices arising in artificial neural networks,10.70675/c6412c85za168z4ff9zb87bz8c2f420c8d08,,None
+264,13,20,crossref,On the fourth moment of a random determinant,10.1142/s2010326323500107,,2023
+265,13,21,crossref,On the limit of the spectral distribution of large-dimensional random quaternion covariance matrices,10.1142/s2010326317500046,,2017
+266,13,22,crossref,Spiked sample covariance matrices with possibly multiple bulk components,10.1142/s2010326321500143,,2020
+267,13,23,crossref,Singular values of products of random matrices and polynomial ensembles,10.1142/s2010326314500117,,2014
+268,13,24,crossref,Efficient computation of limit spectra of sample covariance matrices,10.1142/s2010326315500197,,2015
+269,13,25,crossref,Analysis of the limiting spectral measure of large random matrices of the separable covariance type,10.1142/s2010326314500166,,2014
+270,13,26,crossref,Random Determinants in the Spectral Theory of Non-Self-Adjoint Random Matrices,10.1007/978-94-009-1858-0_17,,1990
+271,13,27,crossref,Some strong convergence theorems for eigenvalues of general sample covariance matrices,10.1142/s2010326322500290,,2021
+272,13,28,crossref,Polynomial with cyclic monotone elements with applications to Random Matrices with discrete spectrum,10.1142/s2010326321500209,,2020
+273,13,29,crossref,Trimmed estimators for large dimensional sparse covariance matrices,10.1142/s2010326319500035,,2018
+274,13,30,crossref,"Toeplitz Determinants, Random Matrices and Random Permutations",10.1007/978-3-0348-8199-9_19,,2002
+275,14,2,crossref,"Figure 5: The effect of species occurrence sample errors on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-5,,None
+276,14,3,crossref,"Figure 4: The effect of species occurrence sample size on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-4,,None
+277,14,4,crossref,"Figure 6: The effect of species occurrence sample bias on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-6,,None
+278,14,7,crossref,Minimum Variance Unbiased,10.1007/springerreference_205447,,None
+279,14,9,crossref,"Inadmissibility of the Best Equivariant Estimator of the Variance-Covariance Matrix, the Precision Matrix, and the Generalized Variance: A Study.",10.21236/ada177099,,1986
+280,14,10,crossref,Minimum variance unbiased estimation in the Pareto distribution,10.1007/bf02056896,,1983
+281,14,11,crossref,Minimum Variance Versus Unbiased Estimator,10.4135/9781529697148,,2024
+282,14,14,crossref,Nonparametric Estimation of the Generalized Variance.,10.21236/ada186029,,1986
+283,14,15,crossref,Minimum Variance Unbiased Estimation,10.1017/9781107185920.015,,2018
+284,14,16,crossref,Uniformly Minimum Variance Unbiased (UMVU) Estimation,10.1201/9781003049340-8,,2021
+285,14,18,crossref,Variance-Covariance Matrix,10.1007/springerreference_61182,,None
+286,14,20,crossref,Inadmissibility of the Best Equivariant Estimators of the Variance-Covariance Matrix and the Generalized Variance under Entropy Loss.,10.21236/ada159059,,1985
+287,14,21,crossref,Minimum variance unbiased estimation of the parameters of the Pareto distribution,10.1007/bf01893585,,1980
+288,14,22,crossref,Minimum Variance Quadratic Unbiased Estimation (MIVQUE) of Variance Components,10.1080/00401706.1978.10489671,,1978
+289,14,23,crossref,Minimum variance unbiased invariant estimation of variance components under normality,10.1080/02331880412331328279,,2005
+290,14,25,crossref,Minimum Variance Unbiased Estimation in a Bivariate Modified Power Series Distribution,10.1002/bimj.4710240111,,1982
+291,14,26,crossref,Unbiased minimum-variance linear state estimation,10.1016/0005-1098(87)90037-9,,1987
+292,14,27,crossref,k-Covariance: An Approach of Ensemble Covariance Estimation and Undersampling to Stabilize the Covariance Matrix in the Global Minimum Variance Portfolio,10.3390/app12136403,,2022
+293,14,28,crossref,Improved estimation of the covariance matrix and the generalized variance of a multivariate normal distribution: some unifying results,10.1007/s13171-012-0021-9,,2012
+294,14,29,crossref,Minimum Variance Unbiased Estimation of Reliability for the Truncated Exponential Distribution,10.1080/00401706.1969.10490715,,1969
+295,14,30,crossref,MINIMUM VARIANCE UNBIASED ESTIMATION (MVUE) OF CLOCK OFFSET,10.1017/cbo9780511627194.006,,2009
+296,15,1,crossref,Leave-out Estimation of Variance Components,10.3386/w26244,,2019
+297,15,2,crossref,Leave‐Out Estimation of Variance Components,10.3982/ecta16410,,2020
+298,15,3,crossref,A Note on the Estimation of Linear Regression Models with Heteroskedastic Measurement Errors,10.2139/ssrn.295567,,2002
+299,15,4,crossref,Exact representation of the second-order moments for resubstitution and leave-one-out error estimation for linear discriminant analysis in the univariate heteroskedastic Gaussian model,10.1016/j.patcog.2011.08.006,,2012
+300,15,5,crossref,Leverage Scores and Leave-One-Out Formulas,10.1201/9781003505068-11,,2026
+301,15,7,crossref,Best Linear Unbiased Estimation in Linear Models,10.1007/springerreference_205228,,None
+302,15,8,crossref,Linear Estimation of a Regression Relationship from Censored Data: Part II Best Linear Unbiased Estimation and Theory,10.2307/1266831,,1973
+303,15,9,crossref,Relative error estimation and efficient estimation of censored linear regression model,10.14711/thesis-b1146137,,None
+304,15,10,crossref,Estimation of Random Effects in Mixed Models: Best Linear Unbiased Predictors,10.1002/9780470035986.ch5,,2006
+305,15,11,crossref,Estimation of random effects in mixed models: Best Linear Unbiased Predictors (BLUPs),10.1002/9781118861769.ch5,,2014
+306,15,12,crossref,Minimum Variance Quadratic Unbiased Estimation Approach in Panel Data Regression Analysis with Two-Way Error Component Estimation Using Biggers Method,10.20956/j.v21i2.37325,,2025
+307,15,13,crossref,Linear plus quadratic (LPQ) quasiminimax estimation in the linear regression model,10.1007/bf00046991,,1996
+308,15,14,crossref,Best quadratic unbiased estimation of the variance matrix in normal regression,10.1007/bf02932618,,1980
+309,15,15,crossref,Linear Estimation of a Regression Relationship from Censored Data—Part II Best Linear Unbiased Estimation and Theory,10.1080/00401706.1973.10489017,,1973
+310,15,16,crossref,On modified minimum variance quadratic unbiased estimation (MIVQUE) of variance components in mixed linear models,10.3233/mas-2012-0225,,2012
+311,15,17,crossref,Best Linear Unbiased Estimation for the Aitken Model,10.1007/978-3-030-52074-8_11,,2020
+312,15,18,crossref,Best Linear Unbiased Estimation for the Aitken Model,10.1007/978-3-030-52063-2_11,,2020
+313,15,19,crossref,An Unbiased Two-Parameter Estimation with Prior Information in Linear Regression Model,10.1155/2014/206943,,2014
+314,15,20,crossref,Minimum Variance Quadratic Unbiased Estimation for the Variance Components in Simple Linear Regression with Onefold Nested Error,10.1080/03610920600692706,,2006
+315,15,21,crossref,Figure 3: Leave-one-out R 2 estimation plots for the PLS model.,10.7717/peerjcs.102/fig-3,,None
+316,15,22,crossref,LeaveOutKSS: Leave-Out Variance Component Estimation for Two-Way Fixed Effects Models,10.32614/cran.package.leaveoutkss,,2026
+317,15,23,crossref,"The visualization, unbiased estimation and interpretation of distributional regression models",10.53846/goediss-9310,,None
+318,15,24,crossref,Heteroskedastic Regression Models,10.1017/cbo9781139043205.010,,2012
+319,15,25,crossref,Best linear plus quadratic unbiased estimation of parameters in mixed linear models,10.4064/am-15-4-455-462,,1977
+320,15,26,crossref,Nonlinear unbiased estimation in the linear regression model with nonnormal disturbances,10.1016/s0378-3758(99)00023-3,,1999
+321,15,27,crossref,Empirical Best Linear Unbiased Prediction (EBLUP): Basic Area Level Model,10.1002/9781118735855.ch6,,2015
+322,15,29,crossref,On best linear unbiased estimation and prediction under a constrained linear random-effects model,10.3934/jimo.2021209,,2023
+323,15,30,crossref,Nonparametric Inference in Heteroskedastic Regression,10.1007/978-94-011-3222-0_22,,1991
+324,16,1,crossref,On optimal crossover designs when carryover effects are proportional to direct effects,10.1093/biomet/93.3.613,,2006
+325,16,2,crossref,Optimal Crossover Designs for the Comparison of Two Treatments in the Presence of Carryover Effects and Autocorrelated Errors,10.2307/2336145,,1987
+326,16,3,crossref,Optimal crossover designs for the comparison of two treatments in the presence of carryover effects and autocorrelated errors,10.1093/biomet/74.2.311,,1987
+327,16,4,crossref,Optimal crossover designs when carryover effects are proportional to direct effects,10.1016/j.jspi.2007.03.012,,2007
+328,16,5,crossref,Estimating the Parameter of Direct Effects in Crossover Designs: The Case of 6 Periods and 2 Treatments,10.3390/stats9010017,,2026
+329,16,6,crossref,Optimal Crossover Designs in the Presence of Carryover Effects,10.2307/2531343,,1983
+330,16,7,crossref,Optimal Crossover Designs for Two Treatments in the Presence of Mixed and Self-Carryover Effects,10.1198/016214508000000760,,2008
+331,16,8,crossref,Optimal and/or Efficient Two treatment Crossover Designs for Five Carryover Models,10.1515/ijb-2018-0001,,2018
+332,16,9,crossref,Optimal Designs for Comparisons between Two Sets of Treatments.,10.21236/ada150621,,1984
+333,16,10,crossref,Optimal crossover designs in a model with self and mixed carryover effects with correlated errors,10.1007/s00184-014-0494-8,,2014
+334,16,11,crossref,Inferences on Treatment and Carryover Effects in Two-Period Two-Sequence Crossover Designs,10.19080/ctbeb.2018.11.555821,,2018
+335,16,12,crossref,Optimal Crossover Designs for Comparing Mixed Carryover Effects,10.1177/0008068320060305,,2006
+336,16,13,crossref,3 Optimal crossover designs,10.1016/s0169-7161(96)13005-4,,1996
+337,16,14,crossref,Optimal and/or efficient three treatment crossover designs for five carryover models,10.1080/10543406.2019.1684311,,2019
+338,16,15,crossref,Conditions for the Validity of F-Ratio Tests for Treatment and Carryover Effects in Crossover Designs,10.1007/0-387-24555-3_4,,None
+339,16,16,crossref,Optimal minimal balanced crossover designs in first and second carryover effects,10.1080/03610926.2020.1713370,,2020
+340,16,17,crossref,Optimal and Efficient Crossover Designs Under Different Assumptions About the Carryover Effects,10.1081/bip-120022771,,2003
+341,16,18,crossref,DISTRIBUTED LAG MODELS FOR ESTIMATING ACUTE EFFECTS OF MIXED ENVIRONMENTAL EXPOSURES IN THE CASE-CROSSOVER DESIGN,10.1101/2025.10.30.25339173,,2025
+342,16,19,crossref,Experimental Designs with Unequal Concurrences for Estimating Direct and Remote Effects of Treatments,10.2307/2335005,,1973
+343,16,20,crossref,Optimal Crossover Designs in a Model With Self and Mixed Carryover Effects,10.1198/016214502388618681,,2002
+344,16,21,crossref,Crossover Designs,10.1201/b18619-11,,2015
+345,16,22,crossref,A Variational Approach to Optimal Two-Treatment Crossover Designs: Application to Carryover-Effect Models,10.1080/01621459.1985.10478172,,1985
+346,16,23,crossref,Optimal Designs for Treatment-Control Comparisons in Microarray Experiments,10.1007/978-3-7908-2121-5_8,,None
+347,16,24,crossref,Optimal Designs for Direct Effects: The Case of Two Treatments and Five Periods,10.3390/math11244920,,2023
+348,16,25,crossref,Repeated Measurement Designs of Five Periods: Estimating the Parameter of Carryover Effects,10.3390/stats9010003,,2025
+349,16,26,crossref,Assessing the impact of carryover effects on the variances of estimators of treatment differences in crossover designs,10.1002/sim.4009,,2010
+350,16,27,crossref,Experimental designs with unequal concurrences for estimating direct and remote effects of treatments,10.1093/biomet/60.3.559,,1973
+351,16,28,crossref,Two‐Treatment Crossover Designs,10.1002/9780470746912.ch8,,2009
+352,16,29,crossref,Optimal change-over designs when carry-over effects are proportional to direct effects of treatments,10.1093/biomet/88.2.391,,2001
+353,16,30,crossref,Crossover and Repeated Measures Designs,10.1201/b17883-12,,2014
+354,17,2,crossref,Random-matrix-based high dimensional covariance estimation and signal processing applications,10.14711/thesis-991012637269103412,,None
+355,17,4,crossref,Regularized covariance matrix estimation in high dimensional approximate factor models,10.1016/j.spl.2023.110017,,2024
+356,17,5,crossref,High‐dimensional covariance matrix estimation,10.1002/wics.1485,,2019
+357,17,6,crossref,ARMA model order estimation based on the eigenvalues of the covariance matrix,10.1109/78.277805,,1993
+358,17,7,crossref,Applications on linear spectral statistics of high-dimensional sample covariance matrix with divergent spectrum,10.1016/j.csda.2022.107617,,2023
+359,17,8,crossref,High-Dimensional Covariance Matrix Estimation,10.1007/978-3-030-80065-9,,2021
+360,17,9,crossref,Absolute Eigenvalues-Based Covariance Matrix Estimation for a Sparse Array,10.1109/ssp49050.2021.9513813,,2021
+361,17,10,crossref,Traditional Estimators and High-Dimensional Asymptotics,10.1007/978-3-030-80065-9_4,,2021
+362,17,11,crossref,Covariance and precision matrix estimation for high-dimensional time series,10.1214/13-aos1182,,2013
+363,17,12,crossref,Spectrum estimation for large dimensional covariance matrices using random matrix theory,10.1214/07-aos581,,2008
+364,17,13,crossref,Robust Estimation of Location and Scatter (Covariance) Matrix,10.1017/9781139084291.005,,None
+365,17,15,crossref,Jackknife estimation of the eigenvalues of the covariance matrix,10.1016/0167-9473(93)90191-u,,1993
+366,17,16,crossref,Introduction,10.1007/978-3-030-80065-9_1,,2021
+367,17,17,crossref,High-Dimensional Covariance Matrix Estimation: Shrinkage Toward a Diagonal Target,10.5089/9798400260780.001.a001,,None
+368,17,18,crossref,Adaptive banding covariance estimation for high‐dimensional multivariate longitudinal data,10.1002/cjs.11598,,2021
+369,17,19,crossref,Directional Gain Based Noise Covariance Matrix Estimation for MVDR Beamforming,10.1109/icassp48485.2024.10447393,,2024
+370,17,20,crossref,Estimation of high-dimensional integrated covariance matrix based on noisy high-frequency data with multiple observations,10.1016/j.spl.2020.108996,,2021
+371,17,21,crossref,High dimensional covariance matrix estimation by penalizing the matrix-logarithm transformed likelihood,10.1016/j.csda.2017.04.004,,2017
+372,17,22,crossref,Sparse basis covariance matrix estimation for high dimensional compositional data via hard thresholding,10.1016/j.spl.2024.110088,,2024
+373,17,23,crossref,ALL THE GAUSSIAN WHITE NOISE SERIAL COVARIANCE MOMENTS TO ORDER FOUR,10.1111/j.1467-842x.1991.tb00442.x,,1991
+374,17,25,crossref,Robust Estimation of a High-Dimensional Integrated Covariance Matrix,10.2139/ssrn.1996261,,2012
+375,17,26,crossref,A note on simultaneous estimation of eigenvalues of a multivariate normal covariance matrix,10.1016/0167-7152(93)90143-7,,1993
+376,17,28,crossref,Summary and Outlook,10.1007/978-3-030-80065-9_5,,2021
+377,17,29,crossref,High dimensional semiparametric estimate of latent covariance matrix for matrix-variate,10.5705/ss.202016.0364,,2019
+378,17,30,crossref,Direct Estimation of Eigenvalues of Large Dimensional Precision Matrix,10.1109/tsp.2025.3647215,,2026
+379,18,3,crossref,Unbiased evaluation and development of Green's-function-based density-matrix functionals,10.53846/goediss-5916,,None
+380,18,4,crossref,Robust Covariance Matrix Estimation with Data-Dependent VAR Prewhitening Order,10.3386/t0255,,2000
+381,18,6,crossref,Model order estimation from covariance matrix eigenvectors,10.1109/dsp.1994.379850,,None
+382,18,7,crossref,Unbiased Estimation in Convex Families,10.1007/978-1-4614-1412-4_26,,2011
+383,18,8,crossref,JPEN: Covariance and Inverse Covariance Matrix Estimation Using Joint Penalty,10.32614/cran.package.jpen,,2015
+384,18,10,crossref,"Completeness, Similar Regions, and Unbiased Estimation—Part II",10.1007/978-1-4614-1412-4_24,,2011
+385,18,11,crossref,Exploring Appropriate Prior Distributions for Covariance Matrix Estimation in Bayesian Population Pharmacokinetic Analysis,10.70534/aiso3156,,2024
+386,18,12,crossref,"Completeness, Similar Regions, and Unbiased Estimation-Part I",10.1007/978-1-4614-1412-4_23,,2011
+387,18,14,crossref,covglasso: Sparse Covariance Matrix Estimation,10.32614/cran.package.covglasso,,2020
+388,18,16,crossref,Covariance Matrix Reconstruction via Residual Noise Elimination and Interference Powers Estimation for Robust Adaptive Beamforming,10.1109/access.2019.2912402,,2019
+389,18,17,crossref,Influence of the Initial Covariance Matrix on Recursive LS Estimation of Continuous Models via Generalised Poisson Moment Functionals,10.1016/s1474-6670(17)47937-7,,1994
+390,18,18,crossref,Robust estimation for the covariance matrix of multi-variate time series,10.1111/j.1467-9892.2010.00705.x,,2010
+391,18,19,crossref,DETERMINANTS-I,10.1201/9781315275451-13,,2018
+392,18,21,crossref,Unbiased estimation of fourth-order matrix moments,10.1016/0024-3795(92)90445-g,,1992
+393,18,22,crossref,DETERMINANTS-II,10.1201/9781315275451-21,,2018
+394,18,23,crossref,Estimation for linear models with unknown diagonal covariance matrix,10.31274/rtd-180817-1288,,None
+395,18,24,crossref,Covariance matrix estimation via bilinear shrinkage regularization,10.22541/au.166480022.23714906/v1,,2022
+396,18,25,crossref,Automatic Lag Selection in Covariance Matrix Estimation,10.3386/t0144,,1995
+397,18,28,crossref,Majorization-minimization algorithm and its applications in robust covariance matrix estimation,10.14711/thesis-b1626265,,None
+398,18,30,crossref,Covariance Matrix Estimation for Positively Correlated Assets,10.2139/ssrn.5335286,,2025
