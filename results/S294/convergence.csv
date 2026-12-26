@@ -1,0 +1,11 @@
+tag,model,records,converged,both_opposite,median_abs_gap,max_steps
+als,em_center,8,8,7,0.7775798483542204,200
+als,em_profile,8,8,7,0.8377885688800619,200
+char,em_center,2,2,2,7.191114312602897,27
+char,em_profile,2,2,2,8.64657884351935,11
+geo,em_center,10,10,10,0.5737201653367405,200
+geo,em_profile,10,10,10,0.6114236672728777,200
+guger,em_center,8,8,8,1.6765706989243776,200
+guger,em_profile,8,8,8,2.141063485157452,200
+matrix,em_center,10,10,10,2.6015249231592117,200
+matrix,em_profile,10,10,10,2.740868183951707,200
