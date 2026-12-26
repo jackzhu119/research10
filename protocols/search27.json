@@ -1,0 +1,121 @@
+{
+ "date_utc": "2026-12-26",
+ "purpose": "Targeted prior-art check. No inference of absence or priority.",
+ "limits": {
+  "epmc": 100,
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "counts": [
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(neural OR neuronal OR fMRI) AND TITLE_ABS:(\"cvPCA\" OR \"cross-validated principal components\" OR \"neural eigenspectrum\" OR \"eigenvalue spectra\" OR \"cross-validated dimensionality\")",
+   "n": 14
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(neural OR neuronal OR fMRI OR \"population responses\") AND TITLE_ABS:(\"unbiased\" OR \"debiased\" OR \"bias correction\") AND TITLE_ABS:(\"stimulus repeats\" OR \"stimulus repetitions\" OR \"participation ratio\" OR \"representational geometry\" OR \"representational similarity\" OR \"neural dimensionality\")",
+   "n": 4
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"signal correlation\" OR \"signal covariance\" OR \"signal variance\") AND TITLE_ABS:(\"noise\" AND \"unbiased\") AND TITLE_ABS:(stimuli OR repetitions OR stimulus OR trials)",
+   "n": 0
+  },
+  {
+   "service": "crossref",
+   "query": "crossvalidated PCA eigenmoments spectra neural dimensionality unbiased estimation stimulus repetitions cross covariance manifold",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "estimating population spectrum noisy neural recordings eigenvalue moments covariance singular value distribution deconvolution Kong Valiant",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "elementary symmetric polynomials characterization determinant covariance estimator simplex volumes simplicial variance noise covariance repeated measurements",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "generalized variance determinant unbiased estimator observation errors covariance matrix simplex volume dispersion intrinsic volumes",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "crossvalidated unbiased CKA representational similarity analysis RSA neural geometry finite stimuli repeated presentations",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "cross products replicate observations unknown means matrix determinant noisy measurements unbiased estimator minors elementary symmetric functions",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation trace powers covariance spectral moments high dimensional unbiased risk estimators degrees of freedom effective rank",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation determinants exterior algebra random matrix characteristic polynomial singular values expectation low rank perturbations",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unbiased estimation complete U-statistic product form estimators multisample symmetrization independence Monte Carlo",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "optimal estimation invariant measurement errors multi sample U-statistics fixed effects heterogeneous variance minimum variance",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "zonotopal algebra Dahmen Micchelli spaces degree bounded polynomials multiaffine approximation powers ideals",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "orthogonal tensor projection collision free diagonal free U statistics degenerate kernels hoeffding discrete harmonic multilinear polynomials slice",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "estimability unbiased higher polynomial moments in heteroscedastic regression repeated measurements fixed design power polynomial contrasts",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "blind latent dimension estimation neural responses signal to noise ratio cross-validation latent manifold ECoG fMRI EEG",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "repeat reliability of object representation hierarchy THINGS EEG image decoding trial averages temporal cross-validation",
+   "n": 30
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"cvPCA\" OR all:\"eigenspectrum\") AND (all:\"stimuli\" OR all:\"neural responses\" OR all:\"neural recordings\")",
+   "n": 0,
+   "error": "HTTPError"
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"neural\" AND all:\"unbiased\") AND (all:\"participation ratio\" OR all:\"representational geometry\" OR all:\"neural dimensionality\")",
+   "n": 0,
+   "error": "HTTPError"
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"simplex volumes\" OR all:\"simplicial variance\" OR all:\"elementary symmetric polynomials\") AND all:\"covariance\"",
+   "n": 0,
+   "error": "HTTPError"
+  }
+ ],
+ "raw": 468,
+ "unique": 444
+}

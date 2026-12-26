@@ -1,0 +1,55 @@
+id,query,title,year,doi,oa
+0,0,"Brain Oscillator Intrinsic Dimension Marks Consciousness, Recovery Mode, and Failed Downshifting in Coma",2026,10.2139/ssrn.7667278,W7167786741
+1,0,Parameter estimation and identifiability in a neural population model for electro-cortical activity,2019,10.1371/journal.pcbi.1006694,W2949436272
+2,0,"Neural Anisotropic Exponential Shrinkage: Stein Risk Analysis, Uniform Complexity Control, and Minimax Rates",2026,10.5281/zenodo.19644963,W7154836692
+3,0,ThermoRG: A Thermodynamic Theory of Neural Architecture Scaling and Its Application to Calibration-Guided Architecture Search,2026,10.5281/zenodo.19708932,W7155378853
+4,0,Neural Spectral Dimension and the Roughness-Complexity Equivalence Theorem for American Options under Rough Stochastic Volatility,2026,10.2139/ssrn.7812498,W7235274669
+5,0,"A Reproducible Bayesian Framework for Precision Clinical Pharmacology: Integrating Mechanistic PK/PD Modeling, Global Sensitivity Analysis, and Hybrid Physics-Informed Neural Networks with Complete Embedded Reproducibility",2025,10.5281/zenodo.18071873,W7117435498
+6,0,Manifold-adaptive dimension estimation revisited,2022,10.7717/peerj-cs.790,W3047731977
+7,0,Deep approximate policy iteration,2025,10.1214/24-aos2486,W4409974863
+8,0,Numerical Bifurcation Analysis of PDEs From Lattice Boltzmann Model Simulations: a Parsimonious Machine Learning Approach,2022,10.1007/s10915-022-01883-y,W4283359998
+9,0,A hybrid neuro-fuzzy-evolutionary framework for multivariate time series forecasting: convergence analysis and error bounds,2026,10.1117/12.3110200,W7147084646
+10,0,"Fisher information, training and bias in Fourier regression models",2026,10.1088/2632-2153/ae8fb7,W4415097570
+11,0,Quantum Versus Classical Machine Learning for Neuropsychiatric Disorders: A Feature-Matched Multi-Cohort Evaluation,2026,10.48550/arxiv.2610.21344,W7222546979
+12,0,Pretraining Objective Shapes Cross-Category Generalization in Affective Image Prediction: A Geometric Analysis of Vision Transformer Encoders,2026,10.2139/ssrn.6993445,W7161061120
+13,0,"Selection bias can inflate the Perturbational Complexity Index (PCIst) in high-dimensional low-SNR regimes: diagnosis, boundary conditions, and a fully out-of-sample estimator",2026,10.5281/zenodo.22100546,W7204212827
+14,0,"The Epistemic Equator: A Vanilla-Model Boundary in Activation Space, Cross-Family and Cross-Domain",2026,10.5281/zenodo.20056443,W7160440449
+15,2,Nonrandom missing data can bias Principal Component Analysis inference of population genetic structure,2021,10.1111/1755-0998.13498,W3198383374
+16,2,Performance benchmarking of lead-based and lead-free perovskites for eco-friendly solar-spectrum visible–NIR photodetectors,2026,10.1016/j.optmat.2026.118750,W7242124084
+17,2,"Comparative evaluations of neuroperformance and clinical outcome assessments in chronic progressive multiple sclerosis: I. reliability, validity and sensitivity to disease progression",1996,10.1177/135245859600200305,W2314521502
+18,2,Specimen-wise evaluation of acute leukemia subtyping using microscopic hyperspectral imaging,2026,10.1016/j.pdpdt.2026.105711,W7226019308
+19,2,Confounder permutation testing in Python,2026,10.5281/zenodo.23979527,W7225332329
+20,4,Comparing representational geometries using whitened unbiased-distance-matrix similarity,2021,10.51628/001c.27664,W3110415087
+21,4,A Bayesian method for reducing bias in neural representational similarity analysis,2016,10.1101/073932,W2511141460
+22,4,"Feature-reweighted representational similarity analysis: A method for improving the fit between computational models, brains, and behavior",2022,10.1016/j.neuroimage.2022.119294,W4280540056
+23,4,Understanding the representational geometry of psychological and neural spaces across multiple similarity dimensions.,2025,10.1167/jov.25.9.2557,W4412462412
+24,4,"Assessing psychological, neural and AI-based representational geometries across multiple similarity properties",2025,,W7111927942
+25,4,Object-classifying neural networks have animate and inanimate feature subspaces with partially distinct representational geometries,2022,10.1167/jov.22.14.4459,W4311803072
+26,4,Reliability of dissimilarity measures for multi-voxel pattern analysis,2015,10.1016/j.neuroimage.2015.12.012,W2220779336
+27,4,Centered Kernel Distance: Dimension-Free Error Bounds for Comparing Neural Representations,2026,10.48550/arxiv.2611.33447,W7240103848
+28,4,A Dynamical Systems Equivalence Model of Brain and Transformer-Based Language Models,2026,10.21203/rs.3.rs-9603032/v1,W7160231192
+29,4,Vision Models Predict Urban Scene Appraisal with Limited Neural Alignment,2026,10.48550/arxiv.2608.30964,W7204954867
+30,4,Perceptual similarity of visual patterns predicts dynamic neural activation patterns measured with MEG,2016,10.1016/j.neuroimage.2016.02.019,W2281162420
+31,4,Representational Tuning Models: Parametric Encoding Within Arbitrary Stimulus Domains,2026,10.21203/rs.3.rs-9940836/v1,W7163804327
+32,4,A cortical surface template for human neuroscience,2023,10.1167/jov.23.9.5664,W4386242733
+33,4,Brain-Aligned Multi-Stream Video Transformers with Sparse Self-Selection,2026,10.48550/arxiv.2607.17625,W7169876363
+34,4,Neural and computational evidence that category-selective visual regions are facets of a unified object space,2022,10.1167/jov.22.14.4428,W4311800270
+35,4,Using task-optimized neural networks to understand how experience might shape human face perception,2021,10.1167/jov.21.9.2292,W3198345654
+36,4,Whether untrained networks beat trained ones at V1 depends on a normalisation convention: evidence from two fMRI datasets,2026,10.48550/arxiv.2611.15533,W7225999565
+37,4,Shared texture-like representations underlie deep neural network alignment with human visual processing,2026,10.1016/j.cub.2026.08.008,W7165269542
+38,4,Human judgments of relative 3D pose of novel complex objects,2021,10.1167/jov.21.9.2873,W3196560908
+39,4,"Author response: THINGS-data, a multimodal collection of large-scale datasets for investigating object representations in human brain and behavior",2023,10.7554/elife.82580.sa2,W4360913972
+40,4,"Editor's evaluation: THINGS-data, a multimodal collection of large-scale datasets for investigating object representations in human brain and behavior",2022,10.7554/elife.82580.sa0,W4360923613
+41,4,"Decision letter: THINGS-data, a multimodal collection of large-scale datasets for investigating object representations in human brain and behavior",2022,10.7554/elife.82580.sa1,W4360923662
+42,4,Author response: Impact of blindness onset on the representation of sound categories in occipital and temporal cortices,2022,10.7554/elife.79370.sa2,W4294884081
+43,4,Editor's evaluation: Impact of blindness onset on the representation of sound categories in occipital and temporal cortices,2022,10.7554/elife.79370.sa0,W4294883944
+44,4,Decision letter: Impact of blindness onset on the representation of sound categories in occipital and temporal cortices,2022,10.7554/elife.79370.sa1,W4294883969
+45,4,Author response: Stability of motor representations after paralysis,2022,10.7554/elife.74478.sa2,W4312308236
+46,4,Decision letter: Stability of motor representations after paralysis,2021,10.7554/elife.74478.sa1,W4312744180
+47,4,Editor's evaluation: Stability of motor representations after paralysis,2021,10.7554/elife.74478.sa0,W4312316676
+48,4,Author response: Social-affective features drive human representations of observed actions,2022,10.7554/elife.75027.sa2,W4282005665
+49,4,Editor's evaluation: Social-affective features drive human representations of observed actions,2022,10.7554/elife.75027.sa0,W4281636992
+50,4,Decision letter: Social-affective features drive human representations of observed actions,2022,10.7554/elife.75027.sa1,W4281862700
+51,5,Probing the Structure and Functional Properties of the Dropout-Induced Correlated Variability in Convolutional Neural Networks,2024,10.1162/neco_a_01652,W4392579807
+52,5,Negative Correlations in Visual Cortical Networks,2014,10.1093/cercor/bhu207,W2033652666
+53,5,Firing Properties of Spinal Interneurons during Voluntary Movement. II. Interactions between Spinal Neurons,2003,10.1523/jneurosci.23-29-09611.2003,W1801254776

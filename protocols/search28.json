@@ -1,0 +1,91 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "q": "TITLE_ABS:(\"high-dimensional geometry of population responses\" OR \"neural eigenspectra\" OR \"eigenspectra\" OR \"neural eigenspectrum\") AND TITLE_ABS:(\"natural images\" OR \"neurons\" OR \"visual cortex\" OR \"neuronal\")",
+   "engine": "epmc",
+   "n": 13
+  },
+  {
+   "q": "TITLE_ABS:(\"unbiased\" OR \"bias correction\" OR \"bias-corrected\") AND TITLE_ABS:(\"neural representations\" OR \"representational similarity\" OR \"crossnobis\")",
+   "engine": "epmc",
+   "n": 11
+  },
+  {
+   "q": "TITLE_ABS:(\"neural dimensionality\" OR \"participation ratio\") AND TITLE_ABS:(estimation OR estimator OR bias OR unbiased OR noise)",
+   "engine": "epmc",
+   "n": 24
+  },
+  {
+   "q": "AUTH:Pospisil AND (AUTH:Pillow OR TITLE_ABS:(\"signal\" OR \"noise\" OR \"eigenspectrum\"))",
+   "engine": "epmc",
+   "n": 100
+  },
+  {
+   "q": "TITLE_ABS:(\"natural images\" AND \"visual cortex\") AND TITLE_ABS:(\"spectrum\" OR \"eigenvalues\" OR \"power law\" OR \"neural manifold\")",
+   "engine": "epmc",
+   "n": 13
+  },
+  {
+   "q": "TITLE_ABS:(\"cross-validated\" AND \"dimensionality\") AND TITLE_ABS:(neural OR brain OR cortex)",
+   "engine": "epmc",
+   "n": 15
+  },
+  {
+   "q": "TITLE_ABS:(\"unbiased\" OR \"repetitions\" OR \"eigenvalues\") AND TITLE_ABS:(\"centered kernel alignment\" OR \"cross-validated PCA\" OR \"noise ceiling\")",
+   "engine": "epmc",
+   "n": 1
+  },
+  {
+   "q": "TITLE_ABS:(\"visual object recognition\" AND \"EEG\") AND TITLE_ABS:(\"THINGS\" OR \"encoding\" OR \"noise ceiling\")",
+   "engine": "epmc",
+   "n": 2
+  },
+  {
+   "q": "Diedrichsen Comparing representational geometries using whitened unbiased distance matrix similarity",
+   "engine": "crossref",
+   "n": 30
+  },
+  {
+   "q": "Pospisil revisiting eigenspectrum neural responses Stringer neural spectral moments moment method",
+   "engine": "crossref",
+   "n": 30
+  },
+  {
+   "q": "unbiased estimation intrinsic volumes trace moments covariance determinant volume scatter simplicial Pronzato Wynn entropy",
+   "engine": "crossref",
+   "n": 30
+  },
+  {
+   "q": "Kong Valiant spectrum estimation eigenvalue distribution sample complexity spectral moments",
+   "engine": "crossref",
+   "n": 30
+  },
+  {
+   "q": "product-form estimators Kuntz Cruces Johansen Monte Carlo exploiting independence",
+   "engine": "crossref",
+   "n": 30
+  },
+  {
+   "q": "Dimension estimation neural population geometry from insufficient samples intrinsic dimension participation ratio",
+   "engine": "crossref",
+   "n": 30
+  },
+  {
+   "q": "unbiased estimation of centered kernel alignment repeated stimulus trials noise neural representations similarity",
+   "engine": "crossref",
+   "n": 30
+  },
+  {
+   "q": "Gaussian unbiased estimation of mean powers estimator symmetric distributions minimum sample size degree polynomial estimation",
+   "engine": "crossref",
+   "n": 30
+  }
+ ],
+ "limits": {
+  "epmc": 100,
+  "crossref": 30
+ },
+ "purpose": "Focused prior art. No inference from absence.",
+ "unique": 397
+}

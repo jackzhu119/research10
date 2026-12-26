@@ -1,0 +1,46 @@
+{
+ "date_utc": "2026-12-26",
+ "source": "OpenAlex",
+ "field": "title_and_abstract.search",
+ "limit": 100,
+ "queries": [
+  {
+   "q": "(\"unbiased\" OR \"cross-validated\") AND (\"intrinsic dimensionality\" OR \"effective dimensionality\") AND (\"neural\" OR \"brain\")",
+   "n": 15,
+   "retained": 15
+  },
+  {
+   "q": "(\"cross-validated\" OR \"crossvalidated\") AND (\"dimensionality\" OR \"rank estimation\" OR \"eigenspectrum\") AND (\"fMRI\" OR \"neuronal\" OR \"neural recordings\")",
+   "error": "429 Client Error: Too Many Requests for url: https"
+  },
+  {
+   "q": "(\"cross-validated PCA\" OR \"cvPCA\" OR \"cross-validated principal component\") AND (\"bias\" OR \"noise\")",
+   "n": 5,
+   "retained": 5
+  },
+  {
+   "q": "(\"unbiased estimation\" OR \"unbiased estimator\") AND (\"neural responses\" OR \"neural population\") AND (\"stimuli\" OR \"dimensionality\" OR \"spectra\")",
+   "error": "429 Client Error: Too Many Requests for url: https"
+  },
+  {
+   "q": "(\"representational geometry\" OR \"representational similarity\") AND (\"unbiased estimator\" OR \"unbiased estimate\" OR \"noise ceiling\")",
+   "n": 33,
+   "retained": 33
+  },
+  {
+   "q": "(\"signal covariance\" OR \"signal correlation\") AND (\"unbiased\" OR \"noise\") AND (\"repeated measurements\" OR \"stimulus repeats\" OR \"trial noise\")",
+   "n": 3,
+   "retained": 3
+  },
+  {
+   "q": "(\"unbiased estimation\" OR \"unbiased estimators\") AND (\"determinant\" OR \"characteristic polynomial\") AND (\"covariance\" OR \"mean matrix\")",
+   "error": "429 Client Error: Too Many Requests for url: https"
+  },
+  {
+   "q": "(\"elementary symmetric polynomials\" OR \"exterior powers\") AND (\"covariance matrix\" OR \"cross covariance\") AND (\"estimation\" OR \"unbiased\")",
+   "error": "429 Client Error: Too Many Requests for url: https"
+  }
+ ],
+ "unique": 54,
+ "purpose": "Targeted prior-art and related methods screen only."
+}

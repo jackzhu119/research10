@@ -1,0 +1,398 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,epmc,"Correction for Pospisil and Pillow, Revisiting the high-dimensional geometry of population responses in the visual cortex.",10.1073/pnas.2533074122,PMC12718384,2025
+1,0,2,epmc,Revisiting the high-dimensional geometry of population responses in the visual cortex.,10.1073/pnas.2506535122,PMC12625980,2025
+2,0,3,epmc,Revisiting the high-dimensional geometry of population responses in visual cortex,10.1101/2024.02.16.580726,,2024
+3,0,4,epmc,High-dimensional geometry of population responses in visual cortex.,10.1038/s41586-019-1346-5,PMC6642054,2019
+4,0,5,epmc,"Increasing neural network robustness improves match to macaque V1 eigenspectrum, spatial frequency preference and predictivity.",10.1371/journal.pcbi.1009739,PMC8775238,2022
+5,0,6,epmc,"Increasing neural network robustness improves match to macaque V1 eigenspectrum, spatial frequency preference and predictivity",10.1101/2021.06.29.450334,,2021
+6,0,7,epmc,High-dimensional geometry of population responses in visual cortex,10.1101/374090,,2018
+7,0,8,epmc,Regimes and mechanisms of transient amplification in abstract and biological networks,10.1101/2021.04.01.437964,,2021
+8,0,9,epmc,Spherical harmonic based noise rejection and neuronal sampling with multi-axis OPMs.,10.1016/j.neuroimage.2022.119338,PMC10509822,2022
+9,0,10,epmc,The impact of sparsity in low-rank recurrent neural networks,10.1101/2022.03.31.486515,,2022
+10,0,11,epmc,Spherical harmonic based noise rejection and neuronal sampling with multi-axis OPMs,10.1101/2021.12.22.473837,,2021
+11,0,12,epmc,From Synaptic Interactions to Collective Dynamics in Random Neuronal Networks Models: Critical Role of Eigenvectors and Transient Behavior.,10.1162/neco_a_01253,,2020
+12,0,13,epmc,From neurons to epidemics: How trophic coherence affects spreading processes.,10.1063/1.4953160,,2016
+13,1,1,epmc,Plasticity degeneracy underlies flexible formation and reconfiguration of spatial representations in hippocampal granule cells,10.64898/2026.09.16.751981,,2026
+14,1,2,epmc,Pose-Free 3D Quantitative Phase Imaging of Flowing Cellular Populations,10.21203/rs.3.rs-7646051/v1,,2025
+15,1,3,epmc,A Bayesian method for reducing bias in neural representational similarity analysis,10.1101/073932,,2016
+16,1,4,epmc,"Latent space visualization, characterization, and generation of diverse vocal communication signals",10.1101/870311,,2019
+17,1,5,epmc,Multivariate pattern analysis for MEG: A comparison of dissimilarity measures.,10.1016/j.neuroimage.2018.02.044,,2018
+18,1,6,epmc,Induction of reversible bidirectional social approach bias by olfactory conditioning in male mice.,10.1080/17470919.2019.1644370,PMC6980898,2020
+19,1,7,epmc,Multivariate pattern analysis for MEG: a comprehensive comparison of dissimilarity measures,10.1101/172619,,2017
+20,1,8,epmc,Reliability of dissimilarity measures for multi-voxel pattern analysis.,10.1016/j.neuroimage.2015.12.012,,2016
+21,1,9,epmc,Similarity-Based Fusion of MEG and fMRI Reveals Spatio-Temporal Dynamics in Human Cortex During Visual Object Recognition.,10.1093/cercor/bhw135,PMC4961022,2016
+22,1,10,epmc,Similarity-based fusion of MEG and fMRI reveals spatio-temporal dynamics in human cortex during visual object recognition,10.1101/032656,,2015
+23,1,11,epmc,Functional interactions as big data in the human brain.,10.1126/science.1238409,PMC3970973,2013
+24,2,1,epmc,Task-Dependent Intrinsic Dimensionality Across Transformer Layers: An Exploratory Study of Qwen2.5-1.5B,10.21203/rs.3.rs-11703266/v1,,2026
+25,2,2,epmc,Universal modal-noise limit for multimode photonic systems.,10.1364/ol.615761,,2026
+26,2,3,epmc,"The Synergy Framework: A Four-View, Domain-Self-Calibrated Instrument for Measuring the Structure of Complex Systems",10.21203/rs.3.rs-11305707/v1,,2026
+27,2,4,epmc,Sovereign ESG and the Hydrological Constraint: Rethinking the Determinants of Water Stress,10.21203/rs.3.rs-10799955/v1,,2026
+28,2,6,epmc,"The Winner’s Curse in LLM Pipeline Selection: How Correlated Candidate Pools Break Best-of-N Reporting, and How to Correct It",10.20944/preprints202608.2051.v1,,2026
+29,2,7,epmc,An information-theoretic analysis of the tsetse fly ( Glossina morsitans ) antenna reveals trichoid sensilla as the main carriers of odor identity,10.64898/2026.10.26.761766,,2026
+30,2,8,epmc,Damping Ratio Estimation of Heavily Damped Structures Using State-Space Modal Responses.,10.3390/s25175416,PMC12431552,2025
+31,2,9,epmc,In Search of Manifolds Inside Protein Language Models: A Largely Negative Report,10.21203/rs.3.rs-10433997/v1,,2026
+32,2,10,epmc,Hierarchy of Chaotic Dynamics in Random Modular Networks.,10.1103/physrevlett.134.148402,PMC13193674,2025
+33,2,11,epmc,Lorentz-regularized interpretable VAE for multi-scale single-cell transcriptomic and epigenomic embeddings.,10.3389/fgene.2025.1713727,PMC12812404,2025
+34,2,12,epmc,"Scalable Contact-Gated Stochastic Operators and Universal Reduction Laws for Macromolecular Protein Dynamics, Allostery, and Kinetics",10.64898/2026.11.01.763458,,2026
+35,2,13,epmc,Engineering Transport via Collisional Noise: A Toolbox for Biology Systems.,10.3390/e26010020,PMC10814428,2023
+36,2,14,epmc,"Not optimal, just noisy: the geometry of correlated variability leads to highly suboptimal sensory coding",10.1101/2022.03.08.483488,,2022
+37,2,15,epmc,Estimating the dimensionality of the manifold underlying multi-electrode neural recordings,10.1101/2020.12.17.423196,,2020
+38,2,16,epmc,Protected quantum coherence by gain and loss in a noisy quantum kicked rotor.,10.1088/1361-648x/ac2b68,,2021
+39,2,17,epmc,Phosphorene grain boundary effect on phonon transport and phononic applications.,10.1088/1361-6528/ac60db,,2022
+40,2,18,epmc,Quantifying the impact of network structure on speed and accuracy in collective decision-making.,10.1007/s12064-020-00335-1,,2021
+41,2,19,epmc,The equivalence of information-theoretic and likelihood-based methods for neural dimensionality reduction.,10.1371/journal.pcbi.1004141,PMC4382343,2015
+42,2,20,epmc,Anderson localization of a one-dimensional quantum walker.,10.1038/s41598-017-18498-1,PMC5788940,2018
+43,2,21,epmc,"Large order fluctuations, switching, and control in complex networks.",10.1038/s41598-017-08828-8,PMC5587719,2017
+44,2,22,epmc,Robust Accurate Identification and Biomass Estimates of Microorganisms via Tandem Mass Spectrometry.,10.1021/jasms.9b00035,PMC10501333,2020
+45,2,23,epmc,Stimuli Reduce the Dimensionality of Cortical Activity.,10.3389/fnsys.2016.00011,PMC4756130,2016
+46,2,24,epmc,Stimuli reduce the dimensionality of cortical activity,10.1101/026666,,2015
+47,3,2,epmc,Combination of ATLAS and CMS Searches for Higgs Boson Pair Production at sqrt[s]=13 TeV.,10.1103/27s7-2frt,,2026
+48,3,3,epmc,Correlation of Senescence-Related Pathways with Ultraweak Photon Emission and Oxidative Stress in Human Epidermal Keratinocytes.,10.1021/acsomega.6c05546,,2026
+49,3,4,epmc,The fly connectome reveals a path to the effectome.,10.1038/s41586-024-07982-0,PMC11446844,2024
+50,3,6,epmc,Biofield in neural communication: A review and conceptual framework.,10.1016/j.pbiomolbio.2026.02.005,,2026
+51,3,7,epmc,Evidence for the Dimuon Decay of the Higgs Boson in pp Collisions with the ATLAS Detector.,10.1103/gzdh-p159,,2025
+52,3,8,epmc,From connectome to effectome: learning the causal interaction map of the fly brain,10.1101/2023.10.31.564922,,2023
+53,3,9,epmc,On Entropic Learning from Noisy Time Series in the Small Data Regime.,10.3390/e26070553,PMC11276242,2024
+54,3,10,epmc,MoEDAL Search in the CMS Beam Pipe for Magnetic Monopoles Produced via the Schwinger Effect.,10.1103/physrevlett.133.071803,,2024
+55,3,11,epmc,Study of High-Transverse-Momentum Higgs Boson Production in Association with a Vector Boson in the qqbb Final State with the ATLAS Detector.,10.1103/physrevlett.132.131802,,2024
+56,3,12,epmc,Evidence for the Higgs Boson Decay to a Z Boson and a Photon at the LHC.,10.1103/physrevlett.132.021803,,2024
+57,3,13,epmc,Observation of WZγ Production in pp Collisions at sqrt[s]=13 TeV with the ATLAS Detector.,10.1103/physrevlett.132.021802,,2024
+58,3,14,epmc,Low-Cost Probabilistic 3D Denoising with Applications for Ultra-Low-Radiation Computed Tomography.,10.3390/jimaging8060156,PMC9224620,2022
+59,3,15,epmc,Search for Heavy Neutral Leptons in Decays of W Bosons Using a Dilepton Displaced Vertex in sqrt[s]=13 TeV pp Collisions with the ATLAS Detector.,10.1103/physrevlett.131.061803,,2023
+60,3,16,epmc,Accounting for Bias in the Estimation of r 2 between Two Sets of Noisy Neural Responses.,10.1523/jneurosci.0198-22.2022,PMC9794365,2022
+61,3,17,epmc,Observation of the γγ→ττ Process in Pb+Pb Collisions and Constraints on the τ-Lepton Anomalous Magnetic Moment with the ATLAS Detector.,10.1103/physrevlett.131.151802,,2023
+62,3,18,epmc,The unbiased estimation of the fraction of variance explained by a model.,10.1371/journal.pcbi.1009212,PMC8367013,2021
+63,3,19,epmc,Reactive oxygen species in photosystem II: relevance for oxidative signaling.,10.1007/s11120-022-00922-x,,2022
+64,3,20,epmc,Accounting for Biases in the Estimation of Neuronal Signal Correlation.,10.1523/jneurosci.2775-20.2021,PMC8244973,2021
+65,3,21,epmc,Quality-preserving low-cost probabilistic 3D denoising with applications to Computed Tomography,10.1101/2021.08.10.455778,,2021
+66,3,22,epmc,Observation of WWW Production in pp Collisions at sqrt[s]=13 TeV with the ATLAS Detector.,10.1103/physrevlett.129.061803,,2022
+67,3,23,epmc,The unbiased estimation of the fraction of variance explained by a model,10.1101/2020.10.30.361253,,2020
+68,3,24,epmc,Search for New Phenomena in Final States with Two Leptons and One or No b-Tagged Jets at sqrt[s]=13 TeV Using the ATLAS Detector.,10.1103/physrevlett.127.141801,,2021
+69,3,25,epmc,Solvent-Dependent Excited-State Evolution of Prodan Dyes.,10.1021/acs.jpcb.1c09030,,2021
+70,3,26,epmc,Longitudinal Flow Decorrelations in Xe+Xe Collisions at sqrt[s_{NN}]=5.44 TeV with the ATLAS Detector.,10.1103/physrevlett.126.122301,,2021
+71,3,27,epmc,Caged Phytohormones: From Chemical Inactivation to Controlled Physiological Response.,10.1021/acs.jafc.1c02018,,2021
+72,3,28,epmc,Digitally-Compensated Wideband 60 GHz Test-Bed for Power Amplifier Predistortion Experiments.,10.3390/s21041473,PMC7923809,2021
+73,3,29,epmc,Topological cell clustering in the ATLAS calorimeters and its performance in LHC Run 1.,10.1140/epjc/s10052-017-5004-5,PMC5586976,2017
+74,3,30,epmc,Search for Higgs Boson Decays into a Z Boson and a Light Hadronically Decaying Resonance Using 13 TeV pp Collision Data from the ATLAS Detector.,10.1103/physrevlett.125.221802,,2020
+75,3,31,epmc,Investigation of the Performance of TDoA-Based Localization Over LoRaWAN in Theory and Practice.,10.3390/s20195464,PMC7582685,2020
+76,3,32,epmc,Observation of Electroweak Production of a Same-Sign W Boson Pair in Association with Two Jets in pp Collisions at sqrt[s]=13 TeV with the ATLAS Detector.,10.1103/physrevlett.123.161801,,2019
+77,3,33,epmc,Synthetic strigolactone (rac-GR24) alleviates the adverse effects of heat stress on seed germination and photosystem II function in lupine seedlings.,10.1016/j.plaphy.2020.07.043,,2020
+78,3,34,epmc,Dijet Resonance Search with Weak Supervision Using sqrt[s]=13 TeV pp Collisions in the ATLAS Detector.,10.1103/physrevlett.125.131801,,2020
+79,3,35,epmc,Salicylic Acid Targets Protein Phosphatase 2A to Attenuate Growth in Plants.,10.1016/j.cub.2019.11.058,PMC6997888,2020
+80,3,36,epmc,Quantitative super-resolution single molecule microscopy dataset of YFP-tagged growth factor receptors.,10.1093/gigascience/giy002,PMC5841371,2018
+81,3,37,epmc,Search for a Structure in the B_{s}^{0}π^{±} Invariant Mass Spectrum with the ATLAS Experiment.,10.1103/physrevlett.120.202007,,2018
+82,3,38,epmc,Search for Heavy Higgs Bosons A/H Decaying to a Top Quark Pair in pp Collisions at sqrt[s]=8 TeV with the ATLAS Detector.,10.1103/physrevlett.119.191803,,2017
+83,3,39,epmc,Operation and performance of the ATLAS Tile Calorimeter in Run 1.,10.1140/epjc/s10052-018-6374-z,PMC6383937,2018
+84,3,40,epmc,Search for doubly charged Higgs boson production in multi-lepton final states with the ATLAS detector using proton-proton collisions at s = 13 TeV.,10.1140/epjc/s10052-018-5661-z,PMC6560737,2018
+85,3,41,epmc,Performance of missing transverse momentum reconstruction with the ATLAS detector using proton-proton collisions at s = 13 TeV.,10.1140/epjc/s10052-018-6288-9,PMC6394290,2018
+86,3,42,epmc,Intense redox-driven chiroptical switching with a 580 mV hysteresis actuated through reversible dimerization of an azoniahelicene.,10.1039/c7cc04903j,,2017
+87,3,43,epmc,A comparative study of LaBr3(Ce(3+)) and CeBr3 based gamma-ray spectrometers for planetary remote sensing applications.,10.1063/1.4958897,,2016
+88,3,44,epmc,"Search for gluinos in events with an isolated lepton, jets and missing transverse momentum at [Formula: see text] = 13 Te V with the ATLAS detector.",10.1140/epjc/s10052-016-4397-x,PMC5335548,2016
+89,3,45,epmc,Measurement of the [Formula: see text] and [Formula: see text] production cross sections in multilepton final states using 3.2 fb[Formula: see text] of [Formula: see text] collisions at [Formula: see text] = 13 TeV with the ATLAS detector.,10.1140/epjc/s10052-016-4574-y,PMC5312089,2017
+90,3,46,epmc,"Identification of boosted, hadronically decaying W bosons and comparisons with ATLAS data taken at [Formula: see text] TeV.",10.1140/epjc/s10052-016-3978-z,PMC4946871,2016
+91,3,47,epmc,Constraints on the off-shell Higgs boson signal strength in the high-mass ZZ and WW final states with the ATLAS detector.,10.1140/epjc/s10052-015-3542-2,PMC4509704,2015
+92,3,48,epmc,"Measurement of jet activity produced in top-quark events with an electron, a muon and two b-tagged jets in the final state in pp collisions at [Formula: see text] TeV with the ATLAS detector.",10.1140/epjc/s10052-017-4766-0,PMC5408996,2017
+93,3,49,epmc,Search for new phenomena in events with at least three photons collected in pp collisions at [Formula: see text] = 8 TeV with the ATLAS detector.,10.1140/epjc/s10052-016-4034-8,PMC5312246,2016
+94,3,50,epmc,Search for flavour-changing neutral current top-quark decays to [Formula: see text] in [Formula: see text] collision data collected with the ATLAS detector at [Formula: see text] TeV.,10.1140/epjc/s10052-015-3851-5,PMC4732594,2016
+95,3,51,epmc,Search for single top-quark production via flavour-changing neutral currents at 8 TeV with the ATLAS detector.,10.1140/epjc/s10052-016-3876-4,PMC4750458,2016
+96,3,52,epmc,A Novel Method for Fragmentation Studies in Particle Therapy: Principles of Ion Identification.,10.14338/ijpt-15-00003.1,PMC6871559,2017
+97,3,53,epmc,Search for supersymmetry in a final state containing two photons and missing transverse momentum in [Formula: see text] = 13 TeV [Formula: see text] collisions at the LHC using the ATLAS detector.,10.1140/epjc/s10052-016-4344-x,PMC5332019,2016
+98,3,54,epmc,Evidence for the involvement of loosely bound plastosemiquinones in superoxide anion radical production in photosystem II.,10.1371/journal.pone.0115466,PMC4277363,2014
+99,3,55,epmc,Strigolactones: new plant hormones in action.,10.1007/s00425-015-2455-5,PMC4875949,2016
+100,3,56,epmc,Search for the Standard Model Higgs boson produced in association with top quarks and decaying into [Formula: see text] in [Formula: see text] collisions at [Formula: see text] with the ATLAS detector.,10.1140/epjc/s10052-015-3543-1,PMC4528305,2015
+101,3,57,epmc,Search for single production of vector-like quarks decaying into Wb in pp collisions at [Formula: see text] TeV with the ATLAS detector.,10.1140/epjc/s10052-016-4281-8,PMC5331864,2016
+102,3,58,epmc,Comprehensive Analysis of Genome Rearrangements in Eight Human Malignant Tumor Tissues.,10.1371/journal.pone.0158995,PMC4938598,2016
+103,3,59,epmc,Measurements of the Higgs boson production and decay rates and coupling strengths using pp collision data at [Formula: see text] and 8 TeV in the ATLAS experiment.,10.1140/epjc/s10052-015-3769-y,PMC4710133,2016
+104,3,60,epmc,Study of the [Formula: see text] and [Formula: see text] decays with the ATLAS detector.,10.1140/epjc/s10052-015-3743-8,PMC4710098,2016
+105,3,61,epmc,Search for heavy long-lived multi-charged particles in pp collisions at [Formula: see text] TeV using the ATLAS detector.,10.1140/epjc/s10052-015-3534-2,PMC4537092,2015
+106,3,62,epmc,The formation of electronically excited species in the human multiple myeloma cell suspension.,10.1038/srep08882,PMC4351533,2015
+107,3,63,epmc,Search for new phenomena in final states with an energetic jet and large missing transverse momentum in pp collisions at [Formula: see text]TeV with the ATLAS detector.,10.1140/epjc/s10052-015-3517-3,PMC4498689,2015
+108,3,64,epmc,Search for invisible decays of the Higgs boson produced in association with a hadronically decaying vector boson in pp collisions at [Formula: see text] TeV with the ATLAS detector.,10.1140/epjc/s10052-015-3551-1,PMC4509688,2015
+109,3,65,epmc,Observation and measurements of the production of prompt and non-prompt [Formula: see text] mesons in association with a [Formula: see text] boson in [Formula: see text] collisions at [Formula: see text] with the ATLAS detector.,10.1140/epjc/s10052-015-3406-9,PMC4445993,2015
+110,3,66,epmc,Search for scalar diphoton resonances in the mass range 65-600 GeV with the ATLAS detector in pp collision data at √s=8 TeV.,10.1103/physrevlett.113.171801,,2014
+111,3,67,epmc,"Ultra-weak photon emission from biological samples: definition, mechanisms, properties, detection and applications.",10.1016/j.jphotobiol.2014.02.009,,2014
+112,3,68,epmc,Search for dark matter in events with heavy quarks and missing transverse momentum in [Formula: see text] collisions with the ATLAS detector.,10.1140/epjc/s10052-015-3306-z,PMC4376411,2015
+113,3,69,epmc,Directing eye gaze enhances auditory spatial cue discrimination.,10.1016/j.cub.2014.02.021,PMC3977936,2014
+114,3,70,epmc,Measurement of quarkonium production at forward rapidity in [Formula: see text] collisions at [Formula: see text]TeV.,10.1140/epjc/s10052-014-2974-4,PMC4370879,2014
+115,3,71,epmc,Position sensitive detection of neutrons in high radiation background field.,10.1063/1.4862478,,2014
+116,3,72,epmc,Role of chloride ion in hydroxyl radical production in photosystem II under heat stress: electron paramagnetic resonance spin-trapping study.,10.1007/s10863-012-9433-4,,2012
+117,3,73,epmc,Charge separation relative to the reaction plane in Pb-Pb collisions at sqrt[s(NN)] = 2.76 TeV.,10.1103/physrevlett.110.012301,,2013
+118,3,74,epmc,Evidence on the formation of singlet oxygen in the donor side photoinhibition of photosystem II: EPR spin-trapping study.,10.1371/journal.pone.0045883,PMC3458798,2012
+119,3,75,epmc,Ultraweak photon emission induced by visible light and ultraviolet A radiation via photoactivated skin chromophores: in vivo charge coupled device imaging.,10.1117/1.jbo.17.8.085004,,2012
+120,3,76,epmc,Search for a light charged Higgs boson in the decay channel [Formula: see text] in [Formula: see text] events using pp collisions at [Formula: see text] with the ATLAS detector.,10.1140/epjc/s10052-013-2465-z,PMC4370838,2013
+121,3,77,epmc,Search for a supersymmetric partner to the top quark in final states with jets and missing transverse momentum at sqrt[s] = 7 TeV with the ATLAS detector.,10.1103/physrevlett.109.211802,,2012
+122,3,78,epmc,Search for supersymmetry in events with three leptons and missing transverse momentum in √[s]=7 TeV pp collisions with the ATLAS detector.,10.1103/physrevlett.108.261804,,2012
+123,3,79,epmc,Search for pair production of a new b' quark that decays into a Z boson and a bottom quark with the ATLAS detector.,10.1103/physrevlett.109.071801,,2012
+124,3,80,epmc,Search for production of resonant states in the photon-jet mass distribution using pp collisions at √s=7 TeV collected by the ATLAS detector.,10.1103/physrevlett.108.211802,,2012
+125,3,81,epmc,Search for magnetic monopoles in sqrt[s]=7 TeV pp collisions with the ATLAS detector.,10.1103/physrevlett.109.261803,,2012
+126,3,82,epmc,"BrachyView, a novel inbody imaging system for HDR prostate brachytherapy: design and Monte Carlo feasibility study.",10.1118/1.4808360,,2013
+127,3,83,epmc,Singlet oxygen scavenging activity of plastoquinol in photosystem II of higher plants: electron paramagnetic resonance spin-trapping study.,10.1016/j.bbabio.2010.07.003,,2010
+128,3,84,epmc,Search for new particles in two-jet final states in 7 TeV proton-proton collisions with the ATLAS detector at the LHC.,10.1103/physrevlett.105.161801,,2010
+129,3,85,epmc,Elliptic flow of charged particles in Pb-Pb collisions at sqrt[S(NN)] = 2.76 TeV.,10.1103/physrevlett.105.252302,,2010
+130,3,86,epmc,Dark production of reactive oxygen species in photosystem II membrane particles at elevated temperature: EPR spin-trapping study.,10.1016/j.bbabio.2007.02.011,,2007
+131,3,87,epmc,Electrochemical microbead-based immunoassay using an (eta5-cyclopentadienyl)tricarbonylmanganese redox marker bound to bovine serum albumin.,10.1021/la052188b,,2006
+132,3,88,epmc,Hydroxyl radical generation by photosystem II.,10.1021/bi036219i,,2004
+133,3,89,epmc,Selective regain of egfr gene copies in CD44+/CD24-/low breast cancer cellular model MDA-MB-468.,10.1186/1471-2407-10-78,PMC2841141,2010
+134,3,90,epmc,Effects of D2-dopamine and alpha-adrenoceptor antagonists in stress induced changes on immune responsiveness of mice.,10.1016/s0165-5728(02)00211-4,,2002
+135,3,91,epmc,"Heterosis associated gene expression in maize embryos 6 days after fertilization exhibits additive, dominant and overdominant pattern.",10.1007/s11103-006-9095-x,,2007
+136,3,92,epmc,Cdc25A localisation and shuttling: characterisation of sequences mediating nuclear export and import.,10.1016/j.yexcr.2004.09.012,,2005
+137,3,93,epmc,CD 69 antigen of human lymphocytes is a calcium-dependent carbohydrate-binding protein.,10.1006/bbrc.1995.1306,,1995
+138,3,94,epmc,[Quantitative cytological findings in mixed milk samples].,,,1981
+139,3,95,epmc,[Otosclerosis and noise].,,,1961
+140,3,96,epmc,[Spectrum analysis of noise in the evaluation of occupational deafness].,,,1960
+141,3,97,epmc,[Relation of hearing conduction disorders to occupational hearing disorders due to noise].,,,1960
+142,3,98,epmc,[On the problem of importance of the anamnesis in the study of occupational defective hearing caused by noise].,,,1960
+143,3,99,epmc,[Audiometric examination in occupational hearing disorders caused by noise].,,,1960
+144,3,100,epmc,[Work in noisy environments and hazards of noise in workers employed in motor testing plants].,,,1956
+145,4,1,epmc,"Visual textures are less comfortable to view than other images, consistent with efficient coding theories",10.64898/2026.10.20.760531,,2026
+146,4,3,epmc,Bayesian interpolation for power laws in neural data analysis,10.1101/2022.04.15.488481,,2022
+147,4,5,epmc,"Object Boundary Detection in Natural Images May Depend on ""Incitatory"" Cell-Cell Interactions.",10.1523/jneurosci.2581-18.2022,PMC9732833,2022
+148,4,6,epmc,Backward masking reveals coarse-to-fine dynamics in human V1.,10.1016/j.neuroimage.2023.120139,,2023
+149,4,7,epmc,Backward masking reveals coarse-to-fine dynamics in human V1,10.1101/2023.02.08.525486,,2023
+150,4,8,epmc,Smell what you hardly see: Odors assist categorization in the human visual cortex,10.1101/2021.05.25.445626,,2021
+151,4,9,epmc,Object boundary detection in natural images may depend on ‘incitatory’ cell-cell interactions,10.1101/436949,,2018
+152,4,10,epmc,Slowness and sparseness have diverging effects on complex cell learning.,10.1371/journal.pcbi.1003468,PMC3945087,2014
+153,4,11,epmc,Animation of natural scene by virtual eye-movements evokes high precision and low noise in V1 neurons.,10.3389/fncir.2013.00206,PMC3873532,2013
+154,4,12,epmc,Spectral receptive field properties explain shape selectivity in area V4.,10.1152/jn.00575.2006,,2006
+155,4,13,epmc,The effect of image scrambling on visual cortical BOLD activity in the anesthetized monkey.,10.1006/nimg.2002.1086,,2002
+156,5,1,epmc,Decodanda: a Python toolbox for best-practice decoding and geometric analysis of neural representations,10.64898/2026.03.16.711920,,2026
+157,5,2,epmc,"Species identification of animal glue adhesives on polychrome cultural heritage: an integrated analytical approach combining gel sampling, ATR-FTIR spectroscopy, and machine learning.",10.1039/d6ay00017g,,2026
+158,5,3,epmc,"Chaotic dynamics of Tai Chi public attention revealed by an integrated framework of horizontal visibility graphs, autoencoders, and sparse identification.",10.1038/s41598-026-55384-1,PMC13314960,2026
+159,5,4,epmc,LD-informed deep learning for Alzheimer’s gene loci detection using WGS data,10.1101/2024.09.19.24313993,,2024
+160,5,5,epmc,Application of noise-reduction techniques to machine learning algorithms for breast cancer tumor identification.,10.1016/j.compbiomed.2021.104576,,2021
+161,5,6,epmc,LD-informed deep learning for Alzheimer's gene loci detection using WGS data.,10.1002/trc2.70041,PMC11736638,2025
+162,5,7,epmc,Quantitative image signature and machine learning-based prediction of outcomes in cerebral cavernous malformations.,10.1016/j.jstrokecerebrovasdis.2023.107462,,2024
+163,5,8,epmc,Detection of Microstructural Medial Prefrontal Cortex Changes Using Magnetic Resonance Imaging Texture Analysis in a Post-Traumatic Stress Disorder Rat Model.,10.3389/fpsyt.2022.805851,PMC9068999,2022
+164,5,9,epmc,Supervised Classification of Normal and Tumorous Brain MR Images Using Machine Learning Schemes,10.20944/preprints202007.0688.v1,,2020
+165,5,10,epmc,Behavioral and brain signatures of substance use vulnerability in childhood.,10.1016/j.dcn.2020.100878,PMC7662869,2020
+166,5,11,epmc,Behavioral and brain signatures of substance use vulnerability in childhood,10.1101/2020.10.19.346403,,2020
+167,5,12,epmc,Survival prediction in glioblastoma on post-contrast magnetic resonance imaging using filtration based first-order texture analysis: Comparison of multiple machine learning models.,10.1177/1971400921990766,PMC8447822,2021
+168,5,13,epmc,Estimation of PM2.5 Concentrations in China Using a Spatial Back Propagation Neural Network.,10.1038/s41598-019-50177-1,PMC6760143,2019
+169,5,14,epmc,Tangent space spatial filters for interpretable and efficient Riemannian classification.,10.1088/1741-2552/ab839e,,2020
+170,5,15,epmc,Development and validation of QSPR models for corrosion inhibition of carbon steel by some pyridazine derivatives in acidic medium.,10.1016/j.heliyon.2020.e05067,PMC7548432,2020
+171,6,1,epmc,PathScaleBench: A Multidimensional Benchmark of Cross-Scale Representation Behavior and Magnification-Shift Robustness in Pathology Foundation Models.,10.1007/s10278-026-02354-8,,2026
+172,7,1,epmc,A large and rich EEG dataset for modeling human visual object recognition.,10.1016/j.neuroimage.2022.119754,PMC9771828,2022
+173,7,2,epmc,A large and rich EEG dataset for modeling human visual object recognition,10.1101/2022.03.15.484473,,2022
+174,8,1,crossref,Comparing representational geometries using whitened unbiased-distance-matrix similarity,10.51628/001c.27664,,2021
+175,8,2,crossref,"Representational models: A common framework for understanding encoding, pattern-component, and representational-similarity analysis",10.1101/071472,,2016
+176,8,3,crossref,Author response: Statistical inference on representational geometries,10.7554/elife.82566.sa2,,2023
+177,8,4,crossref,Statistical inference on representational geometries,10.7554/elife.82566,,2023
+178,8,6,crossref,Variational representational similarity analysis,10.1016/j.neuroimage.2019.06.064,,2019
+179,8,9,crossref,Table S5: Pairwise Population Matrix of Nei Unbiased Genetic Distance,10.7717/peerj.18205/supp-7,,None
+180,8,10,crossref,A Python Toolbox for Representational Similarity Analysis,10.7554/elife.107828.1,,2025
+181,8,12,crossref,Similarity Between an Imaginary Middle and the Extremes: Does Equal Distance in Representational Space Correspond to Equal Similarity?,10.1037/e537052012-535,,2004
+182,8,14,crossref,"Assessing psychological, neural and AI-based representational geometries across multiple similarity properties",10.31234/osf.io/fz94u_v1,,2025
+183,8,17,crossref,Representational Models and the Feature Fallacy,10.7551/mitpress/11442.003.0074,,2020
+184,8,18,crossref,Validity of neural distance measures in representational similarity analysis,10.1167/jov.23.9.5764,,2023
+185,8,19,crossref,Obstacles to inferring mechanistic similarity using Representational Similarity Analysis,10.1101/2022.04.05.487135,,2022
+186,8,20,crossref,Distance Matrix (Similarity Matrix),10.1002/9780471650126.dob0874,,2004
+187,8,21,crossref,Author response: A Python Toolbox for Representational Similarity Analysis,10.7554/elife.107828.1.sa0,,2025
+188,8,22,crossref,Comparing part-based representations of deep convolutional neural networks with those of human vision through representational similarity analysis,10.31234/osf.io/9dvgq,,2021
+189,8,23,crossref,Evaluating brain parcellations using the distance controlled boundary coefficient,10.1101/2021.05.11.443151,,2021
+190,8,24,crossref,Comparing the similarity and spatial structure of neural representations: A pattern-component model,10.1016/j.neuroimage.2011.01.044,,2011
+191,8,25,crossref,Source code 1. Matlab code for data analysis.,10.7554/elife.39061.014,,None
+192,8,26,crossref,Supplemental Information 4: Pairwise distance (similarity) table for all samples in the COI data matrix,10.7717/peerj.14948/supp-4,,None
+193,8,27,crossref,Table 2: Partial Mantel tests results comparing the floristic distance matrix (Sorensen index) with the other distance matrices calculated.,10.7717/peerj.8825/table-2,,None
+194,8,28,crossref,Tracking cortical representations of facial attractiveness using time-resolved representational similarity analysis,10.1101/2020.05.21.105916,,2020
+195,8,29,crossref,Figure 1: Flow charts for calculating the distance matrix and comparing the recovered phylogenies.,10.7717/peerj.6984/fig-1,,None
+196,8,30,crossref,Editor's evaluation: Statistical inference on representational geometries,10.7554/elife.82566.sa0,,2022
+197,9,1,crossref,Eigenspectrum Shape Based Nyström Sampling,10.1109/ijcnn.2018.8489073,,2018
+198,9,2,crossref,The unbiased estimation of r 2 between two sets of noisy neural responses,10.1101/2021.03.29.437413,,2021
+199,9,3,crossref,Confounder Detection in High-Dimensional Linear Models Using First Moments of Spectral Measures,10.1162/neco_a_01099,,2018
+200,9,5,crossref,Revisiting Orbital Minimization Method for Neural Operator Decomposition,10.52202/085713-3822,,2025
+201,9,6,crossref,Spectral feature extraction using Poisson moments,10.1109/nnsp.1994.366053,,None
+202,9,7,crossref,Wolkowicz-Styan upper bound on the Hessian eigenspectrum for cross-entropy loss in nonlinear smooth neural networks,10.1016/j.neunet.2026.109913,,2027
+203,9,8,crossref,Rastermap: a discovery method for neural population recordings,10.1101/2023.07.25.550571,,2023
+204,9,9,crossref,Self-organization of head-centered visual responses under ecological training conditions,10.3109/0954898x.2014.918671,,2014
+205,9,10,crossref,Revisiting convolutional neural network on graphs with polynomial approximations of Laplace–Beltrami spectral filtering,10.1007/s00521-021-06006-6,,2021
+206,9,11,crossref,A Modeling Study of the Emergence of Eye Position Gain Fields Modulating the Responses of Visual Neurons in the Brain,10.3389/fncir.2020.00030,,2020
+207,9,12,crossref,Hierarchical binding in convolutional neural networks: Making adversarial attacks geometrically challenging,10.1016/j.neunet.2022.07.003,,2022
+208,9,13,crossref,Critical Analysis of Dimension Reduction by a Moment Closure Method in a Population Density Approach to Neural Network Modeling,10.1162/neco.2007.19.8.2032,,2007
+209,9,14,crossref,Bayesian spectral deconvolution with the exchange Monte Carlo method,10.1016/j.neunet.2011.12.001,,2012
+210,9,15,crossref,Breaking Time Invariance: Assorted-Time Normalization for RNNs,10.1007/s11063-024-11442-1,,2024
+211,9,16,crossref,Trembling moments,10.4324/9781003273158-3,,2023
+212,9,17,crossref,Mass spectral search method using the neural network approach,10.1109/ijcnn.1999.830791,,None
+213,9,19,crossref,A HYBRID SPECTRAL DEFERRED CORRECTION METHOD WITH PHYSICS-INFORMED NEURAL NETWORK INITIALIZATION,10.52754/16948645_2026_1(8)_39,,2026
+214,9,20,crossref,"Neural fields, spectral responses and lateral connections",10.1016/j.neuroimage.2010.11.081,,2011
+215,9,21,crossref,Human shape recognition using the method of moments and artificial neural networks,10.1109/ijcnn.1999.836155,,None
+216,9,22,crossref,Robust Generalized Method of Moments: A Finite Sample Viewpoint,10.52202/068431-1162,,2022
+217,9,23,crossref,A Few Moments Please: Scalable Graphon Learning via Moment Matching,10.52202/085713-0055,,2025
+218,9,24,crossref,An estimation method of fractal parameters on rough surfaces based on the exact spectral moment using artificial neural network,10.1016/j.chaos.2022.112366,,2022
+219,9,25,crossref,RETRIEVING AEROSOL CHARACTERISTICS FROM SATELLITE OCEAN COLOR MULTI-SPECTRAL SENSORS USING A NEURAL-VARIATIONAL METHOD,10.5220/0003638802970303,,2011
+220,9,26,crossref,A Neural Network-Based Method for Brain Abnormality Detection in MR Images Using Zernike Moments and Geometric Moments,10.5120/842-1141,,2010
+221,9,27,crossref,EEG Signatures of Auditory Distraction: Neural Responses to Spectral Novelty in Real-World Soundscapes,10.1101/2025.04.14.648656,,2025
+222,9,29,crossref,Spectral Method and High-Order Finite Differences for the Nonlinear Cable Equation,10.1162/neco.2010.09-09-1097,,2010
+223,9,30,crossref,Signature Recognition and Verification with Artificial Neural Network Using Moment Invariant Method,10.1007/11427445_31,,2005
+224,10,1,crossref,Extremal measures maximizing functionals based on simplicial volumes,10.1007/s00362-016-0767-6,,2016
+225,10,2,crossref,"Simplicial variances, potentials and Mahalanobis distances",10.1016/j.jmva.2018.08.002,,2018
+226,10,3,crossref,"Figure 4: The effect of species occurrence sample size on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-4,,None
+227,10,4,crossref,"Figure 5: The effect of species occurrence sample errors on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-5,,None
+228,10,5,crossref,"Figure 6: The effect of species occurrence sample bias on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-6,,None
+229,10,6,crossref,Bregman divergences based on optimal design criteria and simplicial measures of dispersion,10.1007/s00362-018-01082-8,,2019
+230,10,7,crossref,Entropy-based covariance determinant estimation,10.1109/spawc.2017.8227751,,2017
+231,10,8,crossref,"Trace Versus Determinant in Ellipsoidal Outer-Bounding, with Application to State Estimation",10.1016/s1474-6670(17)58301-9,,1996
+232,10,9,crossref,Set-Membership Estimation with the Trace Criterion made Simpler than with the Determinant Criterion,10.1016/s1474-6670(17)39885-3,,2000
+233,10,10,crossref,Unbiased estimators of two second-order moments of the covariance matrix,10.54647/mathematics110384,,2023
+234,10,11,crossref,Robust Estimation of Location and Scatter (Covariance) Matrix,10.1017/9781139084291.005,,None
+235,10,12,crossref,Variable Selection and Regularization in Quantile Regression via Minimum Covariance Determinant Based Weights,10.3390/e23010033,,2020
+236,10,13,crossref,On equivalence problem in linear regression models. II. Unbiased estimation of the covariance matrix scalar factor,10.21136/am.1980.103881,,1980
+237,10,14,crossref,Covariance Matrix Estimation,10.1017/cbo9780511625848.004,,1999
+238,10,15,crossref,"CARPool Covariance: Fast, unbiased covariance estimation for large-scale structure observables",10.1093/mnras/stab3097,,2021
+239,10,16,crossref,Bias Correction in Nonlinear Regression via Two-Stages Least-Squares Estimation,10.1016/s1474-6670(17)47705-6,,1994
+240,10,17,crossref,Unbiased Estimation of Central Moments in Unbalanced Two- and Three-Level Models,10.2139/ssrn.6204447,,2026
+241,10,18,crossref,Exact unbiased covariance estimation for modified least-squares regression with binary outcomes,10.2478/bile-2026-0012,,2026
+242,10,19,crossref,A method for unbiased parameter estimation by means of the equation error input covariance,10.1037/e506142009-003,,1974
+243,10,20,crossref,ESTIMATION OF MULTIVARIATE SHANNON ENTROPY USING MOMENTS,10.1111/j.1467-842x.2011.00633.x,,2011
+244,10,21,crossref,Unbiased risk estimation method for covariance estimation,10.1051/ps/2013034,,2014
+245,10,22,crossref,Unbiased Estimation of Generalized Moments of Process Curves,10.1007/978-3-642-59239-3_3,,1997
+246,10,23,crossref,Unbiased and Minimum-Variance Unbiased Estimation of Estimable Functions for Fixed Linear Models with Arbitrary Covariance Structure,10.1214/aos/1176345467,,1981
+247,10,24,crossref,Influence Function and Efficiency of the Minimum Covariance Determinant Scatter Matrix Estimator,10.1006/jmva.1999.1839,,1999
+248,10,25,crossref,"Covariance, Subspace, and Intrinsic CramrRao Bounds",10.1109/9780470544198.ch39,,2009
+249,10,26,crossref,Minimum-entropy estimation in semi-parametric models,10.1016/j.sigpro.2004.11.028,,2005
+250,10,27,crossref,Law of log determinant of sample covariance matrix and optimal estimation of differential entropy for high-dimensional Gaussian distributions,10.1016/j.jmva.2015.02.003,,2015
+251,10,28,crossref,Minimum entropy estimation in semi parametric models,10.1109/icassp.2004.1326440,,None
+252,10,29,crossref,An Introduction to Dynamical Search,10.1007/978-1-4757-5362-2_4,,2002
+253,10,30,crossref,Estimation of Dynamical Noise Covariance From Differential Conditional Entropy in Unknown Complex Systems_supp1-3763375.pdf,10.1109/lsp.2026.3763375/mm1,,None
+254,11,1,crossref,Spiked Eigenvalue and Spectral Gap Estimation under Heavy Tails via Truncated Sample Covariance,10.2139/ssrn.6946918,,2026
+255,11,2,crossref,Spectrum estimation from samples,10.1214/16-aos1525,,2017
+256,11,3,crossref,Estimation of the Population Spectral Distribution,10.1017/cbo9781107588080.011,,2015
+257,11,4,crossref,11. Eigenvalue Distribution,10.1137/1.9780898717853.ch11,,2005
+258,11,5,crossref,Consensus state gram matrix estimation for stochastic switching networks from spectral distribution moments,10.1109/acssc.2017.8335596,,2017
+259,11,6,crossref,Finite-Sample Maximum Likelihood Estimation of Location,10.52202/068431-2185,,2022
+260,11,7,crossref,On the Eigenvalue Distribution of Spatio-Spectral Limiting Operators in Higher Dimensions,10.2139/ssrn.4402292,,2023
+261,11,8,crossref,Figure 1. A graphical representation of the eigenvalue comparison with the null distribution by the bootstrap method in the sample. Note: PC — principal component; p — p-value; shade area — null distribution; solid line — observed eigenvalue; dashed line — 95% confidence interval under null distribution.,10.17816/cp15471-145342,,None
+262,11,10,crossref,On the statistical complexity of sample amplification,10.1214/24-aos2444,,2024
+263,11,11,crossref,"Optimality in Mean Estimation: Beyond Worst-Case, Beyond Sub-Gaussian, and Beyond $1+\alpha$ Moments",10.52202/075280-0182,,2023
+264,11,12,crossref,Figure 6: Violin-boxplots comparing sample distribution of spectral bands between clusters.,10.7717/peerj.11573/fig-6,,None
+265,11,13,crossref,The Eigenvalue Distribution of Hankel Matrix: A Tool for Spectral Estimation From Noisy Data,10.1109/iccit54785.2021.9689845,,2021
+266,11,14,crossref,Parameter estimation —Methods of moments,10.1201/9781420087444-20,,2008
+267,11,15,crossref,On asymptotic distribution of sample central moments in normal-uniform distribution,10.12988/imf.2013.13038,,2013
+268,11,16,crossref,Why is Boolean Complexity Theory so Difficult?,10.1017/cbo9780511526633.008,,1992
+269,11,17,crossref,Distributed AR spectral estimation,10.1109/spect.1988.206224,,None
+270,11,18,crossref,On Limiting Eigenvalue Distribution Theorems in Semiclassical Analysis,10.1007/978-3-0348-0414-1_11,,2012
+271,11,19,crossref,Rational points in Cantor sets and spectral eigenvalue problem for self-similar spectral measures,10.1515/forum-2025-0279,,2025
+272,11,20,crossref,"Figure 10: Spectral distribution for methanol, ethanol, spiked standards, and distilled sample (Heads).",10.7717/peerj-achem.35/fig-10,,None
+273,11,21,crossref,Attainability of two-point testing rates for finite-sample location estimation,10.1214/25-aos2614,,2026
+274,11,22,crossref,Spectral Gap Governs Eigenvalue Resolvability in Quantum Phase Estimation: Spectral Features Versus a Physical Baseline,10.20944/preprints202601.0796.v2,,2026
+275,11,23,crossref,The Complexity of Computing the Permanent,10.1145/3749740.3749748,,2026
+276,11,24,crossref,The Distribution and Quantiles of the Sample Autocovariance and Other Functions of Sample Moments from a Stationary Process,10.20944/preprints202509.2407.v1,,2025
+277,11,25,crossref,The Complexity of Enumeration and Reliability Problems,10.1145/3749740.3749749,,2026
+278,11,26,crossref,Stress-strength reliability estimation based on probability weighted moments in small sample scenario with three-parameter Weibull distribution,10.1016/j.ress.2025.111340,,2025
+279,11,27,crossref,Parameter estimation — Methods of moments,10.1201/9781420087444.ch12,,2008
+280,11,28,crossref,The Distribution and Quantiles of Sample Autocovariances and Autocorrelations of Sample Moments from a Stationary Process,10.3390/axioms15040281,,2026
+281,11,29,crossref,1. Statistical moments,10.1515/9783112721858-003,,1983
+282,11,30,crossref,Approximating the Spectrum of a Graph,10.1145/3219819.3220119,,2018
+283,12,1,crossref,Product-form estimators: exploiting independence to scale up Monte Carlo,10.1007/s11222-021-10069-9,,2021
+284,12,2,crossref,Monte Carlo Techniques in Studying Robust Estimators,10.3386/w0016,,1973
+285,12,3,crossref,Monte Carlo Simulation Benefits to Healthcare Product Manufacturers in Radiation Processing,10.2139/ssrn.5136629,,2025
+286,12,4,crossref,A Monte Carlo sampling plan based on product form estimation,10.1109/wsc.1991.185717,,None
+287,12,5,crossref,Preconditioning and Perturbative Estimators in Full Configuration Interaction Quantum Monte Carlo,10.1021/acs.jctc.9b00049.s001,,None
+288,12,6,crossref,On the Monte-Carlo Simulation of Several Regression Estimators in Nonlinear Time Series,10.1007/978-3-642-56046-0_37,,2002
+289,12,7,crossref,Solving product form stochastic networks with Monte Carlo summation,10.1109/wsc.1990.129526,,None
+290,12,8,crossref,Chapter 4. On Optimization and Convergence of Functional Monte Carlo Estimators,10.1515/9783110941982-005,,2001
+291,12,9,crossref,Monte Carlo estimators for small sensitivity indices,10.1515/mcma.2007.023,,2008
+292,12,10,crossref,The divide-and-conquer sequential Monte Carlo algorithm: Theoretical properties and limit theorems,10.1214/23-aap1996,,2024
+293,12,11,crossref,A Monte Carlo comparison of six almost unbiased ratio estimators,10.1515/mcma.1996.2.3.237,,1996
+294,12,12,crossref,Monte-Carlo comparison of alternative estimators for dynamic panel data models,10.26481/umamet.2006014,,2006
+295,12,13,crossref,Variance of the simplest Monte Carlo estimators in the sign-changing case,10.1515/mcma.2011.017,,2011
+296,12,14,crossref,Monte Carlo Comparison for Nonparametric Threshold Estimators,10.20944/preprints201807.0318.v1,,2018
+297,12,15,crossref,Exploiting Parallelism in a Monte Carlo Image-Matching Algorithm.,10.21236/ada289872,,1995
+298,12,16,crossref,Correcting the Bias in Monte Carlo Estimators of American-style Option Values,10.1007/978-3-642-04107-5_28,,2009
+299,12,17,crossref,Anti-Aliased Low Discrepancy Samplers for Monte Carlo Estimators in Physically Based Rendering,10.70675/a3535fe6zd961z424azb627z7fd9d58829c3,,None
+300,12,18,crossref,Exploiting Locality in Full Configuration Interaction Quantum Monte Carlo for Fast Excitation Generation,10.1021/acs.jctc.3c00546.s002,,None
+301,12,19,crossref,Malliavin-Based Multilevel Monte Carlo Estimators for Densities of Max-Stable Processes,10.1007/978-3-319-91436-7_4,,2018
+302,12,21,crossref,Monte Carlo Methods,10.1016/b978-0-08-044894-7.01543-8,,2010
+303,12,22,crossref,Applications of Non-Parametric Kernel Smoothing Estimators in Monte Carlo Risk Assessments,10.31274/etd-180810-29,,None
+304,12,23,crossref,A PRIORI RESTRICTIONS IN REDUCED FORM ESTIMATION: A MONTE CARLO COMPARISON OF ALTERNATIVE ESTIMATORS,10.1111/j.1467-842x.1974.tb00920.x,,1974
+305,12,24,crossref,Properties of Marginal Sequential Monte Carlo Methods,10.2139/ssrn.4395497,,2023
+306,12,25,crossref,Markov Chain Monte Carlo,10.1016/b978-0-08-044894-7.01347-6,,2010
+307,12,26,crossref,Exploiting Heterogeneous Distributed Systems for Monte-Carlo Simulations in the Medical Field,10.70675/a202af3fz9a41z47e9z82a2zfb2a8b48b09a,,None
+308,12,27,crossref,Monte Carlo Delta Tracking with Next-Event Estimators,10.13182/icrsrpsd22-38576,,2022
+309,12,28,crossref,Maximum Likelihood Estimators for Arma and ARFIMA Models: A Monte Carlo Study,10.2139/ssrn.137955,,1998
+310,12,29,crossref,Explaining the behavior of joint and marginal Monte Carlo estimators in latent variable models with independence assumptions,10.1007/s11222-014-9495-8,,2014
+311,12,30,crossref,Scalable Quantum Monte Carlo with Direct-Product Trial Wave Functions,10.1021/acs.jctc.3c00769.s001,,None
+312,13,1,crossref,Shape dimension and intrinsic metric from samples of manifolds with high co-dimension,10.1145/777837.777841,,2003
+313,13,3,crossref,Shape Dimension and Intrinsic Metric from Samples of Manifolds,10.1007/s00454-004-1120-8,,2004
+314,13,4,crossref,intrinsicDimension: Intrinsic Dimension Estimation,10.32614/cran.package.intrinsicdimension,,2017
+315,13,5,crossref,Figure 1: The estimation procedure of manifold-adaptive Farahmand-Szepesvári-Audibert intrinsic dimension estimator.,10.7717/peerjcs.790/fig-1,,None
+316,13,6,crossref,Local Intrinsic Dimension Estimation by Generalized Linear Modeling,10.1162/neco_a_00969,,2017
+317,13,7,crossref,Rdimtools: An R package for dimension reduction and intrinsic dimension estimation,10.1016/j.simpa.2022.100414,,2022
+318,13,8,crossref,Intrinsic dimension estimation in large-scale neural recordings,10.64898/2026.12.04.771395,,2026
+319,13,9,crossref,Intrinsic Dimension Estimation of Data: An Approach Based on Grassberger–Procaccia's Algorithm,10.1023/a:1011326007550,,2001
+320,13,10,crossref,"hyperlaplace: calibrated intrinsic-dimension estimation with refusal, and exact multiplicative-dependence certificates​",10.2139/ssrn.7345683,,2026
+321,13,12,crossref,Intrinsic dimension estimation method based on correlation dimension and kNN method,10.1016/j.knosys.2021.107627,,2022
+322,13,13,crossref,Scikit-Dimension: A Python Package for Intrinsic Dimension Estimation,10.3390/e23101368,,2021
+323,13,14,crossref,Fractal Geometry and Dimension Theory,10.1017/9781108778459.002,,2020
+324,13,15,crossref,Stature Estimation from Dimension of Hands and Hand Prints in Dehradun Population,10.47191/ijcsrr/v5-i11-21,,2022
+325,13,16,crossref,Conformal Dimension,10.1017/9781108778459.013,,2020
+326,13,17,crossref,Shape Dimension and Approximation from Samples,10.1007/s00454-002-2838-9,,2003
+327,13,18,crossref,The Assouad Dimension,10.1017/9781108778459.003,,2020
+328,13,19,crossref,Estimation of the Intrinsic Dimension,10.1007/978-0-387-39351-3_3,,None
+329,13,20,crossref,"Review of ""Robust estimation of the intrinsic dimension of data sets with quantum cognition machine learning""",10.14293/s2199-1006.1.sor-uncat.a11865300.v1.rvwjsu,,2025
+330,13,21,crossref,ider: Intrinsic Dimension Estimation with R,10.32614/rj-2017-054,,2017
+331,13,22,crossref,An axiomatic approach to intrinsic dimension of a dataset,10.1016/j.neunet.2007.12.030,,2008
+332,13,23,crossref,The intrinsic dimension and learning capacity of neural reservoir,10.2139/ssrn.6985052,,2026
+333,13,24,crossref,A Geometric View of Data Complexity: Efficient Local Intrinsic Dimension Estimation with Diffusion Models,10.52202/079017-1211,,2024
+334,13,25,crossref,Underestimation modification for intrinsic dimension estimation,10.1016/j.patcog.2023.109580,,2023
+335,13,26,crossref,Intrinsic dimension estimation for locally undersampled data,10.1038/s41598-019-53549-9,,2019
+336,13,27,crossref,Intrinsic dimension estimation: Advances and open problems,10.1016/j.ins.2015.08.029,,2016
+337,13,28,crossref,Estimating Intrinsic Dimension to Architect Efficient Neural Networks,10.1109/southeastcon56624.2025.10971463,,2025
+338,13,29,crossref,Some Variations on the Assouad Dimension,10.1017/9781108778459.004,,2020
+339,13,30,crossref,Mixed Dimension Convolutional Neural Network for Bispectral Index Estimation,10.2139/ssrn.4847154,,2024
+340,14,1,crossref,"Equivalence between representational similarity analysis, centered kernel alignment, and canonical correlations analysis",10.1101/2024.10.23.619871,,2024
+341,14,2,crossref,Using Centered Kernel Alignment for Understanding and Pruning Neural Networks,10.23860/thesis-lachance-alex-2022,,None
+342,14,3,crossref,Sudden restructuring of memory representations in recurrent neural networks with repeated stimulus presentations,10.3389/fncom.2025.1601641,,2025
+343,14,4,crossref,APPLICATIONS OF CENTERED KERNEL TARGET ALIGNMENT IN INDUCTIVE LOGIC PROGRAMMING,10.23860/diss-ott-benjamin-2019,,None
+344,14,5,crossref,A Study on Multi-Scale Kernel Optimisation via Centered Kernel-Target Alignment,10.1007/s11063-015-9471-0,,2015
+345,14,6,crossref,Fast Approximation of Similarity Graphs with Kernel Density Estimation,10.52202/075280-2956,,2023
+346,14,7,crossref,Deciphering molecular embeddings with centered kernel alignment,10.26434/chemrxiv-2024-f8bnk,,2024
+347,14,9,crossref,Identification of multiple noise sources improves estimation of neural responses across stimulus conditions,10.1101/2020.02.17.951830,,2020
+348,14,10,crossref,A Neural-Network Approach to Adaptive Similarity and Stimulus Representations in Cortico-Hippocampal Function,10.1016/s0166-4115(97)80098-2,,1997
+349,14,11,crossref,"Structural alignment, similarity, and the internal structure of category representations",10.1093/acprof:oso/9780198506287.003.0007,,2001
+350,14,12,crossref,Fast Alignment-Free Similarity Estimation By Tensor Sketching,10.1101/2020.11.13.381814,,2020
+351,14,13,crossref,Multiple kernel clustering based on centered kernel alignment,10.1016/j.patcog.2014.05.005,,2014
+352,14,14,crossref,Neural fatigue by passive induction: repeated stimulus exposure results in cognitive fatigue and altered representations in task-relevant networks,10.1038/s42003-023-04527-5,,2023
+353,14,15,crossref,A Simulation and Open-Data Workflow for Detecting Temporal Confounding in Repeated-Stimulus fMRI Pattern Similarity,10.3390/biomedinformatics6040045,,2026
+354,14,16,crossref,Figure 3. Average group performance on low-contrast trials (a–d) and on trials with no stimulus (e).,10.7554/elife.34115.004,,None
+355,14,17,crossref,Attention Modulates Stimulus Representations in Neural Feature Dimension Maps,10.1101/2025.01.10.632497,,2025
+356,14,18,crossref,Identification of Multiple Noise Sources Improves Estimation of Neural Responses across Stimulus Conditions,10.1523/eneuro.0191-21.2021,,2021
+357,14,19,crossref,Wilson Score Kernel Density Estimation for Bernoulli Trials,10.5220/0009816503050313,,2020
+358,14,20,crossref,Dissociation of body-centered and stimulus-centered representations in unilateral neglect,10.1212/wnl.57.11.2064,,2001
+359,14,21,crossref,Stimulus-Centered Versus Respondent-Centered,10.4135/9781036215385,,2020
+360,14,22,crossref,"Emotion increases the similarity between neural representations of pictures, but not their perceived similarity",10.1101/2021.06.21.449164,,2021
+361,14,23,crossref,Unbiased feature position alignment for human pose estimation,10.1016/j.neucom.2023.03.063,,2023
+362,14,24,crossref,Different spatial processing for stimulus-centered and body-centered representations,10.1212/01.wnl.0000065899.22903.07,,2003
+363,14,25,crossref,Conditionally unbiased and near unbiased estimation of the selected treatment mean for multistage drop‐the‐losers trials,10.1002/bimj.201200245,,2013
+364,14,26,crossref,Nonlinear stimulus representations in neural circuits with approximate excitatory-inhibitory balance,10.1101/841684,,2019
+365,14,27,crossref,Kernel-based Regularized EEGNet using Centered Alignment and Gaussian Connectivity for Motor Imagery Discrimination,10.20944/preprints202307.0406.v1,,2023
+366,14,28,crossref,Noise Level Estimation for Model Selection in Kernel PCA Denoising,10.1109/tnnls.2015.2388696,,2015
+367,14,29,crossref,Divergence Modeling: An Information Theoretic Method for Analyzing Perceptual Representations via Stimulus Similarity,10.1037/e572422013-006,,2012
+368,14,30,crossref,Centered Kernel Alignment Enhancing Neural Network Pretraining for MRI-Based Dementia Diagnosis,10.1155/2016/9523849,,2016
+369,15,1,crossref,Uniformly minimum variance unbiased estimation for symmetric normal distributions,10.1016/0047-259x(90)90037-i,,1990
+370,15,2,crossref,Estimation of RFID Tag Population Size by Gaussian Estimator,10.31390/gradschool_theses.4426,,None
+371,15,3,crossref,Uniformly minimum variance unbiased estimator of efficiency ratio in estimation of normal population mean,10.1016/0167-7152(90)90081-h,,1990
+372,15,4,crossref,Sample size estimation of skewed distributions in medical research,10.28951/bjb.v43i3.754,,2025
+373,15,5,crossref,Sum-Symmetric Power Series Distributions and Minimum Variance Unbiased Estimation,10.1137/1119067,,1975
+374,15,6,crossref,A minimum cost estimator for the mean of positively skewed distributions with applications to estimation of exposure to contaminated soils,10.1002/env.3170060208,,1995
+375,15,7,crossref,"Gutenberg-Richter-type earthquake size distributions: maximum likelihood estimation, unbiased estimation, and Bayesian forecasting",10.31223/x5qb4w,,2025
+376,15,8,crossref,A Class of Distributions for which the Maximum-Likelihood Estimator is Unbiased and of Minimum Variance for all Sample Sizes,10.2307/2333592,,1956
+377,15,9,crossref,On unbiased estimation of the common mean of two independent normal distributions based on samples of unequal size,10.1002/bimj.19740160703,,1974
+378,15,10,crossref,Minimum Variance Versus Unbiased Estimator,10.4135/9781529697148,,2024
+379,15,11,crossref,On minimum variance unbiased estimation for certain left-truncated discrete distributions,10.4314/gjs.v31i1.15821,,1991
+380,15,12,crossref,MINIMUM MEAN SQUARE ERROR UNBIASED ESTIMATION,10.1111/j.1467-842x.1974.tb00921.x,,1974
+381,15,13,crossref,Estimation of Components of Variance and Covariance by Symmetric Differences Squared and Minimum Norm Quadratic Unbiased Estimation: a Comparison,10.2527/jas1989.672348x,,1989
+382,15,14,crossref,Minimum variance unbiased estimation for the lagrange power series distributions,10.1080/02331888908802188,,1989
+383,15,15,crossref,Minimum Variance Unbiased Estimation,10.1002/0471667196.ess7098,,2005
+384,15,16,crossref,Minimum-Variance Unbiased Estimation,10.1201/9780203738641-2,,2017
+385,15,17,crossref,A class of distributions for which the maximum-likelihood estimator is unbiased and of minimum variance for all sample sizes,10.1093/biomet/43.1-2.200,,1956
+386,15,18,crossref,Recurrence Relation for Minimum Variance Unbiased Estimation of Certain Left-Truncated Poisson Distributions,10.2307/2346610,,1972
+387,15,19,crossref,Best Linear Unbiased Estimation of Location and Scale Parameters,10.1201/9781315140582-4,,2017
+388,15,20,crossref,Unbiased estimator versus minimum mean square error estimator,10.18276/sip.2016.45/2-05,,2016
+389,15,21,crossref,Unbiased Estimation of the Common Mean of Two Normal Distributions Based on Small Samples of Equal Size,10.1080/01621459.1966.10480882,,1966
+390,15,22,crossref,Minimum variance unbiased estimation of left truncated multivariate power series distributions,10.1007/bf02204365,,1978
+391,15,23,crossref,SscSrs: Sample Size Calculator for Estimation of Population Mean and Proportion under SRS,10.32614/cran.package.sscsrs,,2025
+392,15,25,crossref,Minimum mean square error estimation,10.21136/am.1979.103818,,1979
+393,15,26,crossref,Robust Mean Estimation Without Moments for Symmetric Distributions,10.52202/075280-1491,,2023
+394,15,27,crossref,Minimum variance unbiased estimation for the zero class truncated bivariate poisson and logarithmic series distributions,10.1007/bf01915193,,1984
+395,15,28,crossref,Blind speech prior estimation for generalized minimum mean-square error short-time spectral amplitude estimator,10.21437/interspeech.2011-130,,2011
+396,15,30,crossref,Minimum Variance Unbiased Estimation ‐ Basic,10.1002/9781118445112.stat02619,,2014

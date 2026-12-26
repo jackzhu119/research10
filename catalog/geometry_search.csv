@@ -1,0 +1,445 @@
+id,index,rank,engine,title,doi,pmc,year
+0,0,1,epmc,Task-Parametrized dynamics: Representation of time and decisions in recurrent neural networks.,10.1007/s10827-026-00952-7,,2026
+1,0,2,epmc,Power Laws in Empirical Eigenvalue Spectra.,10.3390/e28040418,PMC13114946,2026
+2,0,3,epmc,Task-Parametrized Dynamics: Representation of Time and Decisions in Recurrent Neural Networks,10.1101/2025.09.15.676356,,2025
+3,0,4,epmc,Eigenvalue spectra of finely structured random matrices.,10.1103/physreve.109.064301,,2024
+4,0,5,epmc,Pathological Spectra of the Fisher Information Metric and Its Variants in Deep Neural Networks.,10.1162/neco_a_01411,,2021
+5,0,6,epmc,Latent dynamical variables produce signatures of spatiotemporal criticality in large biological systems,10.1101/2020.08.19.256552,,2020
+6,0,7,epmc,Latent Dynamical Variables Produce Signatures of Spatiotemporal Criticality in Large Biological Systems.,10.1103/physrevlett.126.118302,,2021
+7,0,8,epmc,Eigenvalue spectra of large correlated random matrices.,10.1103/physreve.94.050101,PMC5161118,2016
+8,0,9,epmc,Eigenvalue spectra of asymmetric random matrices for multicomponent neural networks.,10.1103/physreve.85.066116,,2012
+9,0,10,epmc,Eigenspectrum bounds for semirandom matrices with modular and spatial structure for neural networks.,10.1103/physreve.91.042808,,2015
+10,0,11,epmc,Spatiotemporal nonlinearity in resting-state fMRI of the human brain.,10.1016/j.neuroimage.2008.01.007,,2008
+11,0,12,epmc,Correlation between eigenvalue spectra and dynamics of neural networks.,10.1162/neco.2009.12-07-671,,2009
+12,0,13,epmc,Eigenvalue spectra of random matrices for neural networks.,10.1103/physrevlett.97.188104,,2006
+13,0,14,epmc,Peri-ictal correlation dynamics of high-frequency (80-200 Hz) intracranial EEG.,10.1016/j.eplepsyres.2009.11.006,,2010
+14,1,1,epmc,Similarity-Based Fusion of MEG and fMRI Reveals Spatio-Temporal Dynamics in Human Cortex During Visual Object Recognition.,10.1093/cercor/bhw135,PMC4961022,2016
+15,1,2,epmc,Similarity-based fusion of MEG and fMRI reveals spatio-temporal dynamics in human cortex during visual object recognition,10.1101/032656,,2015
+16,1,3,epmc,A Bayesian method for reducing bias in neural representational similarity analysis,10.1101/073932,,2016
+17,1,4,epmc,Reliability of dissimilarity measures for multi-voxel pattern analysis.,10.1016/j.neuroimage.2015.12.012,,2016
+18,3,1,crossref,Batch linear manifold topographic map with regional dimensionality estimation,10.1109/ijcnn.2009.5178655,,2009
+19,3,2,crossref,IAN: Iterated Adaptive Neighborhoods for Manifold Learning and Dimensionality Estimation,10.1162/neco_a_01566,,2023
+20,3,3,crossref,Spectrum Estimation: A Unified Framework for Covariance Matrix Estimation and PCA in Large Dimensions,10.2139/ssrn.2198287,,2013
+21,3,4,crossref,On equivalence problem in linear regression models. II. Unbiased estimation of the covariance matrix scalar factor,10.21136/am.1980.103881,,1980
+22,3,5,crossref,"CARPool Covariance: Fast, unbiased covariance estimation for large-scale structure observables",10.1093/mnras/stab3097,,2021
+23,3,6,crossref,Exact unbiased covariance estimation for modified least-squares regression with binary outcomes,10.2478/bile-2026-0012,,2026
+24,3,7,crossref,A method for unbiased parameter estimation by means of the equation error input covariance,10.1037/e506142009-003,,1974
+25,3,8,crossref,Unbiased risk estimation method for covariance estimation,10.1051/ps/2013034,,2014
+26,3,9,crossref,Table 3: PCA dimensionality reduction metrics.,10.7717/peerj.15838/table-3,,None
+27,3,10,crossref,Unbiased and Minimum-Variance Unbiased Estimation of Estimable Functions for Fixed Linear Models with Arbitrary Covariance Structure,10.1214/aos/1176345467,,1981
+28,3,11,crossref,Figure 7: PCA dimensionality reduction mapping matrix.,10.7717/peerjcs.1172/fig-7,,None
+29,3,12,crossref,Best quadratic unbiased estimation in variance-covariance component models2,10.1080/02331887708801367,,1977
+30,3,13,crossref,Existence of Unbiased Covariance Components Estimators.,10.21236/ada125299,,1982
+31,3,14,crossref,Figure 2: Clustering visualization after PCA dimensionality reduction.,10.7717/peerj-cs.3373/fig-2,,None
+32,3,15,crossref,Structured covariance matrices and dimensionality reduction in array processing,10.1109/spect.1988.206184,,None
+33,3,16,crossref,Manifold learning with iterative dimensionality photo-projection,10.1109/ijcnn.2017.7966167,,2017
+34,3,17,crossref,Estimating the dimensionality of the manifold underlying multi-electrode neural recordings,10.1101/2020.12.17.423196,,2020
+35,3,18,crossref,Consistent Covariance Matrix Estimation with Cross-Sectional Dependence and Heteroskedasticity in Cross-Sectional Financial Data,10.3386/t0062,,1990
+36,3,19,crossref,Nonmonotone Accelerated Manifold Proximal Gradient with Adaptive Stepsize Method for Sparse PCA with Application to Dimensionality Reduction,10.1109/icipmc55686.2022.00035,,2022
+37,3,20,crossref,An estimation method for an unknown covariance in cross-section adjustment based on unbiased and consistent estimator,10.1080/00223131.2023.2203707,,2023
+38,3,21,crossref,OPTIMAL QUADRATIC UNBIASED ESTIMATION FOR MODELS WITH LINEAR TOEPLITZ COVARIANCE STRUCTURE,10.1080/02331880290015468,,2003
+39,3,22,crossref,Spectrum estimation: A unified framework for covariance matrix estimation and PCA in large dimensions,10.1016/j.jmva.2015.04.006,,2015
+40,3,23,crossref,Is four the same as 4? Exploring whether stimulus repetitions or identity repetitions drive voluntary task choice,10.31234/osf.io/pxuzw_v1,,2025
+41,3,24,crossref,Estimation of Components of Variance and Covariance by Symmetric Differences Squared and Minimum Norm Quadratic Unbiased Estimation: a Comparison,10.2527/jas1989.672348x,,1989
+42,3,25,crossref,Marginal semi-supervised sub-manifold projections with informative constraints for dimensionality reduction and recognition,10.1016/j.neunet.2012.09.010,,2012
+43,3,26,crossref,Figure 4: Two-dimensional scatter plot after PCA dimensionality reduction.,10.7717/peerj.17340/fig-4,,None
+44,3,27,crossref,Neural Responses to Unexpected Stimulus Repetitions and Omissions in Auditory Cortex Provide Mixed Evidence for Predictive Coding,10.64898/2026.03.30.715297,,2026
+45,3,28,crossref,PCA Dimensionality Reduction Method for Image Classification,10.1007/s11063-021-10632-5,,2021
+46,3,29,crossref,Is four the same as 4? Exploring whether stimulus repetitions or identity repetitions drive voluntary task choice,10.31234/osf.io/pxuzw_v2,,2026
+47,3,30,crossref,Enhancing solar radiation predictions through COA optimized neural networks and PCA dimensionality reduction,10.1016/j.egyr.2024.06.025,,2024
+48,4,1,crossref,Deconvolution and Singular Value Decomposition.,10.21236/ada286582,,1994
+49,4,2,crossref,Singular Value and Eigenvalue Distribution of a Matrix-Sequence,10.1007/978-3-319-53679-8_3,,2017
+50,4,3,crossref,An iterative algorithm for singular value decomposition on noisy incomplete matrices,10.1109/ijcnn.2012.6252789,,2012
+51,4,4,crossref,eigencore: Certified Partial Eigenvalue and Singular Value Computation,10.32614/cran.package.eigencore,,2026
+52,4,5,crossref,Numerical Symmetric Eigenvalue Problem and Singular Value Decomposition,10.1137/1.9780898717655.ch10,,None
+53,4,6,crossref,Neural recordings in freely moving mice; MBD5 variant,10.53053/elzq4397,,2023
+54,4,7,crossref,Chapter 6: Eigenvalue and singular value decompositions,10.1137/1.9781611976724.ch6,,2021
+55,4,8,crossref,Covariance Based Spectrum Sensing with Studentized Extreme Eigenvalue,10.17559/tv-20161217120341,,2018
+56,4,9,crossref,Spectrum estimation from samples,10.1214/16-aos1525,,2017
+57,4,10,crossref,Low-Rank Covariance Estimation via Randomized Singular Value Decomposition for Scalable Portfolio Optimization,10.2139/ssrn.5347115,,2025
+58,4,11,crossref,5 Singular value decomposition,10.1201/b12790-19,,2000
+59,4,12,crossref,COUPLED SINGULAR VALUE DECOMPOSITION OF A CROSS-COVARIANCE MATRIX,10.1142/s0129065710002437,,2010
+60,4,13,crossref,Tracy–Widom distribution for the largest eigenvalue of real sample covariance matrices with general population,10.1214/16-aap1193,,2016
+61,4,14,crossref,Eigenvalue and Singular-Value Problems,10.1007/978-0-387-09766-4_131,,2011
+62,4,15,crossref,Smallest singular value and limit eigenvalue distribution of a class of non-Hermitian random matrices with statistical application,10.1016/j.jmva.2020.104623,,2020
+63,4,16,crossref,Quantile Regressions: Estimating Moments of the Stock Return Distribution,10.2139/ssrn.4515136,,2023
+64,4,17,crossref,Estimating Distance between an Eigenvalue of a Signed Graph and the Spectrum of an Induced Subgraph,10.2139/ssrn.4334386,,2023
+65,4,18,crossref,Adaptive deconvolution and system identification using higher order moments,10.1109/spect.1990.205576,,1990
+66,4,19,crossref,truedist: Estimating the Distribution of True Effects from Noisy Estimates,10.32614/cran.package.truedist,,2026
+67,4,20,crossref,Relationships among Various Kinds of Eigenvalue and Singular Value Decompositions,10.1007/978-4-431-66996-8_4,,2003
+68,4,21,crossref,Recursive Gradient Algorithms for Eigenvalue and Singular Value Decompositions,10.23919/acc.1992.4792245,,1992
+69,4,22,crossref,Estimating the Number of Hidden Neurons in a Feedforward Network Using the Singular Value Decomposition,10.1109/tnn.2006.880582,,2006
+70,4,23,crossref,Eigenvalue Distribution of a High-Dimensional Distance Covariance Matrix With Application,10.5705/ss.202020.0327,,2023
+71,4,24,crossref,6. Singular Value Decomposition,10.1137/1.9780898719581.ch6,,2000
+72,4,25,crossref,On the Inference about the Spectral Distribution of High-Dimensional Covariance Matrix Based on High-Frequency Noisy Observations,10.2139/ssrn.2764654,,2016
+73,4,26,crossref,Estimating parameters of an extreme value distribution by the method of moments,10.1016/0378-3758(94)90162-7,,1994
+74,4,27,crossref,Eigenvalue and Singular Value Inequalities of Schur Complements,10.1007/0-387-24273-2_3,,None
+75,4,28,crossref,Singular Value Decomposition Method To Determine Distance Distributions in Pulsed Dipolar Electron Spin Resonance: II. Estimating Uncertainty,10.1021/acs.jpca.8b07673.s001,,None
+76,4,29,crossref,Coupled cross-correlation neural network algorithm for principal singular triplet extraction of a cross-covariance matrix,10.1109/jas.2016.7451102,,2016
+77,4,30,crossref,Efficient eigenvalue and singular value computations on shared memory machines,10.1016/s0167-8191(99)00021-6,,1999
+78,5,1,crossref,On variance of the two-stage estimator in variance-covariance components model,10.21136/am.1993.104529,,1993
+79,5,2,crossref,The Minimum Regularized Covariance Determinant Estimator,10.2139/ssrn.2905259,,2017
+80,5,3,crossref,"An elementary derivation of the maximum likelihood estimator of the covariance matrix, and an illustrative determinant inequality",10.1016/0005-1098(91)90095-j,,1991
+81,5,4,crossref,"Inadmissibility of the Best Equivariant Estimator of the Variance-Covariance Matrix, the Precision Matrix, and the Generalized Variance: A Study.",10.21236/ada177099,,1986
+82,5,5,crossref,A process noise covariance estimator,10.2514/6.1994-3551,,1994
+83,5,6,crossref,Variance-Covariance Matrix,10.1007/springerreference_61182,,None
+84,5,7,crossref,"A Closed-Form Asymptotic Variance-Covariance Matrix for the Quasi-Maximum Likelihood Estimator of the Garch(1,1) Model",10.2139/ssrn.889461,,2006
+85,5,8,crossref,Outlier Detection via a Minimum Ridge Covariance Determinant Estimator,10.5705/ss.202022.0142,,2024
+86,5,9,crossref,Minimum variance spectral estimator fast algorithms based on covariance and modified covariance methods of linear prediction,10.1109/acssc.2001.987016,,2001
+87,5,10,crossref,"Figure 4: The effect of species occurrence sample size on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-4,,None
+88,5,11,crossref,The minimum weighted covariance determinant estimator,10.1007/s00184-008-0186-3,,2008
+89,5,12,crossref,"Figure 6: The effect of species occurrence sample bias on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-6,,None
+90,5,13,crossref,"Figure 5: The effect of species occurrence sample errors on the performance of Mahalanobis distance niche models based on three different multivariate location and scatter methods: sample means and variance-covariance, minimum covariance determinant, and minimum volume ellipsoid.",10.7717/peerj.11436/fig-5,,None
+91,5,14,crossref,Entropy-Based Portfolio Allocation as a Robust Alternative to Mean-Variance Optimization Under Covariance Noise,10.2139/ssrn.6171129,,2026
+92,5,15,crossref,The minimum covariance determinant estimator for interval-valued data,10.1007/s11222-024-10386-9,,2024
+93,5,16,crossref,Outliers detection with the minimum covariance determinant estimator in practice,10.1016/j.stamet.2008.12.005,,2009
+94,5,17,crossref,Modelling the Covariance Structure of Repeated Measurements,10.2307/2531770,,1989
+95,5,18,crossref,A Fast Algorithm for the Minimum Covariance Determinant Estimator,10.1080/00401706.1999.10485670,,1999
+96,5,19,crossref,Repeated-measures designs,10.1017/cbo9780511611377.009,,2007
+97,5,20,crossref,VARIANCE-COVARIANCE: A PRACTICAL METHOD FOR MICRODOSIMETRY IN SUBMICROSCOPIC VOLUMES,10.1016/b978-0-12-168562-1.50075-6,,1992
+98,5,21,crossref,Part IV. Analysis of covariance.,10.1037/13308-004,,None
+99,5,22,crossref,The Variance-Covariance Matrix of the Maximum Likelihood Estimator in Triangular Structural Systems: Consistent Estimation,10.2307/1911039,,1987
+100,5,23,crossref,VARIANCE-COVARIANCE: A PRACTICAL METHOD FOR MICRODOSIMETRY IN SUB-MICROSCOPIC VOLUMES,10.1016/b978-0-12-168561-4.50060-3,,1991
+101,5,24,crossref,Continuous Time Systems Identification with Unknown Noise Covariance,10.1016/s1474-6670(17)67657-2,,1975
+102,5,25,crossref,Another Heteroskedasticity and Autocorrelation Consistent Covariance Matrix Estimator,10.3386/t0183,,1995
+103,5,26,crossref,State Covariance Assignment with General Noise Structure,10.1016/s1474-6670(17)48925-7,,1993
+104,5,27,crossref,Estimating the Noise Covariance Matrix for Input-Output Filters,10.1016/s1474-6670(17)63552-3,,1981
+105,5,28,crossref,Analysis of Covariance for Repeated Measures Designs,10.1201/9781420036183.ch16,,2001
+106,5,29,crossref,Computation of the Minimum Covariance Determinant Estimator,10.1007/978-3-642-60187-3_22,,1999
+107,5,30,crossref,Computing the minimum covariance determinant estimator (MCD) by simulated annealing,10.1016/0167-9473(92)90067-p,,1992
+108,6,2,crossref,Minimum Variance Versus Unbiased Estimator,10.4135/9781529697148,,2024
+109,6,4,crossref,Robust Kalman filter and smoother for errors-in-variables state space models with observation outliers based on the minimum-covariance determinant estimator,10.1002/asjc.352,,2011
+110,6,6,crossref,Inadmissibility of the Best Equivariant Estimators of the Variance-Covariance Matrix and the Generalized Variance under Entropy Loss.,10.21236/ada159059,,1985
+111,6,9,crossref,UNBIASED ESTIMATOR OF RISK FOR AN ORTHOGONALLY INVARIANT ESTIMATOR OF A COVARIANCE MATRIX,10.14490/jjss1995.25.35,,1995
+112,6,10,crossref,Identification of errors-in-variables model with observation outliers based on Minimum-Covariance-Determinant,10.1109/acc.2007.4282931,,2007
+113,6,11,crossref,"Global sensitivity analysis: a generalized, unbiased and optimal estimator of total-effect variance",10.1007/s00362-016-0768-5,,2016
+114,6,12,crossref,A Best Linear Unbiased Estimator of Rβ with a Scalar Variance Matrix,10.1017/s0266466600005569,,1990
+115,6,13,crossref,Best quadratic unbiased estimators of the variance-covariance matrix in normal regression,10.1016/0304-4076(73)90003-1,,1973
+116,6,14,crossref,Generalized Least Squares with an Estimated Variance Covariance Matrix,10.2307/1909137,,1971
+117,6,16,crossref,An Unbiased Estimator of the Covariance Matrix of the Mixed Regression Estimator,10.1080/01621459.1991.10475063,,1991
+118,6,17,crossref,A Best Linear Unbiased Estimator of Rβ with α Scalar Variance Matrix,10.1017/s0266466600010938,,1992
+119,6,18,crossref,Minimum Variance Unbiased ( MVU ) Estimator,10.1002/9781118445112.stat05910,,2014
+120,6,19,crossref,Minimum Variance Unbiased ( MVU ) Estimator,10.1002/0470011815.b2a15091,,2005
+121,6,20,crossref,Almost Unbiased Modified Ridge-type Estimator for Simplex Regression Model,10.2139/ssrn.7559858,,2026
+122,6,21,crossref,Almost Unbiased Modified Ridge-type Estimator for Simplex Regression Model,10.2139/ssrn.7559899,,2026
+123,6,23,crossref,Estimation of the variance-covariance matrix for the Maximum Likelihood Estimator in Space-Time autoregressive model in the presence of missing data.,10.29393/tmudec-97zs1ev97,,None
+124,6,24,crossref,Unbiased estimator for a covariance matrix in a three-step monotone incomplete sample,10.1016/j.laa.2019.05.023,,2019
+125,6,25,crossref,"On Bessel’s Correction: Unbiased Sample Variance, the “Bariance“, and a Novel Runtime-Optimized Estimator",10.32388/3gjgna.2,,2025
+126,6,27,crossref,Generalized Almost Unbiased Estimator of Finite Population Variance under Stratified Random Sampling,10.9734/ajpas/2025/v27i7783,,2025
+127,6,29,crossref,Influence Function and Efficiency of the Minimum Covariance Determinant Scatter Matrix Estimator,10.1006/jmva.1999.1839,,1999
+128,6,30,crossref,A generalized improvement procedure for variance bounds for minimum variance unbiased estimator in inverse sampling,10.1080/03610928308828571,,1983
+129,7,1,crossref,How do children represent the world? Examining representational similarity for repeated and related stimuli in children and adults,10.21428/8e6ba8ef.b3c2263f,,2026
+130,7,2,crossref,Riemannian Geometry Boosts Representational Similarity Analyses of Dense Neural Time Series,10.1101/232710,,2017
+131,7,3,crossref,Beyond Geometry: Comparing the Temporal Structure of Computation in Neural Circuits with Dynamic Mode Representational Similarity Analysis,10.32470/ccn.2023.1356-0,,2023
+132,7,4,crossref,Should you trust your RSA result? A Bayesian method for reducing bias in neural representational similarity analysis.,10.1167/17.10.571,,2017
+133,7,5,crossref,Source code 1. Matlab code for data analysis.,10.7554/elife.39061.014,,None
+134,7,6,crossref,Reviewer #2 (Public review): When do measured representational distances reflect the neural representational geometry?,10.7554/elife.106812.1.sa1,,2025
+135,7,7,crossref,eLife Assessment: When do measured representational distances reflect the neural representational geometry?,10.7554/elife.106812.1.sa3,,2025
+136,7,8,crossref,Reviewer #1 (Public review): When do measured representational distances reflect the neural representational geometry?,10.7554/elife.106812.1.sa2,,2025
+137,7,9,crossref,Reviewer #3 (Public review): When do measured representational distances reflect the neural representational geometry?,10.7554/elife.106812.1.sa0,,2025
+138,7,10,crossref,When do measured representational distances reflect the neural representational geometry?,10.7554/elife.106812.1,,2025
+139,7,11,crossref,When do measured representational distances reflect the neural representational geometry?,10.1101/2024.12.30.630743,,2024
+140,7,12,crossref,Framed RSA: Representational comparisons that honor both geometry and population-mean response preferences,10.1101/2025.07.10.664257,,2025
+141,7,13,crossref,When do measured representational distances reflect the neural representational geometry?,10.7554/elife.106812,,2025
+142,7,14,crossref,Neural coding of cognitive control: The representational similarity analysis approach,10.31234/osf.io/ctw7k,,2020
+143,7,15,crossref,Comparing representational geometries using whitened unbiased-distance-matrix similarity,10.51628/001c.27664,,2021
+144,7,16,crossref,Representational structure or task structure? Bias in neural representational similarity analysis and a Bayesian method for reducing bias,10.1101/347260,,2018
+145,7,17,crossref,Deep Representational Similarity Learning for Analyzing Neural Signatures in Task-based fMRI Dataset,10.37473/dac/10.1007/s12021-020-09494-4,,None
+146,7,18,crossref,Deep Representational Similarity Learning for Analyzing Neural Signatures in Task-based fMRI Dataset,10.37473/fic/10.1007/s12021-020-09494-4,,None
+147,7,19,crossref,The Impact of Rarely-firing Nodes in Neural Networks on Representational Geometry and Predictions of Human Similarity Judgments,10.32470/ccn.2023.1505-0,,2023
+148,7,20,crossref,Evaluating Robustness Against Adversarial Attacks: A Representational Similarity Analysis Approach,10.1109/ijcnn54540.2023.10191883,,2023
+149,7,21,crossref,Framed RSA: honoring representational geometry and regional-mean response preferences,10.1167/jov.25.9.2761,,2025
+150,7,22,crossref,Quantified variation in repeated experiments according to representational similarity analysis,10.1109/imcec55388.2022.10020053,,2022
+151,7,23,crossref,Age-related neural dedifferentiation for individual stimuli: An across-participant pattern similarity analysis,10.1101/2021.08.27.457968,,2021
+152,7,24,crossref,Validity of neural distance measures in representational similarity analysis,10.1167/jov.23.9.5764,,2023
+153,7,26,crossref,Understanding the representational geometry of psychological and neural spaces across multiple similarity dimensions.,10.1167/jov.25.9.2557,,2025
+154,7,27,crossref,Reviewer #2 (Public review): Trial-level Representational Similarity Analysis,10.7554/elife.106694.1.sa0,,2025
+155,7,28,crossref,Reviewer #2 (Public review): Trial-level Representational Similarity Analysis,10.7554/elife.106694.3.sa1,,2026
+156,7,29,crossref,Reviewer #1 (Public review): Trial-level Representational Similarity Analysis,10.7554/elife.106694.1.sa1,,2025
+157,7,30,crossref,Spectral Analysis of Representational Similarity with Limited Neurons,10.52202/085713-0823,,2025
+158,8,1,crossref,"Exterior products, elementary symmetric functions, and the Fischer determinant inequality",10.1016/s0024-3795(96)00044-4,,1997
+159,8,2,crossref,An Unbiased Symmetric Matrix Estimator for Topology Inference Under Partial Observability,10.1109/lsp.2022.3177076,,2022
+160,8,3,crossref,Optimal control of continuous-time symmetric systems with unknown dynamics and noisy measurements,10.1016/j.automatica.2025.112609,,2026
+161,8,5,crossref,"12. Symmetric Functions, Kronecker Products and Circulants",10.1137/1.9781611971170.ch12,,1997
+162,8,6,crossref,"Determinant Theory, Symmetric Functions, and Dyadic",10.1093/oxfordhb/9780199744725.013.005,,2014
+163,8,7,crossref,Time-varying Unknown Input Constrained UKF with Unbiased Minimum Variance Estimator for Nonlinear Dynamic Indoor Thermal Profile Estimation_supp1-3606059.pdf,10.1109/tim.2025.3606059/mm1,,None
+164,8,8,crossref,Estimating a-priori Unknown 3D Axially Symmetric Surfaces from Noisy Measurements of Their Fragments,10.1109/3dpvt.2006.56,,2006
+165,8,9,crossref,Two miniatures relating the 2 × 2 minors of a square matrix and the symmetric group,10.17398/2605-5686.41.1.133,,2026
+166,8,10,crossref,Some identities between arithmetic means and the other elementary symmetric functions ofn numbers,10.1007/bf01447828,,1947
+167,8,11,crossref,Expectation of Elementary Symmetric Functions of a Wishart Matrix,10.1214/aos/1176342428,,1973
+168,8,12,crossref,Minors in matrix products,10.1007/0-387-27103-1_17,,None
+169,8,13,crossref,A Median-Unbiased Estimator of the Characteristic Exponent of a Symmetric Stable Distribution,10.1080/02331880008802721,,2000
+170,8,14,crossref,Design of a jump matrix state estimator for noisy nonlinear systems,10.1109/secon.1993.465723,,None
+171,8,15,crossref,Figure S1: Cross-validation of unbiased and CS-restrained ensembles using NOE measurements,10.7717/peerj.5125/supp-2,,None
+172,8,16,crossref,An Uniformly Minimum Variance Unbiased Point Estimator Using Fuzzy Observations,10.17713/ajs.v36i4.341,,2016
+173,8,18,crossref,On Elementary Symmetric Functions of the Roots of a Multivariate Matrix: Distributions,10.1214/aoms/1177703276,,1964
+174,8,19,crossref,"Matrix Functions: Inverse, Transpose, Trace, Determinant, and Norm",10.1002/9780470226797.ch4,,2007
+175,8,20,crossref,Robust matrix completion via Novel M-estimator Functions,10.36227/techrxiv.24265897,,2023
+176,8,21,crossref,Robust matrix completion via Novel M-estimator Functions,10.36227/techrxiv.24265897.v1,,2023
+177,8,23,crossref,3. Schur-convex functions and elementary symmetric function inequalities,10.1515/9783110607840-003,,2019
+178,8,24,crossref,On unbiased identification of autoregressive signals with noisy measurements,10.1109/iscas.2015.7169107,,2015
+179,8,25,crossref,Totally Symmetric Functions are Reconstructible from Identification Minors,10.37236/2863,,2014
+180,8,26,crossref,Counting with the Elementary and Homogeneous Symmetric Functions,10.1007/978-3-319-23618-6_3,,2015
+181,8,27,crossref,Polynomial traces and elementary symmetric functions in the latent roots of a non-central Wishart matrix,10.1016/j.jmva.2020.104629,,2020
+182,8,28,crossref,Elementary symmetric functions of two solvents of a quadratic matrix equation,10.1016/s0034-4877(08)80031-6,,2008
+183,8,30,crossref,noisyCE2: Cross-Entropy Optimisation of Noisy Functions,10.32614/cran.package.noisyce2,,2019
+184,9,2,crossref,Unbiased estimators of two second-order moments of the covariance matrix,10.54647/mathematics110384,,2023
+185,9,3,crossref,Applications of Unbiased Estimation Theory,10.1007/978-94-011-1970-2_3,,1993
+186,9,4,crossref,On Stein’s unbiased risk estimate for reduced rank estimators,10.1016/j.spl.2017.11.006,,2018
+187,9,5,crossref,Techniques for Constructing Unbiased Estimators,10.1007/978-94-011-1970-2_2,,1993
+188,9,6,crossref,"On Bessel’s Correction: Unbiased Variance, Degrees of Freedom, and the Sum of Pairwise Differences",10.32388/3gjgna,,2025
+189,9,7,crossref,Unbiased Estimators and Their Applications,10.1007/springerreference_205682,,None
+190,9,8,crossref,Existence of unbiased covariance components estimators,10.1080/02331888508801840,,1985
+191,9,10,crossref,"Review of: ""On Bessel’s Correction: Unbiased Variance, Degrees of Freedom, and the Sum of Pairwise Differences""",10.32388/1am9m1,,2025
+192,9,11,crossref,"Review of: ""On Bessel’s Correction: Unbiased Variance, Degrees of Freedom, and the Sum of Pairwise Differences""",10.32388/8ssaaq,,2025
+193,9,12,crossref,"Review of: ""On Bessel’s Correction: Unbiased Variance, Degrees of Freedom, and the Sum of Pairwise Differences""",10.32388/tnpyy5,,2025
+194,9,13,crossref,"Review of: ""On Bessel’s Correction: Unbiased Variance, Degrees of Freedom, and the Sum of Pairwise Differences""",10.32388/0y03a6,,2025
+195,9,15,crossref,Degrees of freedom in submodular regularization: A computational perspective of Stein’s unbiased risk estimate,10.1016/j.jmva.2019.104546,,2020
+196,9,16,crossref,Number estimation,10.4324/9780203006399-15,,2004
+197,9,17,crossref,Length estimation,10.4324/9780203006399-17,,2004
+198,9,18,crossref,A Novel Scaling Approach for Unbiased Adjustment of Risk Estimators,10.2139/ssrn.4928930,,2024
+199,9,19,crossref,Unbiased regression estimators and their efficiencies,10.31274/rtd-180815-1803,,None
+200,9,20,crossref,Unbiased Estimation of Central Moments in Unbalanced Two- and Three-Level Models,10.2139/ssrn.6204447,,2026
+201,9,22,crossref,Cramér-Rao analogues for median-unbiased estimators,10.31274/rtd-180813-8887,,None
+202,9,25,crossref,Application of Unbiased Estimators to Group Classification Risk Estimation,10.1007/s10958-017-3636-5,,2017
+203,9,26,crossref,Miscellanea. From unbiased linear estimating equations to unbiased estimators,10.1093/biomet/85.1.244,,1998
+204,9,28,crossref,A FAMILY OF UNBIASED MODIFIED LINEAR REGRESSION ESTIMATORS,10.15415/mjis.2015.41008,,2015
+205,9,29,crossref,Unbiased Risk Estimation in Reduced-Rank Regression,10.1007/978-1-0716-2793-8_11,,2022
+206,9,30,crossref,Unbiased Learning to Rank with Unbiased Propensity Estimation,10.1145/3209978.3209986,,2018
+207,10,1,crossref,The singular values and vectors of low rank perturbations of large rectangular random matrices,10.1016/j.jmva.2012.04.019,,2012
+208,10,2,crossref,Relationship between the characteristic polynomial and the spectrum of a diagonalizable matrix and those of its low-rank update,10.1080/03081087.2011.639372,,2012
+209,10,3,crossref,The behavior of eigenvalues and singular values under perturbations of restricted rank,10.1016/0024-3795(76)90044-6,,1976
+210,10,4,crossref,Bounds for the change of the Weyr characteristic of matrix pencils after 1-rank perturbations,10.1080/03081087.2026.2680559,,2026
+211,10,5,crossref,Note on the Characteristic Values and the Three Types of Singular Values of a Complex Matrix,10.1080/03081088108817406,,1981
+212,10,6,crossref,A note on Miranda's results about the characteristic values and the three types of singular values of a complex matrix,10.1080/03081088408817633,,1984
+213,10,7,crossref,Low rank perturbations of strongly definitizable transformations and matrix polynomials,10.1016/0024-3795(94)90479-0,,1994
+214,10,8,crossref,Characteristic polynomial and eigenvalues of a matrix,10.1142/9789814590549_0008,,2014
+215,10,9,crossref,Computation of the nearest non-prime polynomial matrix: Structured low-rank approximation approach,10.1016/j.laa.2020.12.034,,2021
+216,10,10,crossref,Expressing a polynomial as the characteristic polynomial of a symmetric matrix,10.1016/0024-3795(90)90323-5,,1990
+217,10,11,crossref,Commutator bounds and region of singular values of the commutator with a rank one matrix,10.1016/j.laa.2020.11.013,,2021
+218,10,12,crossref,The Characteristic Polynomial and Algebraic Multiplicity,10.1017/9781108938426.013,,2023
+219,10,13,crossref,Rank-one perturbations of matrix pencils,10.1016/j.laa.2020.07.030,,2020
+220,10,14,crossref,Minimal rank perturbations of matrix pencils,10.1016/j.laa.2025.03.002,,2025
+221,10,15,crossref,Low-rank matrix denoising for count data using unbiased Kullback-Leibler risk estimation,10.1016/j.csda.2022.107423,,2022
+222,10,16,crossref,DETERMINANTS AND RANK,10.1142/9789814350914_0005,,1990
+223,10,17,crossref,Generic rank-one perturbations of structured regular matrix pencils,10.1016/j.laa.2014.06.041,,2014
+224,10,18,crossref,Fixed rank perturbations of regular matrix pencils,10.1016/j.laa.2019.12.022,,2020
+225,10,19,crossref,Determinants of integral ideal lattices and automorphisms of given characteristic polynomial,10.1016/s0021-8693(02)00516-1,,2002
+226,10,20,crossref,Conservation of the numbers of characteristic values of polynomial and entire matrix pencils inside and outside a circle under perturbations,10.1142/s1793557120500977,,2019
+227,10,21,crossref,Bounded rank perturbations of a regular matrix pencil,10.1016/j.laa.2024.02.028,,2024
+228,10,22,crossref,Asymptotic theory for estimating the singular vectors and values of a partially-observed low rank matrix with noise,10.5705/ss.202016.0205,,2018
+229,10,23,crossref,Sign Characteristics of Regular Hermitian Matrix Pencils under Generic Rank-1 and Rank-2 Perturbations,10.13001/1081-3810.2014,,2015
+230,10,24,crossref,On the condition of nearly singular matrices under rank-1 perturbations,10.1016/0024-3795(86)90224-7,,1986
+231,10,25,crossref,Box Constrained Low-rank Matrix Approximation with Missing Values,10.5220/0006612100780084,,2018
+232,10,26,crossref,Rank one perturbations,10.1017/cbo9780511758904.003,,2000
+233,10,27,crossref,Uniform stability of nonnegative rank-one perturbations of singular M-matrices,10.1016/j.laa.2026.09.010,,2026
+234,10,28,crossref,Eigenvalues of parametric rank-one perturbations of matrix pencils,10.1016/j.laa.2024.12.012,,2025
+235,10,29,crossref,On the characteristic polynomial of a supertropical adjoint matrix,10.1016/j.laa.2016.03.005,,2016
+236,10,30,crossref,Singular Values and the Spectral Norm,10.1017/9781108938426.020,,2023
+237,11,1,crossref,Product-form estimators: exploiting independence to scale up Monte Carlo,10.1007/s11222-021-10069-9,,2021
+238,11,2,crossref,A Monte Carlo comparison of six almost unbiased ratio estimators,10.1515/mcma.1996.2.3.237,,1996
+239,11,3,crossref,A Monte Carlo sampling plan based on product form estimation,10.1109/wsc.1991.185717,,None
+240,11,4,crossref,Unbiased Estimators and Multilevel Monte Carlo,10.1287/opre.2017.1670,,2018
+241,11,5,crossref,On the Existence of Unbiased Monte Carlo Estimators,10.1006/jath.1996.0025,,1996
+242,11,6,crossref,Comparison of asymptotically unbiased extreme value index estimators: A Monte Carlo simulation study,10.1063/1.4897797,,2014
+243,11,7,crossref,On the Optimal Design of the Randomized Unbiased Monte Carlo Estimators,10.2139/ssrn.3362534,,2019
+244,11,8,crossref,A PRIORI RESTRICTIONS IN REDUCED FORM ESTIMATION: A MONTE CARLO COMPARISON OF ALTERNATIVE ESTIMATORS,10.1111/j.1467-842x.1974.tb00920.x,,1974
+245,11,9,crossref,1. Introduction: weight unbiased Monte Carlo estimates,10.1515/9783110941951-002,,1999
+246,11,10,crossref,Unbiased multi-step estimators for the Monte Carlo evaluation of certain functional integrals,10.1016/0021-9991(88)90020-4,,1988
+247,11,11,crossref,Unbiased estimators of coincidence and correlation in non-analogous Monte Carlo particle transport,10.1016/j.anucene.2014.06.034,,2014
+248,11,12,crossref,Unbiased Monte Carlo Simulation of Diffusion Processes,10.2139/ssrn.2776719,,2016
+249,11,13,crossref,On the optimal design of the randomized unbiased Monte Carlo estimators,10.1016/j.orl.2021.05.004,,2021
+250,11,14,crossref,Monte Carlo Techniques in Studying Robust Estimators,10.3386/w0016,,1973
+251,11,15,crossref,Preconditioning and Perturbative Estimators in Full Configuration Interaction Quantum Monte Carlo,10.1021/acs.jctc.9b00049.s001,,None
+252,11,16,crossref,On the Monte-Carlo Simulation of Several Regression Estimators in Nonlinear Time Series,10.1007/978-3-642-56046-0_37,,2002
+253,11,17,crossref,Unbiased Monte Carlo: Posterior estimation for intractable/infinite-dimensional models,10.3150/16-bej911,,2018
+254,11,18,crossref,Unbiased Likelihood Estimation of Wright–Fisher Diffusion Processes,10.1007/978-3-031-59762-6_12,,2024
+255,11,19,crossref,"Unbiased Markov Chain Monte Carlo: What, Why, and How",10.1201/9781003453420-17,,2026
+256,11,20,crossref,Solving product form stochastic networks with Monte Carlo summation,10.1109/wsc.1990.129526,,None
+257,11,21,crossref,EVALUATION ESTIMATION PERFORMANCES OF LIU TYPE AND TWO-PARAMETER RIDGE ESTIMATORS USING MONTE CARLO EXPERIMENTS,10.20472/iac.2018.035.034,,2018
+258,11,22,crossref,Unbiased Global Illumination with Participating Media,10.1007/978-3-540-74496-2_35,,2008
+259,11,23,crossref,Chapter 4. On Optimization and Convergence of Functional Monte Carlo Estimators,10.1515/9783110941982-005,,2001
+260,11,24,crossref,Unbiased estimation of the solution to Zakai’s equation,10.1515/mcma-2020-2061,,2020
+261,11,26,crossref,Towards a turnkey approach for unbiased Monte Carlo estimation of smooth functions of expectations,10.1093/biomet/asaf030,,2025
+262,11,27,crossref,Unbiased non-simulation estimators in Monte Carlo methods and their applications in particle transport,10.1080/00411459808205627,,1998
+263,11,28,crossref,Monte Carlo estimators for small sensitivity indices,10.1515/mcma.2007.023,,2008
+264,11,29,crossref,Monte-Carlo comparison of alternative estimators for dynamic panel data models,10.26481/umamet.2006014,,2006
+265,11,30,crossref,Cressie-Read-MPD-Type Estimators in Practice,10.1017/cbo9781139033848.012,,2011
+266,12,1,crossref,Minimum variance unbiased invariant estimation of variance components under normality,10.1080/02331880412331328279,,2005
+267,12,2,crossref,The Effect of Measurement Errors on Variance Estimation,10.1007/978-0-387-35099-8_13,,None
+268,12,3,crossref,Nonnegative Minimum Biased Invariant Estimation in Variance Component Models,10.1214/aos/1176345394,,1981
+269,12,4,crossref,Minimum-Variance Estimation,10.1016/b978-0-12-490780-5.50007-x,,1983
+270,12,5,crossref,The distribution of the sample variance of the global minimum variance portfolio in elliptical models,10.1080/10485250601033255,,2007
+271,12,6,crossref,Minimum Variance Unbiased Estimation ‐ Basic,10.1002/9781118445112.stat02619,,2014
+272,12,7,crossref,Analysis of Variance (ANOVA) – Fixed Effects Models (Model I of Analysis of Variance),10.1002/9781119385295.ch5,,2018
+273,12,8,crossref,Corrigendum: Small Sample Methods for Cluster-Robust Variance Estimation and Hypothesis Testing in Fixed Effects Models,10.1080/07350015.2023.2174123,,2023
+274,12,9,crossref,"variance estimate, estimated population variance or sample variance",10.4135/9780857020123.n627,,2004
+275,12,10,crossref,Blinded sample size re‐estimation in superiority and noninferiority trials: bias versus variance in variance estimation,10.1002/pst.1564,,2013
+276,12,11,crossref,Simple Response Variance: Estimation and Determinants,10.1002/9781118150382.ch27,,2004
+277,12,12,crossref,THE k-SAMPLE COMPARISON OF MEANS (ONE-WAY ANALYSIS OF VARIANCE),10.1016/b978-0-12-257350-7.50010-0,,1978
+278,12,13,crossref,Small-Sample Methods for Cluster-Robust Variance Estimation and Hypothesis Testing in Fixed Effects Models,10.1080/07350015.2016.1247004,,2017
+279,12,14,crossref,Invariant nonnegative minimum norm quadratic estimator of variance components and its application,10.1080/02331889208802360,,1992
+280,12,15,crossref,Fixed Effects and Variance Components Estimation in Three-Level Meta-Analysis,10.2139/ssrn.1835317,,2011
+281,12,16,crossref,xtfifevd: Panel Fixed Effects Filtered and Variance Decomposition Estimation,10.32614/cran.package.xtfifevd,,2026
+282,12,17,crossref,"Identifiability, stratification and minimum variance estimation of causal effects",10.1002/sim.2153,,2005
+283,12,18,crossref,The Algebraic Structure of Variance Components,10.1007/978-1-4615-7554-2_9,,1986
+284,12,19,crossref,Estimating Population Variance From Sample Variance,10.1891/9780826198259.ap01,,None
+285,12,20,crossref,"Sample and realized minimum variance portfolios: Estimation, statistical inference, and tests",10.1002/wics.1556,,2021
+286,12,21,crossref,Proposal of State-Dependent Minimum Variance Estimation of Load-Side External Torque Considering Modeling and Measurement Errors,10.1109/isie.2018.8433803,,2018
+287,12,22,crossref,TWO-SAMPLE t-TEST,10.1016/b978-0-12-257350-7.50009-4,,1978
+288,12,23,crossref,17 Variance estimation in sample surveys,10.1016/s0169-7161(88)06019-5,,1988
+289,12,24,crossref,On modified minimum variance quadratic unbiased estimation (MIVQUE) of variance components in mixed linear models,10.3233/mas-2012-0225,,2012
+290,12,25,crossref,Finite Population Variance Estimation in Presence of Measurement Errors,10.1080/03610926.2011.573165,,2012
+291,12,26,crossref,"Analysis of Variance, One-Way, Fixed Effects",10.1007/978-1-4613-9722-9_2,,1992
+292,12,27,crossref,The Effects of Additive Outliers and Measurement Errors when Testing for Structural Breaks in Variance*,10.1111/j.1468-0084.2010.00621.x,,2011
+293,12,28,crossref,MINIMUM VARIANCE UNBIASED ESTIMATION OF PROBABILITY DENSITIES,10.1111/j.1467-842x.1980.tb01181.x,,1980
+294,12,30,crossref,Invariant Quadratic Unbiased Estimation for Variance Components,10.1007/978-1-4615-7397-5_15,,1980
+295,13,1,crossref,"Banded matrices with banded inverses, II: Locally finite decomposition of spline spaces",10.1007/bf01198006,,1993
+296,13,2,crossref,A basis for certain spaces of multivariate polynomials and exponentials,10.1007/978-1-4899-3442-0_9,,1990
+297,13,3,crossref,Nil ideals of bounded degree in group rings,10.1080/00927878208822787,,1982
+298,13,4,crossref,ON THE THEORY AND APPLICATION OF EXPONENTIAL SPLINES,10.1016/b978-0-12-174585-1.50008-7,,1987
+299,13,5,crossref,Combinatorial Aspects of Multivariate Splines,10.1007/978-3-0348-9321-3_13,,1985
+300,13,6,crossref,On the optimal approximation rates for criss-cross finite element spaces,10.1016/0377-0427(84)90038-4,,1984
+301,13,7,crossref,Lacunaryx,10.1145/2893803.2893807,,2016
+302,13,8,crossref,Ideals of polynomials between Banach spaces revisited,10.1080/03081087.2017.1394963,,2017
+303,13,9,crossref,SIMULTANEOUS APPROXIMATION BY MICCHELLI COMBINATION OF BERNSTEIN POLYNOMIALS,10.1515/dema-1992-0310,,1992
+304,13,10,crossref,Approximation by Micchelli Combination of Half Bernstein Polynomials,10.62476/amma.102372,,2025
+305,13,11,crossref,Some Remarks on Multivariate B-Splines,10.1007/978-3-0348-7189-1_7,,1982
+306,13,12,crossref,Biorthogonal Wavelet Expansions,10.1007/s003659900045,,1997
+307,13,13,crossref,Translates of multivarlate splines,10.1016/0024-3795(83)80015-9,,1983
+308,13,14,crossref,Characterizing principal minors of symmetric matrices via determinantal multiaffine polynomials,10.1016/j.jalgebra.2023.09.030,,2024
+309,13,15,crossref,Algebraic properties of discrete box splines,10.1007/bf01890565,,1987
+310,13,16,crossref,Linear polynomials for the regularity of powers of edge ideals of very well-covered graphs,10.1216/jca.2021.13.89,,2021
+311,13,17,crossref,A factorization theorem for banded matrices,10.1016/0024-3795(81)90306-2,,1981
+312,13,18,crossref,Large degree asymptotics of orthogonal polynomials with respect to an oscillatory weight on a bounded interval,10.1016/j.jat.2014.07.004,,2014
+313,13,19,crossref,Some new characterizations of the Chebyshev polynomials,10.1016/0021-9045(74)90086-0,,1974
+314,13,20,crossref,Preface,10.1007/bf01888149,,1991
+315,13,21,crossref,INVERSE THEOREM IN SIMULTANEOUS APPROXIMATION BY MICCHELLI COMBINATION OF BERNSTEIN POLYNOMIALS,10.1515/dema-1998-0108,,1998
+316,13,22,crossref,The saturation class and iterates of the Bernstein polynomials,10.1016/0021-9045(73)90028-2,,1973
+317,13,23,crossref,On the approximation order from certain multivariate spline spaces,10.1017/s033427000000446x,,1984
+318,13,24,crossref,The initial degree of symbolic powers of Fermat-like ideals of planes and lines arrangements,10.1080/00927872.2022.2087225,,2022
+319,13,25,crossref,Representations of positive polynomials on noncompact semialgebraic sets via KKT ideals,10.1016/j.jpaa.2006.05.028,,2007
+320,13,26,crossref,Generic complete eigenstructures for sets of matrix polynomials with bounded rank and degree,10.1016/j.laa.2017.09.007,,2017
+321,13,27,crossref,Saturation degree of powers of graded ideals,10.1016/j.jpaa.2026.108392,,2026
+322,13,28,crossref,"On the approximation of real powers of sparse, infinite, bounded and Hermitian matrices",10.1016/j.laa.2007.06.011,,2008
+323,13,29,crossref,Numerical Algorithms for Least Squares Approximation by Multivariate B-Splines,10.1007/978-3-0348-7186-0_7,,1982
+324,13,30,crossref,Bounded algebra over coarse spaces,10.54014/6hap-a3mx,,None
+325,14,1,crossref,A basis for the Y1 subspace of diagonal harmonic polynomials,10.1016/s0012-365x(98)00131-9,,1998
+326,14,2,crossref,Hájek's Projection Lemma,10.1002/9781118445112.stat02881,,2014
+327,14,3,crossref,The representations of the trilinear kernels.: Generalized Translation Operator in orthogonal polynomials,10.1142/9789812815620_0006,,1999
+328,14,4,crossref,Generalizations of Fibonacci polynomials and free linear groups,10.1080/03081087.2015.1031073,,2015
+329,14,5,crossref,Harmonic Polynomials Orthogonal Over A Domain,10.1201/9780203744758-6,,2022
+330,14,6,crossref,Discrete Orthogonal Polynomials,10.1017/cbo9781107325982.008,,2005
+331,14,7,crossref,Some numbers and polynomials related to degenerate harmonic and degenerate hyperharmonic numbers,10.2298/aadm240124014k,,2025
+332,14,8,crossref,Exceptional Orthogonal Polynomials via Krall Discrete Polynomials,10.1017/9781108908993.002,,2020
+333,14,10,crossref,Deformed diagonal harmonic polynomials for complex reflection groups,10.46298/dmtcs.2897,,2011
+334,14,11,crossref,Harmonic operator and classical orthogonal polynomials,10.15393/j3.art.2026.19190,,2026
+335,14,12,crossref,Square-free values of reducible polynomials,10.19086/da.732,,2016
+336,14,13,crossref,Discrete q -Orthogonal Polynomials,10.1017/cbo9781107325982.020,,2005
+337,14,14,crossref,On sequences of Hurwitz polynomials related to orthogonal polynomials,10.1080/03081087.2018.1486369,,2018
+338,14,15,crossref,Classical Orthogonal Polynomials of a Discrete Variable,10.1007/978-3-642-74748-9_2,,1991
+339,14,16,crossref,The L 1 Norm of the Approximation Error for Bernstein-Type Polynomials,10.1007/978-1-4612-0865-5_34,,1994
+340,14,17,crossref,x-DTT: A package for calculating real and Integer Discrete Tchebichef Transform kernels based on orthogonal polynomials,10.1016/j.softx.2023.101441,,2023
+341,14,18,crossref,Chapter 6. Discrete Orthogonal Polynomials: Proofs of Theorems Stated in §2.3,10.1515/9781400837137-007,,2007
+342,14,19,crossref,Orthogonal Helmholtz decomposition in arbitrary dimension using divergence-free and curl-free wavelets,10.1016/j.acha.2008.06.001,,2009
+343,14,20,crossref,Discrete Painlevé equations for recurrence coefficients of orthogonal polynomials,10.1142/9789812770752_0058,,2007
+344,14,21,crossref,Chapter 2. Asymptotics of General Discrete Orthogonal Polynomials in the Complex Plane,10.1515/9781400837137-003,,2007
+345,14,22,crossref,The level polynomials of the free distributive lattices,10.1016/0012-365x(80)90156-9,,1980
+346,14,23,crossref,A zero-free interval for chromatic polynomials,10.1016/0012-365x(92)90614-l,,1992
+347,14,24,crossref,Orthogonal bases of symmetrized tensor spaces,10.1080/03081089508818396,,1995
+348,14,25,crossref,Classical Orthogonal Polynomials of a Discrete Variable on Nonuniform Lattices,10.1007/978-3-642-74748-9_3,,1991
+349,14,26,crossref,Classical Orthogonal Polynomials of a Discrete Variable in Applied Mathematics,10.1007/978-3-642-74748-9_4,,1991
+350,14,27,crossref,Zero-free intervals of chromatic polynomials of hypergraphs,10.1016/j.disc.2020.112134,,2020
+351,14,28,crossref,Projection formulas for orthogonal polynomials of a discrete variable,10.1016/0022-247x(74)90131-0,,1974
+352,14,29,crossref,An Integration Free Universal Approximation Method Based on Orthogonal Polynomials,10.1063/1.2990997,,2008
+353,14,30,crossref,Orthogonal decomposition of tensor trains,10.1080/03081087.2021.1965947,,2021
+354,15,1,crossref,Bayesian D-optimal designs on a fixed number of design points for heteroscedastic polynomial models,10.1093/biomet/85.4.869,,1998
+355,15,2,crossref,Monotonic Polynomial GARCH Models for Conditional Higher Moments,10.65864/l0osqevb35,,2026
+356,15,3,crossref,Analysis of Repeated Measurements from Animal Experiments using Polynomial Regression,10.2527/jas1983.573765x,,1983
+357,15,4,crossref,Two-Stage Local Polynomial Regression Method for Image Heteroscedastic Noise Removal,10.4028/www.scientific.net/amr.860-863.2936,,2013
+358,15,5,crossref,Optimal model selection in heteroscedastic regression using piecewise polynomial functions,10.1214/13-ejs803,,2013
+359,15,6,crossref,Higher Moments for Polynomial Chowla,10.1093/imrn/rnaf097,,2025
+360,15,7,crossref,Table 5: Second-degree polynomial regression between the species richness of higher taxa and predictor variables.,10.7717/peerj.4117/table-5,,None
+361,15,8,crossref,Optimal designs with respect to Elfving's partial minimax criterion for heteroscedastic polynomial regression,10.1007/bf02565117,,1998
+362,15,9,crossref,Comparing Neighborhood Effects Across Tasks Using Repeated-Measures Polynomial Regression,10.1037/e413782005-016,,1999
+363,15,10,crossref,Confidence Bands for Polynomial Regression with Fixed Intercepts,10.2307/1269079,,1986
+364,15,11,crossref,A Method to Estimate Power Parameter in Exponential Power Distribution Via Polynomial Regression,10.2139/ssrn.2009894,,2012
+365,15,12,crossref,Estimating the longitudinal concordance correlation through fixed effects and variance components of polynomial mixed-effects regression model,10.11606/t.11.2018.tde-01082018-184101,,None
+366,15,13,crossref,Confidence Bands for Polynomial Regression With Fixed Intercepts,10.1080/00401706.1986.10488131,,1986
+367,15,14,crossref,Orthogonal Polynomial Contrasts and Applications to Age-Period-Cohort Models,10.31235/osf.io/xrbgv,,2020
+368,15,15,crossref,Local Polynomial Regression,10.4135/9781412985307.n4,,2000
+369,15,16,crossref,"Moments matrices, real algebraic geometry and polynomial optimization",10.70675/1aed5f41zdbafz4b64za40eze1c82eaa33e3,,None
+370,15,17,crossref,Framework for local polynomial regression,10.1201/9780203748725-3,,2018
+371,15,18,crossref,Empirical Likelihood Local Polynomial Regression Analysis of Clustered Data,10.1111/j.1467-9469.2009.00677.x,,2010
+372,15,19,crossref,Local polynomial regression for multivariate data,10.1201/9780203748725-7,,2018
+373,15,20,crossref,The comparison between polynomial regression and orthogonal polynomial regression,10.1016/s0167-7152(98)00017-0,,1998
+374,15,21,crossref,Regression experiments: ﬁrst-order polynomial models,10.1201/9781439894903-17,,2010
+375,15,22,crossref,Polynomial Regression,10.1007/0-387-22634-6_8,,1999
+376,15,23,crossref,Regression experiments: second-order polynomial models,10.1201/9781439894903-18,,2010
+377,15,24,crossref,Framework for local polynomial regression,10.1007/978-1-4899-3150-4_3,,1994
+378,15,25,crossref,Interpolation and Extrapolation Designs for the Polynomial Regression,10.1002/9781119292272.ch4,,2016
+379,15,26,crossref,Polynomial Regression Analyses of Parental Desirable Responding,10.31390/gradschool_dissertations.4176,,None
+380,15,27,crossref,Higher-order moments of generalized polynomial chaos expansions for intrusive and non-intrusive uncertainty quantification,10.2514/6.2017-0597,,2017
+381,15,28,crossref,Local polynomial regression for multivariate data,10.1007/978-1-4899-3150-4_7,,1994
+382,15,29,crossref,Polynomial Equations: Theory and Practice,10.1007/978-3-031-38659-6_8,,2023
+383,15,30,crossref,Local Polynomial Multiple Regression,10.4135/9781412985154.n2,,2000
+384,16,1,crossref,Tractable Maximum Likelihood Estimation for Latent Structure Influence Models with Applications to EEG & ECoG processing,10.36227/techrxiv.19338116,,2022
+385,16,2,crossref,Tractable Maximum Likelihood Estimation for Latent Structure Influence Models with Applications to EEG & ECoG processing,10.36227/techrxiv.19338116.v1,,2022
+386,16,3,crossref,Quantifying Signal-to-Noise Ratio in Neural Latent Trajectories via Fisher Information,10.23919/eusipco63174.2024.10715480,,2024
+387,16,4,crossref,Reconstructing Millimeter-Resolved Cortical and Subcortical Neural Cascades from Simultaneous EEG-fMRI via Scale-Matched Latent Fusion,10.64898/2026.12.03.771202,,2026
+388,16,5,crossref,Blind Non-Data-Aided Signal-to-Noise Ratio Estimation with Convolutional Neural Networks,10.1109/siu49456.2020.9302326,,2020
+389,16,6,crossref,Blind Signal-to-Noise Ratio Estimation of Real Sinusoid in Additive Noise,10.1109/tsp.2019.8769113,,2019
+390,16,7,crossref,Post-Training Latent Dimension Reduction in Neural Audio Coding,10.23919/eusipco63174.2024.10715065,,2024
+391,16,8,crossref,Transformer-Embedded Latent Space Neighborhood Cross-Validation and Bootstrapping,10.36227/techrxiv.175623931.16863931/v1,,2025
+392,16,9,crossref,A Bayesian Framework for Multimodal EEG–fMRI Analysis Using Global BOLD Prediction and Latent Brain State Classification,10.23919/spa70513.2026.11767307,,2026
+393,16,10,crossref,A noise x inversion paradigm reveals the nature of fingerprint expertise for latent print examiners in EEG and fMRI,10.1167/8.6.177,,2008
+394,16,11,crossref,Adaptive Multi-Stage Density Ratio Estimation for Learning Latent Space Energy-Based Model,10.52202/068431-1569,,2022
+395,16,12,crossref,Transformer-Based Autoencoder for Denoising EEG and ECoG Signals: A Breakthrough in Neural Signal Processing,10.21203/rs.3.rs-6689702/v1,,2025
+396,16,13,crossref,Improved Uncertainty Estimation of Graph Neural Network Potentials Using Engineered Latent Space Distances,10.1021/acs.jpcc.4c04972.s001,,None
+397,16,14,crossref,A new method for quantifying the performance of EEG blind source separation algorithms by referencing a simultaneously recorded ECoG signal,10.1016/j.neunet.2017.01.005,,2017
+398,16,15,crossref,Neural network classifiers and Principal Component Analysis for blind signal to noise ratio estimation of speech signals,10.1109/iscas.2009.5117694,,2009
+399,16,16,crossref,Tractable Maximum Likelihood Estimation for Latent Structure Influence Models With Applications to EEG & ECoG Processing,10.1109/tpami.2023.3244130,,2023
+400,16,17,crossref,Latent circuit inference from heterogeneous neural responses during cognitive tasks,10.1101/2022.01.23.477431,,2022
+401,16,18,crossref,The Label and the Latent: Return-Blind Measurement Fidelity and the Cross-Section of Profitability Signals,10.2139/ssrn.7697340,,2026
+402,16,19,crossref,Blind Acoustic Parameter Estimation Through Task-Agnostic Embeddings Using Latent Approximations,10.1109/iwaenc61483.2024.10694126,,2024
+403,16,20,crossref,Double Sparsity: Towards Blind Estimation of Multiple Channels,10.1007/978-3-642-15995-4_71,,2010
+404,16,21,crossref,A blind signal-to-noise ratio estimator for high noise speech recordings,10.21437/interspeech.2010-332,,2010
+405,16,22,crossref,Relationship between EEG phase-amplitude coupling and&nbsp;BOLD data in simultaneous ECoG-fMRI in humans,10.7490/f1000research.1110354.1,,2015
+406,16,23,crossref,Improving the noise estimation of latent neural stochastic differential equations,10.1063/5.0257224,,2025
+407,16,24,crossref,On the Definition of Signal-To-Noise Ratio and Contrast-To-Noise Ratio for fMRI Data,10.1371/journal.pone.0077089,,2013
+408,16,25,crossref,Latent Neural Source Recovery via Transcoding of Simultaneous EEG-fMRI,10.1007/978-3-031-43075-6_28,,2023
+409,16,26,crossref,Accuracy of latent-variable estimation in Bayesian semi-supervised learning,10.1016/j.neunet.2015.04.012,,2015
+410,16,27,crossref,Bayesian estimation of multidimensional latent variables and its asymptotic accuracy,10.1016/j.neunet.2018.03.002,,2018
+411,16,28,crossref,Latent Code Disentanglement Using Orthogonal Latent Codes and Inter-Domain Signal Transformation,10.5220/0011860200003393,,2023
+412,16,29,crossref,Preserving Data Manifold Structure in Latent Space for Exploration through Network Geodesics,10.1109/ijcnn55064.2022.9891993,,2022
+413,16,30,crossref,Asymptotic accuracy of Bayesian estimation for a single latent variable,10.1016/j.neunet.2015.04.014,,2015
+414,17,1,crossref,ASDL-EEG: Asymmetric Spatio–Temporal Representation Learning With Geometric Alignment for Motor Imagery EEG Decoding,10.1109/jiot.2026.3701990,,2026
+415,17,2,crossref,Dual-Stage Prototype Representation for Robust Cross-Subject Motor Imagery EEG Decoding,10.21203/rs.3.rs-8952124/v1,,2026
+416,17,3,crossref,DAMind: Zero-Shot Visual Cross-Domain Alignment and Representation for EEG Decoding,10.1109/tip.2026.3666730,,2026
+417,17,4,crossref,CGM-EEG: Cross-Gated Mamba for Spatio-Temporal Eeg Representation Learning,10.1109/isbi61048.2026.11515471,,2026
+418,17,5,crossref,Cross-subject single-trial EEG decoding of image blur via multi-view fusion,10.1016/j.bspc.2026.111219,,2026
+419,17,6,crossref,Temporal variabilities provide additional category-related information in object category decoding: a systematic comparison of informative EEG features,10.1101/2020.09.02.279042,,2020
+420,17,7,crossref,Auditory Attention Decoding from Ear-EEG Signals: A Dataset with Dynamic Attention Switching and Rigorous Cross-Validation,10.2139/ssrn.5800170,,2025
+421,17,8,crossref,FlipRhythm: Safe Multi-Rhythm Test-Time Adaptation with Temporal Consistency for Cross-Subject MI-EEG Decoding,10.2139/ssrn.7428963,,2026
+422,17,9,crossref,Adaptive deep feature representation learning for cross-subject EEG decoding,10.1186/s12859-024-06024-w,,2024
+423,17,10,crossref,PA-MEANet: A Pointer-Attention and Manifold-to-Entropy Adaptation Network for Cross-Subject EEG-fNIRS Decoding,10.1109/jiot.2026.3754495,,2026
+424,17,11,crossref,A cross-validation framework for solving image restoration problems,10.1016/1047-3203(92)90044-t,,1992
+425,17,12,crossref,"Review for ""The Effect of Task on Object Processing revealed by EEG decoding""",10.1111/ejn.15598/v3/review1,,2021
+426,17,13,crossref,"Review for ""The Effect of Task on Object Processing revealed by EEG decoding""",10.1111/ejn.15598/v1/review1,,2021
+427,17,14,crossref,Enhancing temporal action localization through cross-modal and cross-structural knowledge distillation,10.1016/j.jvcir.2026.104734,,2026
+428,17,15,crossref,Visual object tracking using sparse context-aware spatio-temporal correlation filter,10.1016/j.jvcir.2020.102820,,2020
+429,17,16,crossref,"Review for ""The Effect of Task on Object Processing revealed by EEG decoding""",10.1111/ejn.15598/v1/review2,,2021
+430,17,17,crossref,"Review for ""The Effect of Task on Object Processing revealed by EEG decoding""",10.1111/ejn.15598/v2/review2,,2021
+431,17,18,crossref,"Review for ""The Effect of Task on Object Processing revealed by EEG decoding""",10.1111/ejn.15598/v2/review1,,2021
+432,17,19,crossref,A Cross-Regional Multi-Scale Network for Motor Imagery EEG Decoding with Discriminative Representation Learning,10.2139/ssrn.6136415,,2026
+433,17,20,crossref,Evaluating the effects of regularization and cross-validation parameters on the performance of SVM-based decoding of EEG data,10.64898/2025.12.10.693548,,2025
+434,17,21,crossref,Graph-Guided Cross-Modal Representation Learning of EEG–fNIRS via Spatio-Temporal Transformers for Stress Analysis,10.2139/ssrn.5564927,,2025
+435,17,22,crossref,Figure 1: Temporal constrained object representation of AC circuit.,10.7717/peerj-cs.159/fig-1,,None
+436,17,23,crossref,Neurovista: A bidirectional masked cross-Modal fusion network for robust EEG-to-Image decoding,10.1016/j.neunet.2025.108297,,2026
+437,17,24,crossref,Table 6: 5-Fold cross-validation results for pneumonia (Averages Shown in the Final Row).,10.7717/peerj-cs.2686/table-6,,None
+438,17,25,crossref,Object re-identification with cross-view heterogeneous contrastive learning,10.1016/j.jvcir.2026.104827,,2026
+439,17,26,crossref,Spatio-temporal video search using the object based video representation,10.1109/icip.1997.647374,,None
+440,17,27,crossref,"SeedScope: An Evidence-Controlled Framework for Seed-Level Reliability, Practical Equivalence, and Cross-Architecture Validation in Dense Object Detection_supp1-3759694.pdf",10.1109/access.2026.3759694/mm1,,None
+441,17,28,crossref,Artifact Denoising Training for Cross-subject Visual EEG Decoding,10.2139/ssrn.7685969,,2026
+442,17,29,crossref,A Reproducible and Auditable Pipeline for Single-Trial EEG Decoding Using Riemannian Tangent-Space Regression and Multi-Seed Permutation Validation,10.2139/ssrn.7615074,,2026
+443,17,30,crossref,"Review for ""CTSSP: A temporal-spectral-spatial joint optimization algorithm for motor imagery EEG decoding""",10.1088/1741-2552/ae34ea/v1/review1,,2025
