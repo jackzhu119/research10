@@ -23,7 +23,7 @@ def translated(sums):
     # S396 separately recorded projection of the frozen head.
     odd=a@(.5*(first-first[::-1]))
     even=a@(.5*(first+first[::-1]))
-    return argprob(a@first),argprob(a@last),r,odd,even
+    return argprob(a@first),argprob(a@last),r,odd,even,a
 
 
 def groups(a):
@@ -59,7 +59,7 @@ def averages(x,t,ids,k,step):
     return np.stack([z[ids==j].sum(0)for j in range(k)])
 
 
-def score(g,b,obs,labels,person,group,i):
+def score(g,b,obs,labels,person,group,i,archive=None):
     hz=obs['rate']
     if g=='EP':
         raw=loadmat(io.BytesIO(b))['data']
@@ -95,7 +95,7 @@ def score(g,b,obs,labels,person,group,i):
         R=rng.standard_normal((int(np.ceil(n[-1]+step*399))+2,32))
         white=averages(R,n,u,k,step)
         for name,A in [('real',sums),('shift',origin),('noise',white)]:
-            p,q,rank,odd,even=translated(A)
+            p,q,rank,odd,even,profile=translated(A)
             # The endpoint and cue are evaluators only.
             a,b0=u[0],u[-1]
             val=dict(**meta,view=name,rank=rank,first=p[a],last=q[b0],
@@ -109,6 +109,9 @@ def score(g,b,obs,labels,person,group,i):
                 val.update(cue_covered=p@row,actual_contains=row[a],
                         command_chance=row.mean(),end_contains=row[b0],
                         odd_covered=argprob(odd)@row,even_covered=argprob(even)@row)
+            if archive is not None:
+                archive.append(dict(person=person,trial=j,view=name,X=profile,first=a,last=b0,
+                      evaluation_mask=table[:,labels['cue'][j]] if meta['valid_cue']else np.full(k,-1)))
             res.append(val)
     return res
 
@@ -117,7 +120,15 @@ def save(g,b,obs,labels,group,i,path):
     import re
     if g=='EP':person=int(re.search(r'subject([0-9]+)/',path)[1])
     else:person=int(re.search(r'Subject_([0-9]+)_',path)[1])
-    a=score(g,b,obs,labels,person,group,i)
+    records=[]
+    a=score(g,b,obs,labels,person,group,i,archive=records)
+    home=BASE/'s412features'
+    home.mkdir(exist_ok=True)
+    path=home/(group+'-%03d.npz'%i)
+    tmp=path.with_suffix('.part')
+    with tmp.open('wb')as stream:
+        np.savez_compressed(stream,**({k:np.stack([r[k]for r in records])for k in records[0]}if records else {}))
+    tmp.replace(path)
     OUT.mkdir(parents=True,exist_ok=True)
     f=OUT/(group+'-%03d.csv'%i)
     temp=f.with_suffix('.tmp')
