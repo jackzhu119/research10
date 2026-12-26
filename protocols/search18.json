@@ -1,0 +1,118 @@
+{
+ "date_utc": "2026-12-26",
+ "purpose": "Targeted prior-art check. No inference of absence or priority.",
+ "limits": {
+  "epmc": 100,
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "counts": [
+  {
+   "service": "epmc",
+   "query": "DOI:(10.1371/journal.pone.0175856 OR 10.1038/s41597-025-06032-2 OR 10.1016/j.neuroimage.2018.12.046 OR 10.1016/j.neuroimage.2020.117465)",
+   "n": 4
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"P300 speller\" OR \"matrix speller\" OR \"visual speller\") AND TITLE_ABS:(\"codebook\" OR \"grouping\" OR \"label proportions\" OR \"flashing sequence\" OR \"memory\" OR \"repeated sequence\" OR \"ordering\" OR \"pseudorandom\")",
+   "n": 2
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(EEG OR BCI OR \"brain-computer interface\") AND TITLE_ABS:(\"temporal leakage\" OR \"data leakage\" OR \"spurious decoding\" OR \"confounding\" OR \"temporal confounds\") AND TITLE_ABS:(stimulus OR design OR trial OR order OR blocks)",
+   "n": 100
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(EEG OR MEG) AND TITLE_ABS:(\"identical sequences\" OR \"repeated stimulus\" OR \"identical stimulus\" OR \"same sequence\") AND TITLE_ABS:(\"task relevance\" OR decoding OR attention OR classification)",
+   "n": 12
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"inter-subject correlation\" OR \"intersubject correlation\" OR \"stimulus identification\" OR \"template matching\") AND TITLE_ABS:(EEG AND (attention OR visual OR audiovisual)) AND TITLE_ABS:(identification OR prediction OR decoding OR repeated)",
+   "n": 17
+  },
+  {
+   "service": "crossref",
+   "query": "Testing invariance permutation groups anytime valid e processes support orbit conditional expectation stabilizer sharp lower envelope",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "anytime valid testing exchangeability non exchangeability pair betting local permutations e value test group invariance swap martingale",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "repeated measures permutation inference block design exchangeability blocks within trial pseudoreplication decoding EEG causal groups",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "conditional logistic regression retrospective rank likelihood arbitrary position nuisance stratification permanent permutation invariance",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "multi-affine optimization positive ratios polytope robust vertex property nonnegative multilinear invariant permutation orbit",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "EEG RSVP selective attention Grootswagers repeated streams cross decoding objects letters target prioritisation task relevant",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "H\u00fcbner Kindermans learning label proportions speller mixture expectation maximization P300 fixed sequence supervised stimulus order",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "Brain Invaders 2012 2015b cooperative competitive shared stimulus phase pairing multi user simultaneous dataset P300",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "identifying repeated sequences event-related evoked potential EEG across sessions repetitions sequence alignment latency-free decoding",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "conditional permutation test distribution shift bias blocked designs nonexchangeable partial exchangeability group e value stopping",
+   "n": 30
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"e-process\" OR all:\"e-value\" OR all:\"anytime-valid\" OR all:\"test martingale\") AND (all:\"invariance\" OR all:\"orbit\" OR all:\"stabilizer\")",
+   "n": 44
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"testing exchangeability\" OR all:\"testing permutation invariance\") AND (all:\"sequential\" OR all:\"betting\" OR all:\"anytime\")",
+   "n": 9
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"e-processes\" OR all:\"e-values\") AND (all:\"conditional expectation\" OR all:\"pointwise optimality\" OR all:\"admissibility\" OR all:\"filtration\")",
+   "n": 37
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"EEG\" OR all:\"brain-computer interface\") AND (all:\"temporal confound\" OR all:\"data leakage\" OR all:\"trial order\" OR all:\"stimulus order\")",
+   "n": 15
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"multi-affine\" OR all:\"multiaffine\") AND (all:\"vertices\" OR all:\"minimum\" OR all:\"ratio\")",
+   "n": 10
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"conditional likelihood\" OR all:\"conditioning on ranks\" OR all:\"rank likelihood\") AND (all:\"matching\" OR all:\"permanent\" OR all:\"permutations\")",
+   "n": 40
+  }
+ ],
+ "raw": 590,
+ "unique": 577
+}

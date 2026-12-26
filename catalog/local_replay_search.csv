@@ -1,0 +1,578 @@
+id,index,rank,engine,title,doi,pmc,year,arxiv
+0,0,1,epmc,A 40-Class SSVEP Speller Dataset: Beta Range Stimulation for Low-Fatigue BCI Applications.,10.1038/s41597-025-06032-2,PMC12589495,2025,
+1,0,2,epmc,ERP CORE: An open resource for human event-related potential research.,10.1016/j.neuroimage.2020.117465,PMC7909723,2021,
+2,0,3,epmc,Learning from label proportions in brain-computer interfaces: Online unsupervised learning with guarantees.,10.1371/journal.pone.0175856,PMC5391120,2017,
+3,0,4,epmc,The representational dynamics of visual objects in rapid serial visual processing streams.,10.1016/j.neuroimage.2018.12.046,,2019,
+4,1,1,epmc,Introducing block-Toeplitz covariance matrices to remaster linear discriminant analysis for event-related potential brain-computer interfaces.,10.1088/1741-2552/ac9c98,,2022,
+5,1,2,epmc,Improving zero-training brain-computer interfaces by mixing model estimators.,10.1088/1741-2552/aa6639,,2017,
+6,2,1,epmc,An ERP dataset for multi-information identity authentication.,10.1016/j.dib.2026.113148,PMC13505431,2026,
+7,2,2,epmc,Participant identity and evaluation leakage in EEG-based emotion recognition.,10.3389/fninf.2026.1953177,,2026,
+8,2,3,epmc,BAGCNN: A lightweight end-to-end graph neural network for EEG emotion recognition with insights into trial-to-trial variability.,10.1371/journal.pone.0363209,PMC13850987,2026,
+9,2,4,epmc,Post-stimulus encoding of decision confidence in EEG: toward a brain-computer interface for decision making.,10.1088/1741-2552/acec14,,2023,
+10,2,5,epmc,MAGCANet: A multiscale adaptive graph-convolutional attention network for MI-EEG decoding.,10.1088/2057-1976/ae4c94,,2026,
+11,2,6,epmc,Exploring sex-related Biases in Deep Learning Models for Motor Imagery Brain-Computer Interfaces,10.64898/2026.03.05.709808,,2026,
+12,2,7,epmc,Supraorbital Near-Infrared Stimulation and Portable EEG: An Exploratory Fixed-Order Study of Spectral Markers and Signal Quality.,10.1002/jbio.70408,PMC13784810,2026,
+13,2,8,epmc,Post-Stimulus Encoding of Decision Confidence in EEG: Toward a Brain-Computer Interface for Decision Making,10.1101/2022.11.01.514790,,2022,
+14,2,9,epmc,EEG-Guided Sevoflurane Anesthesia and Emergence Delirium in Children: A Randomized Controlled Trial.,10.1002/pan.70279,,2026,
+15,2,10,epmc,High-accuracy EEG-based driver fatigue detection using feature-coupled tensor decomposition for multimodal brain connectivity analysis.,10.1007/s11571-026-10531-2,,2026,
+16,2,11,epmc,Longitudinal electroencephalographic outcomes of brivaracetam versus levetiracetam or valproate in children with self-limited epilepsy with centrotemporal spikes: A target trial emulation.,10.1016/j.pnpbp.2026.112062,,2026,
+17,2,12,epmc,Sensory Noise Traits Predict Illusion Susceptibility and Multisensory Mismatch Negativity,10.21203/rs.3.rs-10121253/v1,,2026,
+18,2,13,epmc,A Personalized Multimodal BCI-Soft Robotics System for Rehabilitating Upper Limb Function in Chronic Stroke Patients.,10.3390/biomimetics10020094,PMC11852476,2025,
+19,2,14,epmc,Reliable but Wrong? Automated Detection of Heart Rate Artifacts as a Source of Bias in Pediatric EEG Data,10.21203/rs.3.rs-9419796/v1,,2026,
+20,2,15,epmc,Altered Temporal dynamics of resting-state EEG microstates as a neural signature of impaired consciousness: a high-density EEG analysis in chronic disorders of consciousness.,10.1080/02699052.2026.2707614,,2026,
+21,2,16,epmc,Brain signatures of predictive and reactive strategies in a simple delayed reaction time task: an EEG study.,10.1016/j.neuroimage.2025.121335,,2025,
+22,2,17,epmc,A Domain-Aware AI Agent for Automated Design and Validation of EEG Analysis Pipelines.,10.1109/embc60369.2026.11836823,,2026,
+23,2,18,epmc,Distinctive neurophysiological correlates of sound onset and offset perception in humans.,10.1113/jp289375,PMC13725236,2026,
+24,2,19,epmc,Psychomotor Rehabilitation for Pediatric Delirium: A Study Protocol for a Randomized Controlled Trial Investigating Efficacy and Brain Electrophysiological Mechanisms.,10.2147/ndt.s595008,PMC13178487,2026,
+25,2,20,epmc,"REcovery from DEXmedetomidine-Induced Unresponsiveness (REDEX): A Study Protocol for a Single Center, Parallel Arm, Non-Randomized, Controlled Pilot Trial in Healthy Volunteers.",10.2147/nss.s523111,PMC12170449,2025,
+26,2,21,epmc,"Unmasking deceptive decisions in a two-player competitive game: Integrating ERPs, spectral-perturbation signatures, and interpretable neural-network decoding.",10.1016/j.biopsycho.2026.109233,,2026,
+27,2,22,epmc,Temporal variation in the acoustic dynamic range is a confounding factor in EEG-based tracking of absolute auditory attention to speech.,10.1109/embc58623.2025.11254180,,2025,
+28,2,23,epmc,Towards an Eye-Brain-Computer Interface: Combining Gaze with the Stimulus-Preceding Negativity for Target Selections in XR,10.1101/2024.03.13.584609,,2024,
+29,2,24,epmc,Abnormal phase-amplitude coupling in patients with first-episode schizophrenia during the auditory steady-state response and resting states,,,2025,
+30,2,25,epmc,Distinctive neurophysiological correlates of sound onset and offset perception in humans,10.1101/2025.07.23.666338,,2025,
+31,2,26,epmc,Task exposure and stimulation duration modulate HD-tDCS effects on working memory in older adults.,10.3389/fnagi.2026.1891406,PMC13793215,2026,
+32,2,27,epmc,"A brain-computer interface for the continuous, real-time monitoring of working memory load in real-world environments.",10.1007/s11571-020-09573-x,PMC7203264,2020,
+33,2,28,epmc,Temporal variation in the acoustic dynamic range is a confounding factor in EEG-based tracking of absolute auditory attention to speech,10.1101/2025.03.04.641391,,2025,
+34,2,29,epmc,Abnormal phase-amplitude coupling in patients with first-episode schizophrenia during the auditory steady-state response and resting states.,10.1007/s11517-025-03387-x,,2025,
+35,2,30,epmc,Prestimulus Alpha Power Enhancement via Transcranial Alternating Current Stimulation Does Not Influence Visual Contrast Detection.,10.1162/jocn.a.2432,,2026,
+36,2,31,epmc,Linking brain abnormalities to clinical manifestations in nodding syndrome: a scoping review and critical evidence map.,10.1016/j.seizure.2026.12.003,,2026,
+37,2,32,epmc,Investigation of sensory attenuation in the somatosensory domain using EEG in a novel virtual reality paradigm,10.21203/rs.3.rs-5281922/v1,,2024,
+38,2,33,epmc,Investigation of sensory attenuation in the somatosensory domain using EEG in a novel virtual reality paradigm.,10.1038/s41598-025-87244-9,PMC11754869,2025,
+39,2,34,epmc,Validating genuine changes in heartbeat-evoked potentials using pseudotrials and surrogate procedures.,10.1162/imag.a.30,PMC12319741,2025,
+40,2,35,epmc,Randomized controlled trial of neurofeedback mindfulness meditation as a practice for migraine management.,10.1016/j.jocn.2025.111685,,2025,
+41,2,36,epmc,Ramped V1 transcranial ultrasonic stimulation modulates but does not evoke visual evoked potentials,10.1101/2023.01.24.525317,,2023,
+42,2,37,epmc,Enhancing Hand Sensorimotor Function in Individuals with Cervical Spinal Cord Injury: A Novel Tactile Discrimination Feedback Approach Using a Multiple-Baseline Design.,10.3390/brainsci15040352,PMC12026407,2025,
+43,2,38,epmc,EEG-Guided Adaptive Learning: A New Neuroeducational Approach to the Facilitation of Cognitive Control in ADHD Children.,10.1111/cch.70113,,2025,
+44,2,39,epmc,Targeting motor cortex high-excitability states defined by functional connectivity with real-time EEG-TMS.,10.1016/j.neuroimage.2023.120427,PMC10714128,2023,
+45,2,40,epmc,Realness of face images can be decoded from non-linear modulation of EEG responses.,10.1038/s41598-024-56130-1,,2024,
+46,2,41,epmc,Registered Report: Neural correlates of thematic role assignment for passives in Standard Indonesian.,10.1371/journal.pone.0322341,PMC12074587,2025,
+47,2,42,epmc,"Muscle Fatigue in Dynamic Movement: Limitations and Challenges, Experimental Design, and New Research Horizons.",10.3390/bioengineering13020248,PMC12938622,2026,
+48,2,43,epmc,What are wereallydecoding? Unveiling biases in EEG-based decoding of the spatial focus of auditory attention.,10.1088/1741-2552/ad2214,,2024,
+49,2,44,epmc,Superficial Fluctuations in Functional Near-Infrared Spectroscopy during Concurrent Transcranial Magnetic Stimulation.,10.1109/embc58623.2025.11254951,,2025,
+50,2,45,epmc,Correlated P300b and phasic pupil-dilation responses to motivationally significant stimuli.,10.1111/psyp.14550,,2024,
+51,2,46,epmc,A systematic review of cross-patient approaches for EEG epileptic seizure prediction.,10.1088/1741-2552/ad9682,,2024,
+52,2,47,epmc,Validating genuine changes in Heartbeat Evoked Potentials using Pseudotrials and Surrogate Procedures,10.1101/2024.08.24.609348,,2024,
+53,2,48,epmc,Real or fake? Decoding realness levels of stylized face images with EEG,10.21203/rs.3.rs-3226722/v1,,2023,
+54,2,49,epmc,Stimulus expectations do not modulate visual event-related potentials in probabilistic cueing designs,10.1101/2023.04.05.535778,,2023,
+55,2,50,epmc,What are we really decoding? Unveiling biases in EEG-based decoding of the spatial focus of auditory attention,10.1101/2023.07.13.548824,,2023,
+56,2,51,epmc,Stimulus expectations do not modulate visual event-related potentials in probabilistic cueing designs.,10.1016/j.neuroimage.2023.120347,,2023,
+57,2,52,epmc,Risk of data leakage in estimating the diagnostic performance of a deep-learning-based computer-aided system for psychiatric disorders.,10.1038/s41598-023-43542-8,PMC10547830,2023,
+58,2,53,epmc,The Scanner as the Stimulus: Deficient Gamma-BOLD Coupling in Schizophrenia at Rest.,10.1093/schbul/sbad014,PMC10483456,2023,
+59,2,54,epmc,A new behavioural intervention to enhance memory in older people-evening autobiographical recall.,10.1016/j.neuropsychologia.2025.109191,,2025,
+60,2,55,epmc,Decoding sensorimotor information from somatosensory cortex by flexible epicorticalμECoG arrays in unrestrained behaving rats.,10.1088/1741-2552/ad9405,,2024,
+61,2,56,epmc,Optimising Electrode Montages in Conventional Transcranial Direct Current Stimulation and High-Definition Transcranial Direct Current Stimulation of the Cerebellum for Pain Modulation.,10.3390/brainsci15040344,PMC12025885,2025,
+62,2,57,epmc,"A multimodal neuroimaging study of cerebrovascular regulation: protocols and insights of combining electroencephalography, functional near-infrared spectroscopy, transcranial Doppler ultrasound, and physiological parameters.",10.1088/1741-2552/ada4de,,2025,
+63,2,58,epmc,Impaired Proactive Cognitive Control in Parkinson’s disease,10.1101/2023.04.14.23288567,,2023,
+64,2,59,epmc,Investigation of Spatiotemporal Profiles of Single-Pulse TMS-Evoked Potentials with Active Stimulation Compared with a Novel Sham Condition.,10.3390/bios12100814,PMC9599895,2022,
+65,2,60,epmc,Physiological influences on neurovascular coupling: A systematic review of multimodal imaging approaches and recommendations for future study designs.,10.1113/ep092060,PMC11689421,2025,
+66,2,61,epmc,Stimulus-Induced Changes in 1/f-like Background Activity in EEG.,10.1523/jneurosci.0414-22.2022,PMC9480870,2022,
+67,2,62,epmc,Effects of acute psychosocial stress on source level EEG power and functional connectivity measures.,10.1038/s41598-023-35808-y,PMC10232584,2023,
+68,2,63,epmc,The Association of Ancillary Diagnostic Tests With Outcome in Dementia.,10.1016/j.jamda.2024.105040,,2024,
+69,2,64,epmc,High-pass filtering artifacts in multivariate classification of neural time series data.,10.1016/j.jneumeth.2021.109080,,2021,
+70,2,65,epmc,Reduced auditory perception and brain response with quiet TMS coil.,10.1016/j.brs.2024.10.003,PMC11670816,2024,
+71,2,66,epmc,Cortical Dynamics during Contour Integration,10.1101/2024.05.13.594033,,2024,
+72,2,67,epmc,In Search Of The “Social” In Psychosocial Stress: An EEG Source Imaging Study,10.21203/rs.3.rs-2458853/v1,,2023,
+73,2,68,epmc,Exclusive color-coded duplex sonography of extracranial vessels reliably confirms brain death: A prospective study.,10.3389/fneur.2022.992511,PMC9539749,2022,
+74,2,69,epmc,Seizure Duration and Electroconvulsive Therapy in Major Depressive Disorder.,10.1001/jamanetworkopen.2024.22738,PMC11273235,2024,
+75,2,70,epmc,Stimulus-induced changes in 1/ f -like background activity in EEG,10.1101/2021.12.17.473188,,2021,
+76,2,71,epmc,EEG-based detection of mental workload level and stress: the effect of variation in each state on classification of the other.,10.1088/1741-2552/abbc27,,2020,
+77,2,72,epmc,Painful Cutaneous Laser Stimulation for Temporal Summation of Pain Assessment.,10.1016/j.jpain.2023.07.012,,2023,
+78,2,73,epmc,Reduced Auditory Perception and Brain Response with Quiet TMS Coil,10.1101/2024.06.24.600400,,2024,
+79,2,74,epmc,Novel Cyclic Homogeneous Oscillation Detection Method for High Accuracy and Specific Characterization of Neural Dynamics,10.1101/2023.10.04.560843,,2023,
+80,2,75,epmc,Temporal and frontal lobe contributions to neural synchronization dysfunction and auditory attention in Fragile X Syndrome,10.1101/2022.05.10.22274929,,2022,
+81,2,76,epmc,The time course of semantic ambiguity in visual word recognition: behavioral and ERP evidence for the lexical-semantic effect.,10.3389/fpsyg.2024.1378125,PMC11263298,2024,
+82,2,77,epmc,Musical rhythm effects on visual attention are non-rhythmical: evidence against metrical entrainment.,10.1093/scan/nsaa077,PMC7812633,2021,
+83,2,78,epmc,Prediction of cortical theta oscillations in humans for phase-locked visual stimulation.,10.1016/j.jneumeth.2021.109288,,2021,
+84,2,79,epmc,Investigating the Origin of TMS-evoked Brain Potentials Using Topographic Analysis.,10.1007/s10548-022-00917-w,,2022,
+85,2,80,epmc,High-pass filtering artifacts in multivariate classification of neural time series data,10.1101/530220,,2019,
+86,2,81,epmc,Sex differences in cognitive processing: An integrative review of electrophysiological findings.,10.1016/j.biopsycho.2022.108370,,2022,
+87,2,82,epmc,Multivariate Kalman filter regression of confounding physiological signals for real-time classification of fNIRS data.,10.1117/1.nph.9.2.025003,PMC9174890,2022,
+88,2,83,epmc,Investigating the origin of TMS-evoked brain potentials using topographic analysis,10.21203/rs.3.rs-1734864/v1,,2022,
+89,2,84,epmc,Processed EEG from depth of anaesthesia monitors and seizures: A scoping review.,10.1016/j.seizure.2021.06.011,,2021,
+90,2,85,epmc,"Estimating the likelihood of epilepsy from clinically non-contributory EEG using computational analysis: A retrospective, multi-site case-control study",10.1101/2023.03.08.23286937,,2023,
+91,2,86,epmc,Spectral Power Analysis of Sleep Electroencephalography in Subjects with Different Severities of Obstructive Sleep Apnea and Healthy Controls.,10.2147/nss.s295742,PMC8021266,2021,
+92,2,87,epmc,Absence of Longer Reorientation Times in Patients Undergoing Electroconvulsive Therapy and Concomitant Treatment with Lithium.,10.9758/cpn.2021.19.4.695,PMC8553532,2021,
+93,2,88,epmc,High Amplitude EEG Motor Potential during Repetitive Foot Movement: Possible Use and Challenges for Futuristic BCIs That Restore Mobility after Spinal Cord Injury.,10.3389/fnins.2017.00362,PMC5481367,2017,
+94,2,89,epmc,Neural dynamics of illusory tactile pulling sensations,10.1101/2021.10.12.464029,,2021,
+95,2,90,epmc,Disentangling EEG responses to TMS due to cortical and peripheral activations.,10.1016/j.brs.2020.10.011,,2021,
+96,2,91,epmc,What Can Neural Activity Tell Us About Cognitive Resources in Aging?,10.3389/fpsyg.2021.753423,PMC8558238,2021,
+97,2,92,epmc,Effects of perinatal dioxin exposure on neonatal electroencephalography (EEG) activity of the quiet sleep stage in the most contaminated area from Agent Orange in Vietnam.,10.1016/j.ijheh.2020.113661,,2021,
+98,2,93,epmc,The effect of acute morphine on sleep in male patients suffering from sleep apnea: Is there a genetic effect? An RCT Study.,10.1111/jsr.13249,,2021,
+99,2,94,epmc,Investigating the Optimal Baseline Positioning to Maximize Cognitive Experimental Outcome.,10.1109/embc.2019.8857489,,2019,
+100,2,95,epmc,Cortical Response to Fat Taste.,10.1093/chemse/bjaa019,,2020,
+101,2,96,epmc,Prognostic Value of EEG in Patients after Cardiac Arrest-An Updated Review.,10.1007/s11910-018-0826-6,,2018,
+102,2,97,epmc,Attention is allocated closely ahead of the target during smooth pursuit eye movements: Evidence from EEG frequency tagging.,10.1016/j.neuropsychologia.2017.06.024,,2017,
+103,2,98,epmc,Using Posterior EEG Theta Band to Assess the Effects of Architectural Designs on Landmark Recognition in an Urban Setting.,10.3389/fnhum.2020.584385,PMC7759667,2020,
+104,2,99,epmc,Electroconvulsive therapy for super refractory status epilepticus in pregnancy: case report and review of literature.,10.1080/00207454.2022.2050371,,2023,
+105,2,100,epmc,Myths and Methodologies: How loud is the story told by the transcranial magnetic stimulation-evoked silent period?,10.1113/ep087557,,2019,
+106,3,1,epmc,The Neural Representation of a Repeated Standard Stimulus in Dyslexia.,10.3389/fnhum.2022.823627,PMC9133793,2022,
+107,3,2,epmc,Offline EEG hyper-scanning using anonymous walk embeddings in tacit coordination games.,10.1371/journal.pone.0288822,PMC10358924,2023,
+108,3,3,epmc,Decoding imagined speech reveals speech planning and production mechanisms,10.1101/2022.05.30.494046,,2022,
+109,3,4,epmc,A novel visual brain-computer interfaces paradigm based on evoked related potentials evoked by weak and small number of stimuli.,10.3389/fnins.2023.1178283,PMC10278229,2023,
+110,3,5,epmc,Analysis of modulations of mental fatigue on intra-individual variability from single-trial event related potentials.,10.1016/j.jneumeth.2024.110110,,2024,
+111,3,6,epmc,Dissecting the Neural Focus of Attention Reveals Distinct Processes for Spatial Attention and Object-Based Storage in Visual Working Memory.,10.1177/0956797619830384,PMC6472178,2019,
+112,3,7,epmc,Dissecting the neural focus of attention reveals distinct processes for spatial attention and object-based storage in visual working memory,10.1101/347518,,2018,
+113,3,8,epmc,Temporal Integration Windows in Neural Processing and Perception Aligned to Saccadic Eye Movements.,10.1016/j.cub.2016.04.070,PMC4942674,2016,
+114,3,9,epmc,Are you surprised to hear this? Longitudinal spectral speech exposure in older compared to middle-aged normal hearing adults.,10.1111/ejn.13772,,2018,
+115,3,10,epmc,Dishabituation of laser-evoked EEG responses: dissecting the effect of certain and uncertain changes in stimulus spatial location.,10.1007/s00221-012-3019-6,,2012,
+116,3,11,epmc,[Cortical Functional Connectivity during Cued vs. Implicit Modality-Specific Anticipatory Attention: EEG-Source Alpha Coherence Analysis].,,,2015,
+117,3,12,epmc,Competing streams at the cocktail party: exploring the mechanisms of attention and temporal integration.,10.1523/jneurosci.0827-10.2010,PMC2942024,2010,
+118,4,1,epmc,Quantification and Detection of Movement-Related Cortical Potentials Associated with Pelvic Floor Movements.,10.3390/s26237408,PMC13861654,2026,
+119,4,2,epmc,Cross-Device P300 EEG Authentication Using a Domain-Adversarial Siamese Network.,10.1109/embc60369.2026.11836899,,2026,
+120,4,3,epmc,Activation Pattern of Attentional Templates Affects Dual-target Search.,10.1162/jocn_a_02342,,2025,
+121,4,4,epmc,Visual-Spatial Abilities Are NOT Related to the Speed of Mental Rotation,10.31234/osf.io/gkzxf,,2023,
+122,4,6,epmc,Unraveling Spatial-Spectral Dynamics of Speech Categorization Speed Using Convolutional Neural Networks.,10.3390/brainsci13010075,PMC9856675,2022,
+123,4,7,epmc,Unraveling Spatial-Spectral Dynamics of Speech Categorization Speed using Convolutional Neural Network,10.1101/2022.11.21.517434,,2022,
+124,4,8,epmc,cVEP Training Data Validation-Towards Optimal Training Set Composition from Multi-Day Data.,10.3390/brainsci12020234,PMC8870265,2022,
+125,4,9,epmc,Neurophysiological correlates of templates-for-rejection and modulatory effects of emotion,,,2020,
+126,4,10,epmc,Transferring Shared Responses Across Electrode Montages for Facilitating Calibration in High-Speed Brain Spellers.,10.1109/embc.2018.8512269,,2018,
+127,4,11,epmc,Memantine Improves Attentional Processes in Fragile X-Associated Tremor/Ataxia Syndrome: Electrophysiological Evidence from a Randomized Controlled Trial.,10.1038/srep21719,PMC4761982,2016,
+128,4,12,epmc,State-dependent visual processing.,10.3389/fpsyg.2011.00370,PMC3241342,2011,
+129,4,13,epmc,Cognitive architectures as a tool for investigating the role of oscillatory power and coherence in cognition.,10.1016/j.neuroimage.2013.09.076,,2014,
+130,4,14,epmc,My partner is also on my mind: social context modulates the N1 response.,10.1007/s00221-014-4092-9,,2015,
+131,4,15,epmc,Utility-based early modulation of processing distracting stimulus information.,10.1523/jneurosci.0754-14.2014,PMC6608496,2014,
+132,4,16,epmc,Disentangling neural processing of masked and masking stimulus by means of event-related contralateral - ipsilateral differences of EEG potentials.,10.2478/v10053-008-0025-0,PMC2864968,2008,
+133,4,17,epmc,Reduced attention-related negative potentials in schizophrenic children.,10.1016/0013-4694(91)90125-n,,1991,
+134,5,1,crossref,Invariance groups of finite functions and orbit equivalence of permutation groups,10.1515/math-2015-0010,,2014,
+135,5,2,crossref,SIRACLE: Scale-Invariant Reference-Assisted Conditional Likelihood E-Processes for Anytime-Valid Spectrum Sensing,10.1016/j.phycom.2026.103539,,2026,
+136,5,3,crossref,Permutation invariance in quantum processes,10.14264/4ab01e5,,None,
+137,5,4,crossref,Anytime-Valid Monitoring Of Ultimate Loss Ratios From Developing Lower Bounds,10.2139/ssrn.7783759,,2026,
+138,5,5,crossref,"E-statistics, group invariance and anytime-valid testing",10.1214/24-aos2394,,2024,
+139,5,6,crossref,2. Conditional Probability and Conditional Expectation,10.1137/1.9781611971125.ch2,,1999,
+140,5,7,crossref,"Selection-Valid and Anytime-Valid Evidence after Adaptive Model Search: Holdout Stratification, Cross-Fitting, E-Value Aggregation, and Sequential E-Processes",10.2139/ssrn.7537470,,2026,
+141,5,8,crossref,On Sharp Permutation Groups whose Point Stabilizers are Certain Frobenius Groups,10.12794/metadc2137593,,None,
+142,5,9,crossref,Regularized e-processes: Anytime valid inference with knowledge-based efficiency gains,10.3150/25-bej1939,,2026,
+143,5,10,crossref,Metric Invariance in Exploratory Graph Analysis via Permutation Testing,10.31234/osf.io/j4rx9,,2022,
+144,5,11,crossref,Misadventures In Conditional Expectation: The Two-Envelope Problem,10.1023/a:1005488325727,,1999,
+145,5,12,crossref,CONDITIONAL EXPECTATION,10.1002/9781118344972.ch6,,2012,
+146,5,13,crossref,Reconciling Empirical Bayes with Sequential Testing: Predictability and Anytime-Valid Bayes Factors,10.1214/26-ba1621,,2026,
+147,5,14,crossref,Conditional Expectation,10.1002/9781118562024.ch3,,2012,
+148,5,15,crossref,Conditional expectation,10.1017/cbo9780511614583.004,,2005,
+149,5,16,crossref,"Table 2: Testing for measurement invariance across samples, gender and age groups.",10.7717/peerj.11263/table-2,,None,
+150,5,17,crossref,"Orbit closed permutation groups, relation groups, and simple groups",10.1007/s10801-022-01214-2,,2023,
+151,5,18,crossref,Abelian sharp permutation groups,10.1016/j.jalgebra.2004.06.031,,2005,
+152,5,19,crossref,Chapter 4. Morava’s orbit picture and Morava stabilizer groups,10.1515/9781400882489-006,,1993,
+153,5,20,crossref,Orbit coherence in permutation groups,10.1515/jgt-2013-0029,,2014,
+154,5,21,crossref,Primitive sharp permutation groups with large solvable subgroups,10.1515/jgt.2007.023,,2007,
+155,5,22,crossref,Conditional Probability and Expectation,10.1007/978-1-4757-2024-2_5,,1988,
+156,5,23,crossref,Conditional Probability and Expectation,10.1007/978-1-4419-1090-5_6,,2009,
+157,5,24,crossref,Triply-transitive permutation groups whose two-point stabilizer is local,10.1016/0021-8693(74)90104-5,,1974,
+158,5,25,crossref,Measurement Invariance Testing with Alignment Method: Many Groups Comparison,10.21449/ijate.714218,,2020,
+159,5,26,crossref,Multiple testing with anytime-valid Monte Carlo p-values,10.1214/26-ejs2514,,2026,
+160,5,27,crossref,Anytime-Valid Tests of Conditional Independence Under Model-X,10.1080/01621459.2023.2205607,,2023,
+161,5,28,crossref,Schur-Weyl Duality and Representations of Permutation Groups,10.1007/978-1-4612-0029-1_8,,2003,
+162,5,29,crossref,Testing measurement invariance in a conditional likelihood framework by considering multiple covariates simultaneously,10.21203/rs.3.rs-3821799/v1,,2024,
+163,5,30,crossref,Conditional Expectation and Change of Measure,10.1002/9781118268070.ch5,,2011,
+164,6,1,crossref,Testing Exchangeability With Martingale for Change-Point Detection,10.4018/ijaci.2021040101,,2021,
+165,6,2,crossref,Measuring evidence against exchangeability and group invariance with E-values,10.1214/26-aos2627,,2026,
+166,6,3,crossref,Tests of exchangeability for high-dimensional data,10.1007/s11749-026-01047-2,,2026,
+167,6,4,crossref,Value in Exchange Really Related to Labor,10.5040/9781683935452.ch-34,,2022,
+168,6,5,crossref,A Martingale Framework for Detecting Changes in Data Streams by Testing Exchangeability,10.1109/tpami.2010.48,,2010,
+169,6,7,crossref,A Non‐parametric Test of Exchangeability for Extreme‐Value and Left‐Tail Decreasing Bivariate Copulas,10.1111/j.1467-9469.2011.00772.x,,2012,
+170,6,8,crossref,q-exchangeability via quasi-invariance,10.1214/10-aop536,,2010,
+171,6,9,crossref,"Bivariate copulas, norms and non-exchangeability",10.1515/demo-2015-0014,,2015,
+172,6,10,crossref,Betting on Bets: Anytime-Valid Tests for Stochastic Dominance,10.2139/ssrn.7299241,,2026,
+173,6,11,crossref,Maintaining the exchangeability assumption for a two-group permutation test in the non-randomized setting,10.1080/02664763.2012.661707,,2012,
+174,6,12,crossref,When invariance implies exchangeability (and applications to invariant Keisler measures),10.5802/ahl.288,,2026,
+175,6,13,crossref,Testing Exchangeability,10.1007/978-3-031-06649-8_8,,2022,
+176,6,14,crossref,Exchangeability and Kernel Invariance in Trained MLPs,10.24963/ijcai.2019/498,,2019,
+177,6,15,crossref,Exchangeability and Invariance: Classical Aspects of Quantum Correlation,10.1007/978-94-011-0029-8_14,,1995,
+178,6,16,crossref,Local exchangeability,10.3150/22-bej1533,,2023,
+179,6,17,crossref,Profiling and testing within domains to facilitate document exchangeability,10.1145/1294921.1294927,,2007,
+180,6,18,crossref,Exchangeability and irreducible rotational invariance,10.1090/proc/17058,,2024,
+181,6,19,crossref,Nonparametric estimation of survival functions by means of partial exchangeability structures,10.1007/bf02565105,,1998,
+182,6,20,crossref,"The Invariance Signature of Public Quantum Measurement Archives: Factorizing Exchangeability Failure, Calibration Sensitivity, Overdispersion, and Job-Index Channel Structure in Leggett-Garg/Time-Order Data",10.2139/ssrn.6865159,,2026,
+183,6,21,crossref,"The Invariance Signature of Public Quantum Measurement Archives Factorizing exchangeability failure, calibration sensitivity, overdispersion, and job-index channel structure in Leggett-Garg/time-order data",10.21203/rs.3.rs-9890957/v1,,2026,
+184,6,22,crossref,Exchangeability test on phase-change disks and testers,10.1364/cleo_europe.1994.cthi88,,1994,
+185,6,23,crossref,Exchangeability test on phase-change disks and testers,10.1109/cleoe.1994.636632,,None,
+186,6,24,crossref,The Exchangeability Assumption in Network Meta-Analysis: Its Meaning and Evaluation,10.1016/j.jval.2026.04.013,,2026,
+187,6,25,crossref,Testing exchangeability of multivariate distributions,10.1080/02664763.2022.2102158,,2022,
+188,6,26,crossref,VOUCH: Anytime-Valid Certificates for Machine Unlearning via Paired-Canary Hypothesis-Betting,10.1007/s10994-026-07196-7,,2026,
+189,6,27,crossref,Non-exchangeability of negatively dependent random variables,10.1007/s00184-008-0207-2,,2008,
+190,6,28,crossref,Non-exchangeability of 28Mg with chlorophyll a,10.1016/0006-3002(62)90391-8,,1962,
+191,6,29,crossref,Testing exchangeability in the batch mode with e-values and Markov alternatives,10.1007/s10994-024-06720-x,,2025,
+192,6,30,crossref,Testing exchangeability for transfer decision,10.1016/j.patrec.2016.12.021,,2017,
+193,7,1,crossref,Exploring Exchangeability Within Permutation Inference: Implications for Statistics and Data Science Educators,10.1080/29932955.2026.2751338,,2026,
+194,7,2,crossref,IBDInfer: Design-Based Causal Inference Method for Incomplete Block Designs,10.32614/cran.package.ibdinfer,,2025,
+195,7,3,crossref,A repeated measures design with repeated randomization,10.1016/0378-3758(94)90200-3,,1994,
+196,7,4,crossref,Linear Models for Repeated Measures and Bayesian Inference,10.1201/b18815-7,,2015,
+197,7,5,crossref,Congruences and Blocks,10.1017/cbo9780511721243.006,,1982,
+198,7,6,crossref,eLife Assessment: A causal role of the NMDA receptor in recurrent processing during perceptual inference: NMDA receptor antagonist memantine selectively improves EEG decoding of the Kanizsa illusion,10.7554/elife.100530.2.sa4,,2025,
+199,7,7,crossref,Reviewer #1 (Public review): A causal role of the NMDA receptor in recurrent processing during perceptual inference: NMDA receptor antagonist memantine selectively improves EEG decoding of the Kanizsa illusion,10.7554/elife.100530.2.sa3,,2025,
+200,7,8,crossref,Reviewer #3 (Public review): A causal role of the NMDA receptor in recurrent processing during perceptual inference: NMDA receptor antagonist memantine selectively improves EEG decoding of the Kanizsa illusion,10.7554/elife.100530.2.sa1,,2025,
+201,7,9,crossref,Reviewer #2 (Public review): A causal role of the NMDA receptor in recurrent processing during perceptual inference: NMDA receptor antagonist memantine selectively improves EEG decoding of the Kanizsa illusion,10.7554/elife.100530.2.sa2,,2025,
+202,7,10,crossref,Characteristics for distinguishing among balanced incomplete block designs with repeated blocks,10.1016/0378-3758(86)90129-1,,1986,
+203,7,11,crossref,A Reproducible and Auditable Pipeline for Single-Trial EEG Decoding Using Riemannian Tangent-Space Regression and Multi-Seed Permutation Validation,10.2139/ssrn.7615074,,2026,
+204,7,12,crossref,Causal Inference Measures,10.1037/t50918-000,,2016,
+205,7,13,crossref,Randomized blocks and simple repeated measures: unreplicated two factor designs,10.1017/cbo9780511806384.011,,2002,
+206,7,14,crossref,Multiple comparisons with a control in repeated measures incomplete block designs using R-estimators,10.1016/s0378-3758(97)00191-2,,1998,
+207,7,15,crossref,A PERMUTATION TEST FOR A REPEATED MEASURES DESIGN,10.4148/2475-7772.1386,,1993,
+208,7,16,crossref,Design-based causal inference for incomplete block designs,10.1093/biomet/asag013,,2026,
+209,7,17,crossref,Neymanian Repeated Sampling Inference in Completely Randomized Experiments,10.1201/9781003484080-4,,2024,
+210,7,18,crossref,Exact permutation inference for two sample repeated measures data,10.1080/03610929608831834,,1996,
+211,7,19,crossref,Repeated Measures Design,10.1007/springerreference_32915,,None,
+212,7,20,crossref,"Exchangeability, Dependence, and Cause: de Finetti, Kolmogorov, and the Italian and Russian Schools at the Foundations of Causal Inference",10.2139/ssrn.7031298,,2026,
+213,7,21,crossref,Supplemental Material for Analyzing Repeated Measures Data on Individuals Nested Within Groups: Accounting for Dynamic Group Effects,10.1037/a0030639.supp,,2012,
+214,7,22,crossref,Repeated-Measures and Randomized Block Designs,10.1201/9781420011814-12,,2007,
+215,7,23,crossref,Randomization in a complete block design with few blocks,10.1016/0378-3758(82)90054-4,,1982,
+216,7,24,crossref,Table 8: Within group analysis—repeated measures ANOVA for BBS.,10.7717/peerj.18925/table-8,,None,
+217,7,25,crossref,Text as Causal Mediators: Research Design for Causal Estimates of Differential Treatment of Social Groups via Language Aspects,10.18653/v1/2021.cinlp-1.2,,2021,
+218,7,26,crossref,A causal role of the NMDA receptor in recurrent processing during perceptual inference: NMDA receptor antagonist memantine selectively improves EEG decoding of the Kanizsa illusion,10.7554/elife.100530.2,,2025,
+219,7,27,crossref,Unreplicated Factorial Designs – Randomized Block and Simple Repeated Measures,10.1002/9781444319620.ch13,,2010,
+220,7,28,crossref,Repeated Observations and the Estimation of Causal Effects,10.1017/cbo9780511804564.009,,2007,
+221,7,29,crossref,Causal rest-referenced alignment with bounded updates for cross-subject motor-imagery EEG decoding,10.2139/ssrn.7493370,,2026,
+222,7,30,crossref,The Role of Exchangeability in Causal Inference,10.1214/22-sts879,,2023,
+223,8,1,crossref,Permutation invariance of alternating logistic regression for multivariate binary data,10.1093/biomet/91.3.758,,2004,
+224,8,2,crossref,A Python package for performing penalized maximum likelihood estimation of conditional logit models using Kernel Logistic Regression,10.36443/10259/6862,,2021,
+225,8,3,crossref,Conditional Logistic Regression Models for Related Samples,10.4135/9781483348964.n12,,2010,
+226,8,4,crossref,CLRtools: Diagnostic Tools for Logistic and Conditional Logistic Regression,10.32614/cran.package.clrtools,,2026,
+227,8,5,crossref,Supplemental Information 3: Firth’s penalized likelihood logistic regression for low BMD,10.7717/peerj.21878/supp-3,,None,
+228,8,6,crossref,Finite-sample theory for maximum-likelihood estimation in logistic regression,10.70675/98a96289z114cz4a9fz9aeaz2ebba3bf3236,,None,
+229,8,7,crossref,bclogit: Conditional Logistic Regression,10.32614/cran.package.bclogit,,2026,
+230,8,8,crossref,Maximum Likelihood Estimation of Logistic Sinusoidal Regression Models,10.12794/metadc407796,,None,
+231,8,9,crossref,A MICROCOMPUTER PROGRAM FOR MULTIPLE LOGISTIC REGRESSION BY UNCONDITIONAL AND CONDITIONAL MAXIMUM LIKELIHOOD METHODS1,10.1093/oxfordjournals.aje.a115148,,1989,
+232,8,10,crossref,Table 3: Risk factors for microvascular complications in binary logistic regression (forward conditional).,10.7717/peerj.13089/table-3,,None,
+233,8,11,crossref,Conditional Rank-Rank Regression,10.2139/ssrn.5081894,,2025,
+234,8,12,crossref,Table 4: Conditional logistic regression analysis of intestinal dysfunction and AF odds (matched pairs).,10.7717/peerj.21466/table-4,,None,
+235,8,13,crossref,penalizedclr: Integrative Penalized Conditional Logistic Regression,10.32614/cran.package.penalizedclr,,2021,
+236,8,14,crossref,Maximum Likelihood Techniques: An Overview,10.1007/0-387-21647-2_4,,None,
+237,8,15,crossref,"Logistic Regression, Conditional",10.1002/0470011815.b2a10030,,2005,
+238,8,17,crossref,The Saddlepoint Correction in Conditional Logistic Likelihood Analysis,10.2307/2336805,,1990,
+239,8,18,crossref,"Logistic Regression, Conditional",10.1002/9781118445112.stat04873,,2014,
+240,8,19,crossref,"Modeling Discrete Choice: Categorical Dependent Variables, Logistic Regression, and Maximum Likelihood Estimation",10.2139/ssrn.2975146,,2017,
+241,8,20,crossref,On the Maximum Likelihood Estimate for Logistic Errors-in-Variables Regression Models.,10.21236/ada133253,,1983,
+242,8,21,crossref,Statistical Inferences Using Maximum Likelihood Techniques,10.1007/0-387-21647-2_5,,None,
+243,8,22,crossref,Rank‐based Logistic Regression,10.1002/9781119625438.ch11,,2022,
+244,8,23,crossref,Maximum Likelihood Techniques: An Overview,10.1007/978-1-4757-4108-7_4,,1994,
+245,8,24,crossref,Table 3: The logistic regression analysis of psychological symptoms for Chinese adolescents after stratification by gender.,10.7717/peerj.14133/table-3,,None,
+246,8,25,crossref,Statistical Inferences Using Maximum Likelihood Techniques,10.1007/978-1-4757-4108-7_5,,1994,
+247,8,26,crossref,Maximum likelihood for logistic regression model with incomplete and hybrid-type covariates_supp1-3583226.pdf,10.1109/lsp.2025.3583226/mm1,,None,
+248,8,27,crossref,A Preliminary Investigation of Maximum Likelihood Logistic Regression versus Exact Logistic Regression,10.1198/00031300283,,2002,
+249,8,28,crossref,RRMLRfMC: Reduced-Rank Multinomial Logistic Regression for Markov Chains,10.32614/cran.package.rrmlrfmc,,2021,
+250,8,29,crossref,"Table 7: Logistic regression model predicting the likelihood of SDistC based on personality traits, UsageOfAppsAvg, Age, and Gender.",10.7717/peerjcs.1261/table-7,,None,
+251,8,30,crossref,A Python package for performing penalized maximum likelihood estimation of conditional logit models using Kernel Logistic Regression,10.1016/j.trpro.2021.11.009,,2021,
+252,9,1,crossref,"Coninvolutory matrices, multi-affine polynomials, and invariant circles",10.1080/03081087.2022.2049185,,2022,
+253,9,2,crossref,Robust Affine Invariant Shape Descriptors,10.32920/ryerson.14649969,,2021,
+254,9,3,crossref,Robust Affine Invariant Shape Descriptors,10.32920/ryerson.14649969.v1,,2021,
+255,9,4,crossref,Apprentissage par renforcement équivariant et invariant par permutation pour les systèmes multi-agentsPermutation equivariant and permutation invariant reinforcement learning for multi-agent systems,10.70675/3bc9621ez4f5cz456ez8734z8561f950297a,,None,
+256,9,5,crossref,On nonnegative invariant subspaces in indefinite scalar product spaces†,10.1080/03081088108817388,,1981,
+257,9,6,crossref,Permutation Orbifolds of Rank Three Fermionic Vertex Superalgebras,10.1007/978-3-030-32906-8_8,,2019,
+258,9,7,crossref,The permutation group of affine-invariant codes,10.1109/isit.1995.550478,,None,
+259,9,8,crossref,Possible numbers of positive entries of imprimitive nonnegative matrices,10.1080/03081080701210237,,2007,
+260,9,9,crossref,The completely positive and doubly nonnegative completion problems,10.1080/03081089808818550,,1998,
+261,9,10,crossref,Robust stability of multilinear affine polynomials,10.1109/cca.2002.1038799,,None,
+262,9,11,crossref,A Multiplicative Property of Invariant Factors,10.1080/03081087408817051,,1974,
+263,9,12,crossref,The multi-terminal vertex separator problem: total dual integrality and polytope composition,10.1007/s10878-025-01349-5,,2025,
+264,9,13,crossref,Invariant subalgebras of affine vertex algebras,10.1016/j.aim.2012.10.015,,2013,
+265,9,14,crossref,On the feedback vertex set polytope of a series–parallel graph,10.1016/j.disopt.2009.01.004,,2009,
+266,9,15,crossref,A Radon–Nikodým theorem for local completely positive invariant multilinear maps,10.1080/03081087.2021.1983511,,2021,
+267,9,16,crossref,A new invariant for cyclic orbit flag codes,10.1080/03081087.2024.2304148,,2024,
+268,9,17,crossref,Partitions of networks that are robust to vertex permutation dynamics,10.1515/spma-2015-0003,,2015,
+269,9,18,crossref,Robust feature matching via support-line voting and affine-invariant ratios,10.1016/j.isprsjprs.2017.08.009,,2017,
+270,9,19,crossref,Robust and Privacy-Preserving Feature Selection: A Permutation-Invariant Representation Learning Approach with Federated Extension,10.22541/au.176463749.98828835/v1,,2025,
+271,9,20,crossref,Bond polytope under vertex- and edge-sums,10.1007/s10878-026-01426-3,,2026,
+272,9,21,crossref,"Generalized Shemesh criterion, common invariant subspaces and irreducible completely positive superoperators",10.1080/03081087.2013.865734,,2014,
+273,9,22,crossref,BAPnP: A Barycentric Affine-Invariant Linear Solver for Robust Perspective-n-Point Initializatio,10.2139/ssrn.6626035,,2026,
+274,9,23,crossref,Affine-Invariant Properties of Functions,10.1007/978-981-16-8622-1_11,,2022,
+275,9,24,crossref,The Multilinear Polytope for Acyclic Hypergraphs,10.1137/16m1095998,,2018,
+276,9,25,crossref,Permutation Groups,10.1201/9781498714907-8,,1997,
+277,9,26,crossref,Object Recognition Using Colour Shape and Affine Invariant Ratios,10.5244/c.10.64,,1996,
+278,9,27,crossref,Nonnegative definite and positive definite solutions to the matrix equationAXA*=B,10.1080/03081088408817616,,1984,
+279,9,28,crossref,Optimal robust positive invariant ellipsoidal set for discrete-time linear system subject to ellipsoidal disturbance set,10.1080/02331934.2025.2533501,,2025,
+280,9,29,crossref,Nonnegative Rank Factorization of a Nonnegative Matrix A with A A ≥0,10.1080/0308108021000023471,,2003,
+281,9,30,crossref,Distance to the convex hull of the unitary orbit with respect to unitary similarity invariant norms,10.1080/03081088908817933,,1989,
+282,10,1,crossref,The neural dynamics underlying prioritisation of task-relevant information,10.1101/2020.06.25.172643,,2020,
+283,10,2,crossref,EEG Decoding of Poor Sustained Attention Beyond Failures of Selective Attention and Task Maintenance,10.21428/8e6ba8ef.8277d896,,2026,
+284,10,3,crossref,The neural dynamics underlying prioritisation of task-relevant information,10.51628/001c.21174,,2021,
+285,10,4,crossref,Intertrial Biasing of Selective Attention Leads to Blink-Like Misses in RSVP Streams,10.1037/e527342012-102,,2007,
+286,10,5,crossref,Task-Specific Neural Mechanisms of Attentional Control: Evidence from Cross-Task Decoding,10.1167/jov.25.9.2331,,2025,
+287,10,6,crossref,Robust Neural Decoding with low-density EEG,10.1101/2025.07.07.663494,,2025,
+288,10,7,crossref,Inter-trial suppression of selective attention in RSVP streams,10.1167/7.9.727,,2007,
+289,10,8,crossref,"GCMCG: A Clustering-Aware Graph Attention and Expert Fusion Network for Multi-Paradigm, Multi-task, and Cross-Subject EEG Decoding",10.2139/ssrn.7583086,,2026,
+290,10,9,crossref,Selective Auditory Attention Decoding with a Two-Node Wireless EEG Sensor Network,10.64898/2026.02.17.706305,,2026,
+291,10,10,crossref,Robust neural decoding with low-density EEG,10.1038/s41598-025-27703-5,,2026,
+292,10,11,crossref,Robust Deep Learning for EEG Decoding : Scaling from Seizure Detection to Multi-Task Cross-Species Foundation Models,10.70675/76a7cc27z358fz4d83z9164z7a99a4acd45f,,None,
+293,10,12,crossref,Human infant EEG recordings for 200 object images presented in rapid visual streams.,10.31234/osf.io/dzrkq_v2,,2025,
+294,10,13,crossref,The representational dynamics of visual objects in rapid serial visual processing streams,10.1101/394148,,2018,
+295,10,14,crossref,An empirically-driven guide on using Bayes Factors for M/EEG decoding,10.1101/2021.06.23.449663,,2021,
+296,10,15,crossref,Human infant EEG recordings for 200 object images presented in rapid visual streams.,10.31234/osf.io/dzrkq,,2024,
+297,10,16,crossref,Visual attention distracter insertion for improved EEG rapid serial visual presentation (RSVP) target stimuli detection,10.1117/12.2262913,,2017,
+298,10,17,crossref,Synergistic Alignment Network for Robust Cross-Subject RSVP-EEG Decoding,10.1109/icassp55912.2026.11465149,,2026,
+299,10,18,crossref,Unconstrained multivariate EEG decoding can help detect lexical-semantic processing in individual children,10.1101/797175,,2019,
+300,10,19,crossref,Decoding of task-relevant and task-irrelevant intracranial EEG representations,10.1016/j.neuroimage.2016.05.008,,2016,
+301,10,20,crossref,Multi-Task Cross-Modal Attention Network for EEG-fNIRS Motor Imagery Decoding,10.1109/spcs71218.2026.11827387,,2026,
+302,10,21,crossref,Auditory Attention Decoding from Ear-EEG Signals: A Dataset with Dynamic Attention Switching and Rigorous Cross-Validation,10.2139/ssrn.5800170,,2025,
+303,10,22,crossref,A Systematic Classification Study for Single-trial EEG-based Target Detection during RSVP Task,10.1109/cait68620.2025.11424713,,2025,
+304,10,23,crossref,Attention Switching vs Attention Sharing in Searching Dual RSVP Streams,10.1068/v96p0304,,1996,
+305,10,24,crossref,An Introduction to Time-Resolved Decoding Analysis for M/EEG,10.7551/mitpress/11442.003.0075,,2020,
+306,10,25,crossref,Subject-independent EEG–EMG fusion with cross-modal attention for motor attempt decoding using a robotic hand exoskeleton,10.1007/s13534-026-00637-1,,2026,
+307,10,26,crossref,Decoding Predictions and Violations of Object Position and Category in Time-resolved EEG,10.1101/2020.04.08.032888,,2020,
+308,10,27,crossref,Selective Strategies in Children's Attention to Task-Relevant Information,10.2307/1127883,,1972,
+309,10,28,crossref,MAD-EEG: an EEG dataset for decoding auditory attention to a target instrument in polyphonic music,10.21437/smm.2019-11,,2019,
+310,10,29,crossref,Explainable Eeg for Auditory Attention Decoding,10.21203/rs.3.rs-8503109/v1,,2026,
+311,10,30,crossref,Low-Density EEG Based Auditory Spatial Attention Decoding through a Cross-Hemisphere Attention Mechanism,10.1109/biocas67066.2025.00157,,2025,
+312,11,1,crossref,Unsupervised learning in a BCI chess application using label proportions and expectation-maximization,10.1080/2326263x.2020.1741072,,2020,
+313,11,3,crossref,Partially supervised P300 speller adaptation for eventual stimulus timing optimization: target confidence is superior to error-related potential score as an uncertain label,10.1088/1741-2560/13/2/026008,,2016,
+314,11,4,crossref,Anfis Learning Using Expectation Maximization Based Gaussian Mixture Model and Multilayer Perceptron Learning,10.2139/ssrn.4363461,,2023,
+315,11,5,crossref,Expectation Maximization for Gaussian Mixture Distributions,10.3840/08003890,,2008,
+316,11,6,crossref,Improved quasi-supervised learning by expectation-maximization,10.1109/siu.2013.6531366,,2013,
+317,11,7,crossref,Expectation-maximization algorithms for learning a finite mixture of univariate survival time distributions from partially specified class values,10.31274/etd-180810-3372,,None,
+318,11,8,crossref,An online semi-supervised P300 speller based on extreme learning machine,10.1016/j.neucom.2016.12.098,,2017,
+319,11,9,crossref,Dynamic Stopping Improves the Speed and Accuracy of a P300 Speller,10.1007/978-3-642-33269-2_83,,2012,
+320,11,10,crossref,Label-Efficient Self-Supervised Speaker Verification With Information Maximization and Contrastive Learning,10.21437/interspeech.2022-802,,2022,
+321,11,11,crossref,Tutorial on the expectation maximization algorithm for mixture distributions,10.31219/osf.io/dnm72,,2022,
+322,11,12,crossref,Active semi-supervised expectation maximization learning for lung cancer detection from Computerized Tomography (CT) images with minimally label training data,10.1117/12.2549655,,2020,
+323,11,13,crossref,Visual stimulus placement comparison for Turkish P300 speller,10.1109/siu.2012.6204593,,2012,
+324,11,14,crossref,SEMI-SUPERVISED LEARNING OF ALTERNATIVELY SPLICED EXONS USING EXPECTATION MAXIMIZATION TYPE APPROACHES,10.5220/0003791802400245,,2012,
+325,11,15,crossref,Expectation Maximization of Gausian Mixture Models in VTK,10.54294/7bon9f,,2010,
+326,11,16,crossref,Transfer Learning for P300 Speller: An Alignment Approach for Cross-Subject P300 Data,10.1109/southeastcon52093.2024.10500162,,2024,
+327,11,17,crossref,ANFIS learning using expectation maximization based Gaussian mixture model and multilayer perceptron learning,10.1016/j.asoc.2023.110958,,2023,
+328,11,18,crossref,Inverse Reinforcement Learning using Expectation Maximization in mixture models,10.1109/icassp.2015.7178666,,2015,
+329,11,19,crossref,Unsupervised learning of Gaussian Mixture Models: Evolutionary Create and Eliminate for Expectation Maximization algorithm,10.1109/cec.2013.6557962,,2013,
+330,11,20,crossref,A Technical Odyssey of Self-Supervised Representation Learning for Devanagari-Script-Based P300 Speller,10.1109/lsp.2025.3597875,,2025,
+331,11,21,crossref,Document Classification Using Expectation Maximization with Semi Supervised Learning,10.5121/ijsc.2011.2404,,2011,
+332,11,22,crossref,Comparison of stimulus types in visual P300 speller of brain-computer interfaces,10.1109/coginf.2010.5599730,,2010,
+333,11,23,crossref,The effects of stimulus timing features on P300 speller performance,10.1016/j.clinph.2012.08.002,,2013,
+334,11,24,crossref,A novel selective stimulus presentation for P300 speller,10.1109/iembs.2011.6091428,,2011,
+335,11,25,crossref,Semi-Supervised Contrastive Outlier Removal for Pseudo Expectation Maximization (Scope),10.2139/ssrn.4146348,,2022,
+336,11,26,crossref,Neural Network based Explicit Mixture Models and Expectation-maximization based Learning,10.1109/ijcnn48605.2020.9207086,,2020,
+337,11,27,crossref,Contrastive Learning with Expectation-Maximization for Weakly Supervised Phrase Grounding,10.18653/v1/2022.emnlp-main.586,,2022,
+338,11,28,crossref,Expectation Maximization,10.1017/9781009218245.007,,2022,
+339,11,29,crossref,Expectation Maximization Algorithm,10.1007/978-0-387-30164-8_888,,2011,
+340,11,30,crossref,Stimulus Presentation and Analysis Methods for Improving Discrimination Accuracy in P300 Speller,10.18494/sam4479,,2023,
+341,12,1,crossref,Multi-cell shared multi-user MIMO relay with user pairing control,10.1109/icufn.2012.6261729,,2012,
+342,12,2,crossref,Subcarrier pairing and relay assignment with improved user fairness in a multi-user cooperative OFDM system,10.1109/atnac.2012.6398079,,2012,
+343,12,3,crossref,Practical user pairing and selective network coding for multi-user bidirectional relaying,10.1109/wcnc.2012.6214047,,2012,
+344,12,4,crossref,Bayesian Adaptive Stimulus Optimization in P300 Brain Computer Interfaces_supp1-3751654.pdf,10.1109/tbme.2026.3751654/mm1,,None,
+345,12,5,crossref,User Pairing for Capacity Maximization in Cooperative Wireless Network Coding,10.1109/vtcfall.2012.6399207,,2012,
+346,12,6,crossref,LACOME,10.1145/2141512.2141596,,2012,
+347,12,7,crossref,P300-based brain-computer interface: The effect of the stimulus position in a stimulus train,10.1134/s0362119712020041,,2012,
+348,12,8,crossref,Competitive Indoor-Outdoor User Pairing Algorithms and Resource Optimization in Dl-Noma Systems,10.2139/ssrn.4292634,,2022,
+349,12,9,crossref,Simultaneous Decision-Making in Competitive and Cooperative Environments,10.2139/ssrn.1755612,,2012,
+350,12,10,crossref,"Source Localization of P300 from Oddball, Single Stimulus, and Omitted-Stimulus Paradigms",10.1023/a:1022258606418,,1998,
+351,12,11,crossref,Optimal user pairing in cooperative wireless network coding with constrained power minimization,10.1109/rws.2012.6175388,,2012,
+352,12,12,crossref,Effects of Backward Stimulus Pairing in Classical Conditioning of Spinal Responses,10.1037/e665992011-277,,1973,
+353,12,13,crossref,Optimal user pairing in downlink multi user-multiple input multiple output with correlation method,10.1109/bmei.2012.6513122,,2012,
+354,12,14,crossref,Task-Relevant Stimulus Design Improves P300-Based Brain-Computer Interfaces,10.1101/2024.05.01.592004,,2024,
+355,12,15,crossref,P300 Tabanlı Beyin Bilgisayar Arayüzü Sistemlerinde Uyaranlar Arası Sürenin ve Uyaran Yapısının Performansa Etkisi,10.29130/dubited.562610,,2019,
+356,12,16,crossref,An efficient shared relay beamforming scheme for multi-cell multi-user LTE-A cooperative networks,10.1109/iscit.2013.6645822,,2013,
+357,12,17,crossref,User Pairing in Network-Coded Cooperative Wireless Communications Using Combinatorial Multi-Armed Bandit Framework,10.1109/ccet.2018.8542367,,2018,
+358,12,18,crossref,Interference management for multi-user cooperative relaying networks,10.5339/qfarf.2012.csp10,,2012,
+359,12,19,crossref,Cooperative Multi-User Shared Relay Precaching for Vehicular Networks,10.1109/ciot72226.2026.11815697,,2026,
+360,12,20,crossref,Optimizing Multi-User Uplink Cooperative Rate-Splitting Multiple Access: Efficient User Pairing and Resource Allocation With Gradient-Based Meta Learning,10.1109/tcomm.2025.3550371,,2025,
+361,12,21,crossref,The P300-based concealed information test: Simultaneous auditory and visual stimulus presentation,10.4992/pacjpa.76.0_2evd13,,2012,
+362,12,22,crossref,Multi-cursor multi-user mobile interaction with a large shared display,10.1145/2414536.2414594,,2012,
+363,12,23,crossref,SIMULTANEOUS DECISION‐MAKING IN COMPETITIVE AND COOPERATIVE ENVIRONMENTS,10.1111/j.1465-7295.2012.00474.x,,2012,
+364,12,24,crossref,Differential effects of the stimulus sequence on CNV and P300,10.1016/j.brainres.2006.09.040,,2006,
+365,12,25,crossref,A cooperative JAVA Web-start environment for shared multi-user remote operation,10.1109/rtc.2005.1547520,,2005,
+366,12,26,crossref,Characterising stimulus-specific adaptation using a multi-layer field model,10.1016/j.brainres.2011.08.063,,2012,
+367,12,27,crossref,ClothLens Demo,10.1145/2669485.2669524,,2014,
+368,12,28,crossref,Dynamic Player Pairing: Quantifying the Effects of Competitive Versus Cooperative Attitudes,10.1007/978-3-319-53088-8_5,,2017,
+369,12,30,crossref,Cooperative and Competitive Attitude Survey,10.1037/t19027-000,,1995,
+370,13,1,crossref,Controlled P300 EEG Decoding Across Repetitions: A Seven-Method Comparison,10.1109/iciibms70799.2026.11841995,,2026,
+371,13,2,crossref,EEG-Based Decoding of Color and Visual Category Representations Is Reliable Within and Across Sessions,10.64898/2026.01.18.699677,,2026,
+372,13,3,crossref,Event-Related (Evoked) EEG Potentials,10.1007/978-3-642-57040-7_5,,2000,
+373,13,4,crossref,Author response: Event-related modulation of alpha rhythm explains the auditory P300 evoked response in EEG,10.7554/elife.88367.2.sa4,,2023,
+374,13,5,crossref,Long Latency Event-Related Components of the Auditory Evoked Potential in Dementia,10.1093/brain/101.4.635,,1978,
+375,13,6,crossref,Latency of the P3 event-related potential: Normative aspects and within-subject variability,10.1016/0168-5597(84)90043-1,,1984,
+376,13,7,crossref,Reviewer #1 (Public Review): Event-related modulation of alpha rhythm explains the auditory P300 evoked response in EEG,10.7554/elife.88367.1.sa1,,2023,
+377,13,8,crossref,Reviewer #2 (Public Review): Event-related modulation of alpha rhythm explains the auditory P300 evoked response in EEG,10.7554/elife.88367.2.sa0,,2023,
+378,13,9,crossref,Reviewer #2 (Public Review): Event-related modulation of alpha rhythm explains the auditory P300-evoked response in EEG,10.7554/elife.88367.3.sa2,,2023,
+379,13,10,crossref,Reviewer #1 (Public Review): Event-related modulation of alpha rhythm explains the auditory P300-evoked response in EEG,10.7554/elife.88367.3.sa1,,2023,
+380,13,11,crossref,Reviewer #1 (Public Review): Event-related modulation of alpha rhythm explains the auditory P300 evoked response in EEG,10.7554/elife.88367.2.sa1,,2023,
+381,13,12,crossref,Reviewer #2 (Public Review): Event-related modulation of alpha rhythm explains the auditory P300 evoked response in EEG,10.7554/elife.88367.1.sa0,,2023,
+382,13,13,crossref,EEG-Based Decoding of Color and Visual Category Representations Is Reliable Within and Across Sessions,10.1162/imag.a.1538,,2026,
+383,13,14,crossref,Identifying Object Categories from Event-Related EEG: Toward Decoding of Conceptual Representations,10.1371/journal.pone.0014465,,2010,
+384,13,15,crossref,Long Latency Evoked Potential Database for Clinical Applications: Justification and Examples,10.1177/155005940503600208,,2005,
+385,13,16,crossref,Event-Related Potential (N100) Studies in Depressed Patients Treated with Electroconvulsive Therapy,10.1007/978-3-642-72658-3_52,,1989,
+386,13,17,crossref,Short-Latency Somatosensory Evoked Potential and Event-Related Potential in Patients with Multiple Cerebral Infarcts,10.3109/00207459108986266,,1991,
+387,13,18,crossref,eLife assessment: Event-related modulation of alpha rhythm explains the auditory P300-evoked response in EEG,10.7554/elife.88367.3.sa0,,2023,
+388,13,19,crossref,eLife Assessment: Event-related modulation of alpha rhythm explains the auditory P300 evoked response in EEG,10.7554/elife.88367.1.sa2,,2023,
+389,13,20,crossref,Evoked and Event‐Related Potentials in the ICU,10.1002/9780470746707.ch8,,2010,
+390,13,21,crossref,eLife Assessment: Event-related modulation of alpha rhythm explains the auditory P300 evoked response in EEG,10.7554/elife.88367.2.sa2,,2023,
+391,13,22,crossref,Application of P300 Event-Related Potential in Brain-Computer Interface,10.5772/intechopen.69309,,2017,
+392,13,23,crossref,P330 Event-related potential combined with middle latency somatosensory evoked potential improve the prediction of awakening from coma,10.1016/j.clinph.2017.07.338,,2017,
+393,13,24,crossref,Evoked and Event-Related Responses,10.1093/med/9780190497774.003.0011,,2017,
+394,13,25,crossref,Evoked and Event-Related Responses,10.1093/med/9780197542187.003.0012,,2023,
+395,13,26,crossref,Event-Related Potential,10.1201/9781315117256-4,,2017,
+396,13,27,crossref,Case histories of short latency and long latency somatosensory evoked potentials,10.1007/978-94-009-2059-0_9,,1990,
+397,13,28,crossref,"Figure 2—figure supplement 1. Consistency of evoked potentials across different recording electrodes/recording sessions, in an example subject (monkey N).",10.7554/elife.11945.008,,None,
+398,13,29,crossref,Decoding Event-related Potential from Ear-EEG Signals based on Ensemble Convolutional Neural Networks in Ambulatory Environment,10.1109/bci51272.2021.9385313,,2021,
+399,13,30,crossref,Decoding brain activities of literary metaphor comprehension: An event-related potential and EEG spectral analysis,10.3389/fpsyg.2022.913521,,2022,
+400,14,1,crossref,Figure S3: Permutation test on inter-group (Broca-Control) differences of partial correlation coefficients: module-independent graph measures,10.7717/peerj.10057/supp-6,,None,
+401,14,2,crossref,Figure S4: Permutation test on inter-group (Broca-Control) differences of partial correlation coefficients: module-dependent graph measures,10.7717/peerj.10057/supp-7,,None,
+402,14,3,crossref,Data Representation Bias and Conditional Distribution Shift Drive Predictive Performance Disparities in Multi-Population Machine Learning,10.1101/2025.06.18.658431,,2025,
+403,14,5,crossref,A Temporally Adaptive Conditional Estimator (TACE) for Cluster-Weighted Conditional Probability with a Permutation-Based Cascade-Detection Test,10.2139/ssrn.6810359,,2026,
+404,14,6,crossref,Influence diagnostics in regression with complex designs through conditional bias,10.1007/bf02595416,,2005,
+405,14,7,crossref,Analysis of conditional randomisation and permutation schemes with application to conditional independence testing,10.1007/s11749-023-00878-7,,2023,
+406,14,8,crossref,Partial group divisible 3-designs,10.58837/chula.the.2025.241,,None,
+407,14,9,crossref,Conditional Point Estimation in Adaptive Group Sequential Test Designs,10.1002/1521-4036(200111)43:7<821::aid-bimj821>3.3.co;2-6,,2001,
+408,14,10,crossref,Conditional Point Estimation in Adaptive Group Sequential Test Designs,10.1002/1521-4036(200111)43:7<821::aid-bimj821>3.0.co;2-f,,2001,
+409,14,12,crossref,Estimating the conditional single-index error distribution with a partial linear mean regression,10.1007/s11749-014-0395-1,,2014,
+410,14,13,crossref,Shift in re‐randomization distribution with conditional randomization test,10.1002/pst.1556,,2013,
+411,14,14,crossref,Exchangeability and Recursion in the Conditional Distribution Theory of Number and Length of Runs,10.1007/978-1-4613-3635-8_7,,1994,
+412,14,15,crossref,On the Almost Sure Convergence of the Permutation Distribution for Aligned Rank Test Statistics in Randomized Block Designs,10.1214/aos/1176345346,,1981,
+413,14,16,crossref,A studentized permutation test in group sequential designs,10.1016/j.jspi.2026.106404,,2026,
+414,14,17,crossref,Partial or complete characterization of a bivariate distribution based on one conditional distribution and partial specification of the mode function of the other conditional distribution,10.1016/j.stamet.2013.06.002,,2014,
+415,14,18,crossref,Reaction Yield Prediction under Distribution Shift via Structured Chemistry-Aware Representation and Conditional Fusion,10.1021/acs.jcim.6c02103.s001,,None,
+416,14,19,crossref,Figure 3: Permutation test of OPLS-DA model for mild ARC group vs . severe ARC group.,10.7717/peerj.17998/fig-3,,None,
+417,14,20,crossref,Permutation Groups and Group Actions,10.1007/978-3-0346-0002-6_2,,2009,
+418,14,21,crossref,QANOVA: quantile-based permutation methods for general factorial designs,10.1007/s11749-021-00758-y,,2021,
+419,14,22,crossref,Partial Exchangeability,10.1002/9781118445112.stat01734,,2014,
+420,14,23,crossref,"The Deliberative Frontier A Conditional Decision-Theoretic Framework for Autonomous Agents: Value of Information, Finite-Horizon Stopping, and Resource Constraints",10.2139/ssrn.7477499,,2026,
+421,14,24,crossref,"Figure S1: Mantel correlogram between occurrences used for species distribution modeling (test), employed with 100 permutation",10.7717/peerj.2398/supp-2,,None,
+422,14,25,crossref,Bias in randomised controlled trials: comparison of crossover group and parallel group designs,10.1136/bmj.h4283,,2015,
+423,14,26,crossref,Partial Exchangeability,10.1002/0471667196.ess1913,,2004,
+424,14,27,crossref,Sequential test generation with reduced test clocks for partial scan designs,10.1109/vtest.1994.292309,,None,
+425,14,28,crossref,Partial Exchangeability,10.1017/9781316335789.012,,None,
+426,14,30,crossref,Partial Exchangeability,10.1002/0471667196.ess1913.pub2,,2005,
+427,15,1,arxiv,Anytime-Valid Tests of Group Invariance through Conformal Prediction,,,2024,2401.15461v3
+428,15,2,arxiv,Moment-Orthogonal Quadratic-Envelope E-Processes for Anytime-Valid Location Inference,,,2026,2611.01637v1
+429,15,3,arxiv,"E-Statistics, Group Invariance and Anytime Valid Testing",,,2022,2208.07610v2
+430,15,4,arxiv,Anytime-Valid Inference in Linear Models with Clustered Outcomes: Exact Multivariate Tests and Cluster-Robust Confidence Sequences,,,2026,2610.25613v1
+431,15,5,arxiv,Measuring Evidence against Exchangeability and Group Invariance with E-values,,,2023,2310.01153v5
+432,15,6,arxiv,Anytime Validity is Free: Inducing Sequential Tests,,,2025,2501.03982v5
+433,15,7,arxiv,Information-Geometric Blind Spots of Conformal Test Martingales,,,2026,2610.23131v1
+434,15,8,arxiv,The e-value: A Fully Bayesian Significance Measure for Precise Statistical Hypotheses and its Research Program,,,2020,2001.10577v3
+435,15,9,arxiv,"Axioms for validity: from tests, e-values and p-values to decisions",,,2026,2605.28429v7
+436,15,10,arxiv,Carefree multiple testing with e-processes,,,2025,2501.19360v2
+437,15,11,arxiv,Calibration-Free Early Stopping for Chain-of-Thought Reasoning via E-processes,,,2026,2610.25212v1
+438,15,12,arxiv,A generalized e-value feature detection method with FDR control at multiple resolutions,,,2024,2409.17039v5
+439,15,13,arxiv,Selection from Hierarchical Data with Conformal e-values,,,2025,2501.02514v2
+440,15,14,arxiv,A General Stability Approach to False Discovery Rate Control,,,2025,2512.17401v1
+441,15,15,arxiv,The Stability of some stochastic processes,,,2010,1012.3202v2
+442,15,16,arxiv,Periodic orbits of neutral test particles in Reissner-Nordström naked singularities,10.1007/s10714-025-03368-3,,2025,2502.03082v1
+443,15,17,arxiv,Chess Signatures of Play,,,2026,2606.18544v3
+444,15,18,arxiv,Technical note on Sequential Test-Time Adaptation via Martingale-Driven Fisher Prompting,,,2025,2510.03839v2
+445,15,19,arxiv,Scale-Invariant Dynamical Fluctuations in Jet Physics,10.1007/s100520050344,,1998,hep-ph/9804316v1
+446,15,20,arxiv,"Which Loans, Not How Many: Exactly Level-Invariant, Anytime-Valid Monitoring of Deployed Risk Models",,,2026,2611.28342v1
+447,15,21,arxiv,Time-Uniform Dependent Central Limit Theory,,,2026,2610.29288v3
+448,15,22,arxiv,Inner multipliers and Rudin type invariant subspaces,,,2015,1503.02384v1
+449,15,23,arxiv,"What Do We Care About in Bandits with Noncompliance? BRACE: Bandits with Recommendations, Abstention, and Certified Effects",,,2026,2603.09532v1
+450,15,24,arxiv,Thermoelectric power and Hall coefficient measurements on Ba(Fe(1-x)TMx)2As2 (TM = Co and Cu),10.1103/physrevb.80.054517,,2009,0906.1548v2
+451,15,25,arxiv,Audit the Whisper: Detecting Steganographic Collusion in Multi-Agent LLMs,,,2025,2510.04303v2
+452,15,26,arxiv,What to Protect When You Quantize a Mixture of Experts: Pricing the Router-Preservation Instinct Across Nine MoE Families,,,2026,2612.13752v1
+453,15,27,arxiv,Bayesian approach to the Student's t-test based on the B-FBST,,,2026,2611.31400v1
+454,15,28,arxiv,Betting on Moments: Legendre Jumper Martingales for Online Exchangeability Testing,,,2026,2606.20859v2
+455,15,29,arxiv,Effect-Level Validation for Causal Discovery in Interactive Telemetry,,,2026,2602.08340v2
+456,15,30,arxiv,Measurement of the Transition Form Factor in $φ\to π^0 e^+ e^-$ with the KLOE detector,10.5506/aphyspolb.46.59,,2015,1501.05434v1
+457,15,31,arxiv,Holonomy and bundle stability for curves on Fano hypersurfaces,,,2022,2211.12661v8
+458,15,32,arxiv,"Effect of anomalous $HHH$ coupling on the decay $H\rightarrow Z\,Z^*\rightarrow$ 4 charged leptons",,,2025,2506.23893v1
+459,15,33,arxiv,Bounds on SMEFT affecting multi gauge and Higgs-gauge couplings using two and three body spin correlations in $e^-e^+\to 3l2j\slashed{E}$ process,10.1103/ntgz-czmt,,2025,2509.01452v1
+460,15,34,arxiv,Structure of non-global logarithms with Cambridge/Aachen clustering,10.21468/scipostphys.20.4.094,,2025,2511.14947v2
+461,15,35,arxiv,Combining exchangeable p-values,10.1073/pnas.2410849122,,2024,2404.03484v5
+462,15,36,arxiv,"Thermochromic Properties of 3C-, 6H- and 4H-SiC Polytypes up to 500$^\circ$C",10.4028/p-00ivzn,,2024,2410.08566v1
+463,15,37,arxiv,Jet-mass in V/H+jet up to four-loops with $k_t$ clustering,,,2025,2508.02462v1
+464,15,38,arxiv,On Lindenstrauss-Pełczyński spaces,,,2005,math/0502081v2
+465,15,39,arxiv,Constraining New Physics models from $μ\to e$ observables in bottom-up EFT,,,2024,2401.06214v1
+466,15,40,arxiv,Structure and evolution of a tidally heated star,10.1051/0004-6361/202244971,,2023,2301.07878v1
+467,15,41,arxiv,A Category-Theoretic Analysis of Conformal Prediction,,,2025,2507.04441v4
+468,15,42,arxiv,Tidal Evolution of Close-in Extra-Solar Planets,10.1086/529187,,2008,0802.1543v1
+469,15,43,arxiv,Tidal Evolution of Close-in Extra-Solar Planets,,,2008,0801.0716v1
+470,15,44,arxiv,Online Selective Conformal Prediction with Asymmetric Rules: A Permutation Test Approach,,,2026,2602.10018v2
+471,16,1,arxiv,Testing exchangeability by pairwise betting,,,2023,2310.14293v2
+472,16,2,arxiv,Sequential Monte-Carlo testing by betting,10.1093/jrsssb/qkaf014,,2024,2401.07365v5
+473,16,3,arxiv,Testing exchangeability with martingale for change-point detection,,,2018,1810.04022v2
+474,16,4,arxiv,"Testing exchangeability: fork-convexity, supermartingales, and e-processes",,,2021,2102.00630v4
+475,16,5,arxiv,On the Detection of Concept Changes in Time-Varying Data Stream by Testing Exchangeability,,,2012,1207.1379v1
+476,16,7,arxiv,Sequential Conditional Independence Testing with Machine Learning Models,,,2026,2610.11388v1
+477,16,8,arxiv,QuTE: decentralized multiple testing on sensor networks with false discovery rate control,,,2022,2210.04334v2
+478,16,9,arxiv,Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability,,,2026,2611.35912v1
+479,17,1,arxiv,The only admissible way of merging arbitrary e-values,,,2024,2409.19888v2
+480,17,2,arxiv,Admissibility and Complete Classes for False Discovery Rate Control with E-values,,,2026,2607.14380v3
+481,17,4,arxiv,Merging sequential e-values via martingales,,,2020,2007.06382v3
+482,17,5,arxiv,E-processes in a common filtration: a dependence structure for merging p-values,,,2026,2612.26661v1
+483,17,6,arxiv,Combining Evidence Across Filtrations,,,2024,2402.09698v5
+484,17,7,arxiv,Bayes with No Shame: Admissibility Geometries of Predictive Inference,,,2026,2603.05335v4
+485,17,8,arxiv,"Testing with p*-values: Between p-values, mid p-values, and e-values",,,2020,2010.14010v4
+486,17,9,arxiv,Admissible ways of merging p-values under arbitrary dependence,,,2020,2007.14208v3
+487,17,10,arxiv,Admissible online closed testing must employ e-values,,,2024,2407.15733v4
+488,17,11,arxiv,Beyond Neyman-Pearson: e-values enable hypothesis testing with a data-driven alpha,,,2022,2205.00901v3
+489,17,12,arxiv,On the existence of powerful p-values and e-values for composite hypotheses,,,2023,2305.16539v4
+490,17,13,arxiv,On admissibility in post-hoc hypothesis testing,,,2025,2508.00770v3
+491,17,14,arxiv,Truthful and Admissible Principal--Agent Testing with Nuisance Parameters,,,2026,2610.41283v1
+492,17,15,arxiv,Anytime-valid FDR control with the stopped e-BH procedure,,,2025,2502.08539v3
+493,17,16,arxiv,Admissible anytime-valid sequential inference must rely on nonnegative martingales,,,2020,2009.03167v3
+494,17,17,arxiv,Post-selection inference for e-value based confidence intervals,10.1214/24-ejs2253,,2022,2203.12572v4
+495,17,18,arxiv,On the optimality of coin-betting for mean estimation,,,2024,2412.02640v4
+496,17,19,arxiv,Local Simultaneous True-Discovery Bounds,,,2026,2612.07282v1
+497,17,20,arxiv,Anytime-valid t-tests and confidence sequences for Gaussian means with unknown variance,,,2023,2310.03722v5
+498,17,21,arxiv,Active Hypothesis Testing under Computational Budgets,,,2025,2512.01423v3
+499,17,22,arxiv,Bringing closure to FDR control: beating the e-Benjamini-Hochberg procedure,,,2025,2504.11759v3
+500,17,24,arxiv,A uniform improvement to conformal risk control via a generalization of e-closure,,,2026,2610.35821v2
+501,17,25,arxiv,A Clark-Ocone formula in UMD Banach spaces,,,2007,0709.2021v2
+502,17,26,arxiv,The optimal betting wealth growth rate,,,2026,2604.25280v2
+503,17,28,arxiv,A triply efficient finite-sample confidence interval for bounded means,,,2026,2607.18661v2
+504,17,29,arxiv,Dynamic $e$-closure for online hypotheses with any-time-valid evidence: closure principles and projective mergers,,,2026,2608.09927v1
+505,17,30,arxiv,A complete characterization of sequential testability and change detectability in i.i.d. models,,,2026,2609.05752v2
+506,17,31,arxiv,Conformal Selective Acting: Anytime-Valid Risk Control for RLVR-Trained LLMs,,,2026,2605.20270v1
+507,17,33,arxiv,Inverse Confounding Analysis: An Exact Method for Quantifying the Significance of Confounding,,,2026,2608.11991v5
+508,17,34,arxiv,"Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries",,,2026,2611.40028v1
+509,17,35,arxiv,Multihomogeneous Measures and Stochastic Polar Representations,,,2026,2608.30059v1
+510,17,36,arxiv,Stand-In Effects and Pooling Amplification: Lessons from Biological World Models for Testing Action Effects,,,2026,2611.01666v5
+511,17,37,arxiv,"Self-Poisoning in Adaptive Out-of-Distribution Detection: A Counting Bound, a Calibration Pitfall, and a Certified Label-Free Switch",,,2026,2607.21673v2
+512,18,1,arxiv,Preventing Data Leakage in EEG-Based Survival Prediction: A Two-Stage Embedding and Transformer Framework,,,2026,2603.25923v1
+513,18,2,arxiv,Enhanced EEG-Based Mental State Classification : A novel approach to eliminate data leakage and improve training optimization for Machine Learning,,,2023,2312.09379v1
+514,18,3,arxiv,Cueless EEG imagined speech for subject identification: dataset and benchmarks,10.1109/tbiom.2025.3634273,,2025,2501.09700v2
+515,18,4,arxiv,CrossPT-EEG: A Benchmark for Cross-Participant and Cross-Time Generalization of EEG-based Visual Decoding,,,2024,2406.07151v2
+516,18,5,arxiv,"Best Practices in EEG Analysis: Preprocessing, Modeling, and Machine Learning",,,2026,2609.36609v1
+517,18,6,arxiv,Relating EEG to continuous speech using deep neural networks: a review,,,2023,2302.01736v4
+518,18,7,arxiv,Schizophrenia Detection from EEG Signals: A Transformer Framework with Spectrogram Representation,,,2026,2609.14015v2
+519,18,8,arxiv,EEG-to-fMRI synthesis of task-evoked and spontaneous brain activity: addressing issues of statistical significance and generalizability,,,2025,2504.10752v2
+520,18,9,arxiv,The role of data partitioning on the performance of EEG-based deep learning models in supervised cross-subject analysis: a preliminary study,,,2025,2505.13021v1
+521,18,10,arxiv,From Epilepsy Seizures Classification to Detection: A Deep Learning-based Approach for Raw EEG Signals,10.1016/j.neuri.2026.100263,,2024,2410.03385v2
+522,18,11,arxiv,Wavelet Scattering Transform for Interpretable Schizophrenia Biomarker Discovery and Classification from Resting-State EEG,,,2026,2607.05282v1
+523,18,12,arxiv,Channel Selected Stratified Nested Cross Validation for Clinically Relevant EEG Based Parkinsons Disease Detection,,,2025,2601.05276v2
+524,18,13,arxiv,Rethinking Cross-Subject Data Splitting for Brain-to-Text Decoding,,,2023,2312.10987v4
+525,18,14,arxiv,"Sparse Dynamical Features generation, application to Parkinson's Disease diagnosis",,,2022,2210.11624v2
+526,18,15,arxiv,The Role of Review Process Failures in Affective State Estimation: An Empirical Investigation of DEAP Dataset,,,2025,2508.02417v1
+527,19,1,arxiv,Vertical Discontinuities in Self-Affine Surfaces Lead to Multi-affinity,,,2002,cond-mat/0210239v1
+528,19,2,arxiv,Binary dimension-free discretization and polynomial complexification on real cubes,,,2026,2609.30587v1
+529,19,3,arxiv,Some Statistical Physics Approaches for Trends and Predictions in Meteorology,,,2001,cond-mat/0108056v1
+530,19,4,arxiv,"A tight bound for affine-linearity, via universal ballot matrices",,,2026,2608.22794v1
+531,19,5,arxiv,Dynamics of the Surface Growth Resulted from Sedimentation of Spheres in a Hele-Shaw Cell Containing a Low-Viscosity Fluid,,,2024,2401.16266v1
+532,19,6,arxiv,Crossing Statistics of Anisotropic Stochastic Surface,10.1063/1.4998436,,2015,1508.01409v2
+533,19,7,arxiv,"The blowup-polynomial of a metric space: connections to stable polynomials, graphs and their distance spectra",10.4153/s0008414x23000731,,2021,2105.12111v4
+534,19,8,arxiv,Maximizing the Sum Rate in Cellular Networks Using Multi-Convex Optimization,,,2015,1503.06101v1
+535,19,9,arxiv,Pinched Multi Affine Geometry and Confinement: Describing the Yang-Mills Mass Gap,,,2025,2503.15539v3
+536,19,10,arxiv,Universal Bounds on Fluctuations in Continuous Thermal Machines,10.1103/physrevlett.127.190603,,2021,2103.13513v1
+537,20,1,arxiv,Nonconcave penalized composite conditional likelihood estimation of sparse Ising models,10.1214/12-aos1017,,2012,1208.3555v1
+538,20,2,arxiv,DMGD: Train-Free Dataset Distillation with Semantic-Distribution Matching in Diffusion Models,,,2026,2605.03877v1
+539,20,3,arxiv,Robust Permutation Tests in Linear Instrumental Variables Regression,10.1080/01621459.2024.2412363,,2021,2111.13774v5
+540,20,4,arxiv,Logit-KL Flow Matching: Non-Autoregressive Text Generation via Sampling-Hybrid Inference,,,2024,2411.16821v5
+541,20,5,arxiv,Localizing Anomalies via Multiscale Score Matching Analysis,,,2024,2407.00148v2
+542,20,6,arxiv,NEUROTOKEN: Joint Source and Directional AAD with Envelope Decoding via Conditional Flow Matching,,,2026,2610.00397v1
+543,20,7,arxiv,Bayesian Gaussian Copula Graphical Modeling for Dupuytren Disease,10.1111/rssc.12171,,2015,1501.04849v4
+544,20,8,arxiv,Neural Score-Driven Volatility and Risk Forecasting,,,2026,2611.05778v1
+545,20,9,arxiv,Identification and Estimation of a Semiparametric Logit Model using Network Data,,,2023,2310.07151v6
+546,20,10,arxiv,Towards Universal Neural Likelihood Inference,,,2025,2508.09100v2
+547,20,11,arxiv,Estimating Heterogeneous Exposure Effects in the Case-Crossover Design using BART,10.1080/01621459.2025.2460231,,2023,2311.12016v2
+548,20,12,arxiv,Unmatched data augmentation for classification with Linkit regression,,,2026,2611.37587v1
+549,20,13,arxiv,Model Editing by Standard Fine-Tuning,,,2024,2402.11078v3
+550,20,14,arxiv,RadioDiff-v2: Generative Angular Radio Maps for Multi-Beam Selection and Localization,,,2026,2607.08045v1
+551,20,15,arxiv,Information-Theoretic Discrete Diffusion,,,2025,2510.24088v1
+552,20,16,arxiv,I Act Therefore I Am: When Is JEPA's Action-Conditioning Enough to Learn Causal Mechanisms?,,,2026,2609.31161v1
+553,20,17,arxiv,Log-F-penalized Conditional Logistic Regression for Sparse Data,,,2026,2607.28899v1
+554,20,18,arxiv,"Scalar--photon coupling in cosmology: Radiation evolution, recombination, and CMB signatures",,,2026,2610.40319v1
+555,20,19,arxiv,Efficient methods for sampling spike trains in networks of coupled neurons,10.1214/11-aoas467,,2011,1111.7098v1
+556,20,20,arxiv,Semiparametric Dynamic Logit Model with Endogenous Networks,,,2026,2606.16230v4
+557,20,21,arxiv,Adaptive Black-Box Exactness Barriers for Nearest-Source Girth Estimation in CONGEST,,,2026,2608.17358v2
+558,20,22,arxiv,Memorization and Generalization in Generative Models: A Perspective From Energy-based Modeling and Associative Memory,,,2026,2611.26797v1
+559,20,23,arxiv,Proposal2Adapter: Aggregating Instance-Conditioned Low-Rank Updates for Few-Shot Test-Time Domain Adaptation,,,2026,2611.38292v2
+560,20,24,arxiv,PhaseLoRA: Control-Regime-Conditioned Low-Rank Adaptation for Continuous-Action Vision-Language-Action Policies,,,2026,2608.15285v1
+561,20,25,arxiv,Learning Discrete Autoregressive Priors with Wasserstein Gradient Flow,,,2026,2605.06148v1
+562,20,26,arxiv,SCALE: Semantic- and Confidence-Aware Conditional Variational Autoencoder for Zero-shot Skeleton-based Action Recognition,,,2026,2604.02222v1
+563,20,27,arxiv,Low-Pathwidth GRAND: Exact Likelihood-Ordered Enumeration for BPSK Transmission over Correlated Gaussian Noise,,,2026,2607.28363v1
+564,20,28,arxiv,PLRS-IC: A Dual-Calibration Framework for Chest X-Ray Vision-Language Alignment,,,2026,2609.39266v1
+565,20,29,arxiv,Fourier multipliers in $\mathrm{SL}_n(\mathbf{R})$,10.1215/00127094-2021-0042,,2018,1811.07874v3
+566,20,30,arxiv,Stain and shift monitoring in digital pathology AI: can a monitor tell when changes harm diagnostic accuracy? A pre-registered five-hospital study,,,2026,2612.08458v1
+567,20,31,arxiv,Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction,,,2025,2511.00530v1
+568,20,32,arxiv,Structured Speaker Conditioning for Diarization-Guided Target-Speaker ASR,,,2026,2611.16371v2
+569,20,33,arxiv,Hankel--Christoffel--Nevai Screening for Bayesian Inverse Problems,,,2026,2609.20711v3
+570,20,34,arxiv,RECAP: Relation Evidence Calibration for Detecting Spatial Relation Hallucinations in Vision-Language Models,,,2026,2609.26093v1
+571,20,35,arxiv,Designing Transformers for Continuous Diffusion Language Models,,,2026,2610.22330v1
+572,20,36,arxiv,Can a weight editor still identify its target after quantization?,,,2026,2612.23086v1
+573,20,37,arxiv,Query-Free Adversarial Face Generation via Reference-Conditioned Composition,,,2026,2612.38662v1
+574,20,38,arxiv,Sparse PCA With Multiple Components,10.1287/opre.2023.0598,,2022,2209.14790v4
+575,20,39,arxiv,Reconstruction quality and restart repeatability are insufficient indicators of muscle synergy recovery by nonnegative matrix factorisation,,,2026,2609.21394v2
+576,20,40,arxiv,A Physics-Informed Neural Operator for Thermal Ranking of Low-Cost Wall Materials in Hot-Dry Climates,,,2026,2607.25668v1

@@ -1,0 +1,5 @@
+dataset,scope,people,runs,characters,full,groups,target_hits,marker_multiple,ratios,consistent,identified,complete_optical,absent,feedback,mix1_equal,sorted_ids,distinct_per_unit_min,distinct_per_unit_max,ids_min,ids_max,mix1_min,mix1_max
+nm000195,ref,8,240,1680,114240,1680,26880,0,1680,1680,1680,114171,7,1664,1680,114240,1,1,42,42,32,32
+nm000195,rep,4,120,840,57120,840,13440,0,840,840,840,57115,5,836,840,57120,1,1,42,42,32,32
+nm000199,ref,8,216,1512,102816,1512,24192,0,1512,1512,1512,102786,8,753,1512,102816,1,1,42,42,32,32
+nm000199,rep,5,126,882,59976,882,14112,0,882,882,882,59971,3,651,882,59976,1,1,42,42,32,32

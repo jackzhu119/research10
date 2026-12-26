@@ -1,0 +1,17 @@
+dataset,scope,people,runs,view,distinct,sessions,session_words,largest_session_word,recurrent,same_every_time
+nm000195,ref,8,240,group,50,24,1,24,560,560
+nm000195,ref,8,240,mask,50,24,1,24,560,560
+nm000195,ref,8,240,target,256,24,10,3,560,552
+nm000195,ref,8,240,symbol,28,24,10,3,560,552
+nm000195,rep,4,120,group,50,12,1,12,280,280
+nm000195,rep,4,120,mask,50,12,1,12,280,280
+nm000195,rep,4,120,target,163,12,5,3,280,273
+nm000195,rep,4,120,symbol,27,12,5,3,280,273
+nm000199,ref,8,216,group,50,24,1,24,504,504
+nm000199,ref,8,216,mask,50,24,1,24,504,504
+nm000199,ref,8,216,target,63,24,1,24,504,504
+nm000199,ref,8,216,symbol,28,24,1,24,504,504
+nm000199,rep,5,126,group,50,14,1,14,315,315
+nm000199,rep,5,126,mask,50,14,1,14,315,315
+nm000199,rep,5,126,target,63,14,1,14,315,315
+nm000199,rep,5,126,symbol,28,14,1,14,315,315

@@ -1,0 +1,5 @@
+dataset,scope,people,runs,repeated_index,sequential_index,tick_reversal,native,kept,derivative,same_count,equal_gaps,aligned_at_2000,same_labels,optic_increasing,group_starts_increasing,optical_targets,derivative_targets,optic_min,median_run_lag,optic_max
+nm000195,ref,8,240,240,0,0,114240,114171,114171,240,240,240,240,240,240,26865,26865,24,59.0,109
+nm000195,rep,4,120,120,0,0,57120,57115,57115,120,120,120,120,120,120,13440,13440,24,59.0,3260
+nm000199,ref,8,216,3,210,0,102816,102786,102786,216,216,216,216,216,216,24187,24187,24,60.0,1341
+nm000199,rep,5,126,4,122,1,59976,59971,59971,126,126,126,126,126,126,14110,14110,24,59.5,92
