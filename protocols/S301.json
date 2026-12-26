@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S301",
+ "date_utc":"2026-12-26",
+ "exposure":"Generalization of S298 to vector means measured through a known fixed linear design. No rank tables yet. Examples with three measurements of two components motivating the test have been considered informally.",
+ "question":"Given X=A b+E with independent unconstrained centrally symmetric scalar errors, which homogeneous polynomial functions of b admit a distribution-free unbiased estimator? Is every directional replicated-measurement bound sharp after combining directions? Contrast unrestricted centered errors.",
+ "approach":"Trace jets of estimators under all sign-flipped shifts at the design subspace. Sufficiency via homogeneous polynomial estimators. Seek matching necessity for measurable estimators by smoothing or finite differences. Contrast the actual obstruction space with the span of all (v dot y)^(2^support(A v)) times lower monomials. An arbitrary error version has threshold support+1. Test ranks modulo large primes with exact rational certification for small counterexamples. Focus on usable experimental design implications if discrepancy persists. No security or encoding application."
+}
