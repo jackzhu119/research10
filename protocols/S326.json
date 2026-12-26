@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S326",
+ "date_utc":"2026-12-26",
+ "exposure":"S315 and S316 k=2, S317 complete grid sufficient k<min(s,t). First S324 implementation on K3,3 failed to fit the k=3 target. Examining the subdivided graph suggests a five-reading obstruction: fully delete two items on one row, retain just its row reading on the third. The three items are then separated from all remaining ones. No other higher-order graph tests seen.",
+ "prediction":"For a paired schedule with an unrestricted additive batch effect per context per view, build the context multigraph with an edge per item. Target e_k on the entire jointly identifiable within-component contrast space with rank and feature dimension at least k. Universal unbiased estimability holds iff every connected component with m edges has edge connectivity at least min(m,k+1). Equivalently every nonparallel component must withstand k deleted edges. For complete crossed grids the S317 sufficient boundary is necessary.",
+ "tests":"Check independently by exhaustive observation deletions on small multigraphs including several components. Obtain explicit minimum obstructions and affirmative removable-minor checks. Distinguish deleting a context edge vs deleting one of its two physical measurements. Examine whether two edge-disjoint local reconstructions for any k+1 items follow from the cut condition. Seek counterexamples. Do not imply independent global reconstruction or practical precision."
+}
