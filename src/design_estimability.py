@@ -108,7 +108,12 @@ def directional(A,d,symmetric=True):
 def rank(M):
     # Exact fraction-free reduction over the integers, not numerical SVD.
     if not M.rows or not M.cols:return 0
-    return len(M.to_DM().rref_den()[2])
+    dm=M.to_DM()
+    if getattr(dm.domain,'is_ZZ',False):
+        rep=dm.to_dense().rep
+        if hasattr(rep,'rep')and hasattr(rep.rep,'rank'):
+            return int(rep.rep.rank())
+    return len(dm.rref_den()[2])
 
 def dimension(A,d,symmetric=True):
     E,H=system(A,d,symmetric)
