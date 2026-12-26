@@ -1,0 +1,4 @@
+budget,n,retained,min_gap_ms,min_views,min_calibration
+3,8,8,1015.625,3,5
+5,8,8,1015.625,5,5
+all,8,8,,15,5
