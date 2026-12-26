@@ -1,0 +1,557 @@
+id,i,rank,title,doi,lead,year
+0,0,1,Design and Analysis of Switchback Experiments,10.1287/mnsc.2022.4583,Bojinov,2023
+1,0,2,Design and Analysis of Switchback Experiments,10.2139/ssrn.3684168,Bojinov,2020
+2,0,3,Power-Optimal Covariate Adjustment for Switchback Experiments,10.21203/rs.3.rs-10782284/v1,Pankratev,2026
+3,0,4,Optimal Sequential Assignment,10.1287/moor.11.4.619,Kennedy,1986
+4,0,5,Sequential Optimal Design of Neurophysiology Experiments,10.1162/neco.2008.08-07-594,Lewi,2009
+5,0,6,A class of treatment assignment rules for sequential experiments,10.1080/03610927808827621,Wei,1978
+6,0,7,Optimal design of relaxation time experiments,10.1016/0079-6565(88)80009-8,Weiss,1988
+7,0,8,Optimal Product Design by Sequential Experiments in High Dimensions,10.2139/ssrn.2711333,Joo,2016
+8,0,9,Asymptotically Optimal Bayes Sequential Design of Experiments for Estimation,10.1214/aos/1176342504,Yohai,1973
+9,0,10,Optimal Product Design by Sequential Experiments in High Dimensions,10.1287/mnsc.2018.3088,Joo,2019
+10,0,11,Switchback and Geo-experiments: Testing on Time and Space,10.1007/979-8-8688-2721-1_14,Lei,2026
+11,0,12,Efficient Switchback Experiments with Surrogate Variables: Estimation and Experimental Design,10.1287/mnsc.2023.03818,Chen,2026
+12,0,13,Efficient Switchback Experiments with Surrogate Variables: Estimation and Experimental Design,10.2139/ssrn.4436643,Chen,2023
+13,0,14,State Assignment for Optimal Design of Monitored Self-Checking Sequential Circuits,10.1109/icvd.1993.669627,Parekhji,None
+14,0,15,Optimal Change-Point Sequential Detection in Autoregressive Time Series,10.1007/978-3-031-65993-5_42,Pergamenchtchikov,2024
+15,0,16,Design and Analysis of Time Series Experiments,10.1093/oso/9780190661557.001.0001,McCleary,2017
+16,0,17,Optimal Tests Following Sequential Experiments,10.1086/742418,Adusumilli,2026
+17,0,18,Design and Analysis of Time-Series Experiments,10.1108/978-1-60752-851-7,Gene,2008
+18,0,19,Randomized Sequential Individual Assignment in Social Experiments: Evaluating the Design Options Prospectively,10.1177/0049124115621332,Lohr,2015
+19,0,20,Design and Analysis of Time-Series Experiments.,10.2307/2285785,Newbold,1976
+20,0,21,Optimal design of sequential experiments for error-in-variables models,10.1016/0098-1354(93)80008-b,Doví,1993
+21,0,22,Switchback Experiments Under Geometric Mixing,10.1287/mnsc.2024.05538,Hu,2026
+22,0,23,The Setup Carryover Assignment Problem,10.1007/s43069-023-00207-6,Chowdhury,2023
+23,0,24,Optimal Design of Sequential Real-Time Communication Systems,10.1109/tit.2009.2030462,Mahajan,2009
+24,0,25,Optimal bandwidth assignment for distributed sequential detection,10.1109/icif.2002.1021001,Qi Cheng,None
+25,0,26,Optimal bandwidth assignment for distributed sequential detection,10.1109/icif.2002.1021130,Qi Cheng,None
+26,0,27,Optimal sequential probability assignment for individual sequences,10.1109/18.312161,Weinberger,1994
+27,0,28,Optimal sequential probability assignment for individual sequences,10.1109/isit.1994.394635,Wienberger,None
+28,0,29,Sequential Design of Experiments,10.1214/aoms/1177706205,Chernoff,1959
+29,0,30,Sequential Design of Experiments,10.2172/1367830,,2017
+30,1,1,Optimal crossover designs under a general model,10.1016/s0167-7152(03)00050-6,Bose,2003
+31,1,2,Optimal minimal size balanced crossover designs in higher order carry over effects,10.1080/03610926.2025.2607435,Gondaliya,2026
+32,1,3,Designs for Sequences of Treatments with Carry-Over Effects,10.2307/2528520,Atkinson,1966
+33,1,4,Universally optimal crossover designs under subject dropout,10.1214/12-aos1074,Zheng,2013
+34,1,5,Optimal Crossover Designs,10.1142/6878,Bose,2009
+35,1,6,An analysis of two‐period crossover designs with carry‐over effects,10.1002/sim.4780111415,Laird,1992
+36,1,7,Penalized GEE for Complex Carry‐Over in Repeated‐Measures Crossover Designs,10.1002/sim.70561,Cruz,2026
+37,1,8,Sequences Converging to $D$-Optimal Designs of Experiments,10.1214/aos/1176342371,Atwood,1973
+38,1,9,Optimal designs for an interference model,10.1016/j.jspi.2010.11.020,Kunert,2011
+39,1,10,Optimal crossover designs for the proportional model,10.1214/13-aos1148,Zheng,2013
+40,1,11,Personalized treatment selection using data from crossover designs with carry‐over effects,10.1002/sim.8372,Siriwardhana,2019
+41,1,12,Crossover Designs in the Presence of Carry-Over Effects from Two Factors,10.1111/1467-9876.00116,Lewis,1998
+42,1,13,3 Optimal crossover designs,10.1016/s0169-7161(96)13005-4,Stufken,1996
+43,1,14,A-optimal designs under a linearized model for discrete choice experiments,10.1007/s00184-020-00771-5,Singh,2020
+44,1,15,Optimal designs for crossover model with partial interactions,10.1002/sta4.668,Zhang,2024
+45,1,16,Optimal designs for a mixed interference model,10.1007/s00184-006-0082-7,Filipiak,2006
+46,1,17,Optimal designs for the proportional interference model,10.1214/15-aos1317,Li,2015
+47,1,18,Optimal designs under two related models for interference,10.1007/s001840200205,Kunert,2003
+48,1,19,On MSE-optimal crossover designs,10.1214/17-aos1644,Neumann,2018
+49,1,20,Universally Optimal Multivariate Crossover Designs,10.1007/s13571-024-00341-z,Niphadkar,2024
+50,1,21,Bayesian sequential I-optimal designs for split-plot experiments under model uncertainty,10.1080/00224065.2025.2534385,Xiao,2025
+51,1,22,Continuous carry-over designs for fMRI,10.1016/j.neuroimage.2007.02.005,Aguirre,2007
+52,1,23,Optimal and/or Efficient Cross-Over Designs Balanced for Carry-Over of Active Treatments,10.1007/s12561-021-09319-1,Gondaliya,2021
+53,1,24,Universally optimal balanced block designs for interference model,10.1007/s00184-022-00870-5,Fakhari-Esferizi,2022
+54,1,25,Optimal Designs for the Two-Dimensional Interference Model,10.1080/01621459.2019.1654877,Hedayat,2019
+55,1,26,Optimal change-over designs when carry-over effects are proportional to direct effects of treatments,10.1093/biomet/88.2.391,Kempton,2001
+56,1,27,Efficient crossover designs in the presence of interactions between direct and carry-over treatment effects,10.1016/j.jspi.2010.08.005,Park,2011
+57,1,28,Algorithm-Based Optimal and Efficient Exact Experimental Designs for Crossover and Interference Models,10.51387/23-nejsds41,Hao,2023
+58,1,29,On MSE-Optimal Circular Crossover Designs,10.1007/s42519-021-00220-0,Neumann,2021
+59,1,30,Optimal Crossover Designs for Two Formulations,10.1201/9781420002027-10,,1999
+60,2,1,Counterbalancing,10.1002/0471743984.vse2158,,2005
+61,2,2,Counterbalancing,10.4135/9781483381411.n103,,2017
+62,2,3,Counterbalancing,10.4135/9781412983907.n419,,2005
+63,2,4,Counterbalancing,10.4135/9781483365817.n349,,2017
+64,2,5,Counterbalancing,10.5040/9781350975248,,2018
+65,2,6,Counterbalancing,10.4135/9781412950589.n180,,2004
+66,2,7,Counterbalancing methods.,10.1037/14006-009,Zimny,None
+67,2,8,Counterbalancing,10.1002/0470013192.bsa145,DePuy,2005
+68,2,9,Counterbalancing,10.1002/9781118445112.stat06195,DePuy,2014
+69,2,10,Locomotive Counterbalancing,10.1115/1.4019746,Fry,1934
+70,2,11,Counterbalancing Forces,10.1161/circresaha.108.188870,Stenina,2008
+71,2,12,ABBA Counterbalancing,10.1007/978-981-97-7874-4_251,Yanju,2024
+72,2,13,ABBA Counterbalancing,10.1007/978-981-99-6000-2_251-1,Yanju,2024
+73,2,14,Counterbalancing Stress,10.4135/9781452218595.n53,,2012
+74,2,15,Accurate Spring Counterbalancing,10.1115/1.4016172,Rouverol,1951
+75,2,16,Counterbalancing Globalization,10.1051/epn/19962706231,Akdeniz,1996
+76,2,17,Counterbalancing across treatments,10.7554/elife.38113.009,,None
+77,2,18,How Counterbalancing Works,10.7591/cornell/9781501751912.003.0004,De Bruin,2020
+78,2,19,Counterbalancing reciprocating engines,10.1016/0016-0032(67)90637-0,Slade,1867
+79,2,20,Counterbalancing using unequal weights,10.1080/09537289408919486,RIDLEY,1994
+80,2,21,Counterbalancing and Coups d’État,10.1093/acrefore/9780190228637.013.1871,De Bruin,2020
+81,2,22,4557459 Load counterbalancing mechanisms,10.1016/0094-114x(86)90077-7,,1986
+82,2,23,Counterbalancing forces in electromigration,10.1088/0953-8984/14/6/101,Hoekstra,2002
+83,2,24,The Logic of Counterbalancing,10.7591/cornell/9781501751912.003.0002,De Bruin,2020
+84,2,25,Counterbalancing and Coup Failure,10.7591/cornell/9781501751912.003.0003,De Bruin,2020
+85,2,26,"Counterbalancing, Spatial Dependence, and Peer Group Effects",10.1017/psrm.2015.55,Böhmelt,2015
+86,2,27,1. The Logic of Counterbalancing,10.1515/9781501751936-004,,2020
+87,2,28,Counterbalancing the effects of unemployment through social tourism,10.4337/9781788112437.00027,Kakoudakis,2020
+88,2,29,2. Counterbalancing and Coup Failure,10.1515/9781501751936-005,,2020
+89,2,30,STATISTICAL DANGERS INVOLVED IN COUNTERBALANCING,10.2466/pr0.4..463-468,GAITO,1958
+90,3,1,Adaptive randomization in a two-stage sequential multiple assignment randomized trial,10.1093/biostatistics/kxab020,Wang,2021
+91,3,2,Bayesian adaptive randomization in the I-SPY2 sequential multiple assignment randomized trial,10.1093/biomtc/ujag063,Norwood,2026
+92,3,3,Adaptive clinical trial design: randomization,10.69645/bvxp3347,Liu,2017
+93,3,4,Sequential multiple assignment randomization trial designs for nursing research,10.1002/nur.21988,Doorenbos,2019
+94,3,5,Sequential Multiple Assignment Randomized Trial (SMART) with Adaptive Randomization for Quality Improvement in Depression Treatment Program,10.1111/biom.12258,Cheung,2014
+95,3,6,Randomization = Random Assignment,10.1007/978-3-540-85516-3_650,Gracely,2013
+96,3,7,Bayesian Adaptive Randomization Designs for Clinical Trial,10.3923/jas.2015.374.376,Supawattan,2015
+97,3,8,"CARA Randomization: Optimality, Inference, Enrichment",10.1007/978-3-031-64350-7_80,Rosenberger,2025
+98,3,9,Adaptive Binary Spreading Sequence Assignment Using Semidefinite Relaxation,10.1109/wcl.2012.120312.120518,Gao,2013
+99,3,10,Adaptive assignment versus balanced randomization in clinical trials: A decision analysis,10.1002/sim.4780140302,Berry,1995
+100,3,11,Condition Assignment and Randomization,10.4135/9781452244099.n7,,2013
+101,3,12,Adaptive Randomization,10.1002/9781118183335.ch7,,2011
+102,3,13,Adaptive Randomization,10.1201/b11505-6,,2011
+103,3,14,Adaptive Randomization,10.32388/j0zj6r,,2020
+104,3,15,Response Adaptive Randomization Using Biomarkers with Exponentially Decreasing Probability Sequence,10.6000/1929-6029.2025.14.28,Palanisamy,2025
+105,3,16,Adaptive Randomization,10.1201/9781584887775.ch3,,2006
+106,3,17,Cluster Randomization Trial of Sequence Mass Screening for Colorectal Cancer,10.1007/s10350-004-6496-2,Zheng,2003
+107,3,18,Adaptive Randomization,10.1201/9781584887775-6,,2006
+108,3,19,Conditional score functions: Some optimality results,10.1093/biomet/69.3.503,LINDSAY,1982
+109,3,20,Shift in re‐randomization distribution with conditional randomization test,10.1002/pst.1556,Kuznetsova,2013
+110,3,21,Optimality in the eigenvalue assignment problem,10.1109/icsyse.1989.48688,Perry,1989
+111,3,22,Conditional Score Functions: Some Optimality Results,10.2307/2335985,Lindsay,1982
+112,3,23,Adaptive randomization methods for sequential multiple assignment randomized trials (smarts) via thompson sampling,10.1093/biomtc/ujae152,Norwood,2024
+113,3,24,Students assignment program for team activities of PE class using covariate adaptive randomization,10.15831/jksspe.2020.25.3.211,Kim,2020
+114,3,25,Trial unpredictability yields predictable therapy gains,10.1038/500395a,Djulbegovic,2013
+115,3,26,Evaluation of adaptive randomization for a small scale clinical trial,10.1016/0197-2456(81)90122-7,Black,1981
+116,3,27,Response-Adaptive Randomization,10.1201/b18532-12,,2015
+117,3,28,Assignment and sequence,10.1145/2094131.2094134,Simon,2011
+118,3,29,Response‐Adaptive Randomization,10.1002/9781118742112.ch10,,2015
+119,3,30,Covariate‐Adaptive Randomization,10.1002/9781118742112.ch9,,2015
+120,4,1,Causal inference in the absence of positivity: The role of overlap weights,10.1002/bimj.202300156,Matsouaka,2024
+121,4,2,Longitudinal weighted and trimmed treatment effects with flip interventions,10.1080/01621459.2026.2719783,McClean,2026
+122,4,3,MARGO: Machine Learning‐Assisted Adaptive Randomization for Group Sequential Trials Based on Overlap Weights,10.1002/sim.70158,Park,2025
+123,4,4,Reflection positivity of free overlap fermions,10.1103/physrevd.82.114503,Kikukawa,2010
+124,4,5,III Sequential effects of dimensional overlap: findings and issues,10.1093/oso/9780198510697.003.0002,Kornblum,2002
+125,4,6,Evaluating Treatment Effects in Group Sequential Multivariate Longitudinal Studies with Covariate Adjustment,10.1111/biom.13659,Jeffries,2022
+126,4,7,Reflection positivity of the free overlap fermions.,10.22323/1.105.0267,Usui,2011
+127,4,8,Savings and interference effects of sequential gait interventions,10.1186/s12984-026-02187-0,Hoque,2026
+128,4,9,Longitudinal Interventions,10.1177/0002764291034004004,GALLAGHER,1991
+129,4,10,Overlap Weights for Binary Outcomes: A Performance Assessment,10.1002/pds.70253,Park,2025
+130,4,11,Addressing Extreme Propensity Scores via the Overlap Weights,10.1093/aje/kwy201,Li,2018
+131,4,12,Sequential Monitoring of Optimal Portfolio Weights,10.1002/9780470987179.ch7,Golosnoy,2007
+132,4,13,On the positivity and magnitudes of Bayesian quadrature weights,10.1007/s11222-019-09901-0,Karvonen,2019
+133,4,14,On the positivity of linear weights in WENO approximations,10.1007/s10255-008-8826-y,Liu,2009
+134,4,15,IgG4-related disease and ANCA positivity: an overlap syndrome?,10.1093/qjmed/hcx134,Bravais,2017
+135,4,16,Using Balancing Weights to Target the Treatment Effect on the Treated when Overlap is Poor,10.1097/ede.0000000000001644,Ben-Michael,2023
+136,4,17,RE:“ADDRESSING EXTREME PROPENSITY SCORES VIA THE OVERLAP WEIGHTS”,10.1093/aje/kwaa229,Li,2020
+137,4,18,SEQUENTIAL SURVEILLANCE OF THE TANGENCY PORTFOLIO WEIGHTS,10.1142/s0219024909005464,BODNAR,2009
+138,4,19,The effects of vocational interventions on the complexity and positivity of occupational judgments,10.1016/0001-8791(85)90054-5,Neimeyer,1985
+139,4,20,Investigating Longitudinal Effects of Physical Inoculation Interventions Against Disinformation,10.1007/978-3-031-36001-5_5,Henderson,2023
+140,4,21,Inference on Finite Population Treatment Effects Under Limited Overlap,10.2139/ssrn.3128546,Hong,2018
+141,4,22,Positivity of the Weights of Extended Clenshaw-Curtis Quadrature Rules,10.2307/2153111,Hasegawa,1993
+142,4,23,Positivity of the weights of extended Gauss-Legendre quadrature rules,10.1090/s0025-5718-1978-0458809-0,Monegato,1978
+143,4,24,Incremental Mining of Sequential Patterns Using Weights,10.9790/0661-1457073,,2013
+144,4,25,Inference on finite-population treatment effects under limited overlap,10.1093/ectj/utz017,Hong,2019
+145,4,26,Positivity of the weights of extended Clenshaw-Curtis quadrature rules,10.1090/s0025-5718-1993-1176710-2,Hasegawa,1993
+146,4,27,Balancing Weights for Estimating Treatment Effects in Educational Studies,10.1080/19345747.2025.2483775,Keele,2025
+147,4,28,A positivity robust strategy to study effects of switching treatment,10.1093/biomtc/ujaf085,Janvin,2025
+148,4,29,Propensity scores used as overlap weights provide exact covariate balance,10.1093/ejcts/ezae318,Zajichek,2024
+149,4,30,Detecting Treatment Differences in Group Sequential Longitudinal Studies with Covariate Adjustment,10.1111/biom.12837,Jeffries,2017
+150,5,1,Bayesian deduction of marginal from conditional probabilities,10.1080/03081088208817458,Johnson,1982
+151,5,2,Marginal and conditional probabilities of excess demand,10.1016/0165-1765(81)90010-0,Burkett,1981
+152,5,3,Conditional motion probabilities of micro-particles,10.1016/0030-4018(84)90181-0,Lohmann,1984
+153,5,4,Excursion Probabilities,10.1007/978-0-387-48116-6_4,,None
+154,5,5,Probability with Boolean Variables I: Marginal and Conditional Probabilities,10.1002/9781118374719.ch5,,2012
+155,5,6,"MRTAnalysis: Assessing Proximal, Distal, and Mediated Causal Excursion Effects for Micro-Randomized Trials",10.32614/cran.package.mrtanalysis,Qian,2023
+156,5,7,Predicting optimal solution cost with conditional probabilities,10.1007/s10472-014-9432-8,Lelis,2014
+157,5,8,Randomized quantization and optimal design with a marginal constraint,10.1109/isit.2013.6620646,Saldi,2013
+158,5,9,Saddlepoint Approximations for Marginal and Conditional Probabilities of Transformed Variables,10.1214/aos/1176325620,Jing,1994
+159,5,10,Marginal and conditional stimulus and response probabilities in verbal conditioning.,10.1037/h0040170,Engler,1958
+160,5,11,Conditional excursion theory,10.1007/bfb0070888,Williams,1979
+161,5,12,Conditional probabilities,10.1136/bmj.b113,Fletcher,2009
+162,5,13,Conditional probabilities,10.1093/analys/ans076,Pruss,2012
+163,5,14,Conditional Probabilities,10.1007/978-3-030-93635-8_2,Schinazi,2021
+164,5,15,Conditional Probabilities,10.1007/978-1-4899-2837-5_21,Fristedt,1997
+165,5,16,Conditional Probabilities,10.1117/3.898495.ch16,,None
+166,5,17,Conditional Probabilities,10.1002/9781118625392.wbecp206,Handel,2015
+167,5,18,Conditional Probabilities,10.1007/978-3-662-69102-1_5,Schäffler,2024
+168,5,19,"""Marginal and Conditional Stimulus and Response Probabilities in Verbal Conditioning"": Erratum.",10.1037/h0038687,Engler,1959
+169,5,20,On the Nonsymmetric Longer Queue Model II: Marginal and Conditional Probabilities,10.1093/amrx/abu002,Knessl,2014
+170,5,21,Conditional and marginal probabilities in AEM inversions using multivariate Gaussian statistics,10.1071/aseg2013ab083,Davis,2013
+171,5,22,Statistical power and optimal design for multisite randomized trials.,10.1037/1082-989x.5.2.199,Raudenbush,2000
+172,5,23,Bayesian Optimal Phase II Design for Randomized Clinical Trials,10.1080/19466315.2022.2050290,Zhao,2022
+173,5,24,Statistical analysis and optimal design for cluster randomized trials.,10.1037/1082-989x.2.2.173,Raudenbush,1997
+174,5,25,Distal causal excursion effects: modeling long-term effects of time-varying treatments in micro-randomized trials,10.1093/biomtc/ujaf134,Qian,2025
+175,5,26,Excursion Probabilities for Smooth Fields,10.1007/978-0-387-48116-6_14,,None
+176,5,27,Design and Analysis of Multisite Cluster-Randomized Trials Targeting (Conditional) Mediation Effects,10.3102/2191078,Bai,2025
+177,5,28,Quantum conditional probabilities are not probabilities of quantum conditional,10.1016/0375-9601(89)90454-4,Rédel,1989
+178,5,29,Conditional probabilities in the excursion set theory: generic barriers and non-Gaussian initial conditions,10.1111/j.1365-2966.2011.19638.x,De Simone,2011
+179,5,30,Stochastic Inequality Probabilities for Adaptively Randomized Clinical Trials,10.1002/bimj.200510220,Cook,2006
+180,6,4,Propensity Scores and Ignorable Treatment Assignment,10.1007/978-3-031-90494-3_4,Rosenbaum,2025
+181,6,10,Sequential Assignment and Treatment-As-Usual,10.1177/0193841x9902300103,Staines,1999
+182,6,11,Sequential linear programming for design of time-optimal controllers,10.1109/cdc.2007.4434471,Singh,2007
+183,6,12,Sequential Multiple Assignment Randomized Treatment (SMART),10.1016/b978-0-12-405170-6.00007-5,Bowden,2015
+184,6,13,Optimal Threshold Policy for Sequential Weapon Target Assignment,10.1016/j.ifacol.2016.09.002,Kalyanam,2016
+185,6,14,Nonparametric Sequential Surveillance of Intervention Effects in Time Series,10.1007/978-3-662-06824-3_7,Hackl,1991
+186,6,15,Evaluating Misclassification Effects on Single Sequential Treatment in Sequential Multiple Assignment Randomized Trial (SMART) Designs,10.1080/19466315.2021.1883472,He,2021
+187,6,16,Overlap-Save and Overlap-Add Filters: Optimal Design and Comparison,10.1109/tsp.2010.2044260,Daher,2010
+188,6,17,Sequential Speaker Diarization with Dual-Model Identifier Buffers and Overlap-Aware Assignment,10.1134/s0361768826700556,Poghosyan,2026
+189,6,18,smartDesign: Sequential Multiple Assignment Randomized Trial Design,10.32614/cran.package.smartdesign,Sinnwell,2021
+190,6,19,An interactive approach to sequential treatment assignment,10.1016/0197-2456(84)90045-x,Lee,1984
+191,6,20,Asymptotic Optimal Policies for the Stochastic Sequential Assignment Problem,10.1287/mnsc.19.1.46,Albright,1972
+192,6,21,Sequential Analysis and Optimal Design.,10.2307/2285778,Simons,1976
+193,6,22,Sequential Analysis and Time Series,10.1016/b978-0-12-384864-2.00024-x,Riffenburgh,2012
+194,6,23,Time Series and Sequential Data,10.1201/9781003082880-17,Dix,2025
+195,6,24,Sequential Analysis and Optimal Design,10.1137/1.9781611970593,Chernoff,1972
+196,6,25,Optimal experiment design techniques integrated with time-series segmentation,10.1109/sami.2010.5423737,Dobos,2010
+197,6,26,Asthma–COPD overlap: identification and optimal treatment,10.1177/1753466618805662,Cosío,2018
+198,6,27,A TIME SEQUENTIAL GAME RELATED TO THE SEQUENTIAL STOCHASTIC ASSIGNMENT PROBLEM,10.15807/jorsj.25.129,Nakai,1982
+199,6,28,A Novel Group Sequential Design for Sequential Multiple Assignment Randomized Trial,10.1002/sim.70564,Liang,2026
+200,6,29,Optimal Job Assignment With Spillover Effects,10.1002/nav.70002,Fu,2025
+201,6,30,Optimal Job Assignment with Spillover Effects,10.2139/ssrn.5325900,Fu,2025
+202,7,1,A dynamic model for optimal design quality and return policies,10.1016/j.ejor.2006.05.016,Mukhopadhyay,2007
+203,7,2,Finite sample variance estimation for optimal dynamic treatment regimes of survival outcomes,10.1002/sim.8735,Simoneau,2020
+204,7,3,Dynamic optimality in optimal variance stopping problems,10.1016/j.spl.2018.05.030,Buonaguidi,2018
+205,7,4,Optimal Pairs Trading with Dynamic Mean-Variance,10.2139/ssrn.3459279,ZHU,2019
+206,7,5,Bacterial Temporal Dynamics Enable Optimal Design of Antibiotic Treatment,10.1371/journal.pcbi.1004201,Meredith,2015
+207,7,6,Optimal deductible and coinsurance policies under mean-variance preferences,10.1504/ijor.2022.124103,Gaffney,2022
+208,7,7,Optimal deductible and coinsurance policies under mean-variance preferences,10.1504/ijor.2021.10026224,Gaffney,2021
+209,7,8,Optimal Temporal Policies in Fluid Milk Advertising,10.1111/0002-9092.00024,Vande Kamp,2000
+210,7,9,Optimal Design of Return Policies,10.1287/mksc.2018.1094,Tran,2018
+211,7,10,Dynamic concept model learns optimal policies,10.1109/icnn.1994.374418,Szepesvari,None
+212,7,11,Optimal dynamic equilibrium in insurance policies,10.1002/asm.3150110208,Page,1995
+213,7,12,Optimal dynamic advertising policies and equilibria,10.1080/09720502.2008.10700582,Viscolani,2008
+214,7,13,Optimal Dynamic Policies for Influenza Management,10.2202/1948-4690.1020,Ludkovski,2010
+215,7,14,Optimal pairs trading with dynamic mean-variance objective,10.1007/s00186-021-00751-z,Zhu,2021
+216,7,15,Optimal Reinsurance Design: A Mean-Variance Approach,10.1080/10920277.2016.1192478,Chi,2016
+217,7,16,A Comparison of Growth Optimal and Mean Variance Investment Policies,10.2307/2330663,Grauer,1981
+218,7,17,Optimal Dynamic Portfolio Selection: Multiperiod Mean‐Variance Formulation,10.1111/1467-9965.00100,Li,2000
+219,7,18,Interference-Tolerant Spatio-Temporal Dynamic Spectrum Allocation,10.1109/dyspan.2007.59,Kovacs,2007
+220,7,19,Optimal Portfolio Liquidation and Dynamic Mean-Variance Criterion,10.2139/ssrn.2687999,Gu,2015
+221,7,20,Optimal dynamic step and shoot temporal design for quantitative multi-organ dynamic PET imaging,10.1117/12.2654467,Li,2023
+222,7,21,Dynamic treatment regimes with interference,10.1002/cjs.11702,Jiang,2022
+223,7,22,Efficient Design of Firewall Temporal Policies,10.1109/compsac.2016.104,Maddumala,2016
+224,7,23,Optimal Pilfering Policies for Dynamic Continuous Thieves,10.1287/mnsc.25.6.535,Sethi,1979
+225,7,24,Optimal Trade and Technology Policies: Dynamic Linkages,10.2307/2526577,Cheng,1987
+226,7,25,Optimal dynamic advertising policies for hereditary processes,10.1007/bf00934746,Hartl,1984
+227,7,26,The Design of Optimal Education Policies,10.1111/1467-937x.00212,Fraja,2002
+228,7,27,Dynamic Policies for Optimal LEO Satellite Launches,10.1111/j.1937-5956.2004.tb00225.x,Gavish,2004
+229,7,28,Dynamic Coordination and the Optimal Stimulus Policies,10.1111/ecoj.12547,Guimaraes,2017
+230,7,29,Optimal Dynamic Activation Policies in Sensor Networks,10.1109/comswa.2007.382435,Banerjee,2007
+231,7,30,Optimal Dynamic Treatment Rules,10.1007/978-3-319-65304-4_22,Luedtke,2018
+232,8,1,Introduction to dynamic treatment strategies and sequential multiple assignment randomization,10.1177/1740774514527651,Lavori,2014
+233,8,2,Sequential monitoring with conditional randomization tests,10.1214/11-aos941,Plamadeala,2012
+234,8,3,mean conditional information content,10.1007/springerreference_18630,,None
+235,8,4,mean conditional information content,10.1007/1-4020-0613-6_11226,Weik,2000
+236,8,5,Sequential Multiple Assignment Randomization Trials with Enrichment Design,10.1111/biom.12576,Liu,2016
+237,8,6,A comparative analysis of treatment balance utilizing sequential assignment and other randomization schemes,10.1016/0197-2456(86)90075-9,Gross Fisher,1986
+238,8,8,Fisher information of quantum damped harmonic oscillators,10.1088/0031-8949/90/4/045207,Aguiar,2015
+239,8,9,Fisher information in confined isotropic harmonic oscillator,10.1002/qua.25727,Mukherjee,2018
+240,8,10,Sequential Monitoring of Conditional Randomization Tests: Generalized Biased Coin Designs,10.1080/07474940802240969,Zhang,2008
+241,8,11,Efficient sequential assignment with incomplete information,10.1016/j.geb.2009.06.005,Gershkov,2010
+242,8,14,The Fisher Randomization Test,10.1007/978-1-4612-3894-2_15,Ghosh,1988
+243,8,16,Sequential Randomization,10.1201/9781420027761.ch33,Pater,2005
+244,8,18,Mean field optimization problem regularized by Fisher information,10.1214/25-aap2225,Claisse,2026
+245,8,19,A56 Randomization and treatment assignment in the CPCRA,10.1016/0197-2456(93)90122-t,Connett,1993
+246,8,20,Sequential Randomization,10.1201/9781420027761-43,,2005
+247,8,22,Sequential Procedures for Aggregating Arbitrary Estimators of a Conditional Mean,10.1109/tit.2008.917657,Bunea,2008
+248,8,23,Fisher Sequential Classifiers,10.1109/tsmcb.2005.848493,Kolakowska,2005
+249,8,25,Sequential Decentralized Parameter Estimation Under Randomly Observed Fisher Information,10.1109/tit.2013.2292062,Yilmaz,2014
+250,8,26,Covariate-adjusted Fisher randomization tests for the average treatment effect,10.1016/j.jeconom.2021.04.007,Zhao,2021
+251,8,28,Harmonic Mean Operators for Aggregating Linguistic Information,10.1109/icnc.2008.887,Xu,2008
+252,8,29,The Fisher Randomization Test: Discussions,10.1007/978-1-4612-3894-2_16,Ghosh,1988
+253,8,30,"Fisher, Bradford Hill, and randomization",10.1093/ije/dyg286,Armitage,2003
+254,9,1,Optimal minimal balanced crossover designs in first and second carryover effects,10.1080/03610926.2020.1713370,Gondaliya,2020
+255,9,2,Optimal Almost-Balanced Sequences,10.1109/isit57864.2024.10619424,Bar-Lev,2024
+256,9,3,Comparing balanced sequences obtained from ElGamal function to random balanced sequences,10.1007/s12095-022-00623-1,Panario,2023
+257,9,4,Balanced sequences and optimal routing,10.1145/347476.347482,Altman,2000
+258,9,5,On randomization of Halton quasi-random sequences,10.3103/s1063454117040070,Ermakov,2017
+259,9,6,On the Halton quasi-random sequences randomization,10.21638/11701/spbu01.2017.404,,2017
+260,9,7,On the Serial Test for Random Sequences,10.1214/aoms/1177707053,Good,1957
+261,9,8,Counterbalancing for serial order carryover effects in experimental condition orders.,10.1037/a0029310,Brooks,2012
+262,9,9,Perfectly balanced binary sequences with optimal autocorrelation,10.1109/icecs.2007.4511083,Shah,2007
+263,9,10,Serial position effects for tonal stimuli,10.3758/bf03197500,Leshowltz,1974
+264,9,11,Latin square designs for crossover studies balanced for carryover effects,10.1002/sim.4780110419,Newcombe,1992
+265,9,12,Serial effects are optimal,10.1017/s0140525x18001395,Cicchini,2018
+266,9,13,Opposing serial dependencies revealed for sequences of auditory emotional stimuli,10.1177/03010066241235562,Van der Burg,2024
+267,9,14,Optimal Crossover Designs for Comparing Mixed Carryover Effects,10.1177/0008068320060305,Saharay,2006
+268,9,15,Optimal stopping of Markov random sequences,10.1090/mmono/038/03,,2008
+269,9,16,General Balanced Random Effects Model,10.1007/978-0-8176-8168-5_8,Sahai,2004
+270,9,17,The Effects of Serial Order in Long Sequences of Auditory Stimuli on Event‐Related Potentials,10.1111/j.1469-8986.1981.tb02473.x,Hermanutz,1981
+271,9,18,Efficient circular repeated measurements designs strongly balanced to control carryover effects,10.1080/03610918.2024.2360142,Rasheed,2024
+272,9,19,Carryover Effects,10.4135/9781412950589.n87,,2004
+273,9,20,Efficient minimal balanced cross-over designs in higher-order carryover effects,10.1080/03610926.2024.2353370,Gondaliya,2024
+274,9,21,Efficient Circular Repeated Measurements Designs Nearly Strongly Balanced for Carryover Effects,10.18576/jsap/120338,,2023
+275,9,22,Carryover Effects,10.4135/9781412983907.n229,,2005
+276,9,23,Optimal Crossover Designs in the Presence of Carryover Effects,10.2307/2531343,Laska,1983
+277,9,24,Optimal crossover designs when carryover effects are proportional to direct effects,10.1016/j.jspi.2007.03.012,Bose,2007
+278,9,25,Optimal control by random sequences with constraints,10.1007/bf01156595,Piunovskii,1991
+279,9,26,Optimal stopping of random sequences and processes,10.1007/978-0-387-87862-1_15,Gusak,2009
+280,9,27,Random-effects Models with Serial Correlation,10.1007/0-387-28980-1_22,,None
+281,9,28,Balanced quaternary sequences of even period with optimal autocorrelation,10.1049/iet-com.2018.5192,Luo,2019
+282,9,29,Serial correlation or random subject effects,10.1080/03610919008812907,,1990
+283,9,30,Static susceptibility effects in balanced SSFP sequences,10.1002/mrm.20986,Ganter,2006
+284,10,1,Inference under covariate-adaptive randomization with multiple treatments,10.1920/wp.cem.2017.3417,Bugni,2026
+285,10,2,Inference under covariate-adaptive randomization with multiple treatments,10.1920/wp.cem.2019.0419,Bugni,2026
+286,10,3,Inference under covariate-adaptive randomization with multiple treatments,10.1920/wp.cem.2019.04,Shaikh,2019
+287,10,4,Inference under Covariate-Adaptive Randomization with Multiple Treatments,10.2139/ssrn.3334011,Bugni,2019
+288,10,5,Inference under covariate‐adaptive randomization with multiple treatments,10.3982/qe1150,Bugni,2019
+289,10,6,Selective randomization inference for adaptive experiments,10.1093/jrsssb/qkag081,Freidling,2026
+290,10,7,Causal Inference - Time Series,10.1007/978-3-031-11432-8_4,Asesh,2022
+291,10,8,Causal inference in neuronal time-series using adaptive decomposition,10.1016/j.jneumeth.2015.02.013,Rodrigues,2015
+292,10,9,Time Series Experiments and Causal Estimands: Exact Randomization Tests and Trading,10.1080/01621459.2018.1527225,Bojinov,2019
+293,10,10,Time Series Experiments and Causal Estimands: Exact Randomization Tests and Trading,10.2139/ssrn.2991825,Bojinov,2017
+294,10,11,Causal inference with multiple time series: principles and problems,10.1098/rsta.2011.0613,Eichler,2013
+295,10,12,Causal inference for time series,10.1038/s43017-023-00431-y,Runge,2023
+296,10,13,Causal Inference in Time Series,10.1201/9781003028543-6,Xiong,2022
+297,10,14,Causal inference with binary treatments from randomization versus binary treatments from categorization.,10.1037/met0000617,Bollen,2026
+298,10,15,Causal Inference for Time-Varying Instructional Treatments,10.3102/1076998607307355,Hong,2008
+299,10,16,Causal Inference in Time Series Analysis,10.1002/9781119945710.ch22,Eichler,2012
+300,10,17,SPORTSCausal: Spillover Time Series Causal Inference,10.32614/cran.package.sportscausal,,2021
+301,10,18,Matching algorithms for causal inference with multiple treatments,10.1002/sim.8147,Scotina,2019
+302,10,19,Inference for two-stage experiments under covariate-adaptive randomization,10.1016/j.jeconom.2026.106189,Liu,2026
+303,10,20,Posterior predictive treatment assignment methods for causal inference in the context of time-varying treatments,10.1515/em-2019-0024,Liao,2020
+304,10,21,"Randomization, Statistics, and Causal Inference",10.1097/00001648-199011000-00003,Greenland,1990
+305,10,22,Publisher Correction: Causal inference for time series,10.1038/s43017-023-00471-4,Runge,2023
+306,10,23,Nonparametric causal inference for bivariate time series,10.1103/physreve.93.022207,McCracken,2016
+307,10,24,Propensity score weighting for causal inference with multiple treatments,10.1214/19-aoas1282,Li,2019
+308,10,25,Causal inference for multiple treatments using fractional factorial designs,10.1002/cjs.11734,Pashley,2022
+309,10,26,Causal Inference and Experiments,10.1093/oso/9780197747858.003.0004,Chilton,2024
+310,10,27,"Intervention experiments, randomization and inference",10.1214/lnms/1215458836,Kempthorne,1992
+311,10,28,Randomization Inference With Natural Experiments,10.1198/016214505000001258,Ho,2006
+312,10,29,Commentary: Mendelian Randomization for Causal Inference,10.1093/infdis/jiae178,Moodie,2024
+313,10,30,Multiple Tiered Treatments Optimization with Causal Inference on Response Distribution,10.1109/bigdata55660.2022.10020346,Huang,2022
+314,11,1,Online Convex Optimization for Sequential Decision Processes and Extensive-Form Games,10.1609/aaai.v33i01.33011917,Farina,2019
+315,11,2,Dynamic programming via convex optimization,10.1016/s1474-6670(17)56349-1,Rantzer,1999
+316,11,3,Dynamic stability in symmetric extensive form games,10.1007/bf01813889,Cressman,1997
+317,11,4,Dynamic Stability in Symmetric Extensive Form Games,10.1007/s001820050050,Cressman,1998
+318,11,5,Dynamic Programming in Convex Stochastic Optimization,10.68381/jca30056,Pennanen,2023
+319,11,6,Extensive-Form Games,10.1201/9781032726885-13,Fox,2024
+320,11,7,Extensive Form Games,10.1007/978-1-349-20181-5_13,van Damme,1989
+321,11,8,Extensive-Form Games,10.2307/j.ctvc772fr.20,,2016
+322,11,9,Extensive Form Games,10.1007/978-1-4757-3391-4_2,Perea,2001
+323,11,10,Extensive Form Games,10.1007/978-3-662-46950-7_14,Peters,2015
+324,11,11,Extensive Form Games,10.1007/978-3-540-69291-1_14,,2008
+325,11,12,Extensive Form Games,10.7551/mitpress/2884.003.0008,,2003
+326,11,13,Extensive form games,10.1017/cbo9781139049344.025,,2012
+327,11,14,Extensive-form games,10.1017/9781108636049.005,,2020
+328,11,15,Extensive Form Games,10.1142/9789814525053_0003,,2014
+329,11,16,Extensive Form Games,10.1007/978-3-642-96978-2_6,van Damme,1987
+330,11,17,Extensive Form Games,10.1057/978-1-349-95189-5_657,Van Damme,2018
+331,11,18,Extensive-Form Games,10.1017/cbo9780511754401.014,,2001
+332,11,19,Extensive Form Games,10.1007/978-981-13-0710-2_16,McLennan,2018
+333,11,20,Extensive Form Games,10.1007/978-3-642-49970-8_6,van Damme,1983
+334,11,21,Extensive-Form Games,10.1017/9781009711265.011,,2026
+335,11,22,Extensive Form Games,10.1057/978-1-349-95121-5_657-1,Van Damme,1987
+336,11,23,Extensive Form Games,10.1017/cbo9780511813122.007,,2007
+337,11,24,Extensive Form Games,10.1007/978-3-030-35847-1_5,Jessie,2019
+338,11,25,Extensive Form Games,10.1093/0199280290.003.0009,Bergin,2005
+339,11,26,Extensive-form games,10.1017/cbo9780511794216.004,,2013
+340,11,27,Transforming Optimization Problems into Disciplined Convex Programming Form,10.1007/978-3-031-66997-2_11,Fernández Mir,2024
+341,11,28,Games in Extensive Form,10.1007/978-981-99-4833-8_5,Amit,2024
+342,11,29,Finite Extensive Form Games,10.1007/978-3-662-46950-7_4,Peters,2015
+343,11,30,Games in Extensive Form,10.1093/oso/9780199247851.003.0003,Ritzberger,2002
+344,12,1,Optimal constrained restoration and dynamic programming,10.1109/icassp.1984.1172471,Akkouche,None
+345,12,2,Probability Maximizing Approach to Optimal Stopping of Random Fields,10.1007/978-3-662-12629-5_22,Różański,1993
+346,12,3,Maximizing entropy over Markov processes,10.1016/j.jlamp.2014.05.001,Biondi,2014
+347,12,4,Maximizing Entropy over Markov Processes,10.1007/978-3-642-37064-9_13,Biondi,2013
+348,12,5,Dynamic Programming in Probability Spaces via Optimal Transport,10.1137/23m1560902,Terpin,2024
+349,12,6,Differential dynamic programming technique for constrained optimal control,10.1007/bf00369913,Lin,1991
+350,12,7,Differential dynamic programming technique for constrained optimal control,10.1007/bf00369914,Lin,1991
+351,12,8,Flooding Probability Constrained Optimal Design of Trapezoidal Channels,10.1061/(asce)0733-9437(2007)133:1(53),Das,2007
+352,12,9,A dynamic programming approach to path-dependent constrained portfolios,10.1007/s10479-022-04640-4,Escobar-Anel,2022
+353,12,10,The Use in Probabilistic Design of Probability Curves Generated by Maximizing the Shannon Entropy Function Constrained by Moments,10.1115/1.3438691,Siddall,1975
+354,12,11,Bicausal Optimal Transport for Markov Chains via Dynamic Programming,10.1109/isit45174.2021.9517977,Moulos,2021
+355,12,12,Optimal Structure Design by Dynamic Programming,10.1061/jsdeag.0002035,Palmer,1968
+356,12,13,A dynamic programming approach to distribution-constrained optimal stopping,10.1214/21-aap1724,Källblad,2022
+357,12,14,Dynamic Programming Method for Constrained Discrete-Time Optimal Control,10.1023/a:1021733425632,Dohrmann,1999
+358,12,15,COMPUTING AVERAGE OPTIMAL CONSTRAINED POLICIES IN STOCHASTIC DYNAMIC PROGRAMMING,10.1017/s0269964801151089,Sennott,2001
+359,12,16,Dynamic Constrained Optimal Power Flow Using Semi-Infinite Programming,10.1109/tpwrs.2006.879241,Xia,2006
+360,12,17,Optimal Constrained Dynamic Path Planning for Unmanned Surface Vehicles,10.22266/ijies2025.1130.07,Gamayanti,2025
+361,12,18,Probability-Constrained Path Planning for UAV Logistics Using Mixed Integer Linear Programming,10.3390/modelling6030082,Chen,2025
+362,12,19,Entropy Regularized Variational Dynamic Programming for Stochastic Optimal Control,10.1109/tac.2026.3741797,Lambert,2026
+363,12,20,Path constrained time-optimal trajectory planning for X-Y robots via an efficient dynamic programming method,10.1017/s0263574798000174,Yen,1998
+364,12,21,Maximizing Rewards—Positive Dynamic Programming,10.1016/b978-0-12-598420-1.50008-8,Ross,1983
+365,12,22,Imitation Learning of Deformable Object Manipulation with Entropy-maximizing Dynamic Policy Programming,10.1299/jsmermd.2019.1p2-a11,Tsurumine,2019
+366,12,23,Optimal entropy constrained scalar quantization for exponential and Laplacian random variables,10.1109/icassp.1994.389481,Sullivan,None
+367,12,24,Approximation of the exit probability of a stable Markov modulated constrained random walk,10.1007/s10479-020-03693-7,Başoğlu Kabran,2020
+368,12,25,On optimal stopping of a sequence of independent random variables — probability maximizing approach,10.1016/0304-4149(78)90057-1,Bojdecki,1978
+369,12,26,Optimal robotic path planning using dynamic programming and randomization,10.1016/0094-5765(94)00158-i,Sallaberger,1995
+370,12,27,Saving a Path and Maximizing Dynamic Contra ow: A Bilevel Programming Approach,10.3329/ganit.v42i1.60997,Nath,2022
+371,12,28,Limit laws for random walk in a dynamic path-cone mixing random environment,10.1214/25-ecp683,Bethuelsen,2025
+372,12,29,Fuzzy random chance-constrained programming,10.1109/91.963757,Baoding Liu,2001
+373,12,30,Random Fuzzy Chance-Constrained Programming,10.1007/978-3-7908-1781-2_21,Liu,2002
+374,13,3,The Entropy of Conditional Markov Trajectories,10.1109/tit.2013.2262497,Kafsi,2013
+375,13,4,Finite Horizon Robust State Estimation for Uncertain Finite-Alphabet Hidden Markov Models with Conditional Relative Entropy Constraints,10.1137/040611379,Xie,2008
+376,13,5,Finite horizon robust state estimation for uncertain finite-alphabet hidden Markov models with conditional relative entropy constraints,10.1109/cdc.2004.1429459,Li Xie,2004
+377,13,6,Entropy Maximization for Constrained Markov Decision Processes,10.1109/allerton.2018.8636066,Savas,2018
+378,13,7,Consistency of Finite Multivariate Conditional Markov Chains,10.1017/9781316650530.004,,2020
+379,13,8,Lossless Compression Using Conditional Entropy-Constrained Subband Quantization,10.1109/dcc.1995.515603,Scales,None
+380,13,9,Adaptive control of constrained finite Markov chains,10.1016/s0005-1098(98)00219-2,Poznyak,1999
+381,13,10,Maximizing Markov Trajectory Entropy Under Kemeny Constraints for Robotic Surveillance,10.1109/tac.2026.3662306,Duan,2026
+382,13,11,On the Increase of Conditional Entropy in Markov Chains,10.1007/978-94-009-3859-5_40,Horibe,1988
+383,13,12,Entropy production fluctuations of finite Markov chains,10.1063/1.1581971,Jiang,2003
+384,13,13,Maximizing classification rates of marks and seeman code types,10.1002/1097-4679(197301)29:1<61::aid-jclp2270290123>3.0.co;2-0,Newmark,1973
+385,13,14,Conditional entropy-constrained vector quantization of linear predictive coefficients,10.1109/icassp.1990.115572,Chou,None
+386,13,15,Lossless Image Coding Using Conditional Entropy Constrained Vector Quantization,10.3923/itj.2006.1136.1139,Naushahi,2006
+387,13,16,Maximizing entropy,10.1017/cbo9780511840562.011,,2009
+388,13,17,Entropy-maximizing models for the distribution of “expenditures”,10.1007/bf01941429,Webber,1976
+389,13,18,MAXIMIZING ENTROPY DEFINED RELIABILITY OF WATER DISTRIBUTION NETWORKS,10.1080/03052159208941273,AWUMAH,1992
+390,13,19,A Markovian Entropy-Maximizing Model of Population Distribution,10.1068/a060693,Lee,1974
+391,13,20,Saddle-point calculation for constrained finite Markov chains,10.1016/s0165-1889(02)00085-4,Gómez-Ramı́rez,2003
+392,13,21,ENTROPY‐MAXIMIZING MODELS FOR THE DISTRIBUTION OF “EXPENDITURES”,10.1111/j.1435-5597.1976.tb00975.x,WEBBER,1976
+393,13,22,Denumerable Constrained Markov Decision Processes and Finite Approximations,10.1287/moor.19.1.169,Altman,1994
+394,13,23,"2 Circulation Distribution, Entropy Production and Irreversibility of Finite Markov Chains with Continuous Parameter",10.1007/978-3-540-40957-1_3,Jiang,2003
+395,13,24,Conditional law of large numbers and entropy of Markov processes,10.1142/s0219025720500113,Chen,2020
+396,13,25,Concavity in time of conditional entropy for stationary Markov sources,10.1109/isit.2002.1023533,Julian,None
+397,13,26,Traveling Salesman in Reverse: Conditional Markov Entropy for Trajectory Segmentation,10.1109/icdm.2015.134,Kafsi,2015
+398,13,27,Conditional-entropy-constrained trellis-searched vector quantization for image compression,10.1016/0923-5965(95)00038-0,Seung Jun Lee,1996
+399,13,28,Conditional entropy-constrained residual VQ with application to image coding,10.1109/83.480766,Kossentini,1996
+400,13,29,Conditional Entropy-Constrained Multi-Stage Vector Quantization for Semantic Communication,10.1109/lwc.2025.3644153,Shin,2026
+401,13,30,Image coding using high-order conditional entropy-constrained residual VQ,10.1109/icip.1994.413387,Kossentini,None
+402,14,1,Information entropy production in non-Markovian systems,10.1063/1.1596411,Bag,2003
+403,14,3,conditional information entropy,10.1007/1-4020-0613-6_3478,Weik,2000
+404,14,4,conditional information entropy,10.1007/springerreference_10882,,None
+405,14,5,Concurrent MDPs with Finite Markovian Policies,10.1007/978-3-030-43024-5_3,Buchholz,2020
+406,14,6,Some Remarks on Finite Horizon Markovian Decision Models,10.1287/opre.13.2.272,Derman,1965
+407,14,9,Utility Maximizing Sequential Sensing Over a Finite Horizon,10.1109/tsp.2017.2692725,Ferrari,2017
+408,14,10,Non-equilibrium entropy production and information dissipation in a non-Markovian quantum dot,10.1038/s41567-026-03177-8,Shen,2026
+409,14,11,Randomized Benchmarking with Non-Markovian Noise and Realistic Finite-Time Gates,10.1103/tmfd-qc5q,Brillant,2025
+410,14,12,Geospatial Sampling by Maximizing Information Entropy,10.1109/igarss53475.2024.10641065,Kimura,2024
+411,14,13,Conditional Enhancement of Quantum Fisher Information in Continuous-Variable Werner States under Markovian and Non-Markovian Dephasing,10.1007/s10773-026-06529-5,Siyouri,2026
+412,14,14,Information Entropy Estimation Using Indirect Conditional Information,10.7763/ijcce.2013.v2.172,Premasathian,2013
+413,14,15,Entropy production and non-Markovian dynamical maps,10.1038/s41598-017-12595-x,Marcantoni,2017
+414,14,16,Entropy production in a non-Markovian environment,10.1103/physreve.92.012107,Kutvonen,2015
+415,14,17,Non-Markovian nonequilibrium information dynamics,10.1103/physreve.98.032123,Zeng,2018
+416,14,18,Non-Deterministic Policies in Markovian Decision Processes,10.1613/jair.3175,Milani Fard,2011
+417,14,19,Non – Markovian Queue with Multi vacation Policies,10.35291/2454-9150.2020.0356,,2020
+418,14,20,Randomized Benchmarking for Non-Markovian Noise,10.1103/prxquantum.2.040351,Figueroa-Romero,2021
+419,14,21,Entropy Production in Non-Markovian Collision Models: Information Backflow vs. System-Environment Correlations,10.3390/e24060824,Şenyaşa,2022
+420,14,22,Upper bound of time derivative of information entropy in non-Markovian stochastic process,10.1023/b:cjop.0000020578.20658.e4,Majee,2004
+421,14,23,Selective Encoding Policies for Maximizing Information Freshness,10.1109/tcomm.2021.3059871,Bastopcu,2021
+422,14,24,Non-Markovian Long-Horizon Robot Manipulation via Keyframe Chaining,10.1145/3767308.3836459,Chen,2026
+423,14,25,"Belavkin–Staszewski Relative Entropy, Conditional Entropy, and Mutual Information",10.3390/e24060837,Zhai,2022
+424,14,26,Finite-Horizon Continuous-Time Stochastic Optimisation Via a Markovian Chain Approximation *,10.1016/s1474-6670(17)40514-3,Krawczyk,1998
+425,14,28,Non-information-maximizing neural coding,10.1109/ijcnn.2003.1223999,Stiber,None
+426,14,29,Finite Lag Estimation of Non-Markovian Processes,10.1093/jjfinec/nbae011,Gallant,2024
+427,14,30,Quantum Non-Markovian Processes Break Conditional Past-Future Independence,10.1103/physrevlett.121.240401,Budini,2018
+428,15,1,Optimal allocation of quotas,10.1016/s0165-1765(97)00250-4,Glazer,1998
+429,15,2,Asymptotically Optimal Competitive Ratio for Online Allocation of Reusable Resources,10.1287/opre.2021.0695,Goyal,2025
+430,15,3,Efficient Resource Allocation with Non-Concave Objective Functions,10.1023/a:1011263102622,Andersson,2001
+431,15,4,Efficient and asymptotically optimal resource block allocation,10.1109/wcnc.2018.8376960,Bistritz,2018
+432,15,5,Asymptotically optimal power allocation with MMSE receivers,10.1109/isit.2004.1365387,Weimin Xiao,None
+433,15,6,Optimal redundancy allocation using log-concave properties,10.1109/rams.2014.6798435,Amari,2014
+434,15,7,allocation: Exact Optimal Allocation Algorithms for Stratified Sampling,10.32614/cran.package.allocation,Raim,2025
+435,15,8,Asymptotically optimal power allocation for massive MIMO uplink,10.1109/globalsip.2014.7032193,Khansefid,2014
+436,15,9,Asymptotically Optimal Resource Block Allocation With Limited Feedback,10.1109/twc.2018.2875706,Bistritz,2019
+437,15,10,Asymptotically Optimal Allocation Policies for Transplant Queueing Systems,10.1137/19m1280193,Khademi,2021
+438,15,11,Asymptotically Optimal Pilot Allocation Over Markovian Fading Channels,10.1109/tit.2017.2772814,Larranaga,2018
+439,15,12,"Online Resource Allocation with Concave, Diminishing-Returns Objectives",10.1137/1.9781611978971.241,Patton,2026
+440,15,13,Myopic Allocation Policy With Asymptotically Optimal Sampling Rate,10.1109/tac.2016.2592378,Peng,2017
+441,15,14,An asymptotically optimal algorithm for online stacking,10.1007/s00186-022-00808-7,Olsen,2023
+442,15,15,Asymptotically Exact Minimizations for Optimal Management of Public Finances,10.1007/978-3-030-21803-4_83,Koudi,2019
+443,15,16,Asymptotically Optimal Scenario-based Multi-objective Optimization for Distributed Generation Allocation and Sizing in Distribution Systems,10.14257/ijgdc.2016.9.4.07,Wu,2016
+444,15,17,Asymptotically pointwise optimal allocation rules in Bayes sequential estimation,10.1016/j.spl.2008.02.024,Hwang,2008
+445,15,18,Distributed Robust Resource Allocation with Convex-Concave Uncertain Objective Functions,10.23919/sice.2018.8492684,Li,2018
+446,15,19,Asymptotically Optimal Power Allocation for Energy Harvesting Communication Networks,10.1109/tvt.2017.2662641,Zlatanov,2017
+447,15,20,Asymptotically Optimal Online Page Migration on Three Points,10.1007/978-3-642-38016-7_10,Matsubayashi,2013
+448,15,21,Multi-objective Optimal Computing Budget Allocation,10.1142/9789814282659_0006,,2010
+449,15,22,Asymptotically Optimal Online Page Migration on Three Points,10.1007/s00453-013-9841-9,Matsubayashi,2013
+450,15,23,Exact Optimal Solution to Nonseparable Concave Quadratic Integer Programming Problems,10.1007/978-3-030-12119-8_9,Wang,2019
+451,15,24,Simple and Asymptotically Optimal Online Bipartite Edge Coloring,10.1137/1.9781611977936.30,Blikstad,2024
+452,15,25,Optimal and asymptotically optimal decision rules for sequential screening and resource allocation,10.1109/9.920787,Pronzato,2001
+453,15,26,Asymptotically optimal distributed channel allocation: A competitive game-theoretic approach,10.1109/allerton.2015.7447154,Bistritz,2015
+454,15,27,Exact and Asymptotically Optimal Bandwidths for Kernel Estimation of Density Functionals,10.1007/s11009-011-9243-x,Chacón,2011
+455,15,28,"New Exact and Asymptotically Optimal Heteroscedastic Statistical Procedures and Tables, II",10.1080/01966324.1999.10737478,Dudewicz,1999
+456,15,29,Asymptotically Optimal Power Allocation for Massive MIMO Wireless Powered Communications,10.1109/lwc.2015.2502939,Wu,2016
+457,15,30,Randomization/Allocation,10.1201/9781315164090-5,Proschan,2021
+458,16,1,Information rates of stationary ergodic finite-alphabet sources,10.1109/tit.1971.1054694,Gray,1971
+459,16,2,Orthomartingale-coboundary decomposition for stationary random fields,10.1142/s0219493716500179,El Machkouri,2016
+460,16,3,Length of minimal forbidden words on a stationary ergodic source,10.1109/isit.2009.5205727,Ota,2009
+461,16,4,Martingale-coboundary representation for stationary random fields,10.1142/s0219493718500119,Volný,2017
+462,16,5,Stationary distribution function estimation for ergodic diffusion process,10.1016/s0764-4442(98)80054-2,Negri,1998
+463,16,6,Stationary Distribution Function Estimation for Ergodic Diffusion Process,10.1023/a:1009997126882,Negri,1998
+464,16,7,Ergodic invariant measures,10.1007/bfb0059863,Schweiger,1973
+465,16,8,Sufficient Invariant Learning for Distribution Shift,10.1109/cvpr52734.2025.00467,Kim,2025
+466,16,9,Correction to 'Information Rates of Stationary-Ergodic Finite-Alphabet Sources',10.1109/tit.1973.1055018,Gray,1973
+467,16,10,Ergodic optimization restricted on certain subsets of invariant measures,10.1016/j.jmaa.2023.127709,Lin,2024
+468,16,11,Invariant Conditional Molecular Generation Under Distribution Shift,10.1609/aaai.v40i26.39334,Hu,2026
+469,16,12,Ergodic optimization of super-continuous functions on shift spaces,10.1017/s0143385711000629,QUAS,2011
+470,16,13,Invariant Collaborative Filtering to Popularity Distribution Shift,10.1145/3543507.3583461,Zhang,2023
+471,16,14,QUASI-INVARIANT ERGODIC MEASURES,10.1070/sm1967v001n04abeh001996,Golodec,1967
+472,16,15,Approximation from locally finite-dimensional shift-invariant spaces,10.1090/s0002-9939-96-03253-4,Zhao,1996
+473,16,16,"Shift-Invariant Spaces, Bandlimited Spaces and Reproducing Kernel Spaces With Shift-Invariant Kernels on Undirected Finite Graphs",10.1109/tsipn.2026.3717578,Chung,2026
+474,16,17,Human Object Detection in Images Using Shift-Invariant Stationary Wavelet Transform,10.1007/978-81-322-2638-3_55,Om Prakash,2016
+475,16,18,Ergodic stationary distribution of stochastic virus mutation model with time delay,10.3934/math.20231089,Ma,2023
+476,16,19,Ergodic stationary distribution of a stochastic chemostat model with regime switching,10.1016/j.physa.2019.04.070,Gao,2019
+477,16,20,Locally finite dimensional shift-invariant spaces in 𝐑^{𝐝},10.1090/s0002-9939-02-06423-7,Aldroubi,2002
+478,16,21,Efficient estimation of the stationary distribution for exponentially ergodic Markov chains,10.1016/0378-3758(91)90085-s,Penev,1991
+479,16,22,Distribution Shift Is Key to Learning Invariant Prediction,10.1609/aaai.v40i34.40115,Zheng,2026
+480,16,23,Sensitivity of the stationary distribution vector for an ergodic Markov chain,10.1016/0024-3795(86)90210-7,Funderlic,1986
+481,16,24,On the finite-dimensional marginals of shift-invariant measures,10.1017/s0143385711000526,CHAZOTTES,2011
+482,16,25,Finite dimensional backward shift invariant subspaces of Arveson spaces,10.1016/s0024-3795(02)00251-3,Bolotnikov,2002
+483,16,26,Invariant Measures in Ergodic Theory,10.14418/wes01.1.3131,Zhu,None
+484,16,27,Ergodic theorems and invariant sets,10.1007/978-94-015-9299-4_2,Hu,1999
+485,16,28,Ergodic chaos shift keying,10.1109/iscas.2001.921267,Hasler,None
+486,16,29,Invariant embeddings and ergodic obstructions,10.1016/j.jmaa.2025.129944,Mastnak,2026
+487,16,30,Ergodic Properties and Invariant Measures,10.1007/978-3-642-78043-1_6,Melo,1993
+488,17,1,Coherent Conditional Previsions and Proper Scoring Rules,10.1007/978-3-642-31724-8_16,Biazzo,2012
+489,17,2,scoring: Proper Scoring Rules,10.32614/cran.package.scoring,,2013
+490,17,3,Proper Scoring Rules - Scoring rules characterization,10.24818/ida-ql/2025.214,Chaffard,2025
+491,17,4,"Strictly Proper Scoring Rules, Prediction, and Estimation",10.21236/ada454828,Gneiting,2005
+492,17,5,"Strictly Proper Scoring Rules, Prediction and Estimation",10.21236/ada459827,Gneiting,2004
+493,17,6,"Strictly Proper Scoring Rules, Prediction, and Estimation",10.1198/016214506000001437,Gneiting,2007
+494,17,7,Proper Scoring Rules,10.24818/ida-cl/2025.133,Chaffard,2025
+495,17,8,Proper Scoring Rules,10.24818/ida-ql/2025.215,Chaffard,2025
+496,17,9,Proper Scoring Rules,10.24818/ida-ql/2025.209,Chaffard,2025
+497,17,10,Proper Scoring Rules - Locality of scoring rules,10.24818/ida-ql/2025.213,Chaffard,2025
+498,17,11,Proper Proxy Scoring Rules,10.1609/aaai.v31i1.10590,Witkowski,2017
+499,17,12,Proper local scoring rules,10.1214/12-aos971,Parry,2012
+500,17,13,Proper Scoring Rules - Local scale dependence of scoring rules,10.24818/ida-ql/2025.211,Chaffard,2025
+501,17,14,Conditional Forecasts and Proper Scoring Rules for Reliable and Accurate Performative Predictions,10.52202/085713-0547,Boeken,2025
+502,17,15,Decisions and Proper Scoring Rules,10.1007/978-1-4020-8202-3_2,Finetti,2008
+503,17,16,Proper Scoring Rules for Fractiles,10.1093/oso/9780198523567.003.0029,Cervera*,1996
+504,17,17,Compatible weighted proper scoring rules,10.1093/biomet/ass046,Forbes,2012
+505,17,18,Localizing Strictly Proper Scoring Rules,10.1080/01621459.2025.2576189,de Punder,2026
+506,17,19,Proper Scoring Rules - Probabilistic forecasting examples,10.24818/ida-ql/2025.212,Chaffard,2025
+507,17,20,Probabilistic Coherence and Proper Scoring Rules,10.1109/tit.2009.2027573,Predd,2009
+508,17,21,Proper Scoring Rules - Multivariate Probabilistic Forecasting,10.24818/ida-ql/2025.210,Chaffard,2025
+509,17,22,Proper scoring rules and Bregman divergence,10.3150/16-bej857,Ovcharov,2018
+510,17,23,Subgroup Discovery with Proper Scoring Rules,10.1007/978-3-319-46227-1_31,Song,2016
+511,17,24,The geometry of proper scoring rules,10.1007/s10463-006-0099-8,Dawid,2006
+512,17,25,Psychological effects of proper scoring rules,10.1016/0030-5073(73)90054-8,Jensen,1973
+513,17,26,Proper Scoring Rules and Risk Aversion,10.2139/ssrn.2019078,Peysakhovich,2012
+514,17,27,Multistep–Finite–Control–Set Model Predictive Control with Variable–Step Prediction Horizon,10.1109/spec56436.2023.10408051,González,2023
+515,17,28,Robust confidence distributions from proper scoring rules,10.1080/02331888.2022.2064862,Ruli,2022
+516,17,29,Objective Bayesian inference with proper scoring rules,10.1007/s11749-018-0597-z,Giummolè,2018
+517,17,30,"Proper Scoring Rules, Dominated Forecasts, and Coherence",10.1287/deca.1090.0153,Schervish,2009
+518,18,5,A Bayesian decision‐theoretic sequential response‐adaptive randomization design,10.1002/sim.5735,Jiang,2013
+519,18,7,Minimax Optimal Sequential Tests for Multiple Hypotheses,10.1109/allerton.2018.8635956,Faus,2018
+520,18,8,Sequential Multiple Assignment Randomized Trials with Adaptive Randomization (SMART-AR) for Mobile Health Devices,10.1201/9781003216223-3,Zhong,2024
+521,18,9,A generalized outcome-adaptive sequential multiple assignment randomized trial design,10.1093/biomtc/ujae073,Yang,2024
+522,18,10,Minimax optimal sequential hypothesis tests for Markov processes,10.1214/19-aos1899,Fauß,2020
+523,18,11,Randomization and optimal design,10.1016/0021-9681(83)90075-9,Smith,1983
+524,18,14,Bayesian Adaptive Randomization Design,10.4135/9781071812082.n41,,2022
+525,18,15,A Bayesian sequential design with adaptive randomization for 2‐sided hypothesis test,10.1002/pst.1830,Yu,2017
+526,18,17,Asymptotically Optimal Bayes and Minimax Procedures in Sequential Estimation,10.1214/aoms/1177698408,Bickel,1968
+527,18,21,Comparing MTI randomization procedures to blocked randomization,10.1002/sim.6637,Berger,2015
+528,18,24,On sequential minimax,10.1016/0022-247x(66)90059-x,Eichhorn,1966
+529,18,25,Minimax Optimal Adaptive Control for Systems on Cones,10.1109/cdc57313.2025.11312613,Rantzer,2025
+530,18,26,Sequential Blocked Matching,10.1609/aaai.v36i5.20411,Bishop,2022
+531,18,27,Adaptive minimax filtering via recursive optimal quadratic approximations,10.1109/iscas.1999.778805,Gollamudi,None
+532,18,28,A Sequential Multiple Assignment Randomized Trial Design with Response-Adaptive Tailoring Function,10.64898/2026.04.28.26351992,Chen,2026
+533,18,29,Sequential minimax estimation,10.1109/tac.1966.1098295,Cox,1966
+534,18,30,Minimax-Optimal Hypothesis Testing With Estimation-Dependent Costs,10.1109/tsp.2012.2217335,Jajamovich,2012
+535,19,2,Optimal Sequential Block Search.,10.2307/2582443,Thomas,1985
+536,19,3,Optimal Sequential Block Search,10.1057/jors.1985.190,Thomas,1985
+537,19,4,Optimal sequential block search,10.1016/0377-2217(86)90316-4,Pursiheimo,1986
+538,19,9,Carryover and Sequence Effects,10.1002/0470013192.bsa070,Putt,2005
+539,19,11,A Variational Approach to Optimal Two-Treatment Crossover Designs: Application to Carryover-Effect Models,10.1080/01621459.1985.10478172,Laska,1985
+540,19,13,Carryover Effect,10.4135/9781452229669.n559,,2004
+541,19,14,Block Randomization,10.1002/9781118445112.stat07093,McEntegart,2014
+542,19,15,Block Randomization,10.1002/0471667196.ess7162,McEntegart,2005
+543,19,16,Block Randomization,10.32388/vqhrz7,,2020
+544,19,17,Minimax theorems with one-sided randomization,10.1007/bf01874580,Kindler,1995
+545,19,18,Block Randomization,10.1002/0471667196.ess7243,McEntegart,2005
+546,19,19,Block Randomization,10.1002/9780471462422.eoct301,McEntegart,2008
+547,19,20,Block Randomization,10.1002/9781118596005.ch11,McEntegart,2014
+548,19,21,Minimax Optimal Control,10.1137/s0363012902415244,Vinter,2005
+549,19,23,Sequential Randomization Tests,10.1201/9781482276572-10,,2004
+550,19,24,Markov sequence of carryover fuel resources,10.17212/1814-1196-2019-1-181-196,,2019
+551,19,25,A SEQUENTIAL METHOD OF CONSTRUCTING OPTIMAL BLOCK DESIGNS,10.1111/j.1467-842x.1989.tb00403.x,Zergaw,1989
+552,19,27,An optimal advertising model with carryover effect and mean field terms,10.1007/s11579-024-00361-3,Gozzi,2024
+553,19,28,Sequential Monitoring of Randomization Tests: Stratified Randomization,10.1111/j.1541-0420.2006.00735.x,Zhang,2007
+554,19,29,An optimal minimax algorithm,10.1007/bf02022038,Gilbert,1985
+555,19,30,Xylanase treatment of eucalypt kraft pulps: effect of carryover,10.1007/s00253-024-13027-3,Matos,2024

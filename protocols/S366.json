@@ -1,0 +1,7 @@
+{
+ "experiment_id":"R10-S366",
+ "date_utc":"2026-12-26",
+ "exposure":"S364 stationary capacity and derivative obstruction, independent, letter counts, one-parameter first-order chain results. S365 planned finite policy. No stationary or path conic solver results yet.",
+ "hypothesis":"For a strictly positive product target q times q and fixed marginal p different from q, NO strictly positive finite-order stationary Markov process attains the best expected conditional pair information. This includes all alphabet sizes. A positive lag-m optimizer would require the gradient over m+2 letters to be a shift potential plus a letter price. A continuation comparison should force every state to have transition q if even one does. Otherwise equal suffixes force equal transitions, reducing memory. Check boundary exceptions rather than extending to zero transitions by continuity.",
+ "checks":"Solve stationary finite-past upper relaxations and evaluate bona fide stationary extensions with independent dual witnesses. Check against exact path programs at short horizons. Distinguish finite-order observable memory from computational storage, state of a randomizer, time to learn, approximate performance and subject behavior. Inspect the scale of gains for clinical/experimental quotas. Test if a simple generator or compact recursion captures nearly all of the improvement. Develop a constructive strict example and examine necessity of the positivity assumption."
+}

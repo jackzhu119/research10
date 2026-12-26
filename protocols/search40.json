@@ -1,0 +1,89 @@
+{
+ "date_utc": "2026-12-26",
+ "queries": [
+  {
+   "term": "optimal design switchback experiments carryover time series treatment sequential assignment",
+   "n": 30
+  },
+  {
+   "term": "optimal designs for experiments under an interference model sequences carry over crossover",
+   "n": 30
+  },
+  {
+   "term": "counterbalancing de Bruijn sequences partial counterbalancing history effects",
+   "n": 30
+  },
+  {
+   "term": "adaptive randomization optimality conditional assignment unpredictability sequence trial",
+   "n": 30
+  },
+  {
+   "term": "longitudinal overlap weights sequential treatment effects interventions positivity",
+   "n": 30
+  },
+  {
+   "term": "optimal design conditional probabilities marginal excursion micro randomized trials",
+   "n": 30
+  },
+  {
+   "term": "sequential optimal design assignment propensity overlap treatment effects time series",
+   "n": 30
+  },
+  {
+   "term": "variance optimal design dynamic treatment policies temporal interference",
+   "n": 30
+  },
+  {
+   "term": "sequential treatment assignment Fisher information harmonic mean conditional randomization",
+   "n": 30
+  },
+  {
+   "term": "optimal randomization carryover effects serial stimuli history balanced random sequences",
+   "n": 30
+  },
+  {
+   "term": "causal inference time series experiments randomization adaptive assignment multiple treatments",
+   "n": 30
+  },
+  {
+   "term": "convex optimization realization plans extensive form games dynamic programming history dependent",
+   "n": 30
+  },
+  {
+   "term": "dynamic programming constrained probability entropy maximizing random Markov path laws optimal design",
+   "n": 30
+  },
+  {
+   "term": "conditional entropy finite memory maximizing distribution code constrained spectrum Markov types",
+   "n": 30
+  },
+  {
+   "term": "non-Markovian randomized policies maximizing information finite horizon conditional entropy",
+   "n": 30
+  },
+  {
+   "term": "online allocation exact quotas concave objective asymptotically optimal randomization",
+   "n": 30
+  },
+  {
+   "term": "stationary distribution finite words shift-invariant extension coboundary ergodic optimization",
+   "n": 30
+  },
+  {
+   "term": "conditional proper scoring rules multistep prediction finite horizon entropy rate",
+   "n": 30
+  },
+  {
+   "term": "optimal sequential design dependent randomization blocked assignment adaptive minimax",
+   "n": 30
+  },
+  {
+   "term": "optimal block randomization sequential treatment sequence minimax carryover effect overlap",
+   "n": 30
+  }
+ ],
+ "engine": "Crossref title",
+ "raw": 600,
+ "unique": 556,
+ "scope": "Focused precedent screen, no claim of priority."
+}
