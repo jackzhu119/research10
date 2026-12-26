@@ -26,7 +26,15 @@ def make(base):
         np.testing.assert_array_equal(u.g==21,size==12)
         d[k]=Design(B,u.g,size,group_residual(B,size),spell_contrast(B,2),spell_contrast(B,3))
     return d
-def source(base,key,book,view='post',audit=None):
+def sensor_view(y,names,sites):
+    if sites is None:return car(y,names)
+    if len(set(sites))!=len(sites):raise ValueError('duplicate site')
+    ix=[list(names).index(s)for s in sites]
+    t=y[...,ix].astype(float)
+    if t.shape[-2]!=7 or not np.isfinite(t).all():raise ValueError('signal shape')
+    return (t-t.mean(-1,keepdims=True)).reshape(*t.shape[:-2],-1)
+
+def source(base,key,book,view='post',audit=None,sites=None):
     assert view in ('post','pre')and key in ('spell17','spell18')
     paths=sorted((base/'s283features').glob('wave-'+STUDIES[key]+'-*/*.npz'))
     ids=[];tags=[];x=[];skips=0;gap=999999
@@ -34,7 +42,7 @@ def source(base,key,book,view='post',audit=None):
         person,h,run=map(int,re.fullmatch(r'w(\d+)-(\d+)-(\d+)',f.stem).groups())
         with np.load(f,allow_pickle=False)as z:
             assert not set(z.files).intersection(('choice','target','symbol','labels'))
-            y=car(z[view],z['channels'])
+            y=sensor_view(z[view],z['channels'],sites)
             for i in range(7):
                 tag=f'P{(run*7+i)%50:02}';a=book[tag]
                 np.testing.assert_array_equal(a.g,z['groups'][i])
@@ -80,11 +88,11 @@ def polarity(y,tags,book,w,uniform=False):
         r.append(h.scalar([q[j]for j in spell_parts(3)]))
     return np.array(r)
 def oid(Z):return oas(Z.reshape(-1,Z.shape[-1]),assume_centered=True)[0]
-def line_fit(raw,tags,training,book):
+def line_fit(raw,tags,training,book,prior=None):
     tags0=tags[training]
     x=raw[training];y=raw[~training]
     C=oid(project(x,tags0,book))
-    a=anchor();u={};r={};m=[]
+    a=anchor()if prior is None else prior;u={};r={};m=[]
     for uniform,key in [(False,'full'),(True,'average')]:
         M,b=bilinear(x,tags0,book,uniform)
         axis=leading(M,C,a)
