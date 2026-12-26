@@ -1,0 +1,4 @@
+dataset,regular,valid,unique,consistent,records,blocks,total,retained
+nm000132,True,True,True,True,40,200,8000,8000
+on007056,False,True,True,True,22,85,3769,3400
+on007056,True,True,True,True,264,1320,55380,52800

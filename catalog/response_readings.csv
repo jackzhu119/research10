@@ -1,0 +1,8 @@
+identifier,url,retrieved,bytes,sha256
+PMC7909723,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7909723/unicode,True,133363,24647fa89a8b43c751c5d24798a41f4e1e5dad38a3dd6628e04462abd6dbf3ef
+PMC3319551,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3319551/fullTextXML,True,187520,112700eb0b4ea86354786f8ad619f58068f0099420b87907bab248eddab0d9bd
+0802.1383v1,https://arxiv.org/pdf/0802.1383v1,True,113251,957d70eff29e14ce13f633a87c27a8e0e46e57d813be892e3402d25ff03edb37
+0912.4872v1,https://arxiv.org/pdf/0912.4872v1,True,207022,7e4838bebb151d2bdbdc6b58ccd5202badbcea60746ff84c7da74bfcd58a8fa5
+2401.15461v3,https://arxiv.org/pdf/2401.15461v3,True,286018,0161606a2fd23d0f83e1d92b4ba402588d7f2079083257a67a8852af6a7a8829
+2509.14764v2,https://arxiv.org/pdf/2509.14764v2,True,355456,5f593b9e1178c631946dd444acda32eb740d4f9674359558241ce9283c3ccfdd
+2504.17724v1,https://arxiv.org/pdf/2504.17724v1,True,739968,b275dd34e5d92c05d855f6c51c302f10919b0cc5b82170fd788e491dc2fadd34

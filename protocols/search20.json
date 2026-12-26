@@ -1,0 +1,138 @@
+{
+ "date_utc": "2026-12-26",
+ "purpose": "Targeted prior-art check. No inference of absence or priority.",
+ "limits": {
+  "epmc": 100,
+  "crossref": 30,
+  "arxiv": 55
+ },
+ "counts": [
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(P300 OR \"ERP speller\" OR \"code-modulated\" OR \"evoked potential\") AND TITLE_ABS:(\"unsupervised\" OR \"label proportions\" OR \"calibration-free\" OR \"zero calibration\" OR \"zero training\") AND TITLE_ABS:(BCI OR \"brain-computer\" OR \"speller\")",
+   "n": 60
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(EEG OR MEG) AND TITLE_ABS:(\"covariance\" OR \"second-order\" OR \"second order\" OR \"variance components\" OR \"quadratic estimator\") AND TITLE_ABS:(\"stimulus encoding\" OR \"stimulus response\" OR \"stimulus decoding\" OR \"temporal response function\" OR \"auditory attention\" OR \"evoked potentials\") AND TITLE_ABS:(\"unsupervised\" OR \"blind\" OR \"self-supervised\" OR \"unlabeled\" OR \"unlabelled\")",
+   "n": 4
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"unsupervised\" OR \"label free\" OR \"unlabelled\" OR \"blind\") AND TITLE_ABS:(\"attention decoding\" OR \"auditory attention\" OR \"visual attention\") AND TITLE_ABS:(EEG OR MEG)",
+   "n": 18
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"common spatial patterns\" OR \"canonical correlation analysis\" OR \"reliable components analysis\" OR \"generalized eigendecomposition\" OR \"spatial filter\") AND TITLE_ABS:(ERP OR EEG) AND TITLE_ABS:(\"label-free\" OR \"unlabelled\" OR \"unsupervised\" OR \"stimulus-informed\")",
+   "n": 18
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"target identification\" OR \"target discrimination\" OR \"brain-computer interface\") AND TITLE_ABS:(\"stimulus matrix\" OR \"speller\" OR \"flashing groups\") AND TITLE_ABS:(\"supervision\" OR \"Bayesian inference\" OR \"source separation\" OR \"without calibration\" OR \"without training\")",
+   "n": 5
+  },
+  {
+   "service": "epmc",
+   "query": "TITLE_ABS:(\"multiple instance learning\" OR \"learning from label proportions\" OR \"weak supervision\" OR \"permutation invariant training\" OR \"learning from sets\") AND TITLE_ABS:(\"evoked potential\" OR EEG OR BCI OR P300)",
+   "n": 11
+  },
+  {
+   "service": "crossref",
+   "query": "unsupervised ERP EEG learning from label proportions expectation maximization P300 speller zero-training Kindermans training-free",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "generalized eigenvalue decomposition unsupervised P300 BCI supervised calibration free spatial filtering blocks",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unsupervised decoder attention auditory stimulus response function neural decoding EEG covariance difference eigenvalue",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "blind identification of stimulus responses montage known binary coding temporal covariance visual evoked potential",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "MINQUE quadratic unbiased estimator variance components nuisance covariance singular model minimum norm Rao",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "regression covariance components unknown nuisance structure identifiability quadratic unbiased estimator genetic method moments Haseman Elston",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "optimal quadratic estimator covariance components nuisance subtraction power spectrum bias hardening quadratic estimators",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "unsupervised signal estimation exploiting cyclostationarity stationary noise second order statistics colored noise blind source separation",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "second order blind identification heteroscedastic noise stationary groups coroICA contrast covariance estimation",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "robust matched filter convex hull maximin correlation minimum norm point product detection Gaussian",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "subspace matching unknown deterministic signal covariance matched direction generalized likelihood union subspaces detector",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "blind template recovery nonuniform group action method moments orbit recovery multiple reference alignment heterogeneity",
+   "n": 30
+  },
+  {
+   "service": "crossref",
+   "query": "mask constrained target response estimation in brain computer interface ERP blind template matching hidden targets unsupervised visual attention",
+   "n": 30
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"P300\" OR all:\"ERP speller\") AND (all:\"unsupervised\" OR all:\"label proportions\" OR all:\"calibration-free\")",
+   "n": 4
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"attention decoding\" OR all:\"auditory attention\") AND (all:\"unsupervised\" OR all:\"self-supervised\" OR all:\"canonical correlation\")",
+   "n": 21
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"variance components\" OR all:\"covariance components\") AND (all:\"MINQUE\" OR all:\"quadratic unbiased\" OR all:\"method of moments\")",
+   "n": 7
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"cyclostationarity\" OR all:\"second order blind identification\") AND (all:\"colored noise\" OR all:\"non-stationary noise\" OR all:\"stationary noise\")",
+   "n": 1
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"maximin correlation\" OR all:\"minimum norm point\") AND (all:\"convex hull\" OR all:\"robust detection\")",
+   "n": 1
+  },
+  {
+   "service": "arxiv",
+   "query": "(all:\"orbit recovery\" OR all:\"multi-reference alignment\") AND (all:\"identifiability\" OR all:\"second moment\")",
+   "n": 11
+  }
+ ],
+ "raw": 551,
+ "unique": 517
+}

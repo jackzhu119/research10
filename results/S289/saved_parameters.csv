@@ -1,0 +1,7 @@
+parameter,index,saved
+Target Block Order,10,"1,2,3,4,5"
+Randomize Block Order,11,1
+Target Trials per Block,12,8
+Non-Target Trials per Block,13,32
+Randomize Non-Target Stimuli,18,0
+Practice Trials,24,10
