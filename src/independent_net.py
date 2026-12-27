@@ -161,7 +161,8 @@ def train(tag,V,seed,h,arm,extra=None):
             q=torch.from_numpy(x)
             p=torch.cat([model(q[j:j+128])for j in range(0,len(q),128)]).numpy()
         return (p[:,1]-p[:,0]).reshape(-1,k)
-    logits={m:apply(V[m][use])for m in (ARMS if arm=='real'else [arm])}
+    evaluate_arms=ARMS if arm=='real'and extra is None else [arm]
+    logits={m:apply(V[m][use])for m in evaluate_arms}
     assert all(np.isfinite(x).all()for x in logits.values())
     pars={name:x.numpy() for name,x in model.state_dict().items()}
     save(root/'models'/tag/dest.name,**pars)

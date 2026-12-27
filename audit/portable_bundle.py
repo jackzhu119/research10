@@ -20,7 +20,8 @@ CHECKS={
     'Overlap':{462:'primary accuracy checks',463:'accuracy primary',464:'engineered ordinary',
              465:'primary accuracy',466:'primary accuracy decisions',467:'stability',469:'primary accuracy',
              470:'real grouping constraints',471:'technical held verification lee sources',
-             472:'primary accuracy seeds replay cyclic',474:'primary parity diagnostics'}}
+             472:'primary accuracy seeds replay cyclic',474:'primary parity diagnostics',
+             475:'primary accuracy changes checks replay'}}
 DEST=BASE/'deliver'/'Audit.zip'
 def decisions():
     """One three-arm row per *matched* comparison. Do not pool reused recipients."""
@@ -56,6 +57,14 @@ def decisions():
            for v in ['erp',name+'_only',name+'_joint']]
         append(469,'BI2014b_partner','pair',18,724,0,'BI2015a_OAS','pair_held',name,a,
             row(469,'primary',observer='partner',metric='auc',contrast=name))
+    for dev in ['LCD','BS','PC','VR']:
+        lee=dev in ['LCD','BS']
+        for mode in ['explicit','hidden']:
+            a=[row(475,'accuracy',tag=dev,model=v)for v in ['eeg',mode,'joint_'+mode]]
+            scope='overlap'if mode=='hidden'else ('first_id'if lee else 'intervals_with_stop')
+            append(475,('Lee_'if lee else 'Cattan_')+dev,'participant',a[0]['people'],a[0]['n'],
+                int(a[0]['k']),'EEGNet_8_2','person_held',scope,a,
+                row(475,'primary',tag=dev,left='joint_'+mode,right='eeg'))
     f=io.StringIO()
     w=csv.DictWriter(f,fieldnames=list(out[0]),lineterminator='\n')
     w.writeheader()
