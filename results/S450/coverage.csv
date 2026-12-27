@@ -1,0 +1,4 @@
+scope,people,maxrel,unique_eeg,n,groups,supported,onsets,has_stop,stops,bad_code,csvmarker,csvstatus,csvnotrounded,repeated_time,prefix_missed
+all,64,4.99875031242e-05,64,22881675,5085,5082,61022,5084,5084,0,0,0,0,0,0
+other,62,4.99875031242e-05,62,21986287,4857,4855,58286,4856,4856,0,0,0,0,0,0
+audit_pair,2,4.99375780274e-05,2,895388,228,227,2736,228,228,0,0,0,0,0,0

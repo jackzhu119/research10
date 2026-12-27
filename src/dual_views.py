@@ -142,6 +142,8 @@ def generate(g,j):
                 name='%02d-%d'%(pair,session)
                 data,info=parse(g,a)
                 save(dest/(name+'.npz'),**data)
+                from dual_clock import extract
+                extract(g,b,name,a,data['ticks'],data['ordinal'])
                 if a.shape[0]<a.shape[1]:a=a.T
                 def sig(h):return hashlib.sha256(np.ascontiguousarray(h)).hexdigest()
                 log.append(dict(pair=pair,session=session,source=name,file=n,
