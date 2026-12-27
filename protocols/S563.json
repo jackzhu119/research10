@@ -1,0 +1,6 @@
+{
+  "experiment_id": "R10-S563",
+  "date_utc": "2026-12-27",
+  "question": "Can label-free split and risk audit functions reproduce precomputed S551, S555 and S560 conclusions outside their experiment-specific loaders?",
+  "evaluation": "Software validation on the same 98 held visits, not a fresh external cohort. Use S551 anonymous combined full Pz bags. Keep all compatible pairs for conservative folds including flat coincidences. Report collapsed groups or unavailable splits without substitution. Check against informative graph, seven-sensor complete source support and S551 block-only grouping. Compare predicted vs achieved retained slots on the S551 online random assignment using two inputs: exact intervals externally recovered from non-Pz and anonymous clinical waveforms. Reproduce all S555/S560 one-panel rates using frozen graphs, IDs allowed only for fixed-codebook audits. No resampling hypotheses or subject outcomes."
+}
