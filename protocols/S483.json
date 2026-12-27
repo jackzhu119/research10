@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S483",
+ "date_utc": "2026-12-27",
+ "goal": "Screen public external row/column and single option P300 recordings for the two existing schedule and ordered-waveform comparisons. This is a targeted feasibility census, not a systematic review. NEMAR catalogue query yielded 1489 unique records. Examined task definitions, public metadata, displayed codes, timing extents and label availability before fixing the outcome protocol. No score comparison used for eligibility. Five selected BIDS collections with distinct data sources, in addition to the cohorts in S478-482.",
+ "definition": "nm001791 (Noble et al. / Maynooth, OpenViBE 3/5/10 repeats), nm000262 (Chailloux Peguero et al. / ds003190, single option) and nm000272 (Romani et al. BrainForm, calibration only). No second count for ds003190. Calibration has 60 flagged targets per recording; the converted inference tables have no target flags. Do not use all-negative files as a control. nm001156 and nm001783 lack an external target key in the committed BIDS events. Do not substitute recognized characters for intended characters. Record exclusion. nm000259 already represented by Speier, nm001192 auditory metadata in S282, on005028 not a supplied event-table contrast.",
+ "quality": "Reconcile NEMAR manifest object size and checksums with exact release hashes. Pin recording rates, signals, event table counts and external source IDs. Only aggregate accounting on GitHub. Keep temporary copies in RAM and save data and checks on Drive."
+}
