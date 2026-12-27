@@ -1,0 +1,17 @@
+task,group,design,r,c,n,event_max_auc,event_retained,within_family_max_auc,row_max_auc,column_max_auc,command_max_auc,command_retained,max_top1,strata
+Kabbara,session2,one_cell_cycle,6,5,30,0.527777777778,0.944444444444,0.5,0.5,0.5,0.5,1,0.0333333333333,14
+Kabbara,session2,one_family_cycle,6,5,30,0.527777777778,0.944444444444,0.5,0.5,0.5,0.5,1,0.0333333333333,14
+Kabbara,session2,recorded,6,5,2,1,0,1,1,1,1,0,1,14
+Kabbara,session2,same_n,6,5,2,0.888888888889,0.222222222222,0.8875,0.9,0.875,0.98275862069,0.0344827586207,0.5,14
+Kabbara,session3,one_cell_cycle,6,5,30,0.527777777778,0.944444444444,0.5,0.5,0.5,0.5,1,0.0333333333333,14
+Kabbara,session3,one_family_cycle,6,5,30,0.527777777778,0.944444444444,0.5,0.5,0.5,0.5,1,0.0333333333333,14
+Kabbara,session3,recorded,6,5,3,1,0,1,1,1,1,0,1,14
+Kabbara,session3,same_n,6,5,3,0.777777777778,0.444444444444,0.775,0.8,0.75,0.965517241379,0.0689655172414,0.333333333333,14
+Kabbara,session4,one_cell_cycle,6,5,30,0.527777777778,0.944444444444,0.5,0.5,0.5,0.5,1,0.0333333333333,14
+Kabbara,session4,one_family_cycle,6,5,30,0.527777777778,0.944444444444,0.5,0.5,0.5,0.5,1,0.0333333333333,14
+Kabbara,session4,recorded,6,5,3,1,0,1,1,1,1,0,1,14
+Kabbara,session4,same_n,6,5,3,0.777777777778,0.444444444444,0.775,0.8,0.75,0.965517241379,0.0689655172414,0.333333333333,14
+Noble,montage_x_repeat,one_cell_cycle,6,6,36,0.5,1,0.5,0.5,0.5,0.5,1,0.0277777777778,60
+Noble,montage_x_repeat,one_family_cycle,6,6,6,0.5,1,0.5,0.5,0.5,0.928571428571,0.142857142857,0.166666666667,60
+Noble,montage_x_repeat,recorded,6,6,10,1,0,1,1,1,1,0,1,60
+Noble,montage_x_repeat,same_n,6,6,10,0.58,0.84,0.58,0.58,0.58,0.871428571429,0.257142857143,0.1,60
