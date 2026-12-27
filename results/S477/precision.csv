@@ -1,0 +1,17 @@
+tag,arm,model,decisions,people,estimate,vs_real,vs_float
+PC,exact,neural,240,20,0.45,0,0
+PC,exact,explicit,240,20,0.745833333333,0,0
+PC,exact,hidden,240,20,0.45,119,0
+PC,exact,whole,240,20,0.45,119,0
+PC,inverse,neural,240,20,0.45,0,0
+PC,inverse,explicit,240,20,0.745833333333,0,0
+PC,inverse,hidden,240,20,0.608333333333,0,18
+PC,inverse,whole,240,20,0.608333333333,0,18
+VR,exact,neural,240,20,0.575,0,0
+VR,exact,explicit,240,20,0.920833333333,0,0
+VR,exact,hidden,240,20,0.575,97,0
+VR,exact,whole,240,20,0.570833333333,98,0
+VR,inverse,neural,240,20,0.575,0,0
+VR,inverse,explicit,240,20,0.920833333333,0,0
+VR,inverse,hidden,240,20,0.7625,0,16
+VR,inverse,whole,240,20,0.7625,0,16

@@ -1,0 +1,13 @@
+tag,arm,decisions,stimuli,edges,whole_edges,nodes_different_from_design_reference,neural_ties,explicit_ties,hidden_ties,whole_ties,hidden_vs_neural,hidden_vs_whole,neural_changed_vs_first_arm,explicit_changed_vs_first_arm,hidden_changed_vs_first_arm,whole_changed_vs_first_arm
+LCD,real,1796,71840,161693,161693,0,0,0,0,0,587,0,0,0,0,0
+LCD,reflected,1796,71840,0,0,0,0,0,0,0,0,0,0,0,587,587
+LCD,restored,1796,71840,161693,161693,0,0,0,0,0,587,0,0,0,0,0
+BS,real,420,25200,49197,49197,0,0,0,0,0,15,0,0,0,0,0
+BS,reflected,420,25200,0,0,0,0,0,0,0,0,0,0,0,15,15
+BS,restored,420,25200,49197,49197,0,0,0,0,0,15,0,0,0,0,0
+PC,real,240,14400,19041,19293,15,0,0,0,0,119,0,0,0,0,0
+PC,reflected,240,14400,81,375,121,0,0,0,0,0,1,0,0,119,119
+PC,restored,240,14400,18327,18579,860,0,0,0,0,116,0,0,0,18,18
+VR,real,240,14400,19349,19386,4,0,0,0,0,97,1,0,0,0,0
+VR,reflected,240,14400,11,55,20,0,0,0,0,0,4,0,0,97,98
+VR,restored,240,14400,18726,18764,773,0,0,0,0,97,1,0,0,16,16
