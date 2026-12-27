@@ -40,6 +40,15 @@ def contrast(s,session,solo,partner=False):
     v[q]=s[q,2-session[q] if partner else session[q]-1]
     return v
 
+def marginalize(B,clean):
+    # Preserve all chronological scores. Group only the post-fit contrast by
+    # *physical routing ID*, with exact parity for already ordered sessions.
+    if B.shape!=clean.shape or not np.all(np.sort(clean)==np.arange(12)):
+        raise ValueError('cannot identify both families')
+    h=clean//6
+    avg=np.column_stack([B[h==j].reshape(-1,6).mean(1)for j in range(2)])
+    return np.take_along_axis(avg,h,axis=1)
+
 def infer_hidden(a,W,M):
     # No test role or group ID is read here. Session selects a documented
     # stream; all 12 scores are produced, independently of the target label.
@@ -54,7 +63,7 @@ def infer_hidden(a,W,M):
     clock=t[:,2]*b[1];disjoint=t[:,3]*b[1]
     # Marginalize the common time context over all assignments within
     # each family, yielding constant evidence within each six-way problem.
-    neutral=np.repeat(B.reshape(-1,2,6).mean(2),6,axis=1)
+    neutral=marginalize(B,a.clean)
     common=(t[:,:2].mean(1)*b[1])[:,None]
     diff=b[0]*(e[:,0]-e[:,1])
     check=b[0]*e+common

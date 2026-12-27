@@ -1,0 +1,3 @@
+dataset,sample,exposure,support,groups,files,metric,pairs,contrast,left,right,pos,neg,p,estimate,ci025,ci975,randomization_p,auc,holm
+bi2014b,primary,solo,eligible,724,36,auc,18,contrast,contrast,shared_difference,17,1,0.000144958496094,0.210620421298,0.138453768509,0.263505229083,0.000114440917969,0.710620421298,0.000144958496094
+bi2015b,primary,dual,eligible,2534,84,auc,21,contrast,contrast,shared_difference,21,0,9.53674316406e-07,0.337601486955,0.302083333333,0.36712962963,9.53674316406e-07,0.837601486955,1.90734863281e-06

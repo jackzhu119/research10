@@ -1,0 +1,5 @@
+dataset,session,pairs,groups,no_eeg,terminal,chronological_other,chronological_canonical,chronological_usable_single,chronological_usable_dual,eligible_single,eligible_dual,eligible
+bi2015b,1,21,1260,0,1260,324,420,210,210,630,630,1260
+bi2015b,2,21,1260,0,1260,328,420,205,215,615,645,1260
+bi2015b,3,21,1259,0,1259,331,419,210,209,630,629,1259
+bi2015b,4,21,1260,0,1260,306,420,210,210,630,630,1260

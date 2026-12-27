@@ -166,6 +166,16 @@ def subset(d,m):
 def basic_checks(g):
     d=exposures(g)
     f=d.log
+    def counts(ff,fields):
+        # The extraction receipts precede the S468 identity check. Preserve the
+        # original mechanical counts under unambiguous names for reproducibility.
+        v=ff[fields].sum().to_dict()
+        for k in ['single','dual','other','canonical','usable_single','usable_dual']:
+            if k in v:v['chronological_'+k]=v.pop(k)
+        ix=np.isin(d.source,ff.source)&d.good
+        assert ix.sum()<=v['groups']
+        return dict(**v,eligible_single=(ix&(d.kind==1)).sum(),
+                    eligible_dual=(ix&(d.kind==2)).sum(),eligible=ix.sum())
     out=[]
     for h,ff in [('all',f),('nonpilot',f[f.pair!=1])]:
         m=np.isin(d.source,ff.source)
@@ -174,11 +184,11 @@ def basic_checks(g):
         out.append(dict(dataset=g,sample=h,pairs=ff.pair.nunique(),files=len(ff),
             complete_role_pairs=len(set(d.pair[m&d.match])),clean_exposures=(m&d.cleanfile&d.good).sum(),
             width_min=ff.width_min.min(),width_max=ff.width_max.max(),reused_raw_streams=repeated,
-            **z.sum().to_dict()))
+            **counts(ff,z.columns)))
     tab(454,g+'_coverage',out)
     cols=[]
     for session,ff in f[f.pair!=1].groupby('session'):
-        info=ff[['groups','no_eeg','usable_single','usable_dual','other','canonical','terminal']].sum().to_dict()
+        info=counts(ff,['groups','no_eeg','usable_single','usable_dual','other','canonical','terminal'])
         cols.append(dict(dataset=g,session=session,pairs=ff.pair.nunique(),**info))
     tab(454,g+'_sessions',cols)
     denom=[]

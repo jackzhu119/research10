@@ -1,0 +1,3 @@
+dataset,sample,pairs,files,complete_role_pairs,clean_exposures,width_min,width_max,reused_raw_streams,samples,nonfinite,nonmonotone,onsets,stops,groups,incomplete,mixed,alias_disagree,empty_stops,terminal,no_eeg,codes_unknown,equal_channels,flat_channels,duplicates,chronological_single,chronological_dual,chronological_other,chronological_canonical,chronological_usable_single,chronological_usable_dual,eligible_single,eligible_dual,eligible
+bi2015b,all,22,88,22,4980,1,179,0,24035424,0,0,63361,5280,5279,13,0,0,0,5279,0,4,0,0,0,2149,1778,1352,1759,875,884,2625,2654,5279
+bi2015b,nonpilot,21,84,21,4740,1,179,0,22958240,0,0,60481,5040,5039,13,0,0,0,5039,0,4,0,0,0,2052,1698,1289,1679,835,844,2505,2534,5039

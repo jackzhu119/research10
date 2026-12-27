@@ -3,7 +3,7 @@ from types import SimpleNamespace
 import unittest,itertools
 import numpy as np
 from paired_response import orient,dual_scores,solo_scores,pair_test
-from paired_timing import contrast,infer_hidden,relative
+from paired_timing import contrast,infer_hidden,relative,marginalize
 from paired_exposure import by_pair,routed,validate_roster
 from dual_views import masks,starts,grouping
 from terminal_views import blind_stop
@@ -88,6 +88,17 @@ class Paired(unittest.TestCase):
         self.assertFalse(validate_roster(code,role)[0][0])
         with self.assertRaises(ValueError):routed(a,s,role)
 
+    def test_identity_marginalization(self):
+        rng=np.random.default_rng(468)
+        B=rng.normal(size=(50,12))
+        clean=np.tile(np.arange(12),(50,1))
+        before=np.repeat(B.reshape(-1,2,6).mean(2),6,axis=1)
+        p=rng.random(B.shape).argsort(1)
+        v=lambda x:np.take_along_axis(x,p,axis=1)
+        np.testing.assert_array_equal(marginalize(B,clean),before)
+        np.testing.assert_allclose(marginalize(v(B),p),v(before),atol=1.e-14)
+        with self.assertRaises(ValueError):marginalize(B,clean*0)
+
     def test_weighting(self):
         a=SimpleNamespace(session=np.array([1,2,2,2,1,2]),pair=np.array([2,2,2,2,3,3]))
         r=by_pair(a,dict(ch=[0.,1.,1.,1.,1.,1.]))
@@ -97,7 +108,7 @@ class Paired(unittest.TestCase):
     def test_transfer(self):
         rng=np.random.default_rng(87)
         labels=np.tile(np.eye(6,dtype=bool)[[0]],(10,2))
-        a=SimpleNamespace(g='bi2014b',post=rng.normal(size=(10,2,12,3)),
+        a=SimpleNamespace(g='bi2014b',clean=np.tile(np.arange(12),(10,1)),post=rng.normal(size=(10,2,12,3)),
             lag=rng.integers(0,8,(10,4,12)),session=np.arange(10)%3,role=labels)
         a.lag[:,3]=0
         M=dict(T=rng.integers(0,9,(20,12)),Y=np.tile(labels,(2,1)),w=np.array([.85,1.2]))

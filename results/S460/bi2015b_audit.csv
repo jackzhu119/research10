@@ -1,0 +1,2 @@
+dataset,eligible,nonpilot,nonpilot_pairs,ordinal_coverage,explicit_supported,max_common_error,physical_scope,min_reference,max_reference,pilot,paired_reference,fixed_shifts
+bi2015b,2625,2505,21,88,2625,1.7763568394e-15,single,4799,5039,240,5279,0
