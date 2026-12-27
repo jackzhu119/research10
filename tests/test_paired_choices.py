@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-from paired_choices import predict,evaluate,example
+from paired_choices import predict,evaluate,example,orientation
 
 class BlindPairs(unittest.TestCase):
     def test_truth(self):
@@ -9,6 +9,7 @@ class BlindPairs(unittest.TestCase):
         a=evaluate(p,z['role'],z['route'])
         np.testing.assert_allclose(a['joint'],[1,1/900])
         np.testing.assert_allclose(a['unordered'],[1,2/900])
+        np.testing.assert_allclose(a['located'],[1,4/900])
         np.testing.assert_allclose(a['A'],[1,1/36])
         np.testing.assert_allclose(a['B'],[1,1/36])
         np.testing.assert_allclose(a['swapped'],[0,1/900])
@@ -20,6 +21,8 @@ class BlindPairs(unittest.TestCase):
         p=rng.random((len(x),12)).argsort(1)
         f=predict(x,q)
         np.testing.assert_array_equal(f,predict(x+u,q))
+        np.testing.assert_array_equal(orientation(x+u,q),orientation(x,q))
+        np.testing.assert_array_equal(orientation(x[:,::-1],q),-orientation(x,q))
         np.testing.assert_array_equal(f,predict(x[:,::-1],q).swapaxes(2,3))
         for subtract in [True,False]:
             np.testing.assert_array_equal(predict(x,q,subtract),predict(

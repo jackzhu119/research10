@@ -52,8 +52,23 @@ def evaluate(prob,role,route):
     n,g=np.indices((len(y),2))
     both=p[n,g,a,b].prod(1)
     swapped=p[n,g,b,a].prod(1)
-    return dict(joint=both,swapped=swapped,unordered=both+swapped,
+    # Swapping A and B globally leaves a pair of full grid choices unchanged.
+    # Forgetting attribution in each family separately allows two more matchings.
+    union=(p[n,g,a,b]+p[n,g,b,a]).prod(1)
+    return dict(joint=both,swapped=swapped,unordered=both+swapped,located=union,
                 A=p.sum(3)[n,g,a].prod(1),B=p.sum(2)[n,g,b].prod(1))
+
+def orientation(scores,route):
+    """Return signs for every possible within-family role exchange.
+    For fixed events i,j, the score advantage of A=i,B=j over A=j,B=i
+    is (e1[i]-e2[i])-(e1[j]-e2[j]). Any event-specific shared term vanishes.
+    """
+    order=index(route)
+    z=np.asarray(scores,dtype=float)
+    if z.shape!=(len(order),2,12) or not np.isfinite(z).all():raise ValueError('invalid scores')
+    d=np.take_along_axis(z[:,0]-z[:,1],order,axis=1).reshape(-1,2,6)
+    delta=d[:,:,:,None]-d[:,:,None,:]
+    return (delta>1.e-10).astype(int)-(delta< -1.e-10).astype(int)
 
 def example():
     r=np.tile(np.arange(12),(2,1))

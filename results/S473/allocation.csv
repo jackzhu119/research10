@@ -1,0 +1,13 @@
+rule,head,repetitions,edits,changes_in_locations,only_role_change,switches_given_same_family,all_fixed_pair_choices,changed_fixed_pair_choices,changes_at_true_pairs,located,both,location_error,attribution_after_location
+sum,baseline,2534,0,0,0,0,76020,0,0,249,224,2285,25
+difference,baseline,2534,0,0,0,0,76020,0,0,92,89,2442,3
+sum,explicit,2534,2103,2103,0,0,76020,0,0,118,109,2416,9
+difference,explicit,2534,0,0,0,0,76020,0,0,92,89,2442,3
+sum,clock,2534,2103,2103,0,0,76020,0,0,118,109,2416,9
+difference,clock,2534,0,0,0,0,76020,0,0,92,89,2442,3
+sum,hidden,2534,2104,2104,0,0,76020,182,6,117,108,2417,9
+difference,hidden,2534,54,54,0,0,76020,182,6,93,90,2441,3
+sum,shared,2534,2103,2103,0,0,76020,0,0,118,109,2416,9
+difference,shared,2534,0,0,0,0,76020,0,0,92,89,2442,3
+sum,disjoint,2534,0,0,0,0,76020,0,0,249,224,2285,25
+difference,disjoint,2534,0,0,0,0,76020,0,0,92,89,2442,3

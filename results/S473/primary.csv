@@ -1,0 +1,4 @@
+sample,groups,sessions,metric,pairs,contrast,left,right,pos,neg,p,estimate,ci025,ci975,holm,pair_reversal_p
+primary,2534,84,joint,21,base_vs_swapped,difference_baseline,swapped,18,0,7.62939453125e-06,0.0349480021894,0.0234674329502,0.047249589491,2.28881835938e-05,7.62939453125e-06
+primary,2534,84,joint,21,base_vs_difference_pre,difference_baseline,difference_pre,17,1,0.000144958496094,0.0337575259989,0.0218253968254,0.0464559386973,0.000289916992188,
+primary,2534,84,joint,21,base_vs_difference_uniform,difference_baseline,difference_uniform,18,3,0.00148963928223,0.0338368910783,0.0223563218391,0.0461384783799,0.00148963928223,
