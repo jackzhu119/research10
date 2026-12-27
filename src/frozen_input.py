@@ -53,6 +53,7 @@ def hidden_head(net,nodes,ids,fold,locked):
     """The detector output and clean membership join only at pooling."""
     m=roster(ids,net.shape[1])
     z=np.empty_like(net,dtype=float)
+    if set(fold)!=set(range(len(locked))):raise ValueError("incomplete hidden fold roster")
     for j,head in enumerate(locked):
         pick=fold==j
         v=hidden_input(nodes[pick],m[pick],head.lookup)
@@ -63,6 +64,7 @@ def hidden_head(net,nodes,ids,fold,locked):
 
 def explicit_head(net,fold,explicit):
     out=np.empty_like(net,dtype=float)
+    if set(fold)!=set(range(len(explicit))):raise ValueError("incomplete explicit fold roster")
     for j,(fixed,weight) in enumerate(explicit):
         b=fold==j
         out[b]=fixed+weight*net[b]
@@ -122,7 +124,7 @@ def coefficients(tag):
             np.testing.assert_array_equal(top(z),top(ref[key][held]))
             errors.append(np.max(abs(z-ref[key][held])))
         audit.append(dict(tag=tag,fold=j,train_people=len(set(a.people[tr])),
-                    held_people=len(set(a.people[held])),decisions=held.sum(),matched_heads=len(errors),
+                    held_people=len(set(a.people[held])),decisions=int(held.sum()),matched_heads=len(errors),
                     max_abs_error=max(errors),top_changes=0))
     return a,pars,ex,audit
 
