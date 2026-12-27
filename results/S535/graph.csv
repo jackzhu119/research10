@@ -1,0 +1,10 @@
+task,arm,events,physical,matches,verified,spurious,absent
+als,independent,33600,0,0,0,0,0
+als,recorded,33600,99120,99120,99120,0,0
+als,shared,33600,99120,99120,99120,0,0
+geo,independent,17280,0,0,0,0,0
+geo,recorded,17280,50760,50760,50760,0,0
+geo,shared,17280,50760,50760,50760,0,0
+matrix,independent,17280,0,0,0,0,0
+matrix,recorded,17280,50760,50760,50760,0,0
+matrix,shared,17280,50760,50760,50760,0,0
