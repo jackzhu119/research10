@@ -116,15 +116,22 @@ def network(channels,T=103):
 
 def state_path(tag,seed,h,arm):return OUT/tag/('%d_%d_%s.npz'%(seed,h,arm))
 
-def train(tag,V,seed,h,arm):
+def train(tag,V,seed,h,arm,extra=None):
     import torch
     from torch.nn.functional import cross_entropy
     dest=state_path(tag,seed,h,arm)
+    root=OUT
+    if extra is not None:
+        # S475 reuses only the registered real-input training implementation.
+        if not 0<=h<extra<5 or arm!='real':raise ValueError('ordered distinct held folds, real arm only')
+        root=BASE/'s475out'
+        dest=root/tag/('%d_%d%d.npz'%(seed,h,extra))
     if dest.is_file():return
     t0=time.monotonic()
     torch.manual_seed(seed+1000*h+10000*TAGS.index(tag))
     p=V['person'];f=V['fold'];label=V['label']
     test=f==h;k=label.shape[1]
+    if extra is not None:test|=f==extra
     if set(p[test])&set(p[~test]):raise ValueError('participant crossed split')
     use=np.repeat(test,k)
     X=torch.from_numpy(V[arm][~use])
@@ -157,9 +164,9 @@ def train(tag,V,seed,h,arm):
     logits={m:apply(V[m][use])for m in (ARMS if arm=='real'else [arm])}
     assert all(np.isfinite(x).all()for x in logits.values())
     pars={name:x.numpy() for name,x in model.state_dict().items()}
-    save(OUT/'models'/tag/dest.name,**pars)
+    save(root/'models'/tag/dest.name,**pars)
     save(dest,holdout=np.flatnonzero(test),loss=np.array(loss),**logits)
-    print('fit',tag,seed,h,arm,'seconds',round(time.monotonic()-t0,2),flush=True)
+    print('fit',tag,seed,h if extra is None else (h,extra),arm,'seconds',round(time.monotonic()-t0,2),flush=True)
 
 def run(tag,seed,folds=range(5)):
     import torch
