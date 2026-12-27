@@ -1,0 +1,8 @@
+{
+  "experiment_id": "R10-S477-precision",
+  "date_utc": "2026-12-27",
+  "rationale": "Diagnostic added after S477 PC and VR. The floating implementation restored the ordinary and explicit decisions. On double reflection, the hidden model changed 18 PC and 16 VR decisions versus the original. A spot check indicated sign changes on originally equal adjacent samples. Keep all original S477 observations.",
+  "objective": "Test the mathematical transformation with an exact reversible representation, quantify the effect of arithmetic alone, and determine whether the paired intervention depends on this artifact. Do not change the overlap tolerances, edge rule, recorded data, study population, weights or predeclared inference. No new significance family.",
+  "method": "For PC and VR store input samples as a sum of signed base-2^32 limbs. Apply rQ = 2*11ᵀ-rI to each limb in checked integer arithmetic. Verify the inverse and within-code sums before floating conversion. Determine adjacent greater-than decisions on the transformed numerators by exact propagation of integer carries without any tolerance. Recheck sign-equivalent adjacency. Rebuild original, reflected and twice-reflected predictions and record all differences to the initial floating implementation. For the averaged neural path, reuse the verified mean invariance and independently recompute from rendered waveforms. Count all original ties and direction changes. Retain the 18 and 16 observations as numerical checks.",
+  "scope": "Lee uses a different overlap operator on baseline-corrected float32 differences. Quantify the registered double reflection there without replacing the original detector. Arithmetic recovery checks are not new subjects or independent evidence of effect size."
+}
