@@ -1,0 +1,3 @@
+source,cases,patterns,solved,assignments,marked,min_occur,max_occur,min_requested,max_requested,min_slot,max_slot,max_error,all_patterns
+frozen_order,72,72,69,966,3450,15,36,1,3,3,4,2.22044604925e-16,69
+prospective,32,352,352,4928,17600,22,28,1,2,3,4,2.22044604925e-16,32
