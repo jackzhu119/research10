@@ -1,0 +1,16 @@
+release,phase,units,rosters,sensors,flags,out_mismatch,in_mismatch,gaussian_mismatch,perm_mismatch,constant_after
+bi2012,online,24,1076,1076,2152,0,0,0,0,1076
+bi2012,clean_training,8,512,512,1024,0,0,0,0,512
+bi2013,adaptive_online,23,1187,1187,2374,0,0,0,0,1187
+bi2013,adaptive_training,23,2600,2600,5200,0,0,0,0,2600
+bi2013,nonadaptive_online,23,1387,1387,2774,0,0,0,0,1387
+bi2013,nonadaptive_training,23,2602,2602,5204,0,0,0,0,2602
+bi2014,recorded,63,4983,4983,9966,0,0,0,0,4983
+bi2015,session1,42,1785,1785,3570,0,0,0,0,1785
+bi2015,session2,42,1875,1875,3750,0,0,0,0,1875
+bi2015,session3,42,1884,1884,3768,0,0,0,0,1884
+vr,PC,20,1200,1200,2400,0,0,0,0,1200
+vr,VR,20,1200,1200,2400,0,0,0,0,1200
+bi2014b,solo,18,724,1448,1448,0,0,0,0,724
+bi2015b,single,21,2505,5010,5010,0,0,0,0,2505
+bi2015b,dual,21,2534,5068,10136,0,0,0,0,2534
