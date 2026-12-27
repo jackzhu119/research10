@@ -1,0 +1,6 @@
+dataset,tables,rows,files,subjects,flashes,positive,scope
+nm001791,120,184634,120,10,43200,7200,"OpenViBE actual visual onset, no cue marks as input"
+nm001156,37,85470,0,0,0,0,"Code meanings not documented, no per-flash target key"
+nm000262,280,556109,280,19,556109,81958,"Single option, also released under ds003190, counted once"
+nm000272,120,56825,60,22,36000,3600,Calibration only. No target flags in public inference events
+nm001783,54,149796,0,0,0,0,Classifier output not an instruction key
