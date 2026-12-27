@@ -1,0 +1,13 @@
+source,method,files,ids,cycles,complete_cycle_files,events,period,edges,ambiguous,recovered,correct_order,correct_clock,perfect_masks,metric,estimate,ci025,ci975
+primary,continuous,60,22,3600,60,36000,10,140592,0,60,60,60,60,auc,1,1,1
+primary,continuous,60,22,3600,60,36000,10,140592,0,60,60,60,60,cycle,1,1,1
+primary,independent,60,22,3600,60,36000,10,0,0,0,0,0,0,auc,0.5,0.5,0.5
+primary,independent,60,22,3600,60,36000,10,0,0,0,0,0,0,cycle,0.1,0.1,0.1
+primary,permuted,60,22,3600,60,36000,10,0,0,0,0,0,0,auc,0.5,0.5,0.5
+primary,permuted,60,22,3600,60,36000,10,0,0,0,0,0,0,cycle,0.1,0.1,0.1
+primary,raw,60,22,3600,60,36000,10,140592,0,60,60,60,60,auc,1,1,1
+primary,raw,60,22,3600,60,36000,10,140592,0,60,60,60,60,cycle,1,1,1
+primary,release,60,22,3600,60,36000,10,140592,0,60,60,60,60,auc,1,1,1
+primary,release,60,22,3600,60,36000,10,140592,0,60,60,60,60,cycle,1,1,1
+primary,release_permuted,60,22,3600,60,36000,10,1,0,0,0,0,0,auc,0.5,0.5,0.5
+primary,release_permuted,60,22,3600,60,36000,10,1,0,0,0,0,0,cycle,0.1,0.1,0.1

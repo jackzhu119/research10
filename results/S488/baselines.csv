@@ -1,0 +1,7 @@
+metric,method,people,recordings,estimate,ci025,ci975
+auc,erp,22,60,0.884848952488,0.853450441919,0.914131412505
+auc,first,22,60,1,1,1
+auc,index,22,60,1,1,1
+cycle,erp,22,60,0.630934343434,0.543308080808,0.716543560606
+cycle,first,22,60,1,1,1
+cycle,index,22,60,1,1,1

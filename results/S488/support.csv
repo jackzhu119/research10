@@ -1,0 +1,5 @@
+group,events,cycles,valid,flag_count,initial,cycle_support,id_diff,id_flag_mismatch,all_at_first,streams,sample_ids,ids_in_reference
+earlier,61800,6180,103,6180,6180,6180,0,0,103,103,22,20
+pilot,4200,420,7,405,258,405,1620,0,4,7,7,
+primary,36000,3600,60,3600,3600,3600,0,0,60,60,22,22
+unmatched,1800,180,3,180,180,180,0,0,3,3,2,1
