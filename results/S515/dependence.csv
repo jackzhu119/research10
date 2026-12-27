@@ -1,0 +1,4 @@
+candidate,group,previous,files,prior_files,flashes,prior_flashes,unverified_roles,clock_intersect,clock_covered,labels_intersect,labels_covered,both_intersect,both_covered,registered_subset
+on003190,cnos,nm000262,280,280,556288,556109,179,279,279,279,279,279,279,280
+on003190,ctos,nm000262,102,280,141722,556109,0,0,0,0,0,0,0,0
+nm001810,all,nm001791,100,120,58752,43200,0,0,0,0,0,0,0,0
