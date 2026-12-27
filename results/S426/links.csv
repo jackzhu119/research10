@@ -1,0 +1,9 @@
+subset,comparison,phase,people,groups,edges,path,rows,adjacent,physical,false_edge,reverse_path,reverse_links,reverse_wrong_direction,independent_path,independent_links,first_identified,last_identified,first_solo,last_solo,consistent
+all,pooled,all_phases,43,5956,65516,0,5956,59554,59554,0,0,59554,0,0,0,0,0,2977,2977,0
+all,pooled,session1,43,1999,21989,0,1999,19988,19988,0,0,19988,0,0,0,0,0,999.166666667,999.166666667,0
+all,pooled,session2,43,2013,22143,0,2013,20128,20128,0,0,20128,0,0,0,0,0,1006.16666667,1006.16666667,0
+all,pooled,session3,43,1944,21384,0,1944,19438,19438,0,0,19438,0,0,0,0,0,971.666666667,971.666666667,0
+no_pilot,pooled,all_phases,42,5544,60984,0,5544,55434,55434,0,0,55434,0,0,0,0,0,2771,2771,0
+no_pilot,pooled,session1,42,1785,19635,0,1785,17848,17848,0,0,17848,0,0,0,0,0,892.166666667,892.166666667,0
+no_pilot,pooled,session2,42,1875,20625,0,1875,18748,18748,0,0,18748,0,0,0,0,0,937.166666667,937.166666667,0
+no_pilot,pooled,session3,42,1884,20724,0,1884,18838,18838,0,0,18838,0,0,0,0,0,941.666666667,941.666666667,0

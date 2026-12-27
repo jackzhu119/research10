@@ -1,0 +1,5 @@
+dataset,sample,exposure,learned_delta,oracle_delta,events,zero_spread,exact_shared_changes
+bi2014b,primary,solo,1.7763568394e-15,1.42108547152e-14,8688,0,0
+bi2014b,primary,together,1.7763568394e-15,1.42108547152e-14,11892,0,0
+bi2014b,all,solo,1.7763568394e-15,1.42108547152e-14,9180,0,0
+bi2014b,all,together,8.881784197e-16,1.42108547152e-14,12528,0,0

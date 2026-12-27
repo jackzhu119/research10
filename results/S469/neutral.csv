@@ -1,0 +1,11 @@
+arm,stream,all_groups,changed_auc,changed_top
+explicit_neutral,designated,724,387,0
+explicit_neutral,partner,724,442,0
+explicit_all_neutral,designated,724,0,0
+explicit_all_neutral,partner,724,0,0
+hidden_neutral,designated,724,378,0
+hidden_neutral,partner,724,452,0
+hidden_all_neutral,designated,724,0,0
+hidden_all_neutral,partner,724,0,0
+disjoint_joint,designated,724,0,0
+disjoint_joint,partner,724,0,0

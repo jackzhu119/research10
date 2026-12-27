@@ -1,0 +1,5 @@
+condition,subjects,files,long_enough,eligible,unique,minimum,maximum,time_error,flat_total
+eyesclosed_after,43,43,43,43,43,62.1875,103,0,0
+eyesclosed_before,43,43,43,43,43,62.8125,102.0625,0,0
+fixing_after,43,43,43,43,43,61.25,102.6875,0,0
+fixing_before,43,43,43,43,43,61.6875,108.625,0,0

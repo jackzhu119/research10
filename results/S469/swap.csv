@@ -1,0 +1,17 @@
+method,repetitions,same_top,designated_higher,partner_higher,different_equal_hit,both_correct_unique
+erp,724,22,192,28,482,4
+uniform,724,724,0,0,0,0
+explicit_only,724,724,0,0,0,109
+explicit_joint,724,129,246,44,305,61
+explicit_neutral,724,22,192,28,482,4
+explicit_all_neutral,724,22,192,28,482,4
+explicit_common,724,129,246,44,305,61
+hidden_only,724,579,9,11,125,26
+hidden_joint,724,46,202,33,443,15
+hidden_neutral,724,22,192,28,482,4
+hidden_all_neutral,724,22,192,28,482,4
+gaussian_only,724,724,0,0,0,39
+gaussian_joint,724,48,204,34,438,14
+disjoint_only,724,724,0,0,0,0
+disjoint_joint,724,22,192,28,482,4
+hidden_common,724,48,208,32,436,14

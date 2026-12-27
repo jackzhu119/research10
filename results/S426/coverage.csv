@@ -1,0 +1,4 @@
+phase,people,sessions,clean,onsets,segments,bad_segments,remainder,other_codes,complete,longest,samples,targets,offgrid,check_mismatch,unknown_label,valid_eeg,two,one_each,canonical,possible,family_valid,n0,n1,n3plus
+session1,43,43,42,23994,648,1,6,0,1999,72,7777952,3999,0,0,0,1999,1999,1653,0,1999,0,0,0,0
+session2,43,43,42,24159,652,1,3,0,2013,72,7076928,4026,0,0,0,2013,2013,1650,0,2013,0,0,0,0
+session3,43,43,42,23331,641,1,3,0,1944,72,6644608,3888,0,0,0,1944,1944,1606,0,1944,0,0,0,0

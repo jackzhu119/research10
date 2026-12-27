@@ -1,0 +1,4 @@
+g,phase,people,groups,equal_graph,expected,clock_edges,real_edges,real_false
+bi2015,session1,42,1785,1785,17848,17848,17848,0
+bi2015,session2,42,1875,1875,18748,18748,18748,0
+bi2015,session3,42,1884,1884,18838,18838,18838,0

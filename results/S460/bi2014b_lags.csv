@@ -1,0 +1,5 @@
+dataset,mode,groups,events,observed,expected,agreement,false_positive,missed
+bi2014b,first,1715,20580,17793,17023,19781,799,0
+bi2014b,second,1715,20580,17656,17023,19939,641,0
+bi2014b,clock,1715,20580,17023,17023,20580,0,0
+bi2014b,disjoint,1715,20580,0,0,20580,0,0

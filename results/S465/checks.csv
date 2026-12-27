@@ -1,0 +1,5 @@
+device,panel,n,distinct_donors,events,aligned_root_errors,aligned_lag_errors,random_edges,random_lag_matches,aligned_joint_changed,aligned_graph_changed,restricted_changed
+PC,1,240,20,14400,315,346,8955,24,17,27,0
+PC,2,240,20,14400,424,397,9080,24,12,38,0
+VR,1,240,20,14400,271,302,8976,17,13,22,0
+VR,2,240,20,14400,316,336,9224,17,7,30,0
