@@ -1,0 +1,8 @@
+role,session,n,events,matched_other_user,matched_other_text,within_max,boundary_min
+binary,2,2,4620,2,0,350,1625
+binary,3,3,6930,3,0,160,1625
+binary,4,3,6930,3,0,160,1625
+display,1,10,23100,10,10,190,1625
+display,2,8,18480,8,8,220,1625
+display,3,6,13860,6,6,185,1630
+display,4,5,11550,5,5,170,1630
