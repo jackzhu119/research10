@@ -1,0 +1,9 @@
+tag,arm,decisions,stimuli,edges,whole_edges,nodes_different_from_design_reference,neural_ties,explicit_ties,hidden_ties,whole_ties,hidden_vs_neural,hidden_vs_whole,neural_changed_vs_first_arm,explicit_changed_vs_first_arm,hidden_changed_vs_first_arm,whole_changed_vs_first_arm
+LCD,clock,28736,1149440,2587088,2587088,0,0,0,0,0,21513,0,0,0,0,0
+LCD,disjoint,28736,1149440,0,0,0,0,0,0,0,0,0,21404,0,21458,21458
+BS,clock,6720,403200,787152,787152,0,0,0,0,0,444,0,0,0,0,0
+BS,disjoint,6720,403200,0,0,0,0,0,0,0,0,0,5521,5512,5540,5540
+PC,clock,3840,230400,303808,303808,0,0,0,0,0,3519,0,0,0,0,0
+PC,disjoint,3840,230400,0,0,0,0,0,0,0,0,0,3729,1144,3735,3735
+VR,clock,3840,230400,309424,309424,0,0,0,0,0,3543,0,0,0,0,0
+VR,disjoint,3840,230400,0,0,0,0,0,0,0,0,0,3722,544,3733,3733
