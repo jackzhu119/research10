@@ -1,0 +1,2 @@
+records,native_ids,bids_files,failed_tables,failed_table_full,converted,unique_relative_timelines,same_absolute_bids,offset_min,offset_max,converted_trigger_differences,flags,slot1,checked,min_trace_correlation,min_pz_correlation,median_pz_rms
+60,22,61,104,102,60,60,60,1245,1245,0,3600,3600,60,0.897529322322,0.92555802606,0.176259846361

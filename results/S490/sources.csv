@@ -1,0 +1,3 @@
+dataset,file,url,identity,bytes,sha256
+author,raw_data_pilot.zip,https://zenodo.org/api/records/17225966/files/raw_data_pilot.zip/content,md5:23e9b307225bf981501644b1dc92660d,25069883,cddee54b22965463bb71a6c83f6b2ddfa2e911646dfddeb2af38084533f31bb3
+author,BIDS_failed.zip,https://zenodo.org/api/records/17225966/files/BIDS_failed.zip/content,md5:de95617676407ae9b2db115696c3f116,26206411,42bedcfff255807c2561f1a100b3f54b40695fec8e89c9b2879fb202cc3dbcc8

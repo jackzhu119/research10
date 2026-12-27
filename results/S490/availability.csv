@@ -1,0 +1,5 @@
+tag,files,native_ids,schema,complete,signal,binary_keys,exact_duplicates,duplicates_of_source,matched_bids,matched_failed
+earlier,105,22,105,103,103,103,0,0,0,102
+pilot,7,7,7,7,7,7,0,0,0,0
+primary,60,22,60,60,60,60,0,0,60,0
+unmatched,3,2,3,3,3,3,0,0,1,0
