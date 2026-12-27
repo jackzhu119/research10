@@ -73,6 +73,21 @@ def source_timing():
           exposures=len(Y),positives=Y.sum(),clock_censored=(T==0).sum(),eeg=w[0],clock=w[1])])
     print('source',T.shape,w)
 
+def validate_roster(c,roles):
+    # S468. Group membership is an identity field, not an onset ordinal.
+    if c.shape!=roles.shape or c.ndim!=2 or c.shape[1]!=12:raise ValueError('12 IDs required')
+    complete=np.all(np.sort(c,axis=1)==np.arange(12),axis=1)
+    if not np.isin(roles,[0,1,2]).all():raise ValueError('unknown role')
+    def counts(k):
+        return np.stack([np.sum((roles==k)&(c//6==j),axis=1)for j in range(2)],axis=1)
+    A=(counts(1)==1).all(1);B=counts(2)
+    return complete,(A & (B==0).all(1)).astype(int)+2*(A & (B==1).all(1))
+
+def routed(a,S,Y):
+    if not np.all(np.sort(a.clean,axis=1)==np.arange(12)):raise ValueError('invalid roster')
+    p=np.argsort(a.clean,axis=1)
+    return np.take_along_axis(S,p,axis=1),np.take_along_axis(Y,p,axis=1)
+
 def exposures(g,limit=None):
     if g not in GROUPS:raise ValueError(g)
     assert order(g)
@@ -121,10 +136,20 @@ def exposures(g,limit=None):
     for k,u in [(1,'usable_single'),(2,'usable_dual')]:
         assert (d.valid&(d.kind==k)).sum()==log[u].sum()
     assert np.all(np.sort(d.clean[d.valid],axis=1)==np.arange(12))
+    d.chronological=d.valid&(d.kind>0)
+    roster,newkind=validate_roster(d.clean,d.role)
+    if (log.mixed!=0).any()or (log.alias_disagree!=0).any():
+        raise ValueError('inspect mixed statuses at source')
+    assert np.array_equal(newkind[d.chronological],d.kind[d.chronological])
+    if g==GROUPS[0]:
+        assert np.array_equal(d.chronological,roster&(newkind>0))
+    d.valid=roster
+    d.kind=newkind
     d.good=d.valid&(d.kind>0)
     assert d.good.any()
     d.cleanfile=np.isin(d.source,log.source[(log.incomplete==0)&(log.mixed==0)&(log.alias_disagree==0)
-                   &(log.codes_unknown==0)&(log.no_eeg==0)&(log.terminal==log.groups)&(log.canonical==log.groups)])
+                   &(log.codes_unknown==0)&(log.no_eeg==0)&(log.terminal==log.groups)])
+    d.cleanfile&=~np.isin(d.source,np.unique(d.source[~d.good]))
     d.match=np.zeros(len(d.pair),bool)
     for group in np.unique(d.pair):
         p=(d.pair==group)&d.good
@@ -156,6 +181,15 @@ def basic_checks(g):
         info=ff[['groups','no_eeg','usable_single','usable_dual','other','canonical','terminal']].sum().to_dict()
         cols.append(dict(dataset=g,session=session,pairs=ff.pair.nunique(),**info))
     tab(454,g+'_sessions',cols)
+    denom=[]
+    for label,keep in [('all',np.ones(len(d.pair),bool)),('nonpilot',d.pair!=1)]:
+        for q in [0]+sorted(set(d.session[keep])-{0}):
+            m=keep if q==0 else keep&(d.session==q)
+            denom.append(dict(dataset=g,sample=label,session='all'if q==0 else str(q),pairs=len(set(d.pair[m])),
+                recorded=len(d.pair[m]),complete_id=d.valid[m].sum(),eligible=d.good[m].sum(),
+                single=(m&d.good&(d.kind==1)).sum(),dual=(m&d.good&(d.kind==2)).sum(),
+                chronological=(m&d.chronological).sum(),recovered=(m&d.good&~d.chronological).sum()))
+    tab(468,g+'_identity',denom)
     print(g,'coverage',len(f),len(d.pair),d.good.sum(),len(set(d.pair[d.match])))
 
 def by_pair(a,vals,mask=None):

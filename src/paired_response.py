@@ -5,7 +5,7 @@ import sys
 import numpy as np
 import pandas as pd
 from first_order import tab
-from paired_exposure import OUT,GROUPS,loadfile,exposures,subset,by_pair,compare,corrected
+from paired_exposure import routed,OUT,GROUPS,loadfile,exposures,subset,by_pair,compare,corrected
 from marker_inference import sufficient,direction,folds_by_subject,event_fit,metrics,physical_scores
 from terminal_observers import density
 from frozen_schedule import exact_two
@@ -153,8 +153,14 @@ def summaries(d,include,typ,W):
             q=x[:,:,None]-y[:,None,:]
             return ((q>1e-10)+.5*(abs(q)<=1e-10)).mean((1,2))
         def compute(x):
-            return dict(**method(x,a.role),a_vs_other=rank(x,a.role==1),b_vs_other=rank(x,a.role==2))
-    else:compute=lambda x:method(x,a.role)
+            return dict(**method(*routed(a,x,a.role)),a_vs_other=rank(x,a.role==1),b_vs_other=rank(x,a.role==2))
+    else:
+        def compute(x):
+            z=method(*routed(a,x,a.role))
+            if a.g==GROUPS[0]:
+                check=method(x,a.role)
+                for key in z:np.testing.assert_allclose(check[key],z[key],rtol=0,atol=1e-10)
+            return z
     stats={k:compute(v)for k,v in pred.items()}
     np.testing.assert_allclose(stats['contrast']['auc']+stats['inverted']['auc'],1)
     details=dict(pair=a.pair,source=a.source,session=a.session,ix=a.ix,role=a.role)
@@ -170,7 +176,7 @@ def run(g):
             attrs=dict(dataset=g,sample=inc,exposure=typ)
             save(OUT/(g+'_'+inc+'_'+typ+'.npz'),**details,**pred)
             checks.append(dict(**attrs,**info))
-            for setname,q in [('eligible',np.ones(len(a.pair),bool)),('matched',a.match),('clean',a.cleanfile)]:
+            for setname,q in [('eligible',np.ones(len(a.pair),bool)),('matched',a.match),('clean',a.cleanfile),('chronological',a.chronological)]:
                 if not q.any():continue
                 if setname!='eligible'and (inc!='primary'or q.all()):continue
                 meta=dict(**attrs,support=setname,groups=q.sum(),files=len(set(a.source[q])))

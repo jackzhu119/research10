@@ -1,0 +1,7 @@
+dataset,sample,session,pairs,recorded,complete_id,eligible,single,dual,chronological,recovered
+bi2014b,all,all,19,1809,1809,1809,1809,0,1809,0
+bi2014b,all,1,19,371,371,371,371,0,371,0
+bi2014b,all,2,19,394,394,394,394,0,394,0
+bi2014b,nonpilot,all,18,1715,1715,1715,1715,0,1715,0
+bi2014b,nonpilot,1,18,351,351,351,351,0,351,0
+bi2014b,nonpilot,2,18,373,373,373,373,0,373,0

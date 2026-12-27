@@ -4,7 +4,7 @@ import unittest,itertools
 import numpy as np
 from paired_response import orient,dual_scores,solo_scores,pair_test
 from paired_timing import contrast,infer_hidden,relative
-from paired_exposure import by_pair
+from paired_exposure import by_pair,routed,validate_roster
 from dual_views import masks,starts,grouping
 from terminal_views import blind_stop
 from marker_inference import physical_scores
@@ -68,6 +68,25 @@ class Paired(unittest.TestCase):
         self.assertAlmostEqual(pair_test(v),np.mean(abs(null)>=abs(v.sum())-1e-12))
         self.assertAlmostEqual(pair_test(np.ones(6)),1/32)
         self.assertEqual(pair_test(np.zeros(4)),1.)
+
+    def test_roster(self):
+        # One item from family 1 is last: the time array must not be sorted.
+        code=np.array([[0,4,2,3,5,7,9,10,8,6,11,1]])
+        role=np.array([[0,0,2,0,0,2,0,1,0,0,0,1]])
+        t=np.arange(12)[None,:];s=t.copy()
+        q,k=validate_roster(code,role)
+        self.assertTrue(q[0]);self.assertEqual(k[0],2)
+        a=SimpleNamespace(clean=code)
+        z,y=routed(a,s,role)
+        np.testing.assert_array_equal(s,t)
+        self.assertEqual(z[0,1],11)
+        self.assertEqual(y[0,10],1)
+        self.assertEqual(dual_scores(z,y)['exact'][0],1)
+        role[role==2]=0
+        self.assertEqual(validate_roster(code,role)[1][0],1)
+        code[0,-1]=0
+        self.assertFalse(validate_roster(code,role)[0][0])
+        with self.assertRaises(ValueError):routed(a,s,role)
 
     def test_weighting(self):
         a=SimpleNamespace(session=np.array([1,2,2,2,1,2]),pair=np.array([2,2,2,2,3,3]))

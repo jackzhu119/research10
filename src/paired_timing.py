@@ -11,7 +11,7 @@ from terminal_observers import density
 from interval_ranks import timing
 from relative_times import OFFSETS,MIN_ROWS
 from frozen_schedule import rotate
-from paired_exposure import (OUT as COEF,GROUPS,loadfile,exposures,subset,
+from paired_exposure import (routed,OUT as COEF,GROUPS,loadfile,exposures,subset,
         by_pair,compare,corrected)
 from rotation_decomposition import save
 
@@ -88,7 +88,9 @@ def relative(a,E,M):
                    paired_reference=len(a.ref),fixed_shifts=(ix==np.arange(len(ix))).sum())
 
 def summarize(a,S,timing_type):
-    c={k:physical_scores(q,a.role==1)['pair']for k,q in S.items()}
+    c={k:physical_scores(*routed(a,q,a.role==1))['pair']for k,q in S.items()}
+    if a.g==GROUPS[0]:
+        for k,q in S.items():np.testing.assert_array_equal(physical_scores(q,a.role==1)['pair'],c[k])
     if timing_type=='wave':
         if np.max(abs(c['eeg']-c['marginalized']))>1.e-10:raise AssertionError('neutral changed choice')
         comparisons=[('timing','uniform','timing'),('joint','eeg','gain'),
@@ -105,7 +107,7 @@ def summarize(a,S,timing_type):
     options=[('nonpilot',include),('all',np.ones(len(a.pair),bool))]
     if a.g==GROUPS[0]:
         options+=[('solo',include&(a.session>0)),('cooperative',include&(a.session==0))]
-    options+=[('matched',include&a.match),('clean',include&a.cleanfile)]
+    options+=[('matched',include&a.match),('clean',include&a.cleanfile),('chronological',include&a.chronological)]
     for name,mask in options:
         if not mask.any()or (name in ('matched','clean')and np.array_equal(mask,include)):continue
         info=dict(dataset=a.g,sample=name,groups=mask.sum(),files=len(set(a.source[mask])))

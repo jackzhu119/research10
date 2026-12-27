@@ -1,0 +1,5 @@
+device,delete,n,refits,checked,max_diff,reused,joint12_neutral_vs_svm,joint_hidden_neutral_vs_svm,joint_disjoint_vs_svm,joint_hidden_vs_joint_gaussian
+PC,group,960,50,0,0,0,0,0,0,1
+PC,user,4560,201,1,0,99,0,0,0,1
+VR,group,960,50,0,0,0,0,0,0,1
+VR,user,4560,201,1,0,99,0,0,0,0
