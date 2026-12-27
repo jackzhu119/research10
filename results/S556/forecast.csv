@@ -1,0 +1,7 @@
+study,part,held,people,files,blocks,options,min_reps,max_reps,forecast
+als,held,1,8,8,144,36,10,10,0.217086583412
+als,held,2,8,8,144,36,10,10,0.333228206885
+geo,held,1,10,10,60,36,8,8,0.400641246873
+geo,held,2,10,10,60,36,8,8,0.678276579179
+matrix,held,1,10,10,60,36,8,8,0.400641246873
+matrix,held,2,10,10,60,36,8,8,0.678276579179
