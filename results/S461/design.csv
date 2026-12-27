@@ -1,0 +1,4 @@
+train,test,people,exposures,pilot_groups,min_reference,max_transformation_diff
+BI2014a,PC,20,1200,60,1140,0
+BI2014a,VR,20,1200,60,1140,0
+Cattan,recorded,61,4756,99,4607,0

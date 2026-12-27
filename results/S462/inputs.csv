@@ -1,0 +1,13 @@
+tag,mode,commands,events,roots,no_successor,input_difference,lag_difference,nonregular_roster
+LCD,observed,1796,71840,1796,1796,0,0,0
+LCD,clock,1796,71840,1796,1796,0,0,0
+LCD,disjoint,1796,71840,71840,71840,70044,70044,0
+BS,observed,420,25200,420,420,0,0,0
+BS,clock,420,25200,420,420,0,0,0
+BS,disjoint,420,25200,25200,25200,24780,24780,0
+PC,observed,240,14400,1899,1898,0,0,0
+PC,clock,240,14400,1906,1906,7,8,0
+PC,disjoint,240,14400,14400,14400,12501,12502,0
+VR,observed,240,14400,1677,1677,0,0,0
+VR,clock,240,14400,1679,1679,2,2,0
+VR,disjoint,240,14400,14400,14400,12723,12723,0
