@@ -1,0 +1,7 @@
+phase,tag,people,annotated,empty,one,cropped,supported,all_events,eligible,partial_eligible
+copy,cb,11,220,0,0,0,39600,39600,220,0
+copy,comb,11,220,0,0,0,24200,24200,220,0
+copy,rc,11,220,0,0,0,26400,26400,220,0
+free,cb,10,465,2,0,3,8601,8615,463,3
+free,comb,11,750,4,3,10,10737,10771,742,6
+free,rc,10,469,3,2,4,6918,6929,464,2
