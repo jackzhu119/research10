@@ -1,0 +1,9 @@
+g,subset,train,test,people,n,available,fitted,moved,groups_matched
+vr,primary,PC,PC,20,1200,1200,1200,1200,1200
+vr,primary,PC,VR,20,1200,1200,1200,1200,1200
+vr,primary,VR,PC,20,1200,1200,1200,1200,1200
+vr,primary,VR,VR,20,1200,1200,1200,1200,1200
+vr,all,PC,PC,21,1260,1260,1260,1260,1260
+vr,all,PC,VR,21,1260,1260,1260,1260,1260
+vr,all,VR,PC,21,1260,1260,1260,1260,1260
+vr,all,VR,VR,21,1260,1260,1260,1260,1260

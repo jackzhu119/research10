@@ -1,0 +1,3 @@
+phase,people,sessions,clean,nan_marker,blocks,stops,unknown_markers,missing_time,clock_nonmonotone,start_mismatch,end_mismatch,start_seq_mismatch,end_seq_mismatch,samples,onsets,segments,bad_segments,longest,remainder,complete,valid_eeg,nonfinite_samples,targets,offgrid,check_mismatch,unknown_label,two,one_each,canonical,possible,family_valid,n0,n1,n3plus,terminal_groups
+PC,21,21,21,0,252,1260,0,0,0,0,0,0,0,5703552,15120,1260,0,12,0,1260,1260,0,2520,0,0,0,1260,1260,1260,1260,1260,0,0,0,1260
+VR,21,21,21,1,252,1260,0,0,0,0,0,0,0,5731706,15120,1260,0,12,0,1260,1260,1,2520,0,0,0,1260,1260,1260,1260,1260,0,0,0,1260

@@ -1,0 +1,11 @@
+g,phase,n,field,unique,repeated,maximum,pairs
+vr,PC,21,complete_labels,21,0,1,0
+vr,PC,21,complete_gaps,21,0,1,0
+vr,PC,21,post,21,0,1,0
+vr,PC,21,pre,21,0,1,0
+vr,PC,21,identity,21,0,1,0
+vr,VR,21,complete_labels,21,0,1,0
+vr,VR,21,complete_gaps,21,0,1,0
+vr,VR,21,post,21,0,1,0
+vr,VR,21,pre,21,0,1,0
+vr,VR,21,identity,21,0,1,0

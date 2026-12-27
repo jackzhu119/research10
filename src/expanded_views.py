@@ -75,6 +75,10 @@ def parse(g,A,seed):
     standard=(np.all(np.sort(clean[:,:6],axis=1)==np.arange(6),axis=1)&
                np.all(np.sort(clean[:,6:],axis=1)==np.arange(6,12),axis=1))
     ticks=t[jr]
+    if g=='vr':
+        stop=end[np.searchsorted(end,ticks[:,-1])]
+        assert np.all((stop>ticks[:,-1]) & (np.searchsorted(t,stop)==jr[:,-1]+1))
+        assert len(np.unique(stop))==len(ticks)
     rng=np.random.default_rng(seed)
     W=round(.6*FS)
     finite=np.isfinite(X).all(1)
@@ -111,6 +115,10 @@ def parse(g,A,seed):
     z=dict(ordinal=ii,block=block[ii],rep=rep[ii],pre=np.stack(pre),post=np.stack(post),
             links=np.array(links,np.float32),link_check=np.array(diagnostic),gaps=np.diff(ticks[ii])/FS,
             labels=y[ii],clean=clean[ii],canonical=standard[ii])
+    if g=='vr':
+        z.update(ticks=ticks[ii],stop=stop[ii],terminal=(stop[ii]-ticks[ii,-1])/FS)
+        # Also retain unsupported repetitions for a timing-only census.
+        meta.update(terminal_groups=len(stop))
     assert all(np.isfinite(v).all() for v in z.values())
     return z,meta
 
@@ -146,6 +154,9 @@ def generate(g,j):
         def encode(name,phase,arr,session,run):
             key='%02d-%02d-%02d'%(who,session,run)
             d,check=parse(g,arr,[444,who,session,run])
+            if g=='vr':
+                from terminal_views import vr_table
+                vr_table(arr,output.name,key,d)
             fp=hashlib.sha256(np.ascontiguousarray(arr).tobytes()).hexdigest()
             save(output/(key+'.npz'),**d)
             logs.append(dict(key=key,person=who,file=name,phase=phase,session=session,run=run,

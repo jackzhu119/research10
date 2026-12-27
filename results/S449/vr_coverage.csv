@@ -1,0 +1,5 @@
+g,phase,subset,people,total,stops,last,invalid_pairs,blocks,five,stable,perfect_code,all_eeg
+vr,PC,primary,20,1200,1200,203,0,240,240,240,240,240
+vr,VR,primary,20,1200,1200,189,0,240,240,240,240,240
+vr,PC,all,21,1260,1260,211,0,252,252,252,252,252
+vr,VR,all,21,1260,1260,197,0,252,252,252,252,252
