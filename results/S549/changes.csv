@@ -1,0 +1,17 @@
+study,contrast,metric,clusters,positive,negative,estimate,ci025,ci975
+als,joint_minus_wave,auc,8,0,8,-0.0105977083333,-0.0164026041667,-0.006599375
+als,joint_minus_wave,assignment,8,0,0,0,0,0
+geo,joint_minus_wave,auc,10,2,8,-0.00914558531746,-0.014310515873,-0.00415426587302
+geo,joint_minus_wave,assignment,10,0,0,0,0,0
+matrix,joint_minus_wave,auc,10,2,8,-0.0057849702381,-0.00873635912698,-0.00293278769841
+matrix,joint_minus_wave,assignment,10,0,0,0,0,0
+won,joint_minus_wave,auc,54,7,13,-0.00257154054642,-0.00631840839523,0.00121025261957
+won,joint_minus_wave,assignment,54,0,0,0,0,0
+won_pilot,joint_minus_wave,auc,1,0,0,0,0,0
+won_pilot,joint_minus_wave,assignment,1,0,0,0,0,0
+zheng_pruned,joint_minus_wave,auc,7,0,1,-0.000212585034014,-0.000637755102041,0
+zheng_pruned,joint_minus_wave,assignment,7,0,0,0,0,0
+zheng_pruned,pruned_context_minus_full_context,auc,7,7,0,0.489981930272,0.47337372449,0.506616709184
+zheng_pruned,pruned_context_minus_full_context,assignment,7,7,0,0.489521076288,0.458119989067,0.522299328586
+zheng_whole,joint_minus_wave,auc,7,1,1,0,-0.000637755102041,0.000637755102041
+zheng_whole,joint_minus_wave,assignment,7,0,0,0,0,0
