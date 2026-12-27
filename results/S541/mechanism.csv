@@ -1,0 +1,2 @@
+streams,targets,slots,wave,edge,static,dynamic,exchanged,actual_ties,control_ties,right_added,right_lost,list_swaps,edge_added,former_unavailable,swaps_improved,swaps_worse,draws,exchange_sd,exchange_mcse,full_enumerations,placements_each,max_error
+1176,4704,10584,2571,2799,2801,2919,2822.0625,1,1,222,102,1916,228,2101,171,77,128,0.00230645061578,0.000203863358861,28,814385,8.31557045444e-14
