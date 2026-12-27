@@ -1,0 +1,5 @@
+donor,recipient,people,matching_positions,hits,mean_shared_symbols
+QUICK,QUICK,10,50,50,5
+QUICK,THE,10,30,0,0
+THE,QUICK,10,30,0,0
+THE,THE,10,30,30,3
