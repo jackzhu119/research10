@@ -1,0 +1,4 @@
+dataset,rate,width,runs,units,samples,tsv_discrepancies,available,included,flat,expected,features,recorded_ambiguous,recorded_edges,permuted_ambiguous,permuted_edges,gaussian_ambiguous,gaussian_edges,recorded_missed,recorded_extra,permuted_missed,permuted_extra,gaussian_missed,gaussian_extra,view_digest
+nm001791,500,400,120,10,6194888,13,43200,43200,0,84600,4406400,0,84600,0,0,0,84600,0,0,84600,0,0,0,dc363b597f4f84446ce5f9355ba085bacaa9e58da2456563418c18116a19f887
+nm000262,256,205,280,19,29031680,0,556109,556109,0,1103804,53386464,0,1103804,0,0,0,1103804,0,0,1103804,0,0,0,79185373b812309d44843dadb920e5d6c8d89ec9277661211c3ea4d22abe937e
+nm000272,250,200,60,22,1107924,0,36000,36000,0,140592,3456000,0,140592,0,1,0,140592,0,0,140591,0,0,0,9dc0165fa7cd00490195a963a57bd7030912bf84d18c671b27fee98e1d8f878a

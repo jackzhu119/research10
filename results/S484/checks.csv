@@ -1,0 +1,4 @@
+dataset,files,people,flags,clock_errors,white_logit_errors,perm_vs_erp_files,worst_normalized_gradient,minimum_erp_weight
+nm001791,120,10,7200,0,0,0,5.4661101141e-07,0.370284535474
+nm000262,280,19,81958,0,0,0,7.76550665926e-08,0.561303539931
+nm000272,60,22,3600,0,0,1,1.45395373619e-07,0.40516262088

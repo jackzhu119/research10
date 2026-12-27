@@ -1,0 +1,3 @@
+channels,repeats,people,commands,left,right,pos,neg,p,estimate,ci025,ci975,holm
+all,all,10,600,ordinal,ordinal_rerouted,10,0,0.001953125,0.8,0.8,0.8,0.00390625
+all,all,10,600,joint,erp,10,0,0.001953125,0.231666666667,0.165,0.301666666667,0.00390625

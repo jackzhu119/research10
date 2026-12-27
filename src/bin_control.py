@@ -11,7 +11,7 @@ from epoch_reassembly import overlaps
 
 @lru_cache(None)
 def fixed_map(fs):
-    if fs not in (128,512):raise ValueError('unsupported sampling rate')
+    if fs not in (128,250,256,500,512):raise ValueError('unsupported sampling rate')
     x=np.rint(np.arange(-4,13)*fs/20).astype(int)
     q=x-x[0]
     rng=np.random.default_rng([480,fs])
