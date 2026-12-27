@@ -64,6 +64,27 @@ def direction(summary):
     return linalg.solve(V,m[1]-m[0],assume_a='pos')
 
 
+def retry_event_fit(data,w,objective,start):
+    """Newton equations for the same unit-ridge loss if L-BFGS line search fails."""
+    n=len(w);p=len(start)
+    b=np.asarray(start,dtype=float).copy()
+    if not np.isfinite(b).all():raise ArithmeticError('invalid initialization')
+    for _ in range(35):
+        value,g=objective(b)
+        if np.linalg.norm(g)<=1.e-7:return b
+        P=softmax((data@b).reshape(n,-1),axis=1)
+        mu=np.einsum('ij,ijd->id',P,data.reshape(n,-1,p))
+        H=(data.T@((P*w[:,None]).reshape(-1,1)*data)-mu.T@(w[:,None]*mu))+np.eye(p)
+        step=linalg.solve(H,g,assume_a='pos')
+        alpha=1.
+        tol=32.*np.finfo(float).eps*max(abs(value),1.)
+        while objective(b-alpha*step)[0]>value-.0001*alpha*(g@step)+tol:
+            alpha*=.5
+            if alpha<2.**-30:raise ArithmeticError('no Newton descent')
+        b-=alpha*step
+    raise ArithmeticError('unresolved unit-ridge conditional gradient')
+
+
 def event_fit(X,Y):
     """Conditional event loss. Two positives are two contributions per complete repetition."""
     n,k,p=X.shape
@@ -79,7 +100,13 @@ def event_fit(X,Y):
         grad=data.T@(softmax(v,axis=1)*w[:,None]).ravel()-t+b
         return val,grad
     fit=minimize(objective,np.zeros(p),jac=True,method='L-BFGS-B',options={'maxiter':500,'ftol':1.e-13,'gtol':1.e-7})
-    if not fit.success and np.linalg.norm(fit.jac)>1.e-4:raise ArithmeticError(fit.message)
+    if not fit.success and np.linalg.norm(fit.jac)>1.e-4:
+        b=retry_event_fit(data,w,objective,fit.x)
+        value,grad=objective(b)
+        print('conditional Newton retry',n,k,p,'gradient',
+              float(np.linalg.norm(fit.jac)),float(np.linalg.norm(grad)),
+              'loss delta',float(value-objective(fit.x)[0]),flush=True)
+        return b/rms
     return fit.x/rms
 
 

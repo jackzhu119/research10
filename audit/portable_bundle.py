@@ -13,7 +13,7 @@ FILES=['bci_audit.py','conditional_choices.py','sequence_audit.py','paired_choic
 TESTS=['test_bci_audit.py','test_paired_choices.py','test_conditional_choices.py']
 CHECKS={
     'Order':{376:'coverage exceptions',378:'commands paired',394:'accuracy paired',
-             446:'coverage filenames matched_auc matched_primary repeat script_integrity',
+             446:'coverage filenames matched_auc matched_primary repeat script_integrity training_lengths training_prefix format_sensitivity',
              451:'primary',454:'primary bi2014b_responses bi2015b_responses',
              460:'bi2014b_primary bi2015b_primary',461:'bi2014b_primary bi2015b_primary',
              468:'bi2015b_identity pulse_audit',473:'primary accuracy changes allocation allocation_scores'},

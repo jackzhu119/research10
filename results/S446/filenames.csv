@@ -1,0 +1,5 @@
+phase,run,people,files,distinct_matrices,intact,groups
+adaptive_online,2,24,73,73,73,1300
+adaptive_training,1,24,73,73,73,2920
+nonadaptive_online,4,24,73,73,73,1542
+nonadaptive_training,3,24,73,73,73,2922

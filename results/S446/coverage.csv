@@ -1,0 +1,5 @@
+phase,people,sessions,clean,unknown_markers,nan_marker,samples,onsets,segments,bad_segments,longest,remainder,complete,valid_eeg,nonfinite_samples,targets,offgrid,check_mismatch,unknown_label,two,one_each,canonical,possible,family_valid,n0,n1,n3plus
+adaptive_online,24,73,73,0,0,8491328,15600,876,0,84,0,1300,1300,0,2600,0,0,0,1300,1300,0,1300,0,0,0,0
+adaptive_training,24,73,73,0,0,10061280,35040,365,0,96,0,2920,2920,0,5840,0,0,0,2920,2920,0,2920,0,0,0,0
+nonadaptive_online,24,73,73,0,0,9410272,18504,878,0,96,0,1542,1542,0,3084,0,0,0,1542,1542,0,1542,0,0,0,0
+nonadaptive_training,24,73,73,0,0,10137920,35064,367,0,96,0,2922,2922,0,5844,0,0,0,2922,2922,0,2922,0,0,0,0

@@ -1,0 +1,17 @@
+sample,support,left,right,model,people,visits,pos,neg,p,estimate,ci025,ci975,holm
+no_pilot,all_visits,adaptive_training,nonadaptive_training,order,23,65,12,11,1,-0.00865036231884,-0.0256137341486,0.00774479166667,1
+no_pilot,all_visits,adaptive_training,nonadaptive_training,eeg,23,65,10,13,0.677639484406,-0.0039761257764,-0.0242804008152,0.0182134850543,1
+no_pilot,all_visits,adaptive_training,nonadaptive_training,graph,23,65,11,11,1,-0.0080818128882,-0.0269287412655,0.00782077348602,1
+no_pilot,all_visits,adaptive_training,nonadaptive_training,joint,23,65,10,13,0.677639484406,-0.000693258281573,-0.0185066074664,0.0212910843685,1
+no_pilot,all_visits,adaptive_online,nonadaptive_online,order,23,65,12,11,1,0.0113110200596,-0.0154885271065,0.0377572689769,1
+no_pilot,all_visits,adaptive_online,nonadaptive_online,eeg,23,65,11,12,1,0.0157530672315,-0.00891745310893,0.045962656666,1
+no_pilot,all_visits,adaptive_online,nonadaptive_online,graph,23,65,16,7,0.0931396484375,0.0178244679811,-0.00277017841151,0.0378479907919,1
+no_pilot,all_visits,adaptive_online,nonadaptive_online,joint,23,65,14,9,0.404872894287,0.0155740906104,-0.00618890611525,0.040913315861,1
+no_pilot,all_visits,adaptive_online,adaptive_training,order,23,65,15,8,0.210039615631,0.0171463382955,-0.00119075123879,0.036051601934,1
+no_pilot,all_visits,adaptive_online,adaptive_training,eeg,23,65,18,5,0.0106220245361,0.044351356615,0.0216369452387,0.0675543115338,0.159330368042
+no_pilot,all_visits,adaptive_online,adaptive_training,graph,23,65,16,7,0.0931396484375,0.0174773956164,-0.00215326828385,0.0368666963235,1
+no_pilot,all_visits,adaptive_online,adaptive_training,joint,23,65,20,3,0.00048828125,0.04075104765,0.019811425743,0.0623310400865,0.0078125
+no_pilot,all_visits,nonadaptive_online,nonadaptive_training,order,23,65,12,11,1,-0.00281504408293,-0.024457460608,0.0195834240442,1
+no_pilot,all_visits,nonadaptive_online,nonadaptive_training,eeg,23,65,16,7,0.0931396484375,0.024622163607,-0.0177465765345,0.0619743608572,1
+no_pilot,all_visits,nonadaptive_online,nonadaptive_training,graph,23,65,10,13,0.677639484406,-0.00842888525291,-0.0279866973391,0.00765371895146,1
+no_pilot,all_visits,nonadaptive_online,nonadaptive_training,joint,23,65,17,6,0.0346896648407,0.024483698758,-0.0139235043627,0.0603310309013,0.48565530777

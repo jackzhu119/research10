@@ -1,0 +1,5 @@
+g,phase,people,groups,roster,shiftable,graph_match,train
+bi2013,adaptive_online,23,1187,0,1187,1187,BI2012online
+bi2013,adaptive_training,23,2600,0,2600,2600,BI2012online
+bi2013,nonadaptive_online,23,1387,0,1387,1387,BI2012online
+bi2013,nonadaptive_training,23,2602,0,2602,2602,BI2012online

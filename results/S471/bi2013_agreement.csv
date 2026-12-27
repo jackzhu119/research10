@@ -1,0 +1,5 @@
+release,condition,sample,groups,difference_auc,difference_recall,difference_joint
+bi2013,adaptive_online,primary,1187,0,0,0
+bi2013,adaptive_training,primary,2600,0,0,0
+bi2013,nonadaptive_online,primary,1387,0,0,0
+bi2013,nonadaptive_training,primary,2602,0,0,0

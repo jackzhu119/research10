@@ -1,0 +1,5 @@
+g,phase,people,groups,equal_graph,expected,clock_edges,real_edges,real_false
+bi2013,adaptive_online,23,1187,1187,6654,6654,6654,0
+bi2013,adaptive_training,23,2600,2600,14723,14723,14723,0
+bi2013,nonadaptive_online,23,1387,1387,7787,7787,7787,0
+bi2013,nonadaptive_training,23,2602,2602,14798,14798,14798,0

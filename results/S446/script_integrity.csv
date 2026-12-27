@@ -1,0 +1,7 @@
+phase,files,distinct,min_groups,max_groups,unique_at_min,across_person_matches,files_with_match,across_person_prefix_matches,files_with_prefix
+adaptive_training,73,73,40,40,73,0,0,0,0
+adaptive_online,73,73,12,28,73,0,0,0,0
+nonadaptive_training,73,73,40,42,73,0,0,0,0
+nonadaptive_online,73,73,13,52,73,0,0,0,0
+training,146,146,40,42,146,0,0,0,0
+online,146,146,12,52,146,0,0,0,0

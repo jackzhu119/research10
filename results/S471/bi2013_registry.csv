@@ -1,0 +1,6 @@
+release,condition,people,groups,width,events,total_edges,consecutive,possible,connected,observed_path,path_disagreement,mae,eeg_mismatch,surrogate_mismatch,false_edges,independent_links
+bi2013,all_recorded_technical,24,8684,409,104208,51231,49006,95524,0,0,0,0,0,0,0,0
+bi2013,adaptive_online,23,1187,409,14244,6941,6654,13057,0,0,0,0,0,0,0,0
+bi2013,adaptive_training,23,2600,409,31200,15385,14723,28600,0,0,0,0,0,0,0,0
+bi2013,nonadaptive_online,23,1387,409,16644,8142,7787,15257,0,0,0,0,0,0,0,0
+bi2013,nonadaptive_training,23,2602,409,31224,15497,14798,28622,0,0,0,0,0,0,0,0
