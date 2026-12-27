@@ -1,0 +1,5 @@
+tag,people,decisions,neural_hits,baseline_top_diffs,schedule_top_diffs,max_hidden_difference
+LCD,60,1796,1209,0,0,2.28988343842e-07
+BS,14,420,309,0,0,1.99840144433e-15
+PC,20,240,108,0,0,1.29674049276e-13
+VR,20,240,138,0,0,2.6645352591e-13

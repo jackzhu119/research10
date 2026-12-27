@@ -21,7 +21,7 @@ CHECKS={
              465:'primary accuracy',466:'primary accuracy decisions',467:'stability',469:'primary accuracy',
              470:'real grouping constraints',471:'technical held verification lee sources',
              472:'primary accuracy seeds replay cyclic',474:'primary parity diagnostics',
-             475:'primary accuracy changes checks replay'}}
+             475:'primary accuracy changes checks replay held_integrity'}}
 DEST=BASE/'deliver'/'Audit.zip'
 def decisions():
     """One three-arm row per *matched* comparison. Do not pool reused recipients."""
@@ -88,6 +88,7 @@ def demo():
 
 def build(path,examples_only=False):
     z={k:(ROOT/'src'/k).read_bytes()for k in FILES}
+    z['verify.py']=(ROOT/'audit'/'check_portable.py').read_bytes()
     for k in TESTS:
         v=(ROOT/'tests'/k).read_text()
         v=v.replace("sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))\n",'')
@@ -96,7 +97,7 @@ def build(path,examples_only=False):
     z['Example.npz']=demo()
     z['Paired.npz']=npz(**example())
     z['Examples.json']=json.dumps(dict(synthetic=True,python='3.10+',packages=['numpy'],
-        input_schema='python bci_audit.py --help',commands=['python bci_audit.py Example.npz',
+        input_schema='python bci_audit.py --help',commands=['python verify.py','python bci_audit.py Example.npz',
         'python conditional_choices.py','python paired_choices.py Paired.npz','python -m unittest discover'],
         expected=dict(example_hidden=1.0,paired_difference_joint=(1.+1/900)/2),
         examples_are_research_data=False,includes_person_level_records=False),indent=2).encode()
@@ -137,6 +138,7 @@ def verify(path):
             p=subprocess.run([sys.executable,'-E','-s','-B',*args],cwd=a,env=env,capture_output=True,text=True)
             if p.returncode:raise RuntimeError(p.stderr[-1000:])
             return p
+        print(json.loads(run('verify.py').stdout))
         test=run('-m','unittest','discover')
         assert 'OK'in test.stderr
         d=json.loads(run('bci_audit.py','Example.npz').stdout)
