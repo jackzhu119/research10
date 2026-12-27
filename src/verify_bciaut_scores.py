@@ -26,9 +26,8 @@ def order_objects(z,flash):
     if s.ndim!=2 or a.ndim!=1 or len(s)!=len(a)or len(a)%400!=0:
         raise ValueError('expected 50 complete BCIAUT blocks')
     ix=a.reshape(50,-1,8)
-    if not np.array_equal(np.sort(ix,axis=2),np.broadcast_to(np.arange(8),ix.shape)):
-        raise ValueError('invalid rotation')
-    return np.take_along_axis(s.reshape(*ix.shape,-1),np.argsort(ix,axis=2)[:,:,:,None],axis=2)
+    from observed_occurrences import occurrences
+    return s[occurrences(ix).transpose(0,2,1)]
 
 
 def correct(x,t):

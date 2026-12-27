@@ -144,7 +144,21 @@ def summary():
     tab(550,'seal',rec)
     print(pd.DataFrame(results)[['part','phase','events','width_min','width_max','missing','ambiguous','lag_median']])
     assert (samples.events==samples.correct_roles).all()
-    assert (samples.runs==samples.permutations).all()
+    # S550a. An anomalous run is never silently repaired. Verify full
+    # observed counts and availability of first-rotation decisions instead.
+    from observed_occurrences import occurrences
+    qc=[]
+    for r in samples.itertuples():
+        with np.load(KEYS/name(r.person,r.visit))as key:
+            code=key[r.phase+'_flash'].reshape(r.blocks,r.K,8)
+        chosen=occurrences(code)
+        complete=(np.sort(code,axis=2)==np.arange(8)).all(2)
+        nominal=np.argsort(code,axis=2)+8*np.arange(r.blocks*r.K).reshape(r.blocks,r.K,1)
+        ok=complete.all(1)
+        np.testing.assert_array_equal(nominal[ok],chosen.transpose(0,2,1)[ok])
+        qc.append(dict(part=r.part,phase=r.phase,blocks=r.blocks,first=complete[:,0].sum(),
+              balanced=len(chosen),regular=ok.sum(),nonpermutation=(~complete).sum()))
+    tab(550,'support',pd.DataFrame(qc).groupby(['part','phase']).sum().reset_index())
     assert (samples.runs==samples.single_target).all()
     assert not samples.unequal_scalars.sum()
 

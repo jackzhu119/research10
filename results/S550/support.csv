@@ -1,0 +1,5 @@
+part,phase,blocks,first,balanced,regular,nonpermutation
+held,test,4900,4900,4900,4899,5
+held,train,1960,1960,1960,1960,0
+pilot,test,350,350,350,350,0
+pilot,train,140,140,140,140,0

@@ -18,8 +18,8 @@ def matched(flash,targets,seed):
         raise ValueError('50 complete blocks with eight choices required')
     k=ids.size//400
     order=ids.reshape(50,k,8)
-    if k<2 or not np.all(np.sort(order,axis=-1)==np.arange(8)):
-        raise ValueError('one of each item per repetition')
+    from observed_occurrences import occurrences
+    if k<2:raise ValueError('at least two repetitions required')
     pairs=[]
     for goal in range(8):
         blocks=np.flatnonzero(obj==goal)
@@ -28,8 +28,7 @@ def matched(flash,targets,seed):
     arms=np.array(pairs)
     flip=rng.integers(2,size=len(arms)).astype(bool)
     arms[flip]=arms[flip,::-1]
-    slots=np.arange(ids.size).reshape(order.shape)
-    byid=np.take_along_axis(slots,order.argsort(2),axis=2).transpose(0,2,1)
+    byid=occurrences(order)
     selected=rng.integers(k,size=(50,8))
     held=np.arange(k)==selected[:,:,None]
     test=byid[held].reshape(50,8)[arms]

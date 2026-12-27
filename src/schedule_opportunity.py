@@ -43,7 +43,7 @@ def randomized(ix,g,rng,count):
     d,m,k=ix.shape
     target=np.zeros(d,dtype=int)
     a=np.arange(ix.size).reshape(k,d*m)
-    assert np.all(ix//(m*d)==np.arange(k))
+    # S550a creates new balanced draws even for a non-permutation source run.
     out=np.zeros((count,2,3))
     for j in range(count):
         cyc=np.take_along_axis(a,rng.random(a.shape).argsort(axis=1),axis=1).T.reshape(d,m,k)
@@ -101,7 +101,8 @@ def run(n):
         obs=a[r['object']]
         assert abs(obs[0]-r['forecast'])<1.e-12
         d=m[r['rep']] if n==555 else m.mean(0)
-        original.append({**r,'cells':len(a),'alternative_min':a[:,0].min(),'alternative_max':a[:,0].max()})
+        pos=layout[code][0]
+        original.append({**r,'regular':int(np.all(pos//(pos.shape[0]*pos.shape[1])==np.arange(pos.shape[2]))),'cells':len(a),'alternative_min':a[:,0].min(),'alternative_max':a[:,0].max()})
         for tag,values in [('actual',obs),('all_choices',a.mean(0)),('random_per_rotation',d[0]),
                              ('unrestricted_shuffle',d[1])]:
             rows.append(dict(**r,design=tag,rate=values[0],contact_pos=values[1],contact_neg=values[2],
@@ -119,7 +120,7 @@ def run(n):
         def script(x):
             return tuple(zip(x.layout,x.object))
         scripts=[script(g)for _,g in d.groupby('file')]
-        entries.append(dict(study=task,files=len(scripts),scripts=len(set(scripts)),blocks=len(d),distinct_layouts=len(q),
+        entries.append(dict(study=task,files=len(scripts),scripts=len(set(scripts)),blocks=len(d),distinct_layouts=len(q),irregular=len(d)-d.regular.sum(),
            observed_assignments=len(d.drop_duplicates(['layout','object'])),assignments=q.answers.sum(),random_draws=q.randomized.sum(),
            min_uniform=q.uniform.min(),max_uniform=q.uniform.max(),chance=q.chance.mean(),
            better_than_chance=(q.uniform>q.chance).sum(),alternative_min=q.minimum.min(),alternative_max=q.maximum.max()))
