@@ -1,0 +1,2 @@
+people,channels,events,time_matches,role_matches,signal_values,exact_after_float32,within_rounding,max_error_uv,mean_error_uv,native_rate
+1,32,600,600,600,5336640,5167270,5336640,1.22070312614e-05,3.94053087809e-07,512
