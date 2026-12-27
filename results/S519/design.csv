@@ -1,0 +1,4 @@
+source,schedules,target_rows,columns,min_unique_sets,min_occurrence,max_occurrence,guaranteed,tight,min_count,max_count,slot_balanced,min_position,max_position,max_error
+new_programs,1024,51200,14336,48,25,25,1024,1024,1,2,1024,3,4,2.22044604925e-16
+original_sets_and_order,72,3600,1008,50,15,36,72,0,1,3,0,0,13,2.22044604925e-16
+original_sets_new_order,72,3600,1008,50,15,36,72,0,1,3,72,3,4,2.22044604925e-16
