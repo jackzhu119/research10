@@ -1,0 +1,3 @@
+task,source,training_people,records,blocks,post_shrinkage,pre_shrinkage,prediction_digest
+CORE,PURSUE,264,40,200,0.00011375602395,6.03329985946e-05,8b2f69fc1d5e202cc3da4b9d1294f43bdde7d29f6a81bf5e10af7d038ffb7fdd
+PURSUE,CORE,40,286,1405,0.000918626228952,0.00047554831847,547fcf29382e5091677763453a8041a8ec82b2cb6637e110ab5c8aa78fb81b61
