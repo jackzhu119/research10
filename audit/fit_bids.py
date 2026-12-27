@@ -33,7 +33,7 @@ def get():
             out.append(a)
             if len(out)%100==0:print(len(out),flush=True)
     for r in out:
-        assert checked(SOURCE/r['file'],r)==r['sha256']
+        assert checked(SOURCE/ID/r['file'],r)==r['sha256']
     ledger=SOURCE/'manifest.ndjson'
     ledger.write_text('\n'.join(json.dumps(v,sort_keys=True)for v in out)+'\n')
     records=[]

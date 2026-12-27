@@ -1,0 +1,8 @@
+phase,mode,n,inquiries,positive,empty,supported_windows
+cal,matrix,14,3296,3005,291,46144
+cal,matrix,28,253,253,0,7084
+cal,rsvp,14,923,851,72,12922
+copy,matrix,3,1,0,1,1
+copy,matrix,14,5777,3864,1913,80878
+copy,matrix,28,675,675,0,18900
+copy,rsvp,14,1548,1081,467,21672
