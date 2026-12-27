@@ -1,0 +1,5 @@
+mode,fit,models,people,recordings,min_train,max_train,min_channels,max_channels,oas_error
+matrix,past,35,5,238,770,12474,4,4,4.56280846439e-13
+matrix,same,35,5,238,770,3234,7,19,5.12576092682e-13
+rsvp,past,11,4,45,770,4382,4,4,9.9725783187e-14
+rsvp,same,11,4,45,700,1372,7,19,4.92680549136e-13

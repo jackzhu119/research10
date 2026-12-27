@@ -1,0 +1,3 @@
+scope,mode,people,observations,contrast,estimate,ci025,ci975,pos,neg,p,holm
+copy,both,5,5620,history_vs_half,0.0912959342984,0.0561777865407,0.12587963607,5,0,0.0625,0.125
+copy,both,5,5620,add_same,0.00897394846988,0.00555797690287,0.0124020279037,5,0,0.0625,0.125

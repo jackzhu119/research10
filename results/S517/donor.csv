@@ -1,0 +1,3 @@
+mode,models,min_people,max_people,min_informative,max_informative,min_odds,max_odds
+matrix,5,4,4,2508,2862,2.7080145001,3.97132182761
+rsvp,4,3,3,443,803,1.92516747284,2.42392074526

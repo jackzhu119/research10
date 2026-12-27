@@ -1,0 +1,5 @@
+phase,mode,files,eligible,total,complete,target
+cal,matrix,70,70,53228,53228,3258
+cal,rsvp,18,18,12922,12922,851
+copy,matrix,238,238,99781,99779,4539
+copy,rsvp,45,44,21672,21672,1081
