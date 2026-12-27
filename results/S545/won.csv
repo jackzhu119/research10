@@ -1,0 +1,7 @@
+part,mode,trials,hits,perfect,rate,auc
+held,independent,2160,144,0,0.0666666666667,0.5
+held,recorded,2160,2160,2160,1,1
+held,shared,2160,2160,2160,1,1
+pilot,independent,40,2.66666666667,0,0.0666666666667,0.5
+pilot,recorded,40,40,40,1,1
+pilot,shared,40,40,40,1,1
