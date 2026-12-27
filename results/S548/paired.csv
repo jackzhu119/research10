@@ -1,0 +1,2 @@
+contrast,dyads,gain,minimum,maximum,estimate,ci025,ci975
+pruned_minus_full_same_balanced_choices,7,7,0.454613095238,0.523251488095,0.489981930272,0.473533163265,0.507546768707
