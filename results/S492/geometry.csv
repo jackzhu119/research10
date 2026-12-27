@@ -1,0 +1,4 @@
+method,nominal_next,nominal_second,comparisons,prefer_second,prefer_first,gaussian_actual_next,gaussian_actual_second,gaussian_agree_second,release_actual_next,release_actual_second,release_agree_second,max_conservation_error
+integral,1,-0.2,35880,0,35880,35940,0,0,35940,0,0,6.83112500082e-16
+previous,0.955897435897,1,35880,33906,1974,81,35799,33843,1829,34005,32216,6.83112500082e-16
+single,0.955897435897,-0.0888888888889,35880,0,35880,35940,0,0,35929,0,0,6.83112500082e-16
