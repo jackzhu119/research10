@@ -18,10 +18,50 @@ CHECKS={
              460:'bi2014b_primary bi2015b_primary',461:'bi2014b_primary bi2015b_primary',
              468:'bi2015b_identity pulse_audit',473:'primary accuracy changes allocation allocation_scores'},
     'Overlap':{462:'primary accuracy checks',463:'accuracy primary',464:'engineered ordinary',
-             465:'primary',466:'primary accuracy decisions',467:'stability',469:'primary accuracy',
+             465:'primary accuracy',466:'primary accuracy decisions',467:'stability',469:'primary accuracy',
              470:'real grouping constraints',471:'technical held verification lee sources',
              472:'primary accuracy seeds replay cyclic',474:'primary parity diagnostics'}}
 DEST=BASE/'deliver'/'Audit.zip'
+def decisions():
+    """One three-arm row per *matched* comparison. Do not pool reused recipients."""
+    out=[]
+    def row(stage,table,**where):
+        with (ROOT/'results'/('S%d'%stage)/(table+'.csv')).open()as f:
+            r,=[a for a in csv.DictReader(f)if all(a[k]==str(v)for k,v in where.items())]
+        return r
+    def append(stage,task,unit,n,groups,k,base,scope,mech,arm,delta):
+        e,c,j=(float(v['estimate'])for v in arm)
+        assert abs(j-e-float(delta['estimate']))<1e-9
+        out.append(dict(stage=stage,task=task,unit=unit,units=n,decisions=groups,
+             endpoint='within_12_AUC'if not k else ('stored_pair_accuracy'if k==36 else 'command_accuracy'),
+             candidates=k or '',base_model=base,evaluation=scope,auxiliary=mech,
+             auxiliary_only=c,eeg_only=e,combined=j,combined_minus_eeg=delta['estimate'],
+             conditional_ci025=delta['ci025'],conditional_ci975=delta['ci975']))
+    L=dict(g='LCD',passes=10)
+    append(378,'Lee_LCD','participant',60,1796,4,'OAS','58_personal_2_other_calibrations','order',
+           [row(378,'commands',**L,model=v)for v in ['eeg','order','joint']],
+           row(378,'paired',**L,contrast='joint_minus_eeg'))
+    for dev in ['LCD','BS','PC','VR']:
+        a=[row(462,'accuracy',tag=dev,model=v)for v in ['eeg','schedule_real','joint_real']]
+        append(462,'Lee_'+dev if dev in ['LCD','BS']else 'Cattan_'+dev,'participant',
+               a[0]['people'],a[0]['n'],int(a[0]['k']),'OAS','person_held','overlap',a,
+               row(462,'primary',tag=dev,contrast='gain'))
+    for dev in ['PC','VR']:
+        for name,only,combined in [('intervals_with_stop','clock12','joint12'),('overlap','hidden','joint_hidden')]:
+            a=[row(466,'accuracy',device=dev,model=v)for v in ['svm',only,combined]]
+            append(466,'Cattan_'+dev,'participant',20,240,36,'xDAWN_SVM','person_held',name,a,
+                   row(466,'primary',device=dev,left=combined,right='svm'))
+    for name in ['explicit','hidden']:
+        a=[row(469,'accuracy',observer='partner',metric='auc',method=v)
+           for v in ['erp',name+'_only',name+'_joint']]
+        append(469,'BI2014b_partner','pair',18,724,0,'BI2015a_OAS','pair_held',name,a,
+            row(469,'primary',observer='partner',metric='auc',contrast=name))
+    f=io.StringIO()
+    w=csv.DictWriter(f,fieldnames=list(out[0]),lineterminator='\n')
+    w.writeheader()
+    w.writerows(out)
+    return f.getvalue().encode()
+
 def npz(**kw):
     b=io.BytesIO()
     np.savez_compressed(b,**kw)
@@ -52,6 +92,7 @@ def build(path,examples_only=False):
         expected=dict(example_hidden=1.0,paired_difference_joint=(1.+1/900)/2),
         examples_are_research_data=False,includes_person_level_records=False),indent=2).encode()
     if not examples_only:
+        z['Decisions.csv']=decisions()
         for section,stages in CHECKS.items():
             for stage,tables in stages.items():
                 for key in tables.split():

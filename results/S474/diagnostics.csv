@@ -1,0 +1,5 @@
+device,head,aligned_bits,rotated_bits,draws,outer_fits,all_outputs_finite
+PC,joint12,1.36677569955,3.20746859535,9999,50000,True
+PC,joint_hidden,1.88397175792,3.20366492767,9999,50000,True
+VR,joint12,0.277203200755,2.24348916462,9999,50000,True
+VR,joint_hidden,0.874461431765,2.24740732128,9999,50000,True

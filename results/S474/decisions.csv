@@ -1,0 +1,12 @@
+stage,task,unit,units,decisions,endpoint,candidates,base_model,evaluation,auxiliary,auxiliary_only,eeg_only,combined,combined_minus_eeg,conditional_ci025,conditional_ci975
+378,Lee_LCD,participant,60,1796,command_accuracy,4,OAS,58_personal_2_other_calibrations,order,1.0,0.896666666667,0.988888888889,0.0922222222222,0.0666666666667,0.122222222222
+462,Lee_LCD,participant,60,1796,command_accuracy,4,OAS,person_held,overlap,1.0,0.590013683634,0.997777777778,0.407764094143,0.359009168035,0.4579371237
+462,Lee_BS,participant,14,420,command_accuracy,6,OAS,person_held,overlap,0.164166666667,0.754761904762,0.754761904762,0,-0.00714285714286,0.00714285714286
+462,Cattan_PC,participant,20,240,stored_pair_accuracy,36,OAS,person_held,overlap,0.308333333333,0.4375,0.591666666667,0.154166666667,0.0875,0.225
+462,Cattan_VR,participant,20,240,stored_pair_accuracy,36,OAS,person_held,overlap,0.408333333333,0.658333333333,0.8375,0.179166666667,0.1125,0.254166666667
+466,Cattan_PC,participant,20,240,stored_pair_accuracy,36,xDAWN_SVM,person_held,intervals_with_stop,0.625,0.425,0.758333333333,0.333333333333,0.208333333333,0.458333333333
+466,Cattan_PC,participant,20,240,stored_pair_accuracy,36,xDAWN_SVM,person_held,overlap,0.308333333333,0.425,0.616666666667,0.191666666667,0.1,0.2875
+466,Cattan_VR,participant,20,240,stored_pair_accuracy,36,xDAWN_SVM,person_held,intervals_with_stop,0.85,0.575,0.941666666667,0.366666666667,0.266666666667,0.466666666667
+466,Cattan_VR,participant,20,240,stored_pair_accuracy,36,xDAWN_SVM,person_held,overlap,0.408333333333,0.575,0.8,0.225,0.158333333333,0.291666666667
+469,BI2014b_partner,pair,18,724,within_12_AUC,,BI2015a_OAS,pair_held,explicit,0.765990650091,0.511456932705,0.752165643235,0.240708710531,0.216907709735,0.258824620132
+469,BI2014b_partner,pair,18,724,within_12_AUC,,BI2015a_OAS,pair_held,hidden,0.653251347476,0.511456932705,0.639594268493,0.128137335788,0.113231900739,0.140488363541

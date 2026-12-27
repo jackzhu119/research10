@@ -206,7 +206,7 @@ def report():
             out.append(row)
             extra.append(dict(device=key,head=name,aligned_bits=losses[0,i,j],
                    rotated_bits=losses[1:,i,j].mean(),draws=COUNT,outer_fits=(COUNT+1)*5,
-                   converged_finite=True))
+                   all_outputs_finite=True))
     for r,p in zip(out,adjust([x['p']for x in out])):r['holm']=p
     tab(474,'primary',out);tab(474,'diagnostics',extra)
     print(pd.DataFrame(out).round(6).to_string(index=False))
