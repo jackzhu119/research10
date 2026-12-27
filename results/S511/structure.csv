@@ -1,0 +1,13 @@
+phase,method,status,p,q,choices,bags,correct,min_n,max_n,mean_edges
+copy,mix,no_edges,0,0,0,660,0,110,180,0
+copy,real,ok,5,2,2,660,660,110,180,134.666666667
+copy,separate,no_edges,0,0,0,660,0,110,180,0
+copy,white,ok,5,2,2,660,660,110,180,134.666666667
+free,mix,no_edges,0,0,0,1669,0,2,53,0
+free,real,no_edges,0,0,0,1,0,2,2,0
+free,real,ok,5,2,1,804,804,3,53,13.4825870647
+free,real,ok,5,2,2,864,864,4,50,13.9791666667
+free,separate,no_edges,0,0,0,1669,0,2,53,0
+free,white,no_edges,0,0,0,1,0,2,2,0
+free,white,ok,5,2,1,804,804,3,53,13.4825870647
+free,white,ok,5,2,2,864,864,4,50,13.9791666667
