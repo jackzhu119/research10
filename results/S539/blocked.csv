@@ -1,0 +1,5 @@
+mode,contrast,positive,negative,estimate,ci025,ci975
+component,direct,0,0,0,0,0
+component,joint_gain,0,0,0,0,0
+purged,direct,0,0,0,0,0
+purged,joint_gain,0,0,0,0,0

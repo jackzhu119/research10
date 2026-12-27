@@ -1,0 +1,4 @@
+mode,events,physical,matched,true,extra,missing,across,groups,nontrivial,exact,exact_multi,ordered,timed,whole_partition,whole_time
+independent,117600,0,0,0,0,0,0,1176,1176,0,0,0,0,0,0
+recorded,117600,792131,792131,792131,0,0,0,1176,1176,1176,1176,1176,1176,84,84
+shared,117600,792131,792131,792131,0,0,0,1176,1176,1176,1176,1176,1176,84,84

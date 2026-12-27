@@ -1,0 +1,4 @@
+mode,feature,people,dyads,pairs,expected,observed
+component,baseline,14,7,451584,0.5,0.600444214144
+event,baseline,14,7,90305,0.502380670524,0.602442956237
+purged,baseline,14,7,90305,0.5,0.555463567238
