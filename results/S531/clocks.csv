@@ -1,0 +1,11 @@
+part,arm,windows,expected,edges,verified,spurious,absent,cross,cross_half,unresolved,groups,nontrivial,exact,exact_multi,ordered,timed,whole_partition,whole_time
+held,completed,45348,356215,356215,356215,0,0,0,0,0,2160,2160,2160,2160,2160,2160,54,54
+held,independent,32400,0,0,0,0,0,0,0,0,2160,2160,0,0,0,0,0,0
+held,recorded,32400,149343,149343,149343,0,0,0,0,0,2160,2160,2160,2160,2160,2160,54,54
+held,scramble,32400,0,0,0,0,0,0,0,0,2160,2160,0,0,0,0,0,0
+held,shared,32400,149343,149343,149343,0,0,0,0,0,2160,2160,2160,2160,2160,2160,54,54
+pilot,completed,840,6600,6600,6600,0,0,0,0,0,40,40,40,40,40,40,1,1
+pilot,independent,600,0,0,0,0,0,0,0,0,40,40,0,0,0,0,0,0
+pilot,recorded,600,2775,2775,2775,0,0,0,0,0,40,40,40,40,40,40,1,1
+pilot,scramble,600,0,0,0,0,0,0,0,0,40,40,0,0,0,0,0,0
+pilot,shared,600,2775,2775,2775,0,0,0,0,0,40,40,40,40,40,40,1,1
