@@ -1,0 +1,4 @@
+tag,signal,method,people,bags,previous_full,current_full,previous_first,current_first
+EP,recorded,previous,8,192,0,0,1,1
+SP_FF,recorded,previous,10,301,210,210,255,255
+SP_Inv,recorded,previous,10,301,206,206,253,253
