@@ -1,0 +1,5 @@
+study,part,held,people,files,blocks,options,min_reps,max_reps,forecast
+bciaut,held,1,14,98,4900,8,3,10,0.365212420328
+bciaut,held,2,14,98,4900,8,3,10,0.447404942519
+bciaut,pilot,1,1,7,350,8,5,9,0.372167606787
+bciaut,pilot,2,1,7,350,8,5,9,0.454432748853
