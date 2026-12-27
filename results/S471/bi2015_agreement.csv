@@ -1,0 +1,4 @@
+release,condition,sample,groups,difference_auc,difference_recall,difference_joint
+bi2015,session1,primary,1785,0,0,0
+bi2015,session2,primary,1875,0,0,0
+bi2015,session3,primary,1884,0,0,0

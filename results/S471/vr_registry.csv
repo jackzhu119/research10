@@ -1,0 +1,4 @@
+release,condition,people,groups,width,events,total_edges,consecutive,possible,connected,observed_path,path_disagreement,mae,eeg_mismatch,surrogate_mismatch,false_edges,independent_links
+vr,all_recorded_technical,21,2520,409,30240,16949,16949,27720,0,0,0,0,0,0,0,0
+vr,PC,20,1200,409,14400,7937,7937,13200,0,0,0,0,0,0,0,0
+vr,VR,20,1200,409,14400,8189,8189,13200,0,0,0,0,0,0,0,0

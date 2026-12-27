@@ -1,0 +1,5 @@
+release,condition,people,groups,width,events,total_edges,consecutive,possible,connected,observed_path,path_disagreement,mae,eeg_mismatch,surrogate_mismatch,false_edges,independent_links
+bi2015,all_recorded_technical,43,5956,409,71472,120537,59554,65516,0,0,0,0,0,0,0,0
+bi2015,session1,42,1785,409,21420,30245,17848,19635,0,0,0,0,0,0,0,0
+bi2015,session2,42,1875,409,22500,37136,18748,20625,0,0,0,0,0,0,0,0
+bi2015,session3,42,1884,409,22608,44464,18838,20724,0,0,0,0,0,0,0,0

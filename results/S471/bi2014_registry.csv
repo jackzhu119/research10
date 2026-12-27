@@ -1,0 +1,3 @@
+release,condition,people,groups,width,events,total_edges,consecutive,possible,connected,observed_path,path_disagreement,mae,eeg_mismatch,surrogate_mismatch,false_edges,independent_links
+bi2014,all_recorded_technical,64,5082,409,60984,35085,33981,55902,0,0,0,0,0,0,0,0
+bi2014,recorded,63,4983,409,59796,34425,33340,54813,0,0,0,0,0,0,0,0

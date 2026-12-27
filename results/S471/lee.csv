@@ -1,0 +1,5 @@
+device,commands,flashes,people,width,all_edges,successive,complete,unique_root,matched_cue,eeg_node_disagreements,surrogate_disagreements
+DL,449,17960,15,400,46855,17511,449,449,449,0,0
+EL,447,17880,15,400,45535,17433,447,447,447,0,0
+TV,900,36000,30,400,69303,35100,900,900,900,0,0
+BS,420,25200,14,400,49197,24780,420,420,65,0,0

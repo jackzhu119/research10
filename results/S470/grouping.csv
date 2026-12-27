@@ -1,0 +1,11 @@
+device,mode,n,incoming_diffs,outgoing_diffs,incoming_errors,outgoing_errors,changed_top,hits,difference_from_grouped
+PC,native,240,0,0,7,8,0,74,0
+PC,same_groups_reverse,240,0,0,7,8,0,74,0
+PC,same_groups_direct,240,0,0,7,8,0,74,0
+PC,whole,240,14,11,21,18,2,76,25
+PC,expected_clock,240,7,8,0,0,2,72,15
+VR,native,240,0,0,2,2,0,98,0
+VR,same_groups_reverse,240,0,0,2,2,0,98,0
+VR,same_groups_direct,240,0,0,2,2,0,98,0
+VR,whole,240,5,2,7,4,0,98,7
+VR,expected_clock,240,2,2,0,0,1,98,4
