@@ -1,0 +1,2 @@
+people,visits,linear,neural,max_linear,max_neural,network_logits,per_arm,extra,paired,queries,shared,other,exposed,visible,raw_positive,visible_positive,order_checks,verified_test_rows
+14,98,196,588,1.42392764246e-11,0,215808,533408,219808,4496,35968,346195,0,35968,35968,31175,31175,533408,71936
