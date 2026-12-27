@@ -1,0 +1,6 @@
+{
+ "experiment_id": "R10-S490 alignment clarification",
+ "date_utc": "2026-12-27",
+ "observation": "All 60 NEMAR starts and subsequent 599 ticks uniquely match the corresponding released Zenodo BIDS events in absolute samples. Three inspected native manufacturer CSVs have an absolute origin 1245 samples earlier than their BIDS crops (t_raw=t_BIDS+1245), complete agreement of all relative sample differences, and near-unit Pz correlations. A strict absolute-only native crosswalk would misclassify source sessions as held-out.",
+ "action": "Use a bijective join on the vector of all 599 integer differences and report each constant start offset. Keep the absolute-sample criterion between the two BIDS sources. Cross-check by all available multichannel voltage traces after applying only that offset. Do not choose the best received label or fit time warping. This is declared before computing the earlier-attempt or pilot outcomes. Entire raw files whose first 600 sample differences recur in the registered sample are excluded from the held panel."
+}
