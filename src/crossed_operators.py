@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from operator_orbit import HOME,OUT,MODES
 from held_appliance import pool
-from first_order import LCD,tab
+from first_order import LCD,tab,BASE
 from noise_pretraining import newton
 from appliance_eeg import hit,bits,idx,interval
 from rotation_decomposition import save

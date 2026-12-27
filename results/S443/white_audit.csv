@@ -1,0 +1,5 @@
+carrier,people,groups,grid,arms,factual_parity,min_shift,max_shift,terminal_shift
+white,24,1076,sample,36,0,-6,6,0
+white,24,1076,frame,36,0,-6,6,0
+white,24,1076,frame_early,36,0,-8,6,0
+white,24,1076,frame_late,36,0,-6,8,0

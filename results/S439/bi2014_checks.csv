@@ -1,0 +1,6 @@
+g,phase,n,field,unique,repeated,maximum,pairs
+bi2014,recorded,64,complete_labels,64,0,1,0
+bi2014,recorded,64,complete_gaps,64,0,1,0
+bi2014,recorded,64,post,64,0,1,0
+bi2014,recorded,64,pre,64,0,1,0
+bi2014,recorded,64,identity,64,0,1,0

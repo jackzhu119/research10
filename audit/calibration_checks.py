@@ -38,6 +38,11 @@ def fit_events(D,Y):
             ls=B.copy()
             cond=s[0]/s[-1]
             value=val
+            # An exactly representable dictionary already minimizes both
+            # objectives. Reweighting roundoff is not a descent problem.
+            if np.max(error)<=128*np.finfo(float).eps*max(1,norms.max())*cond:
+                return ls,ls.copy(),dict(ls_condition=cond,iterations=0,relative_l21=1.,
+                        fit=1-val/max(norms.sum(),tiny))
         else:
             assert val<=last*(1+1e-12)
             if np.linalg.norm(B-prev)<1e-10*max(np.linalg.norm(B),tiny):break

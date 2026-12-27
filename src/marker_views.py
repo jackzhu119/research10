@@ -17,7 +17,7 @@ from rotation_decomposition import save
 SOURCE=BASE/'s423source'
 HOME=BASE/'s423views'
 OUT=BASE/'s423out'
-CFG={'bi2012':(128,17,8),'bi2014':(512,16,7),'bi2015':(512,32,14)}
+CFG={'bi2012':(128,17,8),'bi2014':(512,16,7),'bi2015':(512,32,14),'vr':(512,16,7),'bi2013':(512,16,7)}
 LINK_NAMES=['path','rows','adjacent','physical','false_edge','reverse_path','reverse_links',
             'reverse_wrong_direction','independent_path','independent_links','first_identified',
             'last_identified','first_solo','last_solo','consistent']

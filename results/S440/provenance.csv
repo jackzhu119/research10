@@ -1,0 +1,4 @@
+source,blob_sha,commit_utc,role
+https://github.com/Daeda88/BrainInvaders/blob/fd321eec5c7a122d3cdf71fd73e7b6276842220b/space-invader/Resources/Config/config_P300FlashSequence.txt,eb92b7d63d52ffae325af7c2b16ea597e642fff6,2015-05-25,Flash
+https://github.com/Daeda88/BrainInvaders/blob/fd321eec5c7a122d3cdf71fd73e7b6276842220b/space-invader/Resources/Config/config_P300TargetSequence.txt,6c28b7b3c50cab75292d3db02cfd2f2c1b378d9c,2015-05-25,Target
+https://github.com/Daeda88/BrainInvaders/blob/fd321eec5c7a122d3cdf71fd73e7b6276842220b/Brain%20Invaders/Brain%20Invaders/SpaceInvadersBCI/GameScreen.cpp,79d8b4047249aba4e7f4ec90feb7ebfca3036b1b,2015-05-25,lines 45 92-183 267 457-467 554-589 638-689 917-935

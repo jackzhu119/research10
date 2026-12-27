@@ -11,8 +11,8 @@ from appliance_eeg import regularized_direction,idx,interval
 from composition_scores import sign_test
 from script_transfer import adjust
 
-PUBLIC={'bi2012':423,'bi2014':425,'bi2015':426}
-EXPECTED={'bi2012':25,'bi2014':64,'bi2015':43}
+PUBLIC={'bi2012':423,'bi2014':425,'bi2015':426,'bi2013':446,'vr':445}
+EXPECTED={'bi2012':25,'bi2014':64,'bi2015':43,'bi2013':24,'vr':21}
 
 
 def read(g):
@@ -35,7 +35,7 @@ def read(g):
     m=pd.concat(streams,ignore_index=True)
     z={key:np.concatenate([u[key]for u in signals])for key in signals[0]}
     assert z['labels'].sum()==r.targets.sum() or r.remainder.sum()+r.complete.sum()-r.valid_eeg.sum()>0
-    if g=='bi2014':
+    if g in ('vr','bi2014'):
         assert r.check_mismatch.sum()==0
         assert (z['clean']>=0).all()and (z['clean']<=11).all()
     return r,m,z
@@ -116,7 +116,7 @@ def features(g,z,ix):
     gaps=np.stack([np.pad(a,((0,0),(1,0))),np.pad(a,((0,0),(0,1)))],2)
     G=np.concatenate([gaps,gaps*gaps],2)
     d=dict(position=P,interval=G,graph=z['links'][ix].astype(float))
-    if g=='bi2014':
+    if g in ('vr','bi2014'):
         I=np.eye(12)[z['clean'][ix]]
         before=I.cumsum(1)-I
         prev=np.pad(I[:,:-1],((0,0),(1,0),(0,0)))
@@ -178,7 +178,7 @@ def infer(g,tag,m,z,ids,external=None):
         Y=labels[te]
         for name,s in scores.items():
             result=metrics(s,Y)
-            if g=='bi2014':result.update(physical_scores(s,Y))
+            if g in ('vr','bi2014'):result.update(physical_scores(s,Y))
             rows.append(pd.DataFrame(dict(tag=tag,phase=m.phase.to_numpy()[ids[te]],person=who[te],
                     ix=ids[te],fold=fold,model=name,targets=Y.sum(1),**result)))
     return pd.concat(rows,ignore_index=True)
@@ -191,13 +191,13 @@ def assess(g):
     r.to_csv(out/'receipts.csv',index=False)
     sizes=[]
     for name,d in r.groupby('phase'):
-        a=d.drop(columns=['phase','file','key','fs','person']).sum().to_dict()
+        a=d.drop(columns=['phase','file','key','fs','person','session','run','matrix'],errors='ignore').sum().to_dict()
         a['longest']=int(d.longest.max())
         sizes.append(dict(phase=name,people=d.person.nunique(),sessions=len(d),clean=int((d.bad_segments==0).sum()),**a))
     tab(public,'coverage',sizes)
     y=z['labels']
     valid=y.sum(1)==2
-    if g=='bi2014':valid&=m.canonical.to_numpy()
+    if g in ('vr','bi2014'):valid&=m.canonical.to_numpy()
     results=[]
     for subset,include in [('all',np.ones(len(m),bool)),('no_pilot',m.person.to_numpy()!=1)]:
         if g=='bi2012':
@@ -229,7 +229,7 @@ def assess(g):
     perf=[];eff=[];slots=[];links=[]
     for subset,tag,phase,h in groups:
         meta=dict(subset=subset,comparison=tag,phase=phase)
-        for field in ['auc','recall']+(['first_family','second_family','pair']if g=='bi2014' else []):
+        for field in ['auc','recall']+(['first_family','second_family','pair']if g in ('vr','bi2014') else []):
             p=h.pivot(index=['person','ix'],columns='model',values=field).dropna()
             if p.empty:continue
             a=p.groupby(level='person').mean()
@@ -239,7 +239,7 @@ def assess(g):
                 perf.append(dict(**info,model=name,**interval(a[name].to_numpy(),ii)))
             for i,j in [('order','uniform'),('position','uniform'),('interval','uniform'),('graph','uniform'),
                        ('pre','uniform'),('eeg','uniform'),('joint','eeg')]+(
-                       [('physical','identity'),('identity','uniform')]if g=='bi2014'else []):
+                       [('physical','identity'),('identity','uniform')]if g in ('vr','bi2014')else []):
                 b=(a[i]-a[j]).to_numpy();pos,neg,v=sign_test(b)
                 eff.append(dict(**info,model=i,ref=j,**interval(b,ii),pos=pos,neg=neg,p=v))
         index=h.ix.unique()

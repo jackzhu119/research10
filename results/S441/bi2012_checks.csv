@@ -1,0 +1,17 @@
+g,phase,condition,eligible,total,subjects,donors,mode,permutation_error,erp_changes,all_edges_exact,recovered,feasible,extra,lost,finite
+bi2012,online,fixing_before,1076,1076,24,24,clock,3.33066907388e-16,0,1076,9073,9073,0,0,1076
+bi2012,online,fixing_before,1076,1076,24,24,independent,3.33066907388e-16,0,,,,,,
+bi2012,online,fixing_before,1076,1076,24,24,disjoint,5.55111512313e-16,0,1076,0,0,0,0,1076
+bi2012,online,fixing_before,1076,1076,24,24,reverse,3.33066907388e-16,0,1076,9073,9073,0,0,1076
+bi2012,online,eyesclosed_before,1076,1076,24,24,clock,3.33066907388e-16,0,1076,9073,9073,0,0,1076
+bi2012,online,eyesclosed_before,1076,1076,24,24,independent,3.33066907388e-16,0,,,,,,
+bi2012,online,eyesclosed_before,1076,1076,24,24,disjoint,3.33066907388e-16,0,1076,0,0,0,0,1076
+bi2012,online,eyesclosed_before,1076,1076,24,24,reverse,3.33066907388e-16,0,1076,9073,9073,0,0,1076
+bi2012,online,fixing_after,1076,1076,24,24,clock,3.33066907388e-16,0,1076,9073,9073,0,0,1076
+bi2012,online,fixing_after,1076,1076,24,24,independent,3.33066907388e-16,0,,,,,,
+bi2012,online,fixing_after,1076,1076,24,24,disjoint,3.33066907388e-16,0,1076,0,0,0,0,1076
+bi2012,online,fixing_after,1076,1076,24,24,reverse,5.55111512313e-16,0,1076,9073,9073,0,0,1076
+bi2012,online,eyesclosed_after,1076,1076,24,24,clock,3.33066907388e-16,0,1076,9073,9073,0,0,1076
+bi2012,online,eyesclosed_after,1076,1076,24,24,independent,3.33066907388e-16,0,,,,,,
+bi2012,online,eyesclosed_after,1076,1076,24,24,disjoint,5.55111512313e-16,0,1076,0,0,0,0,1076
+bi2012,online,eyesclosed_after,1076,1076,24,24,reverse,3.33066907388e-16,0,1076,9073,9073,0,0,1076

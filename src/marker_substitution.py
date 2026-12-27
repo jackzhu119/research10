@@ -36,7 +36,7 @@ def make(g):
         if file.is_file():continue
         values=[]
         for i in a.index:
-            rng=np.random.default_rng([434,int(g[-2:]),i])
+            rng=np.random.default_rng([434,45 if g=='vr'else int(g[-2:]),i])
             t=fs+np.r_[0,np.rint(fs*z['gaps'][i]).astype(int).cumsum()]
             real=z['post'][i].reshape(12,12,-1).astype(float)
             white,wave=noise(t,fs,rng)

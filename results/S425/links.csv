@@ -1,0 +1,3 @@
+subset,comparison,phase,people,groups,edges,path,rows,adjacent,physical,false_edge,reverse_path,reverse_links,reverse_wrong_direction,independent_path,independent_links,first_identified,last_identified,first_solo,last_solo,consistent
+all,recorded,all_phases,64,5082,55902,0,5082,33981,33981,0,0,33981,0,0,0,0,0,1045.02781385,1045.02781385,0
+no_pilot,recorded,all_phases,63,4983,54813,0,4983,33340,33340,0,0,33340,0,0,0,0,0,1025.64527417,1025.64527417,0

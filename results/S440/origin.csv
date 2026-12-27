@@ -1,0 +1,2 @@
+repetitions,valid,ordered_families,listed_flashes,listed_targets,positive,clean_people,all_people,exact_streams,matched_groups,tested_groups,correct_flags,evaluated_flags,hits,npos,stable_codes,cue_blocks,prefix_median,prefix_max,pair,positive_recall,rotated_pair,rotated_positive,uniform_positive
+64,64,64,3024,14,128,8,22,0,0,512,4400,6144,152,1024,0,64,3,3,0,0.1484375,0.0295138888889,0.16691468254,0.166666666667

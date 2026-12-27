@@ -25,7 +25,7 @@ def grouping(g,r,m,z):
                 markers=a[phase+'_t']
         cols={'full_flags':y,'markers':markers,'complete_labels':q,'complete_gaps':z['gaps'][j],
               'post':z['post'][j],'pre':z['pre'][j]}
-        if g=='bi2014':cols['identity']=z['clean'][j]
+        if g in ('vr','bi2014'):cols['identity']=z['clean'][j]
         row=dict(g=g,phase=phase,source=source,person=subject,clean=int(meta.bad_segments==0),
                     groups=len(v),onsets=meta.onsets,remainder=meta.remainder,
                     **{k:fingerprint(a)for k,a in cols.items()})
