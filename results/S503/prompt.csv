@@ -1,0 +1,4 @@
+mode,people,files,unique_templates,with_donors,ties,success,accuracy,assignments,null,tail,holm
+rc,11,22,22,0,22,11,0.5,2048,0.5,1,1
+cb,11,22,11,18,4,18,0.818181818182,2048,0.5,0.03125,0.09375
+comb,11,22,11,17,9,14.5,0.659090909091,2048,0.5,0.1640625,0.328125
