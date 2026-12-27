@@ -1,0 +1,3 @@
+task,mode,people,blocks,left,right,pos,neg,p,estimate,ci025,ci975,holm
+CORE,block,40,200,joint,neural,34,0,1.16415321827e-10,0.29,0.23,0.355,1.16415321827e-10
+PURSUE,block,264,1320,neural,pre,205,23,1.09317776623e-37,0.332575757576,0.295454545455,0.369696969697,2.18635553246e-37
