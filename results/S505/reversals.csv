@@ -1,0 +1,13 @@
+mode,regime,people,commands,below_half,restored,lost
+all,other_people,11,660,2,0,0
+all,own_other_modes,11,660,0,2,0
+all,own_same_mode,11,660,0,2,0
+cb,other_people,11,220,2,0,0
+cb,own_other_modes,11,220,0,2,0
+cb,own_same_mode,11,220,0,2,0
+comb,other_people,11,220,2,0,0
+comb,own_other_modes,11,220,0,2,0
+comb,own_same_mode,11,220,0,2,0
+rc,other_people,11,220,2,0,0
+rc,own_other_modes,11,220,0,2,0
+rc,own_same_mode,11,220,0,2,0

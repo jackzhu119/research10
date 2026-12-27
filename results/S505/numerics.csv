@@ -1,0 +1,4 @@
+regime,fits,train_files,min_events,max_events,max_cov_error,max_stack_error,max_aggregation_error
+other_people,66,20,22000,36000,7.24392767992e-13,6.64746035994e-13,1.7763568394e-15
+own_other_modes,66,2,2300,3000,1.13975495708e-11,4.96978153075e-12,7.1054273576e-15
+own_same_mode,66,1,1100,1800,8.0655482293e-12,0,7.1054273576e-15
