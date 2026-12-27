@@ -1,0 +1,3 @@
+method,cases,total_vertices,edges,largest_error
+arbitrary,240,2245,2919,0
+interval,240,2236,3951,0
