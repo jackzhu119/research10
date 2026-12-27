@@ -104,7 +104,7 @@ def design(packets):
         pos=r[y];neg=r[~y];d=len(pos)*len(neg)
         coords.append((y,pos,neg,d))
         if d not in slabs:slabs[d]=np.zeros((n,n),np.int64)
-        slabs[d]+=np.outer(np.bincount(pos,minlength=n),np.bincount(neg,minlength=n))
+        np.add.at(slabs[d],(pos[:,None],neg[None,:]),1)
     if len(slabs)==1:
         key=next(iter(slabs))
         w=slabs[key]/key
