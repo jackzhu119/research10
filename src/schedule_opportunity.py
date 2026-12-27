@@ -69,6 +69,10 @@ def one(job):
 def read(n):
     assert fingerprint(n)==pd.read_csv(ROOT/f'results/S{n}/seal.csv').iloc[0].to_dict()
     a=pd.read_csv(INPUT[n]/'expected.csv')
+    # Compare the measured graph with the sealed measured-graph credit.
+    # The separate non-Pz opportunity need not be identical on flat Pz spans.
+    outcome=pd.read_csv(INPUT[n]/'decisions.csv.gz',usecols=['file','block','held','direct'])
+    a=a.merge(outcome,on=['file','block','held'],validate='one_to_one')
     q=a[(a.part=='held')&(a.held==1)]
     records=[];layout={}
     for f,d in q.groupby('file'):
@@ -85,7 +89,7 @@ def read(n):
             layout[code][2][0]+=1
             obj=int(np.ravel_multi_index(y[i],(ix.shape[2],)*ix.shape[1]))
             records.append(dict(study=r.study,person=r.person,visit=r.visit,block=i,file=f,layout=code,object=obj,
-                       rep=rep,forecast=r.forecast))
+                       rep=rep,forecast=r.forecast,measured=r.direct))
     return records,layout
 
 
@@ -99,7 +103,7 @@ def run(n):
         code=r['layout']
         a,m=fits[code]
         obs=a[r['object']]
-        assert abs(obs[0]-r['forecast'])<1.e-12
+        assert abs(obs[0]-r['measured'])<1.e-12
         d=m[r['rep']] if n==555 else m.mean(0)
         pos=layout[code][0]
         original.append({**r,'regular':int(np.all(pos//(pos.shape[0]*pos.shape[1])==np.arange(pos.shape[2]))),'cells':len(a),'alternative_min':a[:,0].min(),'alternative_max':a[:,0].max()})

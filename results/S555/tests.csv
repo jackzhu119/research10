@@ -1,0 +1,5 @@
+study,part,held,people,files,decisions,draws,metric,positive,negative,p_raw,estimate,ci025,ci975,p_holm,interpretation
+bciaut,held,1,14,98,4900,1254400,design_gain,14,0,0.0001220703125,0.240198239455,0.234721633789,0.245365073681,0.00048828125,participants_conditional_on_recorded_schedules
+bciaut,held,1,14,98,4900,1254400,gain,14,0,0.0001220703125,0.112104147278,0.0937950000318,0.130649715899,0.00048828125,participants_conditional_on_recorded_schedules
+bciaut,held,2,14,98,4900,1254400,design_gain,14,0,0.0001220703125,0.322386771342,0.314012320584,0.330327119086,0.00048828125,participants_conditional_on_recorded_schedules
+bciaut,held,2,14,98,4900,1254400,gain,14,0,0.0001220703125,0.120790853501,0.0967129061255,0.145307507991,0.00048828125,participants_conditional_on_recorded_schedules
