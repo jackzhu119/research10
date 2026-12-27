@@ -1,0 +1,7 @@
+{
+ "experiment_id": "R10-S528b",
+ "date_utc": "2026-12-27",
+ "stage": "Integrity amendment before scoring any new participant. Pilot BIDS embedded event array has 1260 entries with one chronological reversal at position 601. First 600 resemble the NEMAR s04 marker export. Reversal followed by 96-sample intervals looks like P300, but provenance is unconfirmed.",
+ "confirmation": "Read the official s01—s55 MATLAB v1 objects from the same CC0 collection via authenticated public object URLs. Verify each complete declared MD5 and compute SHA-256 before accessing RSVP fields. Persist only task-specific data, metadata and verification, never questionnaires, responses or unrelated recordings. Verify whether the EEG.RSVP markers and complete sample arrays correspond to BIDS initial events and continuous data. If verified, select only author-defined RSVP indices. Cross-check S04 against the independent NEMAR conversion. Also compare trailing (extra) event fields to the corresponding portions of other run marker vectors in the MATLAB file for an integrity audit only. Do not hypothesize a cause from interval resemblance alone.",
+ "policy": "Use authoritative EEG.RSVP values if BIDS numbers conflict. Explicitly retain every mismatch count. Do not screen recordings by gap-score accuracy or add rescue cases from synthetic data. Apply S528 unchanged. No extrapolation to actual paper analyses. If the official MATLABs cannot be retrieved, report separately as BIDS-only conditional analyses with unresolved provenance."
+}
