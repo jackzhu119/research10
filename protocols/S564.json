@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S564",
+  "date_utc": "2026-12-27",
+  "question": "Do two further matrix tasks support external validation of physical order, copy script and overlapping-window effects? Screen on documented event semantics, not observed effects.",
+  "sources": "Two records in the S515 catalog not included in that study. OpenBMI ERP Lee et al. 2019 NEMAR nm000323 v1.0.5 (distinct modality from past MI work, never count as 54 new MI participants). cBCI Celik et al. ds006593 via NEMAR on006593 v1.0.0, investigators overlap with S516 so compare stimulus tables before treating as a new acquisition. No eye records needed.",
+  "eligibility": "Inspect release descriptions and all event and channel tables before analysis. Distinguish assigned order and instructed copy text, and stimulus identities from response flags. Check for reused recordings or scripts. No dependence on effect direction. Use ERP-only BIDS distributions and native validation where available. Pilot participant 1 of each set reserved for engineering and format validation, excluded from downstream primary effects. Private storage only for event and training rows."
+}
