@@ -1,0 +1,3 @@
+part,people,streams,events,hits,top,auc,least,expected,min_gap_hit,max_gap_hit,unique,completed,endpoint,consistent_target
+held,54,2160,32400,2160,1,1,1,0.0666666666667,1,1,2160,2158,0,2158
+pilot,1,40,600,40,1,1,1,0.0666666666667,1,1,40,40,0,40
