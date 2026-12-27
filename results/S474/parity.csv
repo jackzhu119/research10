@@ -1,0 +1,13 @@
+device,model,case,rows,max_abs_error,changed
+PC,joint12,original,240,7.71864474558e-08,0
+PC,joint_hidden,original,240,8.28382731299e-08,0
+PC,joint12,one,240,3.5527136788e-15,0
+PC,joint_hidden,one,240,6.2172489379e-15,0
+PC,joint12,mixed,240,1.7763568394e-15,0
+PC,joint_hidden,mixed,240,2.68967434991e-08,0
+VR,joint12,original,240,1.4175175771e-06,0
+VR,joint_hidden,original,240,6.26019236449e-10,0
+VR,joint12,one,240,1.0848921761e-09,0
+VR,joint_hidden,one,240,1.56977931098e-07,0
+VR,joint12,mixed,240,4.80824713378e-09,0
+VR,joint_hidden,mixed,240,1.28425989843e-08,0
