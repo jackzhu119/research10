@@ -1,0 +1,5 @@
+phase,mode,files,full,informative,empty,nontargets,retained,min_delay
+cal,matrix,57,2961,2961,263,38756,19373,1129
+cal,rsvp,13,635,635,47,8302,4184,1721
+copy,matrix,222,5555,4928,1882,74097,37362,823
+copy,rsvp,44,1504,1284,459,20011,11546,1423

@@ -1,0 +1,9 @@
+model,mode,phase,available,layouts,covered,pairs,mass
+head,matrix,cal,5,5,1478,28582,0.344068874841
+head,matrix,copy,5,5,4900,104763,0.497664398728
+head,rsvp,cal,4,4,315,4329,0.209830685252
+head,rsvp,copy,4,4,1273,25644,0.364321628338
+past,matrix,cal,5,5,2959,59815,0.393168132663
+past,matrix,copy,5,5,4900,104763,0.497664398728
+past,rsvp,cal,4,4,635,11297,0.28245399514
+past,rsvp,copy,4,4,1273,25644,0.364321628338

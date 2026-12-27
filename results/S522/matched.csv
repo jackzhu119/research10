@@ -1,0 +1,17 @@
+model,current,phase,mode,people,visits,pairs,flashes
+past,all,cal,matrix,5,35,2961,38756
+past,all,cal,rsvp,4,11,635,8302
+past,all,copy,matrix,5,35,4928,65665
+past,all,copy,rsvp,4,11,1284,17129
+past,empty,cal,matrix,5,34,258,3612
+past,empty,cal,rsvp,4,10,47,658
+past,empty,copy,matrix,5,34,1601,22414
+past,empty,copy,rsvp,4,10,433,6062
+head,all,cal,matrix,5,35,1479,19351
+head,all,cal,rsvp,4,11,316,4136
+head,all,copy,matrix,5,35,4928,65665
+head,all,copy,rsvp,4,11,1284,17129
+head,empty,cal,matrix,5,34,123,1722
+head,empty,cal,rsvp,4,10,28,392
+head,empty,copy,matrix,5,34,1601,22414
+head,empty,copy,rsvp,4,10,433,6062
