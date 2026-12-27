@@ -1,0 +1,5 @@
+phase,arm,mode,scope,people,files,contrast,estimate,ci025,ci975,positive,negative,p
+cal,recorded,both,fold,5,88,exclusion_over_half,0.343872696041,0.334592949724,0.356754516905,5,0,0.0625
+copy,recorded,both,fold,5,282,exclusion_over_half,0.264989549983,0.241553083524,0.282265959096,5,0,0.0625
+copy,recorded,both,fold,5,282,joint_vs_same,0.112592202078,0.0431276944485,0.185696471967,5,0,0.0625
+copy,recorded,both,fold,5,282,joint_vs_past,0.165249705095,0.115213377766,0.216848341418,5,0,0.0625
