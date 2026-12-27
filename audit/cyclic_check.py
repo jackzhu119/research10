@@ -27,6 +27,13 @@ def conjunction(p,k=3):
     if k<1 or k>n or not np.isfinite(p).all() or min(p)<0 or max(p)>1:raise ValueError('p values')
     return min(1.,(n-k+1)*sorted(p)[k-1])
 
+def stratum(person,tag):
+    if tag!='LCD':return 'all'
+    # S462 uses DL_01 while S400 and S472 use DL1. Both belong to DL.
+    label=str(person)[:2]
+    if label not in ('DL','EL','TV'):raise ValueError('unrecognized appliance')
+    return label
+
 def evaluate(pred,y,people,fold,tag,name,draws=99999):
     if len(set(fold))!=5:raise ValueError('expected 5 folds')
     rng=np.random.default_rng([464,TAGS.index(tag)])
@@ -41,7 +48,7 @@ def evaluate(pred,y,people,fold,tag,name,draws=99999):
             m=people==p
             d=shifts(pred[m],y[m])
             obs.append(d);whole.append(d)
-            strata.append(str(p).split('_')[0]if tag=='LCD'else 'all')
+            strata.append(stratum(p,tag))
             null+=rng.choice(d,size=draws)
         null/=len(group)
         base=np.mean([x.mean()for x in obs])

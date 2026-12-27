@@ -5,7 +5,7 @@ from types import SimpleNamespace
 import numpy as np
 from check_strings import common
 from command_parity import hist,top,direction_direct
-from cyclic_check import conjunction,shifts
+from cyclic_check import conjunction,shifts,stratum
 from interval_ranks import ranks,timing,crossref
 from relative_times import relations,OFFSETS
 from command_traces import node
@@ -15,6 +15,14 @@ from marker_inference import direction,sufficient
 from marker_views import windows
 from display_conventional import bag,cut,event_erp
 from terminal_observers import density
+
+class ApplianceStrata(unittest.TestCase):
+    def test_person_id_formats(self):
+        for g in ['DL','EL','TV']:
+            self.assertEqual(stratum(g+'01','LCD'),stratum(g+'_02','LCD'))
+            self.assertEqual(stratum(g+'1','LCD'),g)
+        self.assertEqual(stratum('BS1','BS'),'all')
+        with self.assertRaises(ValueError):stratum('1','LCD')
 
 class Commands(unittest.TestCase):
     def test_substrings(self):
