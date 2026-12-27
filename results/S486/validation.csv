@@ -1,0 +1,2 @@
+sources,files,commands,markers,flashes,native_values,sample_mismatch,coordinate_mismatch,raw_time_max,duration_max,anchor_differences,author_log_incorrect,error_marks,error_count_mismatch,distinct_displays,prompt_symbols,fixed_matches,disjoint_people,disjoint_cases,disjoint_matches,exact_display_overlap
+10,120,600,184634,43200,52656480,0,0,5.00000000514e-07,4.71000000002e-07,0,1250,794,110,600,5,600,9,270,270,0
