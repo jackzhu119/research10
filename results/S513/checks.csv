@@ -1,0 +1,4 @@
+study,people,commands,events,changed_pairs,comparisons,real_success,real_calls,white_success,white_calls,separate_success,separate_calls,altered_success,altered_calls
+als,8,144,17280,0,288000,144,144,144,144,0,0,0,0
+geo,10,60,5760,0,76800,60,60,60,60,0,0,0,0
+matrix,10,60,5760,0,76800,60,60,60,60,0,0,0,0
