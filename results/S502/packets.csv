@@ -1,0 +1,7 @@
+phase,mode,people,files,annotated,empty,single,eligible,events,supported,outside,target_marked,matched,unresolved,unique_candidates,different_streams,distinct,other_people,other_prompt,min_exposure,max_exposure,min_gap,max_gap
+copy,cb,11,22,220,0,0,220,39600,39600,0,4400,220,0,220,22,11,180,20,20,20,32,32
+copy,comb,11,22,220,0,0,220,24200,24200,0,4400,220,0,220,22,11,170,100,20,20,32,32
+copy,rc,11,22,220,0,0,220,26400,26400,0,4400,220,0,220,22,220,0,0,20,20,32,32
+free,cb,10,11,465,2,0,463,8615,8601,0,0,0,0,0,11,151,0,,0,6,32,32
+free,comb,11,18,750,4,3,743,10771,10737,0,0,0,0,0,18,191,91,,0,8,32,32
+free,rc,10,10,469,3,2,464,6929,6918,0,0,0,0,0,10,464,0,,0,8,32,32
