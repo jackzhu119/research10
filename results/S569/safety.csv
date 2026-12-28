@@ -1,0 +1,2 @@
+entries,candidates,true_links,full_links,slots,kept,exposed,repaired,safe_crossing,recorded_links,recorded_missed,recorded_exact,shared_links,shared_missed,shared_exact,independent_links,permuted_links,clean_present,people,clean_auc,clean_top
+20000,28401,28401,29042,80000,42999,19432,80000,0,28401,0,2000,28401,0,2000,0,0,1800,20,0.678086419753,0.255555555556
