@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S572",
+  "date_utc": "2026-12-28",
+  "question": "Can the nonbranching constraint give a sharper exact certificate for the same minimum-lag path problem? A mathematical amendment before held tests.",
+  "reason": "The S571 global lower bound abstained on OpenBMI pilot person 1, visit 1. Short two-step edges can precede longer adjacent edges, even in a true error-free interval graph. The first 2124 eligible edges can compete for the same source. Three incidental 4-sample matches also merged pilot components. Preserve S571 and S570. Neither the overlap requirement nor the objective changes.",
+  "rule": "Every path cover with r paths uses n-r DIFFERENT sources. For each possible source take its shortest eligible outgoing lag. Summing the n-r smallest of these is a stronger lower bound. If the selected sources are unique, every chosen source has a unique minimizing outgoing edge and these n-r links form the required paths, this bound is attained and the optimum is unique. The same proof applies to incoming minima. Try both independently and reject disagreement. Check every implied within-path overlap against the original graph, keep all links in a conservative split audit. Never link order between distinct paths. No transferred constants, no calibration parameters. Compare to exhaustive permutations on small examples including ties, reordered rows and two-hop ambiguity. Apply unchanged to external Celik and OpenBMI. This secondary optimization certificate has no independent physiological endpoint."
+}
