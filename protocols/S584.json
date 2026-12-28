@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S584",
+  "date_utc": "2026-12-28",
+  "question": "Is physical stimulus membership available for the Lee study separately from the recorded target flags? Can the two temporal versions be explained and scored without confusing clock order and stimulus identity?",
+  "provenance": "After S570 flash AUC and inspecting order frequencies, consulted the official article and the associated OpenBMI toolbox. It separately provides random_cell_order.mat plus the symbol order (catalog/openbmi_analysis.json). On the pilot, five of ten supplied sequences, as explicitly used in GigaScience/Anaylsis_ERP.m and function_ERP/ERP_performance.m, match native test and training role assignments. This enables a new command endpoint. No test subsetting or optimizer by results.",
+  "tests": "Verify 36 distinct binary columns, 5 sequences each of 12 groups of 6 characters, two exposures per character per sequence. Confirm every recorded train and test role and event against the array-row codebook and instructed text. If there is a discrepancy, keep the observation and flag it. Independently assess chronology at the published ticks and decoding of observed mask to instructed candidate. Train label statistics kept separate from EEG-free test label audits. Test event codes and letter identities unavailable to prediction except for the explicitly labelled same-script donor and truth comparator. Character truth is from the instructed prompt, not performance. Unmatched training labels never corrected on the basis of test results."
+}

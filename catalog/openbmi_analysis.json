@@ -1,0 +1,93 @@
+[
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "GigaScience/function_ERP/random_cell_order.mat",
+    "blob": "807873be05edc0d7a94c6093b5deaf037836872e",
+    "sha256": "9b7de951b9867e546577cae72f596004ff7dca4a97f941e9e9a3578767149230",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "GigaScience/Anaylsis_ERP.m",
+    "blob": "1ef15757727f5a8fa19ae8fb13b515a84a2deb1e",
+    "sha256": "fccdfa24eda5cd44c5182a5291412c24ec5a1a55b685bcc5580842e7edcd3eab",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "GigaScience/function_ERP/ERP_performance.m",
+    "blob": "ef8736d9e591ff3ea33a0913baf2ffaddc281fb3",
+    "sha256": "8af0f3a4cc475962a341c96d918475c95f7c3b484230f913f4513db9da547bfe",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/PreProcessing/prep_resample.m",
+    "blob": "4bd8872b8ef32eb2b07fb0d50238e47459b8f218",
+    "sha256": "5057a9ef02953eda1d627438e39678bc2246ec7dd3e61934402afd629512ab9f",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/PreProcessing/prep_filter.m",
+    "blob": "cf36e68575ea76da934cddc4e0d9a887044182cb",
+    "sha256": "a73300bc1aca9394359ee31b633fffae0bc53bc019a380b830fabb30e4d4e079",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/PreProcessing/prep_segmentation.m",
+    "blob": "627d29397609c75b2c9b14cad71c52b4ec7d883b",
+    "sha256": "62ae92f04b77a537473fc95d4258e6d203943ed66f34c7f484741e5545ccc2d0",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/PreProcessing/prep_selectTime.m",
+    "blob": "7a16f935b8f717bd5ead786b878ad4ea50973554",
+    "sha256": "80d52079d9c3451171b88f90d6a5e059414f8ee31ea51765b9b2de203660bb61",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/PreProcessing/prep_baseline.m",
+    "blob": "89e87e61254084f038ada52433d265bd95466a69",
+    "sha256": "2e9c3dae7139980b993c3286d656cca97b6aa6f735714017fd9b53bec71c189d",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/Functions/func_train.m",
+    "blob": "604e0b7e78d2937fdd04c68f2f3e27f4a797d7d4",
+    "sha256": "8770d2d7e6a97ee4c0026d775dceac951112b4d3b4174745b5899d41306ec46c",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/Functions/func_featureExtraction.m",
+    "blob": "2412cbbc65592fdbb8e0dbf39759413a3d49cb2a",
+    "sha256": "fcab0a1ce328b67ef08931c469f217fa414a7c86bdfdcf0fed01928a916504a6",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/Training/LDA/train_RLDAshrink.m",
+    "blob": "1d4c2ee5efcc6026da2f073ca8fd1ba54da79761",
+    "sha256": "8316e31ba9af9ec8dc632d4e6e8ae76ca574a3be5157acce2375378477740d7e",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/PreProcessing/prep_erpMeans.m",
+    "blob": "e423289452142074857b61e373cd8e2dce35be67",
+    "sha256": "444ff060f01f55809aebc62ca7b54219b9e636f45b71065d3e010194eb13d9a4",
+    "checked": "2026-12-28"
+  },
+  {
+    "repo": "PatternRecognition/OpenBMI",
+    "path": "BMI_modules/Training/LDA/clsutil_shrinkage.m",
+    "blob": "0d80f2e0b6fe3d1d5766c69d1363ecdccb9062d4",
+    "sha256": "cd0dc708efc3ee3af2961b72abd015e139205a3844c469db0a139f9c71762e09",
+    "checked": "2026-12-28"
+  }
+]
