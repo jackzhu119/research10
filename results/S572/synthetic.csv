@@ -1,0 +1,5 @@
+family,graphs,unique,global_bound,distinct_bound,wrong
+interval,1000,1000,509,1000,0
+sparse,1000,956,6,45,0
+ties,1000,427,1,2,0
+collision,1000,1000,513,1000,0
