@@ -1,0 +1,7 @@
+cohort,split,mode,method,recordings,packets,events,expected,found,missed,extra,extra_cross,certified,components,groups,ordered,relative,whole
+celik,held,independent,all_links,20,2000,20000,0,0,0,0,0,0,20000,0,0,0,0
+celik,held,independent,distinct,20,2000,20000,0,0,0,0,0,0,0,0,0,0,0
+celik,held,independent,global,20,2000,20000,0,0,0,0,0,0,0,0,0,0,0
+celik,held,recorded,all_links,20,2000,20000,28401,28401,0,0,0,0,2000,2000,2000,2000,20
+celik,held,recorded,distinct,20,2000,20000,28401,28401,0,0,0,20,2000,2000,2000,2000,20
+celik,held,recorded,global,20,2000,20000,28401,28401,0,0,0,20,2000,2000,2000,2000,20

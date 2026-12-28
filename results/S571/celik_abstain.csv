@@ -1,0 +1,7 @@
+cohort,split,mode,method,status,size
+celik,held,independent,all_links,raw,20
+celik,held,independent,distinct,not_enough_links,20
+celik,held,independent,global,not_enough_links,20
+celik,held,recorded,all_links,raw,20
+celik,held,recorded,distinct,certified,20
+celik,held,recorded,global,certified,20
