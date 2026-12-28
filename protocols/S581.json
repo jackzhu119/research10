@@ -1,0 +1,8 @@
+{
+  "experiment_id": "R10-S581",
+  "date_utc": "2026-12-28",
+  "question": "Can original pre-instruction resting EEG from the Dreyer Zenodo acquisition forecast the side and mitigate the later directional imbalance before the first cue?",
+  "source": "Dreyer et al., 10.1038/s41597-023-02445-z, archive 10.5281/zenodo.8089820. Count 87 unique participants (A1 used for format checks, separate). Verify GDF member CRCs, sample rates, coordinates and onset positions. Predefined mandatory correction following S136 and NEMAR nm000250 v1.0.6: omit A13 R6, a copy of A14 R3 with different labels. Do not impute missing runs. First-second covariances checked against masked legacy R10 on earlier eligible trials. Differences in legacy invalid masks, reader quantization or onset conversion must be traced. Exclude no participant by performance or visual quality.",
+  "timing": "Author protocol: 3 min OE then 3 min CE at baseline, before instructions for the BCI part. Use marked BaselineStart and BaselineStop windows, 1 second of filter warmup and 20 seconds for calibration. OE primary, CE secondary. Freeze S573 causal filters on continuous runs. Use the first second at arrow cue 769/770, preceding feedback onset checked where present. All subsequent imagery in recorded run order after first 20 command opportunities, plus disjoint real-feedback runs 3–6 as a sensitivity analysis. No online-learning claim.",
+  "analysis": "S580 families. Report all three contributing substudies separately for donor assignment as a control. Acquisition comments are not a verified loss of one of the seven leads at a documented sample and will not be promoted as real dropout ground truth."
+}

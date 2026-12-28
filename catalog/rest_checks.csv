@@ -1,0 +1,4 @@
+dataset,doi,pmcid,checked_utc,fulltext_sha256,evidence,restriction
+Cho,10.1093/gigascience/gix034,PMC5493744,2026-12-28,df4970535a3ddc96abffd51568e0b25599405845789288d5084aabc0d148518d,Experiment and datasets plus MAT variable description specify separate 60 s eyes-open rest,Do not infer order of acquisition from an array name
+Dreyer,10.1038/s41597-023-02445-z,PMC10480224,2026-12-28,4e8e09f8b84678a9bc7921c05bd5dd7078e8bc593e16696d107fd4d26fd59103,Opened then closed 3-minute baselines precede BCI task instructions,Acquisition runs separate from online feedback
+Lee,10.1093/gigascience/giz002,PMC6501944,2026-12-28,b161abe838c5ea537e43f04340dd320770d1a4dd5160bbdc3f306b2364370922,One-minute task-free central fixation before and after tasks,Before the feedback phase does not mean before the whole visit
