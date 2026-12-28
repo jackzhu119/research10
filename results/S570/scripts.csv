@@ -1,0 +1,4 @@
+split,people,recordings,prompts,commanded_texts,unique_min,unique_max,matched,bit_matches,prompt_full,cal_equal,known,unseen,cal_consistent,char_exists,char_unanimous
+held,52,104,2,1,14,14,3474,224100,77,282,3328,416,3328,3296,3296
+pilot1,1,2,1,1,14,14,72,4320,2,6,64,8,64,64,64
+pilot2,1,2,1,1,14,14,72,4320,2,6,64,8,64,64,64

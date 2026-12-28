@@ -1,0 +1,13 @@
+split,mode,packets,available,correct,times,links,raw,anonymous_valid,anonymous_correct
+held,independent,3744,0,0,0,0,0,0,0
+held,native,3744,3742,3742,3742,654308,716809,212220,212220
+held,permuted,3744,0,0,0,9,60150,0,0
+held,shared,3744,3744,3744,3744,654228,654228,224640,224640
+pilot1,independent,72,0,0,0,0,0,0,0
+pilot1,native,72,72,72,72,12604,12604,3840,3840
+pilot1,permuted,72,0,0,0,0,0,0,0
+pilot1,shared,72,72,72,72,12600,12600,4320,4320
+pilot2,independent,72,0,0,0,0,0,0,0
+pilot2,native,72,72,72,72,12602,12602,4080,4080
+pilot2,permuted,72,0,0,0,0,0,0,0
+pilot2,shared,72,72,72,72,12600,12600,4320,4320
