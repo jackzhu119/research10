@@ -1,152 +1,135 @@
-"""S333. Same held-template test across independent acquisition designs.
-
-A timeline is a list of intact streams, each assigned entirely to one
-of two halves. Targets in THINGS remain in the timeline even though
-the groups containing them do not contribute to its score.
-"""
-from dataclasses import dataclass
+"""S571/S572. Exact minimum-lag covers without within- or between-packet labels."""
+import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from stats_common import describe,holm
-from measure_source import BASE,ROOT
-from display_history import advance,center,cases
-from order_records import N
+from first_order import BASE,ROOT,tab
+from typing_packets import digest
+from rotation_decomposition import save
+from matrix_views import CB,OB,available,name,load
+from openbmi_native import NATIVE
+from erp_script import OUT,MODES,JOBS,signature
+from certified_order import certificate
+from path_certificate import bound
+from waveform_overlap import partition
 
-@dataclass
-class Timeline:
-    x:np.ndarray
-    y:np.ndarray
-    s:np.ndarray
-    first:np.ndarray
-    n:int
-    h:int
-    sizes:tuple
-    has_pre:bool=True
-    def verify(self):
-        x,y,s=self.x,self.y,self.s
-        assert x.shape==y.shape and y.shape[:2]==s.shape
-        assert np.isfinite(x).all()and np.isfinite(y).all()
-        assert self.first.shape==(len(s),) and 0<self.first.sum()<len(s)
-        assert s.min()>=0 and (s.max()<self.n or self.n==200 and s.max()==254)
-        assert all(s.shape[1]%a==0 and a>self.h+1 for a in self.sizes)
-        return self
+CROOT=BASE/'s569out'/'graphs'
+RESULT=BASE/'s572external'
 
-def get(b,k,j,i,fields):
-    f=b/f's331features/s330-{k}-{j:02}/record-{i}.npz'
-    with np.load(f,allow_pickle=False) as v:
-        return {key:v[key] for key in fields}
-def load(b,k,j,record=0):
-    common=['pre','post','index','stimulus','marker','soa_ms']
-    def windows(d,i,h):
-        m=d['marker'][i]
-        assert (m[:,h+1:]-m[:,:-h-1]).min()>=240
-        return d['pre'][i],d['post'][i],d['stimulus'][i]
-    if k=='nm000232':
-        parts=[]
-        for a in range(4):
-            d=get(b,k,j,a,common)
-            i=d['index'];assert i.shape==(204,20)
-            parts.append(windows(d,i,1))
-        x,y,s=map(np.concatenate,zip(*parts))
-        yield 'things',Timeline(x,y,s,np.arange(816)<408,200,1,(10,)).verify()
-    elif k=='nm000263':
-        d=get(b,k,j,record,['index','stimulus','post','sequence'])
-        i=d['index'];seq=d['sequence'];s=d['stimulus'][i]
-        if len(i)==0 or not np.any(seq<36)or not np.any(seq>=36):return
-        assert (np.sort(s)==np.arange(72)).all()
-        y=d['post'][i]
-        yield 'kaneshiro',Timeline(np.zeros_like(y),y,s,seq<36,72,0,(9,72),False).verify()
-    elif k=='on007964':
-        d=get(b,k,j,0,common)
-        x,y,s=windows(d,d['index'],0)
-        assert (np.sort(s)==np.arange(190)).all() and len(s)in [29,30]
-        yield 'concept',Timeline(x,y,s,np.arange(len(s))<15,190,0,(10,190)).verify()
-    elif k=='on004252':
-        d=get(b,k,j,0,common)
-        i=d['index'].reshape(-1,120)
-        for rate,h in [(5,1),(20,4)]:
-            ix=i[d['soa_ms'][i[:,0]]==1000//rate]
-            x,y,s=windows(d,ix,h)
-            assert len(s)==60 and (np.sort(s.reshape(-1,60))==np.arange(60)).all()
-            yield f'rotation{rate}',Timeline(x,y,s,np.arange(60)<30,60,h,(10,60)).verify()
-    else:raise KeyError(k)
 
-def mean_by_id(y,s,n):
-    mask=s<n
-    count=np.bincount(s[mask],minlength=n)
-    if not count.min():raise ValueError('unavailable template')
-    q=np.zeros((n,y.shape[-1]))
-    np.add.at(q,s[mask],y[mask])
-    return center(q/count[:,None]),int(count.min()),int(count.max())
-def groups(s,n,size):
-    assert s.shape[1]%size==0
-    q=np.sort(s.reshape(-1,size))
-    return (q[:,-1]<n)&(np.diff(q)>0).all(1)
-def run_person(d):
-    for stage,tr in [('first',d.first),('swapped',~d.first)]:
-        T,lo,hi=mean_by_id(d.y[tr]-d.x[tr],d.s[tr],d.n)
-        for rev in [False,True]:
-            step=-1 if rev else 1
-            x=d.x[~tr,::step];y=d.y[~tr,::step];s=d.s[~tr,::step]
-            # A preceding target has no template in THINGS. Use 0 for that
-            # synthetic component, keep its real voltage for the past control.
-            U=np.zeros_like(y);U[s<d.n]=T[s[s<d.n]]
-            past=advance(y-x,d.h+1);replay=advance(U,1)
-            for size in d.sizes:
-                good=groups(s,d.n,size)
-                def reshape(q):return q.reshape(-1,size,q.shape[-1])[good]
-                z=center(reshape(U));den=np.sum(z*z)
-                assert den>0
-                for label,method,v in cases(reshape(x),reshape(y),reshape(past),reshape(replay),d.h):
-                    if not d.has_pre and label=='pre':continue
-                    score=np.sum(v*z)/den
-                    loss=np.sum((v-z)**2)/den;noise=np.sum(v*v)/den
-                    np.testing.assert_allclose(loss,1-2*score+noise,rtol=1.e-10,atol=1.e-12)
-                    yield dict(stage=stage,reverse=rev,size=size,primary=size==d.sizes[0],
-                       response=label,method=method,alignment=score,risk=loss,energy=noise,den=den,
-                       groups=int(good.sum()),omitted=int((~good).sum()),train_min=lo,train_max=hi)
+def list_inputs(which):
+    if which==CB:
+        files=[CROOT/name(CB,p,v,c)for p,v,c in available(CB)if p!=1]
+        d=pd.read_csv(ROOT/'results/S569/seal.csv').set_index('key')
+        assert digest(files)==d.loc['graphs'].to_dict()
+        return [(f,'held',[('recorded',240),('independent',240)],100,10)for f in files]
+    assert which==OB
+    d=pd.read_csv(ROOT/'results/S570/seal.csv').set_index('kind')
+    for row in signature():
+        t=row.pop('kind')
+        assert row==d.loc[t].to_dict()
+    return [(OUT/'graphs'/name(OB,p,v,'test'),'held'if p>2 else 'pilot'+str(p),
+         [(m,800)for m in MODES],36,60)for p,v in JOBS]
 
-def summarize(a):
-    key=['study','stage','reverse','size','primary','response','method']
-    return a.groupby(key).agg(n=('person','nunique'),mean=('alignment','mean'),
-        median=('alignment','median'),sd=('alignment','std'),positive=('alignment',lambda x:(x>0).sum()),
-        risk=('risk','mean'),energy=('energy','mean'),groups=('groups','sum'),omitted=('omitted','sum'),
-        train_min=('train_min','min'),train_max=('train_max','max')).reset_index()
-def main(t):
-    return t[t.primary&~t.reverse&(t.stage=='first')]
-def tests(a):
-    rows=[]
-    for study,r in main(a).groupby('study'):
-        x=r.pivot(index='person',columns=['response','method'],values='alignment')
-        m={'guarded_post':x['post','guarded']}
-        if study!='kaneshiro':
-            m.update(ordinary_pre=x['pre','ordinary'],change=x['pre','recent']-x['pre','ordinary'])
-        rows.extend(dict(study=study,contrast=k,**describe(z))for k,z in m.items())
-    assert len(rows)==13
-    t=pd.DataFrame(rows);t['holm_sign_p']=holm(t.sign_p)
-    return t
 
-def run(k):
-    assert (ROOT.parent/f'scratch/drive/jobs/Views-{k}-331.reassembled').is_file()
-    dst=BASE/'s333out';dst.mkdir(exist_ok=True)
-    out=ROOT/'results/S333';out.mkdir(exist_ok=True)
-    rows=[]
-    for j in range(1,N[k]+1):
-        for r in range(2 if k=='nm000263'else 1):
-            for study,d in load(BASE,k,j,r):
-                rows.extend(dict(study=study,person=f'{j}-{r}',**u)for u in run_person(d))
-    a=pd.DataFrame(rows)
-    if a.empty:raise ValueError('no eligible records')
-    a.to_csv(dst/(k+'.csv.gz'),index=False,compression={'method':'gzip','mtime':0})
-    summary=summarize(a)
-    summary.to_csv(out/(k+'.csv'),index=False)
-    print(main(summary)[['study','response','method','n','mean','median','positive','risk']].round(5).to_string(index=False))
-    allfiles=[dst/(q+'.csv.gz')for q in N]
-    if all(f.exists()for f in allfiles):
-        t=tests(pd.concat([pd.read_csv(f)for f in allfiles],ignore_index=True))
-        t.to_csv(out/'tests.csv',index=False)
-        print(t[['study','contrast','n','estimate','positive','negative','holm_sign_p']].round(6).to_string(index=False))
+def solve(e,n,r,w,u,seed):
+    # Apply a fresh permutation even to a graph already reconstructed blind.
+    # old[i] is the row in the published arrays corresponding to new row i.
+    old=np.random.default_rng(seed).permutation(n)
+    new=np.argsort(old)
+    src=e.copy()
+    src[:,:2]=new[src[:,:2]]
+    g,t=partition(n,src)
+    res=dict(all_links=dict(status='raw',cost=-1,group=g,time=t))
+    res['global']=certificate(n,src,r,w,u)
+    res['distinct']=bound(n,src,r,w,u)
+    for v in res.values():
+        for k in ('group','time'):v[k]=v[k][new]
+    return res
+
+
+def derive(which):
+    results=[]
+    for it,(f,split,modes,r,w)in enumerate(list_inputs(which)):
+        data={}
+        with np.load(f)as a:
+            for mode,u in modes:
+                e=a[mode+'_edges']
+                assert e.dtype.kind in 'iu'
+                for met,z in solve(e,r*w,r,w,u,[572,it]).items():
+                    data.update({mode+'_'+met+'_'+k:v for k,v in z.items()})
+        out=RESULT/which/f.name
+        save(out,**data)
+        results.append(out)
+    tab(572,which+'_seal',[digest(results)])
+    print('blind clock certificates',which,len(results),flush=True)
+
+
+def physical(t,u):
+    links=[]
+    rows=np.argsort(t)
+    assert (np.diff(t[rows])>0).all()
+    for a,i in enumerate(rows):
+        for j in rows[a+1:]:
+            gap=int(t[j]-t[i])
+            if gap>u-4:break
+            links.append((int(i),int(j),gap))
+    return set(links)
+
+
+def compare(t,r,w,g,rel):
+    """Physical grouping is used only by this scorer, not by solve."""
+    v=g.reshape(r,w)
+    good=(v.min(1)>=0)&(np.ptp(v,axis=1)==0)
+    if np.any(good):
+        sizes=np.bincount(g[g>=0])
+        good[good]=sizes[v[good,0]]==w
+    exact=rel.reshape(r,w)
+    obs=t.reshape(r,w)
+    rank=obs.argsort(1).argsort(1)
+    valid=good&(exact.min(1)>=0)
+    ordered=(exact.argsort(1).argsort(1)==rank).all(1)&valid
+    matched=((obs-obs.min(1)[:,None])==exact).all(1)&ordered
+    return dict(components=int(len(np.unique(g[g>=0]))),groups=int(good.sum()),
+        ordered=int(ordered.sum()),relative=int(matched.sum()),whole=int(matched.all()))
+
+
+def verify(which):
+    entries=list_inputs(which)
+    a=pd.read_csv(ROOT/f'results/S572/{which}_seal.csv').iloc[0]
+    assert digest([RESULT/which/f.name for f,*_ in entries])==a.to_dict()
+    rr=[];hist=[]
+    for f,split,modes,r,w in entries:
+        t=load('onset',f.name)['t'].astype(int)
+        if which==OB:
+            with np.load(NATIVE/'mapping'/f.name)as z:
+                np.testing.assert_array_equal(t,z['t'][z['source']])
+                t=z['t'].astype(int)
+        with np.load(f)as graph,np.load(RESULT/which/f.name)as sol:
+            for mode,u in modes:
+                expected=physical(t,u)if mode in ('recorded','native','shared')else set()
+                found=set(map(tuple,graph[mode+'_edges'].tolist()))
+                assert len(found)==len(graph[mode+'_edges'])
+                extra=found-expected
+                rec=dict(cohort=which,split=split,mode=mode,recordings=1,packets=r,events=r*w,
+                         expected=len(expected),found=len(found),missed=len(expected-found),
+                         extra=len(extra),extra_cross=sum(i//w!=j//w for i,j,s in extra))
+                for met in ['all_links','global','distinct']:
+                    prefix=mode+'_'+met+'_'
+                    status=sol[prefix+'status'].item()
+                    z=compare(t,r,w,sol[prefix+'group'],sol[prefix+'time'])
+                    rr.append(dict(**rec,method=met,status=status,certified=int(status=='certified'),**z))
+                hist.extend((split,mode,u-s)for _,_,s in extra)
+    tb=pd.DataFrame(rr)
+    fields=['cohort','split','mode','method']
+    result=tb.groupby(fields,as_index=False).sum(numeric_only=True)
+    tab(572,which+'_validation',result)
+    tab(571,which+'_abstain',tb.groupby(fields+['status'],as_index=False).size())
+    if hist:
+        frame=pd.DataFrame(hist,columns=['split','mode','support'])
+        tab(572,which+'_incidental',frame.groupby(['split','mode','support'],as_index=False).size())
+    print(result[(result.split=='held')&result['mode'].isin(['native','recorded'])].to_string(index=False))
+
+
 if __name__=='__main__':
-    import sys
-    run(sys.argv[1])
+    (derive if sys.argv[1]=='derive'else verify)(sys.argv[2])
