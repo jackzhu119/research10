@@ -1,0 +1,3 @@
+phase,pilot,people,files,blocks,flashes,positive,absent,min_lag,max_lag,min_between,rate,verified,bins,distinct_pz,distinct_time,distinct_role
+cal,False,20,20,2000,20000,1800,200,89,175,1799,300,23135200,1920000,20,20,20
+cal,True,1,1,100,1000,90,10,89,114,1801,300,1104332,96000,1,1,1

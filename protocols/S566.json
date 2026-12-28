@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S566",
+  "date_utc": "2026-12-28",
+  "question": "Can stimulus position and role be controlled consistently on the original publisher-provided epoch arrays and a separate continuous export? Crosswalk the public OpenBMI ERP cohort before scoring. Pilot participant 1 reserved.",
+  "motivation": "In pilot session one the MAT target code is 1, while BDF trial_type Target has value 2. The first two timestamps within each command are unsorted in the MAT export. Direct equality of x and smt failed, but the native Pz differences agree up to a per-epoch additive offset. Check that geometry without assuming a particular baseline method. No tuning of a correlation criterion or editing events.",
+  "method": "All available 54 persons by 2 sessions. Validate 108 compressed source MAT digests and 216 continuous BDF digests separately and compare event times and strings after stable physical ordering. Check the source 800-sample smt epochs against unrounded x modulo an additive constant, quantify differences for the 4 preselected channels. Preserve every original Pz epoch including source precision and no labels in the waveform view. Compare continuous BDF and x within quantization retaining exceptions. Structural equivalence across releases is assessed per command, never treat native and BDF as independent. Freeze hashes independently before processing anonymous times or reading held decoding accuracy. No electrodes chosen by outcome."
+}
