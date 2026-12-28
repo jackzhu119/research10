@@ -1,0 +1,5 @@
+phase,pilot,people,files,blocks,flashes,positive,absent,min_lag,max_lag,min_between,rate,verified,bins,distinct_pz,distinct_time,distinct_role
+test,False,53,106,3816,228960,38160,0,38,360,7849,1000,422320000,21980160,106,106,2
+test,True,1,2,72,4320,720,0,39,221,7949,1000,7860000,414720,2,2,1
+train,False,53,106,3498,209880,34980,0,2,347,7760,1000,398224000,20148480,106,106,3
+train,True,1,2,66,3960,660,0,16,277,7939,1000,8592000,380160,2,2,1
