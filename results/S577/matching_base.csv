@@ -1,0 +1,2 @@
+dataset,predicted,max_error,correlation,n,mean,lo,hi,better,worse,tied,p_sign,p_assign,boot_valid
+PhysioNet1_MI,0.68015967748,0,0.888110288483,109,0.68015967748,0.440219548752,0.990476147738,107,2,0,1.84766015145e-29,9.999900001e-06,10000

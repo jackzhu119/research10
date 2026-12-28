@@ -1,0 +1,8 @@
+{
+  "experiment_id": "R10-S578",
+  "date_utc": "2026-12-28",
+  "question": "Does the originally weaker hand improve on separate future trials, or is the minimum-recall effect confined to picking the weaker hand after seeing each model's errors? Direct measurement check on S574, no new readout or correction.",
+  "status": "Designed after PhysioNet and Stieger outcomes and before Lee motor scoring. Personalization and previous-visit controls use the original stored predictions only. Labels are used for retrospective evaluation strata and never select calibration, features, polarity or threshold.",
+  "plan": "Identify the lower-recall side in the first 20 opportunities with the uncalibrated 14-lead head in each fold. Give half weight to tied sides and report counts. Freeze the side and evaluate its recall, the opposite recall and BA on all subsequent decisions. Also identify the weaker hand entirely in the earlier offline calibration phase of OpenBMI and evaluate all assessment decisions in the separate feedback phase. Use both days, keep the format pilot separate. Recompute the same estimands on the original seven leads without any masking, comparing calibrated vs zero on the same leads. This measures application of a fixed inference rule with no retraining.",
+  "statistics": "OpenBMI visit 1 feedback users 2..54 and PhysioNet MI after the prefix. Primary fixed-side recall gains on the original full and compact heads. Four paired exact sign tests, Holm and paired subject bootstrap seed 578, 10000 draws. Other analyses descriptive. Display both hand effects together and do not call weak-side improvement a ranking gain. Keep the full S574 analysis whether or not results agree."
+}
