@@ -1,0 +1,5 @@
+phase,split,records,commands,events,role_conflict,raw_mask_match,clock_mask_match,recovered,correct,unmatched,completely_correct,chronological_conflict,before_sort,after_sort
+test,held,104,3744,224640,0,3744,2974,3744,3744,0,104,1540,1,2
+test,pilot,4,144,8640,0,144,104,144,144,0,4,80,1,1
+train,held,104,3432,205920,528,3399,3095,3399,3399,33,103,1134,2,3
+train,pilot,4,132,7920,0,132,116,132,132,0,4,32,1,1
