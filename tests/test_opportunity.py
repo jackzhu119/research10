@@ -57,3 +57,11 @@ class TimingAndOpportunity(unittest.TestCase):
         for c in [(0,0,0),(1.,2,1),(3,-1,1),(False,1,1)]:
             with self.assertRaises(ValueError):Counts(*c)
         with self.assertRaises(ValueError):collapsed(5,4)
+
+    def test_emission(self):
+        from opportunity import binary_result
+        for y in [1,2]:
+            for z in [0,1,2]:
+                self.assertEqual(binary_result(y,int(y==z),int(z!=0)),z)
+        for e in [(1,1,0),(0,0,0),(1,-1,1),(1,0,None),(2,1,2)]:
+            with self.assertRaises(ValueError):binary_result(*e)

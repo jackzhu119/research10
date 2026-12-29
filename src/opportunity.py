@@ -46,3 +46,14 @@ def compare(a,b):
     if not e:return 'both_tie'if not h else 'precision_tie'
     if not h:return 'success_tie'
     return 'same'if e*h>0 else 'reversal'
+
+
+def binary_result(request,hit,issued):
+    """Minimal binary telemetry. Codes 1, 2 are actions and 0 is no emission.
+    Both flags must be observed. An incomplete record must not be coded as 0.
+    """
+    if any(not isinstance(q,Integral)for q in (request,hit,issued)):
+        raise ValueError('Expected integer codes')
+    if request not in (1,2)or isinstance(request,bool)or hit not in (0,1)or issued not in (0,1)or hit>issued:
+        raise ValueError('Incompatible flags or action alphabet')
+    return (request if hit else 3-request)if issued else 0
