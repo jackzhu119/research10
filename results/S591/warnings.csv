@@ -1,0 +1,3 @@
+dataset,n,p_exact_hit,p_exact_center,hit,n_left,n_right,n_tie,predict_left,predict_right,predict_tie,correct,wrong,neutral,majority,balanced_hit,auc,correlation
+Graz1_MI,8,0.25,0.108258928571,0.875,2,6,0,1,7,0,7,1,0,0.75,0.75,0.666666666667,0.66243716753
+Graz2_MI,9,0.166666666667,0.0528301366843,0.777777777778,5,4,0,3,6,0,7,2,0,0.555555555556,0.8,0.65,0.682822368037
