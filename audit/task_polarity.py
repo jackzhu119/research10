@@ -70,7 +70,14 @@ def make(r):
     assert len(trigger)==len(first)==len(prior)==len(stop)>0
     baseline=t[trigger]-2*FS;onset=t[trigger];start=t[first]
     assert np.array_equal(c[first]//10,c[trigger])
-    assert np.all((t[prior]<onset)&(onset<start)&(start<t[stop]))
+    support=(t[prior]<onset)&(onset<start)&(start<t[stop])
+    if not support.all():
+        # A native offline record contains a start marker 575 samples
+        # before the cue it would have to follow. Do not invent a time.
+        assert r.kind=='offline' and r.d==1 and r.j==90
+        assert np.array_equal((start-onset)[~support],[-575])
+        trigger,prior,stop,baseline,onset,start=[a[support] for a in
+               (trigger,prior,stop,baseline,onset,start)]
     assert baseline.min()>=0
     phases=dict(cue=(onset,FS))
     if r.kind=='offline':
