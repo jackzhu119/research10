@@ -1,0 +1,2 @@
+doi,creators,year,dataset,license,url,checked,derivative
+10.1184/R1/23677098.v1,"Forenzo D and He B",2023,EEG-BCI Dataset for Motor Imagery and Overt Spatial Attention EEG-BCI Control,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,2026-12-29 DataCite and Figshare API v1,Symmetric Forenzo MDM templates and source scaling from prior models and S575 reproduction. No individual recordings or identifiers in weights.
