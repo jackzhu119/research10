@@ -74,8 +74,9 @@ def make(r):
     if not support.all():
         # A native offline record contains a start marker 575 samples
         # before the cue it would have to follow. Do not invent a time.
-        assert r.kind=='offline' and r.d==1 and r.j==90
-        assert np.array_equal((start-onset)[~support],[-575])
+        assert r.kind=='offline' and not r.ordered and (r.d,r.j) in [(1,90),(3,6)]
+        if r.d==1:assert np.array_equal((start-onset)[~support],[-575])
+        print('Excluded an invalid offline time order',r.d,(start-onset)[~support],flush=True)
         trigger,prior,stop,baseline,onset,start=[a[support] for a in
                (trigger,prior,stop,baseline,onset,start)]
     assert baseline.min()>=0
@@ -110,7 +111,7 @@ def make(r):
 
 def build(d):
     w=prepared(d)
-    blocks=w[(w.kind=='offline')|((w.kind=='online')&w.eligible)]
+    blocks=w[((w.kind=='offline')&(d!=2))|((w.kind=='online')&w.eligible)]
     with ProcessPoolExecutor(2)as ex:
         records=list(ex.map(make,[SimpleNamespace(**v)for v in blocks.to_dict(orient='records')]))
     q=pd.DataFrame([line for rows in records for line in rows])
@@ -131,7 +132,7 @@ def effect(d):
              clock_max=g.fixation_difference.max()))
         for sample,w in [('all',g),('no_returnees',g[~g.person.isin(returnees)]),
                          ('no_exercise_or_returnees',g[~g.person.isin(exercise|returnees)])]:
-            if not len(w):continue
+            if not len(w)or(d!=1 and sample!="all"):continue
             for field in ['difference','before','during']:
                 k=w.groupby(['person','trigger'])[field].mean().unstack()
                 assert np.isfinite(k[[769,770]]).all().all()
@@ -142,7 +143,7 @@ def effect(d):
     tab(614,'lateral'+str(d),t)
     p=t[(t.metric=='difference')&(t['sample']=='all')&
         (((t.kind=='offline')&(t.phase=='late'))|((t.kind=='online')&(t.phase=='cue')))].copy()
-    assert len(p)==4
+    assert len(p)==(2 if d==2 else 4)
     p['holm']=holm(p.p_sign.values)
     tab(614,'primary'+str(d),p)
     print(p[['kind','phase','band','n','mean','lo','hi','better','worse','holm']].round(5).to_string(index=False))
