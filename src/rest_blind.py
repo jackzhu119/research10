@@ -97,11 +97,14 @@ def contrasts(k):
 
 def batch(tag):
     if tag=='base':
-        keys=sorted([f.stem for f in (VIEWS/'inputs').glob('*.npz')if not f.stem.startswith('lee-')])
+        keys=sorted([f.stem for f in (VIEWS/'inputs').glob('*.npz')if f.stem.startswith(('phy-','stg-'))])
         assert len(keys)==233
     elif tag in ('1','2'):
         keys=sorted([f.stem for f in (VIEWS/'inputs').glob('lee-??-'+tag+'-*.npz')])
         assert len(keys)==108
+    elif tag in ('cho','dreyer'):
+        keys=sorted([f.stem for f in (VIEWS/'inputs').glob(tag+'-??.npz')])
+        assert len(keys)==dict(cho=52,dreyer=87)[tag]
     else:raise ValueError(tag)
     with ProcessPoolExecutor(3)as pool:df=pd.DataFrame(list(pool.map(contrasts,keys)))
     from hashlib import sha256

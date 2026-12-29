@@ -110,11 +110,13 @@ def roster(tag):
     for row in seal.itertuples():
         if row.dataset=='PhysioNet':keys=[f'phy-{p:03d}'for p in range(1,110)]
         elif row.dataset=='Stieger':keys=[f'stg-{p:02d}-{row.visit}'for p in range(1,63)]
+        elif row.dataset in ('Cho','Dreyer'):
+            keys=[f'{row.dataset.lower()}-{p:02d}' for p in range(1,1+dict(Cho=52,Dreyer=87)[row.dataset])]
         else:keys=[f'lee-{p:02d}-{row.visit}-{row.phase}'for p in range(1,55)]
         g=sha256(''.join(digest(OUT/(k+'.npz'))for k in keys).encode()).hexdigest()
         assert len(keys)==row.n and g==row.digest
         name=f'{row.dataset}{row.visit}_{row.phase}'
-        if name.startswith('Lee'):
+        if name.startswith(('Lee','Cho','Dreyer')):
             yield name+'_pilot',keys[:1]
             keys=keys[1:]
         yield name,keys
