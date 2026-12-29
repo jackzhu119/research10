@@ -1,0 +1,3 @@
+system,template_f64,calibration_f64,numeric_bytes,intact_only_bytes,mask_only_bytes,history_bytes,expanded_parameter_bytes
+single,215,61,2208,1720,0,5760,4296
+bank,1300,40,10720,1720,8680,0,17520
