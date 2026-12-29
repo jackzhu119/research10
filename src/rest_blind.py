@@ -102,6 +102,9 @@ def batch(tag):
     elif tag in ('1','2'):
         keys=sorted([f.stem for f in (VIEWS/'inputs').glob('lee-??-'+tag+'-*.npz')])
         assert len(keys)==108
+    elif tag=='graz':
+        keys=sorted([f.stem for f in (VIEWS/'inputs').glob('graz-??-?.npz')])
+        assert len(keys)==17
     elif tag in ('cho','dreyer'):
         keys=sorted([f.stem for f in (VIEWS/'inputs').glob(tag+'-??.npz')])
         assert len(keys)==dict(cho=52,dreyer=87)[tag]

@@ -110,6 +110,8 @@ def roster(tag):
     for row in seal.itertuples():
         if row.dataset=='PhysioNet':keys=[f'phy-{p:03d}'for p in range(1,110)]
         elif row.dataset=='Stieger':keys=[f'stg-{p:02d}-{row.visit}'for p in range(1,63)]
+        elif row.dataset=='Graz':
+            keys=[f'graz-{p:02d}-{row.visit}'for p in range(1,10) if (p,row.visit)!=(4,1)]
         elif row.dataset in ('Cho','Dreyer'):
             keys=[f'{row.dataset.lower()}-{p:02d}' for p in range(1,1+dict(Cho=52,Dreyer=87)[row.dataset])]
         else:keys=[f'lee-{p:02d}-{row.visit}-{row.phase}'for p in range(1,55)]
