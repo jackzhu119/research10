@@ -107,7 +107,9 @@ def audit_trace(t,code,p,log):
           duration_min=int((t[stop]-t[start]).min()),duration_max=int((t[stop]-t[start]).max()),
           short=int((t[stop]-t[start]<FS).sum()),recorded_end=int(t[stop].max()))
     for side,l in enumerate(['lh','rh']):
-        for state,terminal in [('timeout',2),('hit',3),('miss',4)]:
+        # GDF xx2 counts all nonhits on d3, not just timeouts.
+        # Miss vs timeout requires the setting and terminal probability.
+        for state,terminal in [('end2',2),('hit',3),('end4',4)]:
             m[f'{l}_{state}']=int(((y==side)&(result==terminal)).sum())
     if p:
         try:
