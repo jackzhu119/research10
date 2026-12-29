@@ -209,7 +209,19 @@ class Replay:
                 raise ValueError('Invalid loss state')
 
     @classmethod
-    def prepare(cls,head,quiet,prefix=None):
+    def prepare(cls,head,quiet,prefix=None,*,rest_ready=False):
+        """Prepare one state with an explicit choice of loss calibration.
+
+        With rest_ready=True, simulate removal using only the *same* 20
+        intact quiet windows as for bias (S606). With a separate prefix
+        use 20 intact command windows instead (S583). Both require all
+        seven leads at calibration. Without either, only intact replay
+        is available. Neither mode uses hand labels.
+        """
+        if rest_ready:
+            if prefix is not None:raise ValueError('Choose either quiet or task history')
+            if head.d!=6:raise ValueError('Rest-only loss support requires all seven sites')
+            prefix=quiet
         z=check(quiet,head.d,20)
         bias=head.raw(z).sum(1)/52.
         if prefix is None:return cls(head,bias)
@@ -229,7 +241,7 @@ class Replay:
 
     def activate(self,missing=None):
         if missing is None:return Active(self.head,self.bias,self.head.names,None)
-        if self.q is None:raise ValueError('First obtain 20 intact command windows')
+        if self.q is None:raise ValueError('First calibrate a loss-ready state using quiet or task history')
         site=str(missing).upper()
         if site not in SEVEN:raise ValueError('Unknown sensor')
         return Active(self.head,self.offset[SEVEN.index(site)],[n for n in SEVEN if n!=site],
@@ -266,6 +278,8 @@ def main():
     q=p.add_subparsers(dest='action',required=True)
     t=q.add_parser('prepare',help='quiet + optional intact history to personal state')
     t.add_argument('weights');t.add_argument('data');t.add_argument('state')
+    t.add_argument('--rest-ready',action='store_true',
+                   help='use only 21 intact seconds for all seven losses; omit history')
     u=q.add_parser('predict',help='state + physical epochs without a missing electrode')
     u.add_argument('state');u.add_argument('data')
     u.add_argument('--missing',help='known single lost lead')
@@ -276,10 +290,11 @@ def main():
             h=Head.load(args.weights)
             quiet=rest(z['rest'],ch,fs,h.names)
             x=epochs(z['history'],ch,fs,h.names) if 'history'in z else None
-            model=Replay.prepare(h,quiet,x)
+            model=Replay.prepare(h,quiet,x,rest_ready=args.rest_ready)
             model.save(args.state)
             a=model.bias.mean()
-            print(json.dumps(dict(sites=len(ch),ready_for_loss=x is not None,
+            print(json.dumps(dict(sites=len(ch),ready_for_loss=model.q is not None,
+              loss_calibration='quiet' if args.rest_ready else 'task' if x is not None else 'none',
               mean_bias=a,predicted_weaker='left'if a>0 else 'right'if a<0 else 'tie')))
         else:
             view=Replay.load(args.state).activate(args.missing)

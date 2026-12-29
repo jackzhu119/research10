@@ -1,0 +1,7 @@
+dataset,kind,n,recordings,trials,adjacent,opposite,same,feedback_opposite,clock_min,clock_max
+Cho1_MI,sequence_only,51,51,10320,10269,5592,4677,0,,
+Dreyer1_MI,within_run,86,86,20512,19999,11492,8507,7701,,
+Graz_MI,consecutive_hand_trials,9,17,2448,1112,630,482,0,,
+Lee1_test,test_record,53,53,5300,5247,2862,2385,0,0,0
+Lee2_test,test_record,53,53,5300,5247,2974,2273,0,0,0
+PhysioNet1_MI,within_run,109,109,4918,4591,3461,1130,0,,

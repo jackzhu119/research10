@@ -44,6 +44,21 @@ class Portable(unittest.TestCase):
             ans=lift(z,b,t,d)
             np.testing.assert_allclose(norm(p@ans@p.T),z,atol=1.e-11)
 
+    def test_quiet_only(self):
+        a=Replay.prepare(self.h,self.r,rest_ready=True)
+        b=Replay.prepare(self.h,self.r,self.r)
+        c=Replay.prepare(self.h,self.r)
+        np.testing.assert_array_equal(a.activate().scores(self.c),c.activate().scores(self.c))
+        with self.assertRaises(ValueError):Replay.prepare(self.h,self.r,self.r,rest_ready=True)
+        for j,ch in enumerate(SEVEN):
+            z=covariance(np.delete(self.raw,j,axis=1))
+            np.testing.assert_array_equal(a.activate(ch).scores(z),b.activate(ch).scores(z))
+            with self.assertRaises(ValueError):a.activate(ch).predict(self.c)
+            w=branch(a.q,ch)[0]
+            r=norm(w@self.r@w.T)
+            np.testing.assert_allclose(a.activate(ch).scores(r).mean(1),
+                c.activate().scores(self.r).mean(1),atol=1e-10)
+
     def test_score_and_portable_state(self):
         m=Replay.prepare(self.h,self.r,self.c[:20])
         with TemporaryDirectory()as tmp:
