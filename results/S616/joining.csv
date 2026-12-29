@@ -1,0 +1,7 @@
+arm,mode,people,runs,n,nominal,nominal_past,nominal_future,same_day,history,future_with_history,future_with_zero,same_day_only,common,common_same,different_mapping,clock_bounds_changed
+2,all,4,105,2100,44,16,28,59,89,12,16,43,16,16,71,0
+2,nonpilot,4,105,2100,44,16,28,59,89,12,16,43,16,16,71,0
+3,all,5,109,2180,79,39,40,69,89,20,20,30,39,39,70,0
+3,nonpilot,4,87,1740,63,31,32,55,71,16,16,24,31,31,56,0
+4,all,2,81,1620,39,9,30,35,74,23,7,26,9,9,56,0
+4,nonpilot,2,81,1620,39,9,30,35,74,23,7,26,9,9,56,0
