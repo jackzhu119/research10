@@ -39,6 +39,14 @@ def source_eye():
     return t
 
 
+def safe_download(job):
+    try:
+        return retrieve(job)
+    except requests.RequestException as problem:
+        status=getattr(problem.response,'status_code',None)
+        raise IOError(f'{type(problem).__name__} HTTP {status} during acquisition')from None
+
+
 def acquisitions_eye(group,n):
     t=source_eye()
     if group=='meta':
@@ -49,7 +57,7 @@ def acquisitions_eye(group,n):
         assert u.i.nunique()==hi-lo+1
     jobs=[(EYE,q)for q in u.to_dict(orient='records')]
     with ThreadPoolExecutor(n)as pool:
-        files=list(pool.map(retrieve,jobs))
+        files=list(pool.map(safe_download,jobs))
     print('verified eye',group,len(files),int(u.bytes.sum()),flush=True)
 
 
