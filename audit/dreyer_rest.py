@@ -176,6 +176,12 @@ def parse(p):
             np.testing.assert_array_equal(old['hand'][prev],y)
             np.testing.assert_array_equal(old['source_sample'][prev],idx)
             start=t[z==768];fb=t[z==781];stop=t[z==800]
+            if (p,rid)==(40,3):
+                # TrialStart at 180224 but the file ends before the next cue.
+                assert len(start)==33 and len(idx)==32 and start[-1]>stop[-1]
+                assert start[-1]+3*FS>x.shape[1]
+                one.update(unpaired_trial_start=int(start[-1]))
+                start=start[:-1]
             assert len(start)==len(fb)==len(stop)==len(idx)
             assert np.all(abs(idx-start-3*FS)<=2) and np.all(stop>fb) and np.min(fb-idx)>=FS
             clean,fs=signals(x,FS)
