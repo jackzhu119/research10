@@ -1,0 +1,7 @@
+class,allowed_masks,fixed_masks,free_orbits,fixed_slots,unordered,below_before_order,ordered,minimum_weight
+axis,10596,36,1636,0,402698,18846,98424,336
+axis,10596,36,1636,3,4130780,102268,0,-1
+axis,10596,36,1636,6,22348,1247,0,-1
+diagonal,10596,24,2420,0,1211079,5433,161088,336
+diagonal,10596,24,2420,3,2810656,85856,0,-1
+diagonal,10596,24,2420,6,1972,616,0,-1
