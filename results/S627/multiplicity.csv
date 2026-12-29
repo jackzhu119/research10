@@ -1,0 +1,13 @@
+distinct,changed_keys,fixed_feasible,boards
+31,5,False,1
+31,5,True,2
+32,4,True,5
+33,3,True,3
+33,4,False,1
+33,4,True,1
+34,2,True,12
+34,3,False,1
+34,3,True,3
+34,4,True,1
+35,2,True,8
+36,0,True,2
