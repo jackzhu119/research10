@@ -1,0 +1,3 @@
+archive,link,criterion,people,runs,trials,hits,nonhits,raw_code2,raw_code4,unequal_criteria,asymmetric_pass,unequal_hits,hit_counts_agree,wrong_counts_agree,match_endpoint,wrong_endpoint,pass_run,earlier_cross,ties,all_ties,both,first_cross_checks,complete_checks,called_hits,called_wrong,called_timeout,labelled_wrong,clock_max_error,sum_max_error_pct,nonmonotone,timing_incorrect_if_7sec,samples
+d2,exact,same,4,105,2100,1013,1087,1087,0,86,28,96,34,31,1779,321,47,789,0,0,0,46,28,802,487,811,572,0.014421875,0.000100000000003,0,415,127998
+d2,exact,cross,4,105,2100,1013,1087,1087,0,86,61,96,80,79,1958,142,80,413,0,1,0,78,78,965,549,586,572,0.014421875,0.000100000000003,0,181,127998

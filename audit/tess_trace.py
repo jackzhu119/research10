@@ -94,6 +94,15 @@ def record(z,names,row):
     if a is None:return dict(**info,status='missing')
     with np.load(CHECK/f'd{row.d}'/(row.code+'.npz'))as w:raw={k:w[k]for k in w.files}
     cfg=log_fields(z.read(a))
+    aliases=0
+    for side in ('lh','rh'):
+        old=side+'_threhsold_wronghits'
+        if old in cfg:
+            new=side+'_wronghits'
+            if new in cfg and cfg[new]!=cfg[old]:return dict(**info,status='inconsistent wrong counts')
+            cfg[new]=cfg[old]
+            aliases+=1
+    info['legacy_spelling']=int(aliases!=0)
     fields=['lh_threhsold_hits','rh_threhsold_hits','lh_wronghits','rh_wronghits',
             'detectionthresholdlh','detectionthresholdrh','timeout']
     if not all(k in cfg for k in fields):return dict(**info,status='fields')
