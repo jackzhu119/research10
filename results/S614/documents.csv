@@ -1,0 +1,4 @@
+type,files,bytes,clock,basename_exact,size_match,byte_match,manifest_matches
+gdf,4,77086128,4,0,4,4,4
+log,4,2189,4,0,0,0,0
+txt,4,144165,4,0,4,4,4

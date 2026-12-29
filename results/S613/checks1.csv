@@ -1,0 +1,4 @@
+archive,link,people,runs,trials,syntax_pass,syntax_strict,syntax_unknown,syntax_status_errors,syntax_earlier,same_errors,cross_errors,unique,both,neither,strict_unique,robust_unique,prefix_unique,prefix_both,prefix_neither,prefix_predicts,unequal,unique_response,unique_counts,nonzero,reversed,identified_trials,hits,wrong,timeout,early_timeouts,late_errors,timeout_min,timeout_max,hit_rate,correct_per_command
+1,exact,20,453,9060,453,444,0,0,0,1311,713,434,19,0,425,425,350,103,0,350,354,453,453,404,259,9060,4293,1239,3528,264,7,6.969,7.069,0.473841059603,0.776030368764
+1,same_run,2,2,40,2,2,0,0,0,0,0,2,0,0,2,2,0,2,0,0,0,2,2,2,0,40,19,3,18,0,0,7.005,7.052,0.475,0.863636363636
+1,same_time,1,1,20,1,1,0,0,0,0,10,1,0,0,1,1,1,0,0,1,1,1,1,1,0,20,12,0,8,0,0,7.005,7.051,0.6,1

@@ -1,0 +1,3 @@
+archive,screen,subjects,sessions_with_post,runs,trials,nominal,future,matched_trials,future_trials,same_date_prior,same_date_supported,supported_tasks,missed_without_clock,unmatched_both,gap_min_seconds,gap_max_seconds,short_supported,short_all
+d1,all,20,0,456,9120,0,0,0,0,0,0,0,0,456,,,0,964
+d1,nonpilot,20,0,456,9120,0,0,0,0,0,0,0,0,456,,,0,964

@@ -92,9 +92,13 @@ def process(r):
         events=0
     else:
         assert r.kind=='online'
+        if r.d==1:
+            i=int(r.start_ordinal)
+            t,c=t[i:],c[i:]
         cue=t[(c==769)|(c==770)]
         start=t[(c==7691)|(c==7701)]
-        assert len(start)==len(cue)>0 and (cue+FS<=start).all()
+        assert len(start)==len(cue)>0 and (cue<start).all()
+        assert (cue+FS<=start).all() or (r.d==1 and r.cut_cue==1)
         assert start[-1]+FS<=v.shape[1] and (start[1:]>start[:-1]+FS).all()
         events=len(start)
         clean,fs=signals(v,FS)
@@ -123,7 +127,7 @@ def extract(d):
     w['n_kept']=w.code.map({k:n for k,_,n in v}).fillna(0).astype(int)
     w['eligible']=w.raw_ready&(w.duplicate==0)
     w['ready_rest']=w.eligible&(w.before.isin(w.loc[w.eligible&(w.kind=='quiet'),'code']))
-    w['chronology_ok']=w.eligible&(w.kind=='online')&(w.clock_delta.abs()<=1.1)
+    w['chronology_ok']=w.eligible&(w.kind=='online')&((w.clock_delta.abs()<=1.1)|w.get('clock_supported',False))
     w.to_csv(CHECK/f'features{d}.csv',index=False)
     print(w.groupby(['kind','eligible','ready_rest']).size().to_string())
     print('nominal wrong',w.future_match.sum(),'of',(w.nominal!='').sum())

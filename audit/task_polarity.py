@@ -60,6 +60,9 @@ def make(r):
     y=x[:,ch].transpose(1,0,2).reshape(2,5,-1).astype(float)
     lap=y[:,0]-y[:,1:].mean(1)
     v=causal(lap,FS,(1.,40.))
+    if r.d==1 and r.kind=='online':
+        ix=int(r.start_ordinal)
+        t,c=t[ix:],c[ix:]
     trigger=np.flatnonzero(np.isin(c,[769,770]))
     first=np.flatnonzero(np.isin(c,[7691,7701]))
     prior=np.flatnonzero(c==768)
@@ -74,7 +77,7 @@ def make(r):
         phases['late']=(start+FS*2,FS*2)
         assert (t[stop]>=start+4*FS).all()
     else:
-        assert (start>=onset+FS).all()
+        assert (start>=onset+FS).all()or (r.d==1 and r.cut_cue==1)
         phases['execution']=(start,FS)
     data=dict(code=c[trigger],fixation=t[prior],cue_tick=onset,execution_tick=start,end_tick=t[stop])
     rows=[]

@@ -81,6 +81,14 @@ def lookup(e,names,stem):
     right=[n for n in names if n.startswith(prefix)and n.endswith('.log')]
     if len(left)==len(right)==1 and right[0][:-4]+'_probabilities_log.txt'in names:
         return right[0],right[0][:-4]+'_probabilities_log.txt','same_run'
+    # A single participant-ID token can differ at file level. Do not
+    # leave the parent subject/session or drop the full run timestamp.
+    prefix=stem.rsplit('/',1)[0]+'/'
+    token=stem.rsplit('__',1)[-1]
+    g=[n for n in names if n.startswith(prefix)and n.endswith(token+'.gdf')]
+    nearby=[n for n in names if n.startswith(prefix)and n.endswith(token+'.log')]
+    if len(g)==len(nearby)==1 and nearby[0][:-4]+'_probabilities_log.txt'in names:
+        return nearby[0],nearby[0][:-4]+'_probabilities_log.txt','same_time'
     return None,None,'no_match'
 
 
