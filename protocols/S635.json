@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S635",
+  "date_utc": "2026-12-29",
+  "question": "Existing order audit, in the very same new motor recordings. Are prescribed hand sequences shared across subjects or sessions, and can an ordinal baseline perform without EEG? Does this confound the fixed S633 readout?",
+  "control": "Use only donor ID 1 and visit ordinal, within-day physical block and command index. Predict binary L/R before knowing the held answers. Use preceding visit's corresponding index as within-participant control; if foot or missing, allocate half to each hand. For three-class data exclude foot only in scoring, never realign after removing them. Include exact vector duplicates and exposure rates. Also check same-pattern agreement after common within-block reshuffles. No classifier receives these features. No labels on the signal branch before it is sealed.",
+  "scope": "Ordered schedules can recur without a decoder exploiting them. Expected accuracy conditional on counts, agreement and ties descriptive. Protocols and visits do not count as independent if scripts repeat. A null result ends this control. No additional models."
+}

@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S634",
+  "date_utc": "2026-12-29",
+  "question": "Does the S606 post-quiet single-site loss solution generalize to the new WBCIC multi-day release? Is covariance-shape personalization relevant with the recipient's own bias held fixed?",
+  "data": "S633 records. Same seven sensors, class labels, primary imagery clock and no tuning. All eligible visits including first, same held and pilot rules. Simulate a known loss only after rest. No leakage of intact task channels to the active solution. All single-site losses with own conditional covariance, paired spline, six-site masked refit, and paired refit, as before. Full five frozen folds. Compare a previous-day state and carry of spatial shape only on matched consecutive days as secondary. Do not compare saved past state as though it used the current intact quiet record.",
+  "scoring": "Primary agreement of the personalized solution with intact action vs matched spline, and true BA vs ordinary physical six-site MDM refit. Third: S631 held-person spatial swap with same own offset and paired recalibration, donors sharing visit ordinal and protocol, equal weights to visits and people. Holm three within 2C, sign on spline and refit comparisons, centered across-person permutation on exchange, 49999 draws plus one, participant bootstrap seed 634. Distinguish BA from agreement, include repeated and opposite actions and loss by sensor. 3C supplemental. Combine no reused identities."
+}
