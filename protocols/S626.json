@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S626",
+  "date_utc": "2026-12-29",
+  "question": "Can the S571-572 exact time certificate without stimulus text or target labels recover previously unseen clocks in these same two protocols? Operation is a risk audit for data packaging, not decoding intelligence.",
+  "inputs": "Use only the Pz epoch over the same full 0-600 ms as S623/624, continuous readings before averaging. Hide onset, command identifiers and status from recovery. Construct bags on the session-1 assessment portion (Eye) or on each separate actual test run (Won). Use the earlier frozen one-channel quantization/operator with epoch centering; pilot 1 and 4 separate. No additional eligibility based on outcomes. All 18 or 180 windows of each complete command. One bag per recording. No information about order between disconnected groups.",
+  "analysis": "Apply the existing S572 exact minimum lag certificate with no new parameter; include S571 where available. Verify implied groups, relative offsets, neighboring membership and all-or-none recovery against independent log clocks after locking the predictions. Retain abstentions and failures; no substitution. Positive control with independent white samples on the same absolute clocks prior to segmentation, negative control with independent epochs, fixed seed 626. Inspect cuts by assigning deterministic random rows versus connected components. Measure direct cross-fold sample sharing and potential coverage among assessment requests, never label actual published results as affected from a simulated split."
+}
