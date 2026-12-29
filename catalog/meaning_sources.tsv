@@ -1,0 +1,6 @@
+source	permanent_reference	reading	limit
+Alawieh et al. 2025, PNAS	10.1073/pnas.2418920122	Study design and protocol in supplement	Protocol text does not resolve every recorded numeric trigger
+Zenodo release	10.5281/zenodo.15454355	Raw GDF, traces and logs, d1 through d4, native records and clocks in S608	Some participants return, including the crossover
+NEMAR nm000312	10.82901/nemar.nm000312 version 1.0.0	Left=1 and right=2 offline re-release; matching to raw offline triggers S615	Derivative, not an independent study of the mapping
+MOABB loader	NeuroTechX/moabb@d5e5f3ffeb8d0a7616ea903d8cbc5084d83e9315 moabb/datasets/alawieh2025.py L60	Offline 769 left and 770 right	Related software, not independent confirmation
+Course task specification	tanai-prathapam/bci_hw1@ed9429ffd14b26c391ae363a9cd767af6bc1e40b BCI_HW1_spatial_filtering.pdf blob cbd6329df13e21c83ee5ce96d3471453a5033401 pp.1-2	RH/LH for 769/770, 7691/7701. S614 four online GDF matches, logs distinct	Auxiliary online material. Cannot establish task meaning across conditions alone

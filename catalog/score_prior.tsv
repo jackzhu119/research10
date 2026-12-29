@@ -1,0 +1,89 @@
+doi_or_entry	search_zero_based	year	title
+10.1007/s10548-015-0429-3	5	2015	Predicting Inter-session Performance of SMR-Based Brain-Computer Interface Using the Spectral Entropy of Resting-State EEG.
+10.1007/s11571-011-9167-8	2	2011	Semi-supervised joint spatio-temporal feature selection for P300-based BCI speller.
+10.1016/j.clinph.2012.08.002	2	2013	The effects of stimulus timing features on P300 speller performance.
+10.1016/j.cmpb.2019.03.009	1|2	2019	Algorithmic clustering based on string compression to extract P300 structure in EEG signals.
+10.1016/j.cmpb.2019.05.011	2	2019	Pairwise and variance based signal compression algorithm (PVBSC) in the P300 based speller systems using EEG signals.
+10.1016/j.jneumeth.2021.109300	2	2021	Enhancing P300 based character recognition performance using a combination of ensemble classifiers and a fuzzy fusion method.
+10.1016/j.jneumeth.2026.110727	0|2	2026	ATCRN: Attention-guided Temporal Convolutional Remix Network for P300 speller.
+10.1016/j.neunet.2025.107876	1|2	2025	Dual branch neural network with dynamic learning mechanism for P300-based brain-computer interfaces.
+10.1016/j.neuroimage.2009.07.045	2	2010	A regularized discriminative framework for EEG analysis with application to brain-computer interface.
+10.1016/j.neuroimage.2023.120209	2	2023	LMDA-Net:A lightweight multi-dimensional attention network for general EEG-based brain-computer interfaces and interpretability.
+10.1038/s41597-022-01509-w	1|2	2022	EEG Dataset for RSVP and P300 Speller Brain-Computer Interfaces.
+10.1038/s41598-026-44052-z	2	2026	Distance-based temporal similarity metrics for adaptive channel selection in multi-modal EEG-fNIRS BCI frameworks.
+10.1088/1741-2552/aa7525	3	2017	Optimizing the stimulus presentation paradigm design for the P300-based brain-computer interface using performance prediction.
+10.1088/1741-2552/aae597	5	2018	Neurophysiological predictors and spectro-spatial discriminative features for enhancing SMR-BCI.
+10.1088/1741-2552/abb4a6	3	2020	Operate P300 speller when performing other task.
+10.1088/1741-2552/ac028b	2	2021	Enhancement for P300-speller classification using multi-window discriminative canonical pattern matching.
+10.1088/1741-2552/ac42b4	2	2022	Feature selection method based on Menger curvature and LDA theory for a P300 brain-computer interface.
+10.1088/1741-2552/ad1f7a	5	2024	Transfer learning with data alignment and optimal transport for EEG based motor imagery classification.
+10.1088/1741-2552/ad430d	2	2024	Signal alignment for cross-datasets in P300 brain-computer interfaces.
+10.1088/1741-2552/add772	0	2025	Novel sequential BCI speller based on ERPs and event-related slow cortical potentials.
+10.1088/1741-2552/ae541d	0|2	2026	Multi-head noise regression for single-channel EEG: estimating ocular and muscle contamination to guide artifact removal.
+10.1088/1741-2552/aeb62c	3	2026	The calibration-to-accuracy mapping in P300 spellers does not transport across cohorts and was not restored by tested alignment or local recalibration.
+10.1088/1741-2560/10/2/026001	0	2013	A hybrid BCI speller paradigm combining P300 potential and the SSVEP blocking feature.
+10.1088/1741-2560/12/2/026009	0|2	2015	Non-target adjacent stimuli classification improves performance of classical ERP-based brain computer interface.
+10.1088/1741-2560/12/4/046018	2	2015	Incorporating advanced language models into the P300 speller using particle filtering.
+10.1088/1741-2560/12/6/066024	5	2015	Efficient resting-state EEG network facilitates motor imagery performance.
+10.1088/1741-2560/13/2/026008	0|3	2016	Partially supervised P300 speller adaptation for eventual stimulus timing optimization: target confidence is superior to error-related potential score as an uncertain label.
+10.1088/1741-2560/13/2/026024	3	2016	Pushing the P300-based brain-computer interface beyond 100 bpm: extending performance guided constraints into the temporal domain.
+10.1088/1741-2560/6/2/026003	2	2009	Overlap and refractory effects in a brain-computer interface speller based on the visual P300 event-related potential.
+10.1088/1741-2560/6/4/046011	0	2009	Visual modifications on the P300 speller BCI paradigm.
+10.1088/1741-2560/9/1/016009	3	2012	Dense codes at high speeds: varying stimulus properties to improve visual speller performance.
+10.1101/2025.10.28.685216	3	2025	Near-Optimal P300 Speller Performance Using Large Language Models: A Multi-Model Analysis with Performance Bounds
+10.1101/2025.11.06.686984	0	2025	Connecting a P300 speller to a large language model
+10.1109/embc.2013.6610481	1	2013	Noise enhanced array signal detection in P300 speller paradigm using ICA-based subspace projections.
+10.1109/embc.2014.6944529	0|2	2014	Improving single-trial detection of event-related potentials through artificial deformed signals.
+10.1109/embc.2017.8037827	2	2017	Real-time analysis on ensemble SVM scores to reduce P300-Speller intensification time.
+10.1109/embc.2019.8857087	2|3	2019	SLES: A Novel CNN-based Method for Sensor Reduction in P300 Speller.
+10.1109/iembs.2006.259520	2	2006	Assessment of preprocessing on classifiers used in the p300 speller paradigm.
+10.1109/iembs.2006.260694	2	2006	An effective BCI speller based on semi-supervised learning.
+10.1109/iembs.2007.4353480	1|2	2007	Subspace estimation approach to P300 detection and application to brain-computer interface.
+10.1109/iembs.2009.5334054	2	2009	Supervised adaptive downsampling for P300-based brain computer interface.
+10.1109/jbhi.2024.3498916	4	2025	REI-Net: A Reference Electrode Standardization Interpolation Technique Based 3D CNN for Motor Imagery Classification.
+10.1109/jbhi.2026.3712320	2	2026	Supervised Contrastive Learning Enables High Performance P300 Spelling with Minimal Calibration.
+10.1109/smc53654.2022.9945561	3	2022	Language Model-Guided Classifier Adaptation for Brain-Computer Interfaces for Communication.
+10.1109/tbme.2004.826698	2	2004	BCI Competition 2003--Data set IIb: support vector machines for the P300 speller paradigm.
+10.1109/tbme.2008.915728	2	2008	BCI competition III: dataset II- ensemble of SVMs for BCI P300 speller.
+10.1109/tbme.2013.2261994	2	2013	An online semi-supervised brain-computer interface.
+10.1109/tbme.2018.2875024	2	2019	Improving Performance of Devanagari Script Input-Based P300 Speller Using Deep Learning.
+10.1109/tbme.2024.3492506	0	2025	A Growing Bubble Speller Paradigm for Brain-Computer Interface Based on Event-Related Potentials.
+10.1109/tbme.2026.3653024	5	2026	RUNet: A Zero-Calibration Framework for Cross-Domain EEG Decoding via Riemannian and Unsupervised Representation Learning.
+10.1109/tbme.2026.3663323	2	2026	A Fully Unsupervised Online Classification Algorithm for Event-Related Potential Based Brain-Computer Interfaces.
+10.1109/tnnls.2021.3083710	2	2022	Ensemble Support Vector Recurrent Neural Network for Brain Signal Detection.
+10.1109/tnsre.2014.2300091	2	2014	Integrating language information with a hidden Markov model to improve communication rate in the P300 speller.
+10.1109/tnsre.2015.2413943	2	2015	Grouped Automatic Relevance Determination and Its Application in Channel Selection for P300 BCIs.
+10.1109/tnsre.2015.2461495	3	2016	Adding Real-Time Bayesian Ranks to Error-Related Potential Scores Improves Error Detection and Auto-Correction in a P300 Speller.
+10.1109/tnsre.2018.2801887	2	2018	A Speedy Calibration Method Using Riemannian Geometry Measurement and Other-Subject Samples on A P300 Speller.
+10.1109/tnsre.2023.3237319	2	2023	ST-CapsNet: Linking Spatial and Temporal Attention With Capsule Network for P300 Detection Improvement.
+10.1109/tnsre.2024.3415474	2	2024	A Cascade xDAWN EEGNet Structure for Unified Visual-Evoked Related Potential Detection.
+10.1109/tnsre.2024.3457502	2	2024	Subject-Independent Wearable P300 Brain-Computer Interface Based on Convolutional Neural Network and Metric Learning.
+10.1109/tnsre.2026.3734253	0	2026	SPAR-EEG: Selective Pass-Wise Artifact Reduction for Wearable Single-Channel EEG Denoising.
+10.1109/tpami.2010.125	2	2011	Convolutional neural networks for P300 detection with application to brain-computer interfaces.
+10.1142/s0129065716500106	0|2	2016	Incorporation of Inter-Subject Information to Improve the Accuracy of Subject-Specific P300 Classifiers.
+10.1155/2018/2406909	1	2018	Assessment of Multivariate Neural Time Series by Phase Synchrony Clustering in a Time-Frequency-Topography Representation.
+10.1177/1545968312445910	5	2013	Resting state changes in functional connectivity correlate with movement recovery for BCI and robot-assisted upper-extremity training after stroke.
+10.1177/15500594221078166	2	2023	Experimental Validation of the Cumulative MDRM in theP300 Speller Machine.
+10.1186/s12938-016-0134-9	0	2016	Combining multiple features for error detection and its application in brain-computer interface.
+10.1186/s12984-024-01349-2	5	2024	Fatigue in children using motor imagery and P300 brain-computer interfaces.
+10.1371/journal.pone.0033758	2	2012	A bayesian model for exploiting application constraints to enable unsupervised training of a P300-based BCI.
+10.1371/journal.pone.0148886	5	2016	Large-Scale Assessment of a Fully Automatic Co-Adaptive Motor Imagery-Based Brain Computer Interface.
+10.1371/journal.pone.0207351	5	2019	A large scale screening study with a SMR-based BCI: Categorization of BCI users and differences in their SMR activity.
+10.1371/journal.pone.0349281	3	2026	Near-optimal P300 speller performance using large language models: A multi-model analysis with performance bounds.
+10.21203/rs.3.rs-2828823/v1	5	2023	Fatigue in Children Using Motor Imagery and P300 Brain-Computer Interfaces
+10.3233/thc-171074	2	2018	Training set extension for SVM ensemble in P300-speller with familiar face paradigm.
+10.3389/fncom.2015.00146	2	2015	Convolutional Neural Network for Multi-Category Rapid Serial Visual Presentation BCI.
+10.3389/fnhum.2022.875851	2	2022	A Regional Smoothing Block Sparse Bayesian Learning Method With Temporal Correlation for Channel Selection in P300 Speller.
+10.3389/fnins.2011.00112	1	2011	Listen, You are Writing! Speeding up Online Spelling with a Dynamic Auditory BCI.
+10.3389/fnins.2017.00226	0|2	2017	A Generic Transferable EEG Decoder for Online Detection of Error Potential in Target Selection.
+10.3389/fnrgo.2022.1045653	2	2022	Merging Brain-Computer Interface P300 speller datasets: Perspectives and pitfalls.
+10.3390/brainsci13091288	5	2023	Predicting Motor Imagery BCI Performance Based on EEG Microstate Analysis.
+10.3390/brainsci14080836	2	2024	An Intrinsically Explainable Method to Decode P300 Waveforms from EEG Signal Plots Based on Convolutional Neural Networks.
+10.3390/s21123961	2	2021	A Single-Trial P300 Detector Based on Symbolized EEG and Autoencoded-(1D)CNN to Improve ITR Performance in BCIs.
+10.3758/s13428-017-0856-z	2	2017	Regularization and a general linear model for event-related potential estimation.
+10.3791/64959	3	2023	P300-Based Brain-Computer Interface Speller Performance Estimation with Classifier-Based Latency Estimation.
+10.64898/2026.06.17.732982	2	2026	Data aggregation strategies for a P300 speller: decoding models, epoch averaging, cross-subject ensembles, and multi-channel models
+10.64898/2026.06.24.734268	2	2026	Postprocessing of P300 Speller Output with a Large Language Model
+10.64898/2026.07.30.26359353	3	2026	Calibration-derived decoder discriminability is associated with online P300-speller accuracy, but the fitted mapping does not transport across cohorts
+10.64898/2026.08.20.26360939	2|3	2026	Intent Drift in LLM-Assisted BCI Communication: An In-Silico Benchmark Under Simulated Decoder Corruption
+10.64898/2026.08.30.26361777	2|3	2026	Limits of Trial-Adaptive Neural–Language Fusion Across Large Language Models in P300 Brain–Computer Interfaces
