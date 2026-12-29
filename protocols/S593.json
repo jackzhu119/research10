@@ -1,0 +1,6 @@
+{
+  "experiment_id": "R10-S593",
+  "date_utc": "2026-12-29",
+  "question": "Resolve the legacy-to-native covariance discrepancy flagged in S581 without changing eligibility or preprocessing. Are format quantization and timing measured separately?",
+  "scope": "Selected after reading the audit error, not from outcome values. The largest covariance discrepancy was in B78. Inspect all 6 runs and the two adjacent releases B76 and B77 made available by the same Drive raw batch. Compare native GDF 1.25 to NEMAR nm000250 v1.0.6 sourcedata EDF, manifest independently pinned in phase_candidates.csv. For each channel use the declared physical/digital calibration, check sample alignment and prediction by digital rounding. Verify EDF-derived first second covariance against the original masked legacy R10-1716 under the legacy 3 s warmup. Report discrepancies, digitization steps, clipping or rescaling and the change in five-fold decisions, using the native resting state in both. Never treat a member of the ERP or imagery benchmark as a new user or drop anyone by measurement quality."
+}
