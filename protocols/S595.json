@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S595",
+  "date_utc": "2026-12-29",
+  "question": "Can a five-sequence speller retain the S587 limits while keeping simultaneously lit cells spatially apart? This is a refinement of the timing/design control, not a new clinical claim. Seek a reproducible witness without EEG outcomes.",
+  "scope": "Actual 6x6 boards: Lee et al. 2019 Fig 2 and Chandravadia et al. 2025 Fig 1. Keep six illuminated symbols per slot, two of each per 12 slots, 60 slots, all first-sequence masks distinct, minimum slot gap 3 across sequences, pair co-exposure cap 2 (minimum full Hamming distance 16). Avoid coflashing cells at horizontal, vertical or diagonal distance 1 (Chebyshev). Include toroidal edges where possible to allow transitive relabeling by random translations preserving geometry. A uniform random translation on the torus independently per command makes a fixed intended symbol have a uniform design column, independent of prompt identity, if the chosen map and prompt are not observed. Do not claim universal independence with keys exposed.",
+  "method": "Enumerate feasible flashes, symmetry and graph constructions, then check independent of search. If full conjunction infeasible for the searched subclass, report that restriction. Compare exact counts and spacing with S587 and author layouts, no selection from empirical decoding gains. Adjacent co-flashing is a design characteristic, not the full adjacent distractor effect. Real display hardware and physiological advantage remain unverified."
+}
