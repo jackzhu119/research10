@@ -1,0 +1,3 @@
+assignment,panel,subset,days,trials,method,reference,metric,n,mean,lo,hi,better,worse,tied,p_sign,holm
+gdf,main,full,60,6181,past,refit,ba,20,0.00598875759437,0.00151821333587,0.0110702217625,15,5,0,0.041389465332,0.0827789306641
+gdf,main,full,60,6181,past,spline,agree,20,0.00743592552426,0.00377442348719,0.0110554950207,15,5,0,0.041389465332,0.0827789306641
