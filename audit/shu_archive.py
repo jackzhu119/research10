@@ -88,10 +88,37 @@ def packet(r):
     return decode(r,v)
 
 
+def reliable_part(source,start,stop):
+    """Keep the inflater alive during a transient upstream outage.
+    Back off on unavailable ranges. Never accept a partial or mismatched slice.
+    """
+    if not 0<=start<stop<=source['size']:raise ValueError('range bounds')
+    for count in range(32):
+        url=source['download_url']
+        if count%2:url=url.replace('ndownloader.figshare.com','figshare.com/ndownloader')
+        delay=min(12*(2**count),110)
+        try:
+            headers={'Range':f'bytes={start}-{stop-1}','Accept-Encoding':'identity'}
+            with requests.get(url,headers=headers,stream=True,timeout=(14,95))as r:
+                if r.status_code==206:
+                    if r.headers.get('Content-Range')!=f"bytes {start}-{stop-1}/{source['size']}":
+                        raise ValueError('range identity')
+                    b=r.content
+                    if len(b)==stop-start:return b
+                elif r.status_code not in (408,425,429,500,502,503,504):
+                    raise ValueError(f'range response {r.status_code}')
+                if r.status_code==429 and r.headers.get('Retry-After','').isdigit():
+                    delay=max(delay,int(r.headers['Retry-After']))
+        except requests.RequestException:
+            pass
+        if count!=31:time.sleep(delay)
+    raise IOError('Timeout acquiring Figshare byte range')
+
+
 def large(r,width=4,chunk=8*1024**2):
     """Decode bounded slices in order; the full object is CRC'd, not saved."""
     a=r['offset']
-    z=read_part(SOURCE,a,a+4096)
+    z=reliable_part(SOURCE,a,a+4096)
     if z[:4]!=b'PK\x03\x04':raise ValueError('local header')
     h,k=struct.unpack_from('<HH',z,26)
     assert z[30:30+h]==r['path'].encode()and struct.unpack_from('<H',z,8)[0]==r['method']==8
@@ -102,7 +129,7 @@ def large(r,width=4,chunk=8*1024**2):
         active=deque()
         def send():
             v=next(ranges,None)
-            if v:active.append(pool.submit(read_part,SOURCE,*v))
+            if v:active.append(pool.submit(reliable_part,SOURCE,*v))
         for _ in range(width):send()
         while active:
             value=active.popleft().result()

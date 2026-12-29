@@ -40,11 +40,14 @@ def source_eye():
 
 
 def safe_download(job):
-    try:
-        return retrieve(job)
-    except requests.RequestException as problem:
-        status=getattr(problem.response,'status_code',None)
-        raise IOError(f'{type(problem).__name__} HTTP {status} during acquisition')from None
+    for cycle in range(24):
+        try:
+            return retrieve(job)
+        except requests.RequestException as problem:
+            status=getattr(problem.response,'status_code',None)
+            if cycle==23 or status not in (None,408,425,429,500,502,503,504):
+                raise IOError(f'{type(problem).__name__} HTTP {status} during acquisition')from None
+            time.sleep(min(25*(2**cycle),125))
 
 
 def acquisitions_eye(group,n):
@@ -91,12 +94,12 @@ def fetch_won(job):
     if need:
         lo=min(bounds(r)[0] for r in need);hi=max(bounds(r)[1] for r in need)
         if hi-lo>32*2**20:raise IOError('Unexpected archive span')
-        for k in range(9):
+        for k in range(35):
             try:
                 v=once(source,lo,hi)
                 break
             except (IOError,requests.RequestException):
-                if k==8:raise
+                if k==34:raise
                 time.sleep(min(80,3*2**k))
         for r in need:
             a=decode(r,v[r['offset']-lo:])
