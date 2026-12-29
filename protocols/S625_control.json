@@ -1,0 +1,6 @@
+{
+  "experiment_id": "R10-S625_control",
+  "date_utc": "2026-12-29",
+  "scope": "Before any held keyboard readout. Keep all S625 controls. A focused diagnostic in the same command task links S627 structural identity loss to the requested order/EEG/joint comparison, with no tuned mixing gain. Exact positional lookup from the format pilot, EEG-only frozen S623 or S624, and EEG with position used solely to resolve a tied final winner when the pilot key is among those winners (otherwise score split as before). This diagnostic is secondary and uses no calibration of a new predictor. Separately show a full cross-user schedule baseline using the given role-at-ordinal template. Compare with a common shuffle of the donor, never align using recipient truth. Do not equate available text lookup with real author behavior.",
+  "engineering": "For S624 approximate SWLDA use the source software pinned in catalog/won_keyboard_reference.tsv. MathWorks stepwisefit documentation (https://www.mathworks.com/help/stats/stepwisefit.html) gives default removal max(0.1,PEnter), so use .10 and .08. Fit intercept and add best term while any qualifies, then remove worst if warranted. Final >60 term cap as source script using p-values, without a refit. Do not use held choices for model selection, parity checks are descriptive. No hardware/software identity implied."
+}
