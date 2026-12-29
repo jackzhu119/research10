@@ -1,0 +1,2 @@
+dataset,people,imagery,left,right,seal,all_gdf,bytes,two_reader_values,reader_error,max_reader_lag,original_tasks,included_runs,baselines,missing_stop,repeated_markers,shortest_baseline,earliest_feedback,max_relative_cov,median_run_cov,min_cosine,original_events,excluded_events
+Dreyer,87,20752,10374,10378,b786a86f3a71b3d49b9d4c488fb87c435b83a3220e1b6aca69761e62ddc95371,694,34160690708,1867799808,1.16415321827e-10,0,520,519,174,2,4,90720,639,0.20905594293,0.00692978981726,0.984298507795,20792,40
