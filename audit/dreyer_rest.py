@@ -154,7 +154,13 @@ def parse(p):
         assert set(old['subcohort'])=={r['stage']}
         if 'baseline'in f.name:
             field='rest'if '_OE_'in f.name else 'closed'
-            start,=t[z==32775];stop,=t[z==32776]
+            # Some manual markers are sent twice (A16). Take only the interval
+            # covered by both pairs, independent of the signal and task labels.
+            starts=t[z==32775];stops=t[z==32776]
+            assert len(starts)>0 and len(stops)>0 and max(np.ptp(starts),np.ptp(stops))<=FS
+            start=starts.max();stop=stops.min()
+            one.update(start_count=len(starts),stop_count=len(stops),
+                start_spread=np.ptp(starts),stop_spread=np.ptp(stops))
             assert 0<=start<stop<=x.shape[1] and stop-start>=21*FS and field not in prior
             prior[field]=baseline(x[:,start:stop],FS)
             one.update(run=-1 if field=='rest'else -2,baseline_start=int(start),baseline_end=int(stop))
@@ -221,6 +227,7 @@ def seal():
     assert len(b)==174
     s=dict(**u,all_gdf=len(z),bytes=z.bytes.sum(),two_reader_values=z.copied_values.sum(),reader_error=z.reader_error.max(),
           max_reader_lag=0,original_tasks=len(a),included_runs=len(valid),baselines=len(b),
+          repeated_markers=int(((b.start_count>1)|(b.stop_count>1)).sum()),
           shortest_baseline=(b.baseline_end-b.baseline_start).min(),earliest_feedback=valid.min_feedback_samples.min(),
           max_relative_cov=valid.max_rel.max(),median_run_cov=valid.median_rel.median(),min_cosine=valid.min_cosine.min(),
           original_events=int(a.events.sum()),excluded_events=int(a.events.sum()-valid.events.sum()))
