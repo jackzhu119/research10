@@ -1,0 +1,5 @@
+arm,kind,phase,band,sample,metric,n,mean,lo,hi,better,worse,tied,p_sign,holm
+4,offline,late,beta,all,difference,2,0.164378396323,0.063928482926,0.264828309719,2,0,0,0.5,1
+4,offline,late,mu,all,difference,2,0.009938640508,-0.00642339901376,0.0263006800298,1,1,0,1,1
+4,online,cue,beta,all,difference,2,0.127811509347,-0.0299999484807,0.285622967175,1,1,0,1,1
+4,online,cue,mu,all,difference,2,0.0596759746527,0.0437405959946,0.0756113533109,2,0,0,0.5,1

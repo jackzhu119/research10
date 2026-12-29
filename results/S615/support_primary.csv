@@ -1,0 +1,3 @@
+kind,phase,band,mode,metric,days,runs,observations,before_result,n,mean,lo,hi,better,worse,tied,p_sign,holm
+offline,late,mu,equal_dates,difference,9,33,659,659,7,0.419713549084,0.069126082995,0.884393639954,5,2,0,0.453125,0.453125
+online,cue,mu,equal_dates,difference,36,190,3800,3800,7,0.146202754029,0.0288278566011,0.274953595048,6,1,0,0.125,0.25

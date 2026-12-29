@@ -1,0 +1,9 @@
+arm,kind,phase,band,runs,n,trials,ending_early,clock_min,clock_max
+3,offline,cue,beta,19,5,379,0,-23,-4
+3,offline,cue,mu,19,5,379,0,-23,-4
+3,offline,late,beta,19,5,379,0,-23,-4
+3,offline,late,mu,19,5,379,0,-23,-4
+3,online,cue,beta,109,5,2180,0,-462,626
+3,online,cue,mu,109,5,2180,0,-462,626
+3,online,execution,beta,109,5,2180,157,-462,626
+3,online,execution,mu,109,5,2180,157,-462,626
