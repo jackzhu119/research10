@@ -1,0 +1,3 @@
+priority,boards,feasible,original_conflicts,original_affected,legacy_conflicts,legacy_affected,legacy_changes,changes,max_changes,kept_transitions,kept_gaps,after_conflicts,new_adjacent,aliases,old_adjacent,after_adjacent
+edits,40,40,1,1,58,29,108,122,6,11,11,0,0,0,81,76
+timing,40,40,1,1,58,29,108,183,11,33,33,0,0,0,81,77
