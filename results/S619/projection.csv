@@ -1,0 +1,3 @@
+panel,files,commands,first_rank,last_rank,slots,centered_energy_visible,worst_parity,worst_orthogonality
+Lee,104,3744,35,35,60,0.962327536407,1.76214598469e-12,1.31535671244e-10
+als,8,160,10,10,120,0.999700801158,8.52651282912e-14,1.86961557347e-13
