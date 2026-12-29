@@ -1,0 +1,7 @@
+group,head,events,runs,external,recovered,residual,created,match,people
+remainder,full,19792,495,480,171,26,35,19560,83
+remainder,intact,19792,495,480,171,26,49,19546,83
+all,full,20752,519,504,188,26,36,20502,87
+all,intact,20752,519,504,195,26,51,20480,87
+technical,full,960,24,24,17,0,1,942,4
+technical,intact,960,24,24,24,0,2,934,4
