@@ -100,7 +100,7 @@ def source(r):
     ref=json.loads((TS/'meta'/(key+'.json')).read_text())
     # Bounded memory: one original member, integrity checked by the source reader.
     b=b''.join(chunks(r,3))
-    assert hashlib.sha256(b).hexdigest()==ref['bdf']and len(b)==ref['raw']
+    assert hashlib.sha256(b).hexdigest()==ref['bdf']and len(b)==ref['raw_bytes']==r['raw']
     h=b[:16640];n,cols,scale,zero=header(h)
     buf=np.ndarray((64,n,1000,3),dtype='u1',buffer=b,offset=16640,
                    strides=(3000,192000,3,1))
