@@ -29,6 +29,9 @@ def drive(key):
     row,expected=source.info(key)
     path=S/'s573raw'/source.MI/row['file']
     assert not path.is_symlink()and source.sha(path)==expected
+    if (S/'s675quiet'/'share_reads').is_file() and key.endswith('-2-test'):
+        from digital_source import lee_path
+        lee_path(key,path)
     # This job owns the file only once its range reader has exited. Release
     # any incomplete copy only if all bytes are an exact prefix of the archive.
     for base in [source.TMP,extra.TEMP]:
