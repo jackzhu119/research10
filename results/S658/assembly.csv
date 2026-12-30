@@ -1,0 +1,7 @@
+series,kind,events,expected,edges,exact_edges,spurious,ambiguous,full,found,exact
+held,EEG,524882,522190,522167,522167,0,0,2691,2683,2683
+held,independent,524882,522190,0,0,0,0,2691,0,0
+held,shared,524882,522190,522190,522190,0,0,2691,2691,2691
+pilot,EEG,31200,31040,31040,31040,0,0,160,160,160
+pilot,independent,31200,31040,0,0,0,0,160,0,0
+pilot,shared,31200,31040,31040,31040,0,0,160,160,160
