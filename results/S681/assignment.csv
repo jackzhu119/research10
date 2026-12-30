@@ -1,0 +1,9 @@
+panel,mode,people,commands,events,cycles,cut_commands,cut_cycles,tested_pairs,sklearn_mismatch
+als,event,8,160,19200,1600,160,1600,1280000,0
+als,group,8,160,19200,1600,0,0,1280000,0
+geo,event,10,60,5760,480,60,480,92160,0
+geo,group,10,60,5760,480,0,0,102400,0
+guger,event,8,40,7200,600,40,600,180000,0
+guger,group,8,40,7200,600,0,0,180000,0
+matrix,event,10,60,5760,480,60,480,92160,0
+matrix,group,10,60,5760,480,0,0,102400,0
