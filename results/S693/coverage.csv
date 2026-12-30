@@ -1,0 +1,5 @@
+dataset,primary,people,publisher_verified,rows,markers_missing,samples_missing,cells_filled,onsets,remainder,complete,markers100,markers102,markers104,blocks_found,blocks_variable,edge_rounds,missing_rounds,dropped,rounds,blocks,events,targets,arrays_checked
+dry,0,2,2,895388,0,0,0,2736,0,228,5,228,49,50,19,1,0,1,227,49,2724,454,2
+dry,1,61,61,21568362,0,0,0,57098,2,4758,161,4757,1509,1512,12,2,0,2,4756,1512,57072,9512,61
+pc,1,20,20,5442176,0,0,0,14400,0,1200,240,1200,0,240,0,0,0,0,1200,240,14400,2400,20
+vr,1,20,20,5441891,0,0,0,14400,0,1200,240,1200,0,240,0,0,0,0,1200,240,14400,2400,20
