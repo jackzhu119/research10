@@ -1,0 +1,6 @@
+panel,people,events,seconds,quiet_predictions,task_predictions,model1,model2,matched_prior_heads
+OpenBMI,53,5300,20,1060,10600,tangent,csp,2
+WBCIC_2C,50,9995,20,1000,19990,tangent,csp,2
+PhysioNet1_MI,109,4918,20,4360,9836,mdm7,mdm14,1
+Cho1_MI,51,10320,20,2040,20640,mdm7,mdm14,1
+Dreyer1_MI,86,20512,20,3440,41024,mdm7,mdm14,1

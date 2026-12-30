@@ -1,0 +1,6 @@
+panel,people,training,first,second,donor_minrecall1,donor_minrecall2,fixed,chose_first,chose_second,changed,ties
+OpenBMI,53,50,tangent,csp,0.292691666667,0.257891666667,tangent,35,18,18,0
+WBCIC_2C,50,53,tangent,csp,0.441886792453,0.432452830189,tangent,18,32,32,0
+PhysioNet1_MI,109,137,mdm7,mdm14,0.346874119606,0.370455884236,mdm14,45,64,45,0
+Cho1_MI,51,195,mdm7,mdm14,0.34244029663,0.359733493052,mdm14,23,28,23,0
+Dreyer1_MI,86,160,mdm7,mdm14,0.321963146606,0.330118177113,mdm14,24,62,24,0
