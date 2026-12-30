@@ -1,0 +1,5 @@
+panel,mode,people,commands,cycles,events,cut_commands,cut_cycles,tested_pairs,sklearn_mismatch
+eye,event,30,900,2700,16200,900,2700,243000,0
+eye,group,30,900,2700,16200,0,0,243000,0
+won,event,54,1512,22680,272160,1512,22680,38102400,0
+won,group,54,1512,22680,272160,0,0,38394000,0
