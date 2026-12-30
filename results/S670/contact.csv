@@ -1,0 +1,3 @@
+mode,people,sessions,commands,events,cycles,cut_commands,cut_cycles,touch,edges,tested_pairs,sklearn_mismatch
+event,17,17,2691,524745,40365,2691,40365,524745,2894585,421970670,0
+group,17,17,2691,524745,40365,0,0,0,0,421982550,0

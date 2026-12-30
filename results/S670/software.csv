@@ -1,0 +1,7 @@
+package,version,file
+moabb,1.7.2,
+pyriemann,0.12,
+sklearn,1.8.0,
+splitter,1.7.2,a86a5bc66692dd45fc0bccd058db85ece82f77ff3979877dfc7fd727d672174b
+evaluator,1.7.2,df8efc2094ab129d3a23057b6c8b82360bfb037f2a771f01352222e2bdfde2ed
+metric,1.7.2,3c934b04a41109c2d0b9dc98437a7d4568c61d385389af14724c90beb92e2084
