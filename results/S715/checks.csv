@@ -1,0 +1,7 @@
+dataset,histories,commands,role_checks,target_alias,prefixes,ties,float_discrepancies
+ALS,8,160,19200,0,3200,0,0
+Eye,30,900,16200,107,5400,2690,0
+Guger,10,50,12600,0,1500,0,0
+Lee,104,3744,224640,0,37440,2661,0
+Matrix,10,60,5760,0,960,0,0
+Won,54,1512,272160,0,45360,0,0
