@@ -23,7 +23,7 @@ def signal(i,j,compute):
     ts=pd.read_csv(t,sep='\t')
     v=ts['sample'].to_numpy(int)
     chunks=np.split(v,np.flatnonzero(np.diff(v)>LIMIT)+1)
-    size=int(f.open('rb').read(244)[236:244])*1000
+    with f.open('rb')as h:size=int(h.read(244)[236:244])*1000
     windows=np.stack([m for m in chunks if len(m)==M and m[-1]+WIDTH<=size])
     if not compute:return windows
     x,scale,_=edf(f,ts,pd.read_csv(c,sep='\t'))
