@@ -96,10 +96,24 @@ def render(boards,dev):
         for tag,label in [('lee','OpenBMI'),('shu','WBCIC · 二分类')]:
             x=one(643,'forward',study=tag,sites='six',metric='opposite')
             a,b=[one(643,'primary',study=tag,contrast=k)for k in ('other_visit','extra')]
-            v.append([label,x['n'],rate(x['previous']),rate(x['current']),pp(x['delta']),pp(a['effect'])+' / '+pv(a['holm']),pp(b['effect'])+' / '+pv(b['holm'])])
-        d['VISITS']='<article><h3>换一天采集，校准值还能用吗？</h3><p>六通道交替指令。前两列成功率只用上一访与本次数据。后两列回顾性地互换所有人的校准记录，检验换日后还剩多少个人优势，以及当次匹配能否再贡献额外收益。</p>'
-        d['VISITS']+=table(['来源','人数','沿用上次','重新采集','刷新差值','跨访本人优势 / p','当次额外优势 / p'],v,4)
-        d['VISITS']+='<p class="caption">差值和优势均为百分点。p 经四次检验校正。跨访优势比较本人另一次静息与他人另一次静息。当次额外优势为当次本人优势减去跨访本人优势。两项均为关联，不用于判定生理因果。WBCIC 的首段静息按标记与采集流程定位，睁眼或闭眼状态仍有解释限制。</p>'+files((630,'primary','前后访次'),(633,'primary','新来源'),(643,'primary','交叉对照'),(643,'forward','实际先后顺序'))+'</article>'
+            v.append([label,x['eligible_people']+' / '+x['n'],x['updates'],rate(x['previous']),rate(x['current']),pp(x['delta']),pp(a['effect'])+' / '+pv(a['holm']),pp(b['effect'])+' / '+pv(b['holm'])])
+        d['VISITS']='<article><h3>同一个人换次采集，旧校准还有用吗？</h3><p>六通道，要求连续两次不同的手部指令都判对。按发布编号只保留时间向前的相邻访次，计算重采前后差值。后两列在全体留出者中交换每个人的整组校准记录。</p>'
+        d['VISITS']+=table(['来源','向前人数 / 总人数','更新次数','沿用上次','重新采集','差值','跨访本人优势 / p','当次额外优势 / p'],v,5)
+        d['VISITS']+='<p class="caption">差值和优势均为百分点。p 经四次检验校正。跨访本人优势比较本人另一次静息与他人另一次静息。当次额外优势为当次本人优势减去跨访本人优势。这两列允许双向互换，只检验关联。不能归因于特定生理机制。</p>'+files((630,'primary','前后访次'),(633,'primary','发布编号'),(643,'primary','交叉对照'),(643,'forward','编号向前子集'))+'</article>'
+        c=one(646,'clocks',panel=2,group='held')
+        v=[]
+        for head,label in [('masked','六通道'),('intact','七通道')]:
+            for control,ref in [('previous','沿用上次'),('zero','不校准')]:
+                x=one(646,'primary',panel=2,head=head,reference=control)
+                v.append([label,ref,rate(x['control']),rate(x['current']),ci(x),pv(x['holm'])])
+        d['VISITS']+=f"""<article><h3>按记录时间重排，限定跨日期使用</h3>
+<p>WBCIC 二分类的 {c['persons']} 名留出者中，有 {c['same_order']} 人的三次记录按编号先后采集。脑电与事件文件在 {c['order_agreement']} 人身上的排序一致。改按文件时钟取紧邻的前一次，{c['adjacent']} 次更新中有 {c['different_dates']} 次跨记录日期，涉及 {c['date_people']} 人。与上表是同一批数据。</p>"""
+        d['VISITS']+=table(['通道','参照','参照表现','本次静息','差值 [95% 区间]','校正 p'],v,4)
+        r=[one(646,'calibration',panel=2,scope='across_dates',head='masked',reference='zero',measure=k)for k in ('same','all','ba')]
+        a,b=[one(646,'matching',label='file_time',contrast=k)for k in ('other_visit','extra')]
+        d['VISITS']+=f"""<p>同一批六通道记录与不校准相比，重复同手的两次全对率变化 {pp(r[0]['mean'])}，全部相邻指令变化 {pp(r[1]['mean'])}，单条指令平衡准确率变化 {pp(r[2]['mean'])} 个百分点。重排后跨访本人优势为 {pp(a['effect'])}，当次额外优势为 {pp(b['effect'])} 个百分点。</p>
+<p class="caption">两套排序在查看效果前分别锁定。比较先在每人内平均，区间来自按人重采样，p 为双侧符号检验经四次校正。文件时钟只能核对记录先后。首段静息按标记与采集流程定位，睁眼或闭眼状态仍有解释限制。三分类面板仅补充评估连续的左右手指令。</p>"""
+        d['VISITS']+=files((646,'clocks','时钟核对'),(646,'primary','跨日期'),(646,'calibration','完整指标'),(646,'matching','两种排序'),(646,'schedule','前次顺序'),(646,'carry','补偿沿用'))+'</article>'
         m=one(642,'replay',panel=2,group='held',interval='all')
         q=one(642,'replay',panel=2,group='held',interval='during')
         w=one(642,'replay',panel=3,group='held',interval='all')
@@ -110,11 +124,11 @@ def render(boards,dev):
         tests=[]
         for r in rows(634,'primary'):
             tag='一致率'if r['metric']in ('agreement','agree')else'平衡准确率'
-            method={'spline':'球面插值','refit':'六通道重训','shape':'他人空间参数','peer':'他人空间参数'}.get(r['method'],r['method'])
+            method={'spline':'球面插值','masked':'六通道重训','off_diagonal':'他人空间参数','shape':'他人空间参数','peer':'他人空间参数'}.get(r['method'],r['method'])
             tests.append([tag,method,rate(r['own']),rate(r['control']),ci(r),pv(r['holm'])])
         d['STREAM']+=table(['WBCIC · 二分类','参照','个人补偿','参照表现','差值 [95% 区间]','校正 p'],tests)
         d['STREAM']+=files((634,'primary','外部补偿对照'),(642,'replay','分时回放'),(642,'sites','逐电极核对'))+'</article>'
-    refs={'Eye-BCI':'10.1038/s41597-025-04861-9','Won':'10.1038/s41597-022-01509-w','OpenBMI':'10.1093/gigascience/giz002','ds005028':'10.1371/journal.pone.0303390','WBCIC':'10.1038/s41597-025-04826-y','Dreyer':'10.1038/s41597-023-02445-z','PhysioNet':'10.13026/C28G6P','Forenzo &amp; He':'10.1184/R1/23677098.v1','重叠加权':'10.1093/aje/kwy201'}
+    refs={'Eye-BCI':'10.1038/s41597-025-04861-9','Won':'10.1038/s41597-022-01509-w','OpenBMI':'10.1093/gigascience/giz002','ds005028':'10.1371/journal.pone.0303390','WBCIC':'10.1038/s41597-025-04826-y','WBCIC · 原始数据':'10.25452/figshare.plus.22671172.v5','Dreyer':'10.1038/s41597-023-02445-z','PhysioNet':'10.13026/C28G6P','Forenzo &amp; He':'10.1184/R1/23677098.v1','重叠加权':'10.1093/aje/kwy201'}
     d['SOURCES']=' '.join(f'<a href="https://doi.org/{doi}">{title}</a>'for title,doi in refs.items())
     for k,t in d.items():
         assert u.count('@@'+k+'@@')==1,k

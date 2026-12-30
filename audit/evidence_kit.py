@@ -9,7 +9,9 @@ CORE='mi_replay surviving_trial bipolar_centroid pair_discriminant feedback_audi
 TABLES={"570":"primary","574":"primary","575":"primary","578":"primary","585":"primary","590":"pair","606":"primary effects","607":"primary effects levels","619":"metrics primary","620":"design primary","621":"audit effects levels primary","622":"prediction","623":"eye_effects eye_invariance primary","624":"won_effects won_invariance won_observed step_effects step_invariance step_observed","625":"effects levels permutation","626":"clock split status","627":"eye_target multiplicity won_target","628":"comparisons primary restrictions","629":"effects primary","630":"effects primary","631":"effects primary","632":"design direct","633":"integrity levels effects primary replication owner","634":"primary replication owner effects levels","635":"schedule byvisit","636":"check expected","637":"comparison counts primary levels","638":"match pz timings traces","639":"primary direction","640":"portability calibration gaps","641":"estimate primary change check","642":"replay sites","643":"primary forward contrasts","644":"access levels primary","645":"primary levels changes"}
 SHA=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
 DEST=BASE/'deliver'
-DEFER=('633','634','635','642','643')
+DEFER=('633','634','635','642','643','646')
+TABLES['633']+=' population'
+TABLES['646']='primary calibration carry clocks matching schedule'
 
 
 def collect(top,dev):

@@ -37,6 +37,12 @@ with tempfile.TemporaryDirectory(dir=BASE)as tmp,sync_playwright()as worker:
     page.screenshot(path=folder/'overview.png')
     page.evaluate("()=>document.getElementById('keyboard').scrollIntoView({behavior:'instant'})")
     page.screenshot(path=folder/'lab.png')
+    if sys.argv[1]!='Preview':
+        for sector in ['rest','loss']:
+            page.evaluate("""(id)=>document.querySelector('#'+id+' article:last-of-type').scrollIntoView({behavior:'instant'})""",sector)
+            page.screenshot(path=folder/(sector+'.png'))
+        assert page.locator('#rest table').count()>=3
+        assert page.locator('#loss table').count()>=2
     page.locator('#fix').click()
     assert page.locator('#distinct').inner_text()=='36 / 36'
     page.locator('#block').click()
