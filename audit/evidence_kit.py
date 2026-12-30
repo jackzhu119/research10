@@ -5,12 +5,14 @@ import numpy as np
 from first_order import ROOT,BASE
 
 KIT=ROOT/'audit/kit'
-CORE='mi_replay surviving_trial bipolar_centroid pair_discriminant feedback_audit causal_join opportunity vote_audit flash_certificate layout_expectation prefix_votes partition_repair checker_repair rank_guard spatial_speller tie_audit edf_guard bci_audit_cli display_audit fold_expectation role_link role_exposure design_pairs visit_match rank_vote pair_utility'.split()
+CORE='mi_replay surviving_trial bipolar_centroid pair_discriminant feedback_audit causal_join opportunity vote_audit flash_certificate layout_expectation prefix_votes partition_repair checker_repair rank_guard spatial_speller tie_audit edf_guard bci_audit_cli display_audit fold_expectation role_link role_exposure design_pairs visit_match rank_vote pair_utility command_support counter_schedule'.split()
 TABLES={"570":"primary","574":"primary","575":"primary","578":"primary","585":"primary","590":"pair","606":"primary effects","607":"primary effects levels","619":"metrics primary","620":"design primary","621":"audit effects levels primary","622":"prediction","623":"eye_effects eye_invariance primary","624":"won_effects won_invariance won_observed step_effects step_invariance step_observed","625":"effects levels permutation","626":"clock split status","627":"eye_target multiplicity won_target","628":"comparisons primary restrictions","629":"effects primary","630":"effects primary","631":"effects primary","632":"design direct","633":"integrity levels effects primary replication owner","634":"primary replication owner effects levels","635":"schedule byvisit","636":"check expected","637":"comparison counts primary levels","638":"match pz timings traces","639":"primary direction","640":"portability calibration gaps","641":"estimate primary change check","642":"replay sites","643":"primary forward contrasts","644":"access levels primary","645":"primary levels changes"}
 SHA=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
 DEST=BASE/'deliver'
 DEFER=('633','634','635','642','643','646','647')
 TABLES.update({'376':'coverage erasure','378':'commands paired','379':'reconstruction','394':'accuracy paired identification'})
+TABLES['648']='ordering coverage concentration estimates online position raw'
+TABLES['649']='absolute items characters small allocation'
 TABLES['647']='primary effects flows'
 TABLES['633']+=' population'
 TABLES['646']='primary calibration carry clocks matching schedule'
@@ -20,7 +22,7 @@ def collect(top,dev):
     from shutil import copyfile
     for p in ('Tools','Checks','Results','Models','Layouts','Sources','Plan'):
         (top/p).mkdir()
-    for f in ('Examples.py','Verify.py','Guide.txt'):
+    for f in ('Examples.py','Verify.py','Guide.txt','Schedule.html'):
         copyfile(KIT/f,top/f)
     modules=set(CORE);deps={}
     def imports(f):
@@ -38,7 +40,7 @@ def collect(top,dev):
     for name in sorted(modules):
         p=ROOT/('tests/test_'+name+'.py')
         if p.is_file()and imports(p)<=modules:copyfile(p,top/'Checks'/p.name)
-    assert len(modules)==34
+    assert len(modules)==36
     print('core',len(modules),'tests',len(list((top/'Checks').glob('*.py'))))
     for item in ('s592model/model7.npz','s592model/model14.npz','s611model/bipolar.npz','s628model/moments.npz'):
         p=BASE/item
@@ -107,6 +109,12 @@ def smoketest(top):
         assert json.loads(a[0])['ready_for_loss']and len(json.loads(b[0])['hand'])==1
         o=json.loads(isolated(top,'Tools/pair_utility.py','Data/Pairs.npz')[0])['parts']['opposite']['change']
         assert o['both']==o['wrong']==.5 and o['signed']==0.
+        swap=json.loads(isolated(top,'Tools/command_support.py','Data/Choice.npz')[0])
+        assert swap['position']['means']['ballot_excess']==0
+        planned=str(Path(d)/'private.npz')
+        stats=json.loads(isolated(top,'Tools/counter_schedule.py','Data/Cues.npz','--seed','71','--out',planned)[0])
+        assert stats['balanced']['information']==0 and stats['balanced']['max_range']==0
+        with np.load(planned)as z:assert z['items'].shape==(8,8)
         print('standalone CLI checks passed')
 
 

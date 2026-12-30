@@ -67,6 +67,38 @@ def render(boards,dev):
 <details><summary>为什么打乱片段仍不够</summary><p>单通道 Cz 的相邻窗口共享原始样本。打乱后仍能复原这 1,796 个测试块的顺序。蓝牙音箱六选一的 420 个块也全部复原，但首项只命中 65 个目标。要从时间顺序推断目标，还要看实验脚本如何安排目标。</p>
 <p>这里测到的是同一批记录中提供顺序信息前后的差值。要估计重新随机化实验的实际效果，还须独立安排刺激次序与目标，重新采集脑电。编码和采集条件不同，不能套用同一扣分值。</p></details>"""
     d['APPLIANCE']+=files((376,'coverage','完整测试块'),(376,'erasure','移除首项'),(378,'commands','三种输入'),(379,'reconstruction','重建顺序'),(394,'paired','等轮数对照'),(394,'identification','重新采集的估计范围'))+'</article>'
+    controls=[]
+    for tag,label in [('DL','门锁'),('EL','电灯'),('TV','电视'),('BS','蓝牙音箱'),('eye','Eye-BCI'),('won','Won'),('Lee','OpenBMI'),('cb','ds005028 · 棋盘'),('comb','ds005028 · 组合'),('rc','ds005028 · 行列')]:
+        r=one(648,'position',panel=tag)
+        p=one(648,'coverage',panel=tag,match='same_first')
+        controls.append([label,r['n'],f"{int(r['commands']):,}",rate(r['support']),
+           f"{int(p['discordant']):,} / {int(p['pairs']):,}",rate(r['eeg_own'])if r['eeg_own']else'—',
+           pp(r['eeg_excess'])if r['eeg_excess']else'—'])
+    wr=one(648,'online')
+    d['SUPPORT']=f"""<section id="support"><div class="eyebrow">10B　/　TEST DESIGN</div>
+<h2>同一个位置，有没有人收到不同的目标？</h2>
+<p>让两个人在同一测试位置互换目标，保留各自的预测不变。若两人收到的目标完全相同，任何模型的命中率都不会变。先看这种对照有多少有效配对，再看正确率下降多少。</p>
+<article><h3>9,032 条实际指令的位置对照</h3>
+<p>Won 有 {wr['ordered_agreement']} / {wr['people']} 人抄写顺序完全一致。另一人的第二、三段对调，四段内容不变。复查 {wr['files_rechecked']} 份原始文件后，{int(wr['role_bits']):,} 个标记与 {wr['targets_verified']} 个目标字相符。实际在线命中 {wr['online_hits']} / 1,512，固定位置模板命中 {wr['template_hits']}。两个分数衡量的能力不同。</p>"""
+    d['SUPPORT']+=table(['记录','人数','指令','目标不同','再限相同首组 · 不同 / 总配对','脑电命中','换目标后下降'],controls,3)
+    d['SUPPORT']+='<p class="caption">命中率与降幅均按人对等权，降幅以百分点计。第四列是按位置互换能造成的最大绝对变化。第五列另要求最早记录的点亮候选集合相同。最后两列使用仅匹配位置的全体配对。横杠表示此处未计算。三种 ds005028 布局共用 11 人。</p>'
+    d['SUPPORT']+='<details><summary>为什么高分仍可能无法验证新文本</summary><p>OpenBMI 的 95,472 次配对，以及 ds005028 三种布局的 3,300 次配对，目标全部相同。只使用指令位置的查表程序和真实脑电分类器都可能得高分。该对照无法把两者区分开。三种家电任务的目标经常不同，但同时限定首项后，5,002 次配对也全部相同。</p><p>换目标后的降幅还可能来自参与者、刺激顺序等差异，不能直接解释成脑电的贡献。每个相同位置对两个方向分别计算命中率再平均，多次使用同一人的记录不增加独立样本量。</p></details>'
+    d['SUPPORT']+=files((648,'coverage','配对范围'),(648,'position','互换目标'),(648,'estimates','人对重采样'),(648,'concentration','逐人移除'),(648,'online','原记录复核'))+'</article>'
+    plans=[]
+    for tag,label in [('won','Won'),('Lee','OpenBMI'),('cb','ds005028 · 三种布局各自计算')]:
+        if tag=='cb':
+            for m in ['observed','intact_runs','within_run']:
+                keys=['oracle','information','support']
+                assert len({tuple(one(649,'absolute',panel=g,plan=m)[k]for k in keys)for g in ['cb','comb','rc']})==1
+        views=[one(649,'absolute',panel=tag,plan=m)for m in ['observed','intact_runs','within_run']]
+        plans.append([label,*[rate(r['oracle'])for r in views],*[rate(r['support'])for r in views]])
+    d['SUPPORT']+='<article><div class="row"><h3>采集前可以改进多少？</h3><div class="files"><a href="Schedule.html">打开本地排程工具 ↗</a></div></div>'
+    d['SUPPORT']+='<p>以下是基于真实指令清单的排程模拟。保留每个人的项目及次数。整段移动时保持字符顺序，段内重排仅适合可自由排列的独立提示。两种方案均以包含段号在内的完整位置复核。</p>'
+    d['SUPPORT']+=table(['来源','原查表率','整段移动','段内重排','原不同率','整段移动','段内重排'],plans,3)
+    d['SUPPORT']+='<p class="caption">前三个数是假设看到整份标签表，每个位置都猜最常出现的字符。后三个数是同位置的两个人收到不同字符的比例。这是脚本的统计特性，没有移动或重贴已采脑电，也没有估计脑电准确率会改变多少。</p>'
+    d['SUPPORT']+='<div class="note">采集时先隔离训练和测试人群，再分别安排任务。新文本测试需要新的文本。无论文字怎样排列，如果首个刺激始终是目标，就必须单独改动刺激安排。</div>'
+    d['SUPPORT']+='<details><summary>固定次数时如何减少位置暴露</summary><p>使用二分图边着色，将每种项目在任意两个位置的出现人数之差控制在一人以内。这样同时最小化重复碰面次数和项目与位置的经验互信息。整段移动时保证只针对整段，字符本身仍可能被预测。查表率没有同样的最优保证。</p><p>小规模穷举共覆盖 30,596 种排程与 2,446 组配额。实际清单共核验 22 份分配。和独立随机平移的比较，使用每个位置的精确期望。若有人能看到同一测试组的其他答案、配额或先前内容，仍可能倒推出目标。</p></details>'
+    d['SUPPORT']+=files((649,'absolute','绝对位置'),(649,'characters','保留整段'),(649,'allocation','逐组核验'),(649,'small','穷举校验'))+'</article></section>'
     top=[];measures=[];layout=[]
     for s,ds in [('eye','Eye-BCI'),('won','Won')]:
         r=one(637,'primary',study=s)

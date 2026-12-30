@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>BCI · 采集前排程</title>
+<style>
+:root{--text:#16383b;--dim:#49656a;--ink:#007260;--mist:#e2f3ec;--line:#d3e2df;--hot:#9a421e}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f5;color:var(--text);font:16px/1.64 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main,nav div{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{border-bottom:1px solid var(--line);background:white}nav div,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+nav div{padding:14px 0}a{color:var(--ink);text-underline-offset:4px}span,small,legend{color:var(--dim)}
+nav small,.kicker{font:bold 12px/1.6 ui-monospace,monospace;letter-spacing:.09em;color:var(--ink)}
+header{padding:32px 0 20px}h1,h2,p{margin:0}h1{font-size:clamp(26px,4.2vw,40px);line-height:1.33;letter-spacing:-.04em;margin:6px 0 10px}
+h2{font-size:20px;line-height:1.45}p{color:var(--dim)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{border-radius:14px;border:1px solid var(--line);padding:22px;background:white;min-width:0}
+article>p{font-size:14px;margin:9px 0;max-width:84ch}button,textarea{font:inherit}
+button{color:var(--ink);font-weight:620;background:#fff;border-radius:8px;border:1px solid #acd1c6;padding:7px 12px;cursor:pointer;font-size:14px}
+button:hover:not(:disabled){background:var(--mist)}button.main{background:var(--ink);color:white;border-color:var(--ink)}button.main:hover:not(:disabled){background:#025548}
+button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #b15522;outline-offset:3px}
+textarea,pre{font:15px/1.57 ui-monospace,monospace;display:block;resize:vertical;width:100%;min-width:0;height:213px;white-space:pre;overflow:auto;padding:11px 16px;border-radius:8px;border:1px solid var(--line);margin:12px 0;tab-size:3}
+textarea{background:#f9fbfa;color:var(--text)}pre{color:#104f46;background:#f0faf5}
+.choice{font-size:14px;display:flex;align-items:center;gap:6px}input{width:17px;height:17px;accent-color:var(--ink)}
+#status{color:var(--ink);font-size:14px}#status.error{color:var(--hot)}
+#stats{margin-top:16px}.scroll{overflow-x:auto}table{width:100%;font-size:14px;white-space:nowrap;border-collapse:collapse;margin:10px 0;text-align:right}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line)}th{background:#f5f8f7;color:var(--dim);font-weight:560}
+td:first-child,th:first-child{text-align:left}td:nth-child(3){color:var(--ink);font-weight:720}small{font-size:13px}
+.note{padding:14px 18px;background:#fff1e4;border-left:4px solid #ad4c24;font-size:14px;color:#77361e;margin-top:16px}
+details{font-size:14px;color:var(--dim);padding:18px 0}summary{color:var(--text);font-weight:630;cursor:pointer}details p{margin-top:10px}
+footer{font-size:13px;color:var(--dim);margin:12px 0 35px}
+@media(max-width:820px){.pair{grid-template-columns:1fr}article{padding:16px}main,nav div{width:calc(100% - 24px)}header{padding:22px 0 18px}nav small{display:none}}
+</style></head>
+<body>
+<nav><div><b>BCI　/　研究核验台</b><small>10B　·　OFFLINE PLANNER</small><a href="Start.html#support">返回对照结果</a></div></nav>
+<main>
+<header><div class="kicker">S649　/　BEFORE RECORDING</div>
+<h1>减少指令位置透露的答案</h1>
+<p>保留每个人的指令和出现次数，重新安排出现顺序。只在采集前使用。所有计算都在本页完成。</p></header>
+<div class="pair">
+<article>
+<div class="row"><h2><label for="data">原始任务</label></h2>
+<div><button id="sample">独立指令</button> <button id="word">整段文本</button></div></div>
+<p>每行一人，项目之间用空格或制表符隔开。每行项目数相同。请勿输入姓名、编号、脑电或时间戳。</p>
+<textarea id="data" spellcheck="false" autocomplete="off" wrap="off" aria-label="原始任务"></textarea>
+<div class="row"><label class="choice"><input type="checkbox" id="chars">每项为等长文本，内部字符顺序固定</label>
+<button class="main" id="generate">生成排程</button></div>
+</article>
+<article><div class="row"><h2>候选排程</h2><button id="download">保存 Plan.txt</button></div>
+<p>每行对应原始任务中的同一人。再次生成会改变随机顺序。保存后应封存，不要把测试组分配表交给预测模型。</p>
+<pre id="planned" tabindex="0"></pre>
+<div class="row"><b id="status" role="status" aria-live="polite"></b></div>
+</article></div>
+<article id="stats">
+<div class="row"><h2>位置与目标的关系</h2><small id="certificate"></small></div>
+<div class="scroll" tabindex="0"><table><thead><tr><th>按当前数据计算</th><th>原安排</th><th>新安排</th><th>配额允许的最优值</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<p id="inside"></p>
+<p>互信息越小，位置与项目在这份表中越接近独立。查表命中率是假设看到了整份答案表，每个位置都选出现最多的项目。它反映脚本可预测性，不能作为脑电分类准确率。</p>
+</article>
+<div class="note"><b>训练组与测试组必须分开排程。</b> 如果知道其他人的答案、配额或前序内容，仍可能反推当前指令。刺激顺序也要独立于目标安排。评价新文本时须另用未见文本。</div>
+<details><summary>算法依据与使用限制</summary>
+<p>把每人的固定项目次数作为二分多重图的边。将每个项目按位置数分组，补足虚拟参与者后，依次求完美匹配。每个位置由一次匹配给出，最后随机打乱整列。每种项目在不同位置的出现人数最多相差一人。</p>
+<p>在固定配额下，这样同时最小化相同项目碰面的次数和位置互信息。位置查表命中率没有同样的最优保证。文本作为整体时，保证只对整段成立。段内位置仍可透露答案。</p>
+<p>本页不限制相邻相同动作、视觉冲突、疲劳或安全间隔。如研究已有这些限制，应在正式使用前另行核验。不能用新表给已采集的脑电重贴标签。</p>
+</details>
+<footer>示例为合成任务。保存后文件只包含按行排列的项目，用空格分隔。内部复核使用独立的 Python 实现。</footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const sample=Array(8).fill('A B A C D B C D').join('\n');
+const word=Array(8).fill('ABCD EFGH IJKL MNOP').join('\n');
+function shuffled(a){
+ const n=new Uint32Array(1);
+ for(let i=a.length-1;i>0;i--){
+  const range=i+1,cut=4294967296-4294967296%range;
+  do{crypto.getRandomValues(n)}while(n[0]>=cut);
+  const j=n[0]%range;[a[i],a[j]]=[a[j],a[i]];
+ }
+ return a;
+}
+function columns(a){return a[0].map((_,i)=>a.map(row=>row[i]));}
+function frequencies(x){const m=new Map();for(let q of x)m.set(q,(m.get(q)||0)+1);return m;}
+function plan(a){
+ const n=a.length,l=a[0].length,stubs=new Map();
+ a.forEach((row,i)=>row.forEach(k=>{if(!stubs.has(k))stubs.set(k,[]);stubs.get(k).push(i)}));
+ const edges=a.map(()=>new Map()),tag=[],missing=[];
+ function add(i,j){edges[i].set(j,(edges[i].get(j)||0)+1);}
+ for(let [k,s]of stubs){
+  shuffled(s);
+  for(let t=0;t<s.length;t+=l){
+   const j=tag.length;tag.push(k);
+   for(let v=0;v<l;v++)if(t+v<s.length)add(s[t+v],j);else missing.push(j);
+  }
+ }
+ const m=tag.length;
+ shuffled(missing);
+ for(let i=n;i<m;i++)edges.push(new Map());
+ missing.forEach((j,i)=>add(n+Math.floor(i/l),j));
+ const result=Array.from({length:n},()=>[]);
+ for(let t=0;t<l;t++){
+  const owner=Array(m).fill(-1);
+  function augment(i,seen){
+   for(let j of edges[i].keys()){
+    if(seen.has(j))continue;
+    seen.add(j);
+    if(owner[j]===-1||augment(owner[j],seen)){owner[j]=i;return true}
+   }
+   return false;
+  }
+  for(let i of shuffled(Array.from({length:m},(_,i)=>i))){
+   if(!augment(i,new Set()))throw Error('未完成匹配，未生成文件。');
+  }
+  owner.forEach((i,j)=>{
+   if(i<n)result[i].push(tag[j]);
+   const count=edges[i].get(j)-1;
+   if(count===0)edges[i].delete(j);else edges[i].set(j,count);
+  });
+ }
+ const z=columns(shuffled(columns(result)));
+ for(let i=0;i<n;i++){
+  if(JSON.stringify(z[i].slice().sort())!==JSON.stringify(a[i].slice().sort()))throw Error('配额校验未通过。');
+ }
+ return z;
+}
+function scores(a){
+ const n=a.length,l=a[0].length,tot=frequencies(a.flat());
+ const fn=x=>x?x*Math.log2(x):0;
+ let info=0,copy=0,lookup=0,best=0,pairs=0;
+ for(let row of columns(a)){
+  const f=frequencies(row);
+  lookup+=Math.max(...f.values());
+  for(let [key,c]of f){info+=c*Math.log2(c*l/tot.get(key));copy+=c*(c-1)}
+ }
+ for(let c of tot.values()){
+  const q=Math.floor(c/l),r=c%l;
+  best+=(l-r)*fn(q)+r*fn(q+1)-l*fn(c/l);
+  pairs+=(l-r)*q*(q-1)+r*q*(q+1);
+ }
+ return {info:Math.max(0,info/(n*l)),diff:1-copy/(l*n*(n-1)),lookup:lookup/(n*l),
+         best:Math.max(0,best/(n*l)),support:1-pairs/(l*n*(n-1))};
+}
+const pct=x=>(100*x).toFixed(2)+'%',bits=x=>x.toFixed(4)+' bit';
+function row(...args){
+ const tr=document.createElement('tr');
+ args.forEach(x=>{const td=document.createElement('td');td.textContent=x;tr.appendChild(td)});
+ el('matrix').appendChild(tr);
+}
+function clear(){
+ el('planned').textContent='';el('status').textContent='请生成新排程。';el('download').disabled=true;
+ el('status').className='';el('stats').hidden=true;
+}
+function execute(){
+ clear();
+ try{
+  const text=el('data').value.trim();
+  if(!text)throw Error('请填入至少两人的任务。');
+  const a=text.split(/\r?\n/).map(s=>s.trim().split(/\s+/));
+  if(a.length<2||a.some(r=>!r[0]||r.length!==a[0].length))throw Error('至少两行，每行项目数相同，不留空行。');
+  const letters=el('chars').checked;
+  if(letters&&a.some(r=>r.some(s=>Array.from(s).length!==Array.from(a[0][0]).length)))throw Error('整段文本模式需要每个项目字符数相同。');
+  const b=plan(a),s=scores(a),t=scores(b);
+  if(Math.abs(t.info-s.best)>1e-9||Math.abs(t.diff-s.support)>1e-9)throw Error('理论值核验未通过。');
+  el('matrix').textContent='';
+  row('位置互信息',bits(s.info),bits(t.info),bits(s.best));
+  row('同位置不同目标的配对比例',pct(s.diff),pct(t.diff),pct(s.support));
+  row('位置查表命中率',pct(s.lookup),pct(t.lookup),'不作保证');
+  if(letters){
+   const flatten=z=>z.map(r=>r.flatMap(w=>Array.from(w)));
+   let f=scores(flatten(a)),g=scores(flatten(b)),base=scores(a.flat().map(s=>Array.from(s)));
+   row('逐字符位置互信息',bits(f.info),bits(g.info),'下限 '+bits(base.info));
+   row('逐字符查表命中率',pct(f.lookup),pct(g.lookup),'不作保证');
+  }
+  el('inside').textContent=letters?'前三行以整段为单位。后两行使用每个字符的绝对位置。下限来自段内位置，未必能达到。':'按原始项目统计。未使用脑电或模型分数。';
+  el('planned').textContent=b.map(r=>r.join(' ')).join('\n');
+  el('status').textContent=a.length+' 人 × '+a[0].length+' 项　·　配额校验通过';
+  el('certificate').textContent='两项理论值均已核对';
+  el('stats').hidden=false;el('download').disabled=false;
+ }catch(e){el('status').className='error';el('status').textContent=e.message;}
+}
+function loadExample(labels,mode){el('data').value=labels;el('chars').checked=mode;execute();}
+el('download').onclick=()=>{
+ const a=document.createElement('a');
+ const url=URL.createObjectURL(new Blob([el('planned').textContent+'\n'],{type:'text/plain;charset=utf-8'}));
+ a.href=url;a.download='Plan.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),15000);
+};
+el('data').addEventListener('input',clear);el('chars').onchange=clear;
+el('generate').onclick=execute;el('word').onclick=()=>loadExample(word,true);
+el('sample').onclick=()=>loadExample(sample,false);loadExample(sample,false);
+</script>
+</body></html>

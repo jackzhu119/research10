@@ -35,6 +35,10 @@ with tempfile.TemporaryDirectory(dir=BASE)as tmp,sync_playwright()as worker:
         assert sizes[0]==sizes[1],sizes
     width()
     page.screenshot(path=folder/'overview.png')
+    page.evaluate("()=>document.getElementById('support').scrollIntoView({behavior:'instant'})")
+    assert page.locator('#support table').count()==2
+    page.screenshot(path=folder/'matched.png')
+    assert page.locator('#support a[href="Schedule.html"]').count()==1
     page.evaluate("()=>document.getElementById('keyboard').scrollIntoView({behavior:'instant'})")
     page.screenshot(path=folder/'lab.png')
     if sys.argv[1]!='Preview':

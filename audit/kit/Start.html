@@ -56,7 +56,7 @@ footer{margin:22px 0 50px;font-size:13px;color:var(--p)}.sources a{display:inlin
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{nav{position:static}.bar,main{width:100%}.scroll{overflow:visible}body{font-size:12px}.pair{grid-template-columns:1fr 1fr}table,th,td{font-size:10px}article,.card{break-inside:avoid;padding:14px}section{margin-top:15px;padding-top:16px}*{print-color-adjust:exact}}
 </style></head><body>
-<nav><div class="bar"><b><svg class="logo" width="34" height="22" viewBox="0 0 34 22" aria-hidden="true"><path d="M1 12H8L12 5 16 19 21 2 25 12H33" stroke="#8be2c6" fill="none" stroke-width="2.5" stroke-linejoin="round"/></svg>BCI 研究核验台</b><div><a href="#bias">评测偏差</a><a href="#keyboard">布局实验</a><a href="#rest">个人校准</a><a href="#loss">电极缺失</a><a href="#verify">复核</a></div></div></nav>
+<nav><div class="bar"><b><svg class="logo" width="34" height="22" viewBox="0 0 34 22" aria-hidden="true"><path d="M1 12H8L12 5 16 19 21 2 25 12H33" stroke="#8be2c6" fill="none" stroke-width="2.5" stroke-linejoin="round"/></svg>BCI 研究核验台</b><div><a href="#bias">评测偏差</a><a href="#support">排程</a><a href="#keyboard">布局</a><a href="#rest">个人校准</a><a href="#loss">电极缺失</a><a href="#verify">复核</a></div></div></nav>
 <main>
 <header id="bias">
 <div class="eyebrow">10B &nbsp; / &nbsp; EVALUATION <span>　2026.12.30 · 离线分析</span></div>
@@ -88,6 +88,7 @@ footer{margin:22px 0 50px;font-size:13px;color:var(--p)}.sources a{display:inlin
 <p>Won 的离线整条指令重算能把平均闪烁 AUC 从 0.771 提至 0.982，所有选键保持不变。评分改善不代表用户多打对了字。此例使用整条指令，不能当作在线增益。</p></details>
 <div class="files"><a href="Results/S625/levels.csv">S625 · 顺序对照</a><a href="Results/S626/split.csv">S626 · 共享样本</a><a href="Results/S640/calibration.csv">S640 · 事前预测</a><a href="Results/S638/match.csv">S638 · 实验日志</a></div>
 </article>
+@@SUPPORT@@
 <section id="keyboard">
 <div class="eyebrow">10B &nbsp; / &nbsp; LAYOUT LAB</div>
 <h2>修复布局，能同时消除泄露吗？</h2>

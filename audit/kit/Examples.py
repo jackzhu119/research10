@@ -1,5 +1,5 @@
 """Local examples using only synthetic observations and public display geometry.
-Run python Examples.py to exercise the four documented decision paths.
+Run python Examples.py to exercise the six documented decision paths.
 Use --export NEW_DIRECTORY to write small inputs for the command line tools.
 """
 from pathlib import Path
@@ -13,6 +13,8 @@ from surviving_trial import Trial
 from display_audit import screen
 from design_pairs import report
 from pair_utility import compare
+from command_support import report as support
+from counter_schedule import plan,evaluate
 from role_exposure import solve
 from partition_repair import edits
 
@@ -67,6 +69,18 @@ def run(folder=None):
     export('Pairs',actions)
     change=compare(**actions)['parts']['opposite']['change']
     assert change['both']==change['wrong']==.5 and change['signed']==0.
+
+    items=np.tile([0,1,0,2,3,1,2,3],(8,1))
+    export('Cues',dict(items=items))
+    planned=plan(items,649)
+    assert evaluate(items,planned)['balanced']['information']==0.
+    ballot=np.eye(4)[items.ravel()]
+    trial=dict(person=np.repeat(np.arange(8),8),phase=np.zeros(64,'i'),
+               position=np.tile(np.arange(8),8),target=planned.ravel(),ballot=ballot,
+               design=np.tile(np.eye(4),(64,1,1)))
+    export('Choice',trial)
+    check_keys=support(**trial)['position']['means']
+    assert check_keys['ballot_excess']==0. and check_keys['support']>0.
 
     # Unlabeled 21 seconds and independent trials. No session labels are used.
     h=Head.load(BASE/'Models/model7.npz')
