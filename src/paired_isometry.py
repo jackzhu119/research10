@@ -24,7 +24,7 @@ from scipy.linalg import eigh,svd
 from first_order import BASE,LCD,tab
 from held_appliance import pool
 from schedule_transport import inputs,zero_mean,inverse,responses
-from compact_transport import ANISO,time_basis,quadratic,compressed
+from erp_compact_transport import ANISO,time_basis,quadratic,compressed
 from appliance_eeg import center,regularized_direction,idx,interval,hit
 from noise_pretraining import newton
 from rotation_decomposition import save

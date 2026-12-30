@@ -6,7 +6,7 @@ from first_order import BASE,tab,LCD
 from paired_isometry import HOME,OUT,MODES,METHODS
 from held_appliance import pool
 from appliance_eeg import idx,interval,center,hit,regularized_direction
-from compact_transport import time_basis
+from erp_compact_transport import time_basis
 from noise_pretraining import newton
 
 
