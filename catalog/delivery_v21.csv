@@ -1,0 +1,3 @@
+file,version_utc,bytes,sha256,zip_members,verified_download,portable_tests
+Evidence.zip,2026-12-30,2875113,d2d88c8482c56f83aa984e2b623d08b8e64f1ac4687ba06a5f5b4bad225fc4a5,328,true,130
+Training-Index-v21.zip,2026-12-30,10934357,77a1deb50a634723005498092d8ed828e48dbdf1d2fdd173a7256e2a9029eb0b,,true,
