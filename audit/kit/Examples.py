@@ -1,5 +1,5 @@
 """Local examples using only synthetic observations and public display geometry.
-Run python Examples.py to exercise the three documented decision paths.
+Run python Examples.py to exercise the four documented decision paths.
 Use --export NEW_DIRECTORY to write small inputs for the command line tools.
 """
 from pathlib import Path
@@ -12,6 +12,7 @@ from mi_replay import SEVEN,Replay,Head,rest,epochs
 from surviving_trial import Trial
 from display_audit import screen
 from design_pairs import report
+from pair_utility import compare
 from role_exposure import solve
 from partition_repair import edits
 
@@ -61,6 +62,12 @@ def run(folder=None):
     assert abs(sizes['balanced']['auc'][0]-.5)<1.e-12
     assert sizes['same_size']['auc'][0]==.5
 
+    # Synthetic pairs with a gain in successes and in total reversals.
+    actions=dict(truth=[0,1,0,1],continuous=[1,0,1],baseline=[0]*4,current=[0,1,1,0])
+    export('Pairs',actions)
+    change=compare(**actions)['parts']['opposite']['change']
+    assert change['both']==change['wrong']==.5 and change['signed']==0.
+
     # Unlabeled 21 seconds and independent trials. No session labels are used.
     h=Head.load(BASE/'Models/model7.npz')
     fs=1000
@@ -87,6 +94,7 @@ def run(folder=None):
         layouts=len(layouts),retained_rows=len(safe),expected_before=check['existing']['forced_mean'],
         expected_after=check['proposed']['forced_mean'],verified_role_bits=pred,
         size_only={k:v['auc'][0]for k,v in sizes.items()},single_loss_sites=len(result),
+        double_success_gain=change['both'],double_error_gain=change['wrong'],
         lost_at_tick=t,remaining_state_array_bytes=q.numeric_bytes,max_error=max(result))
 
 

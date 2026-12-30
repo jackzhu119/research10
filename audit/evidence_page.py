@@ -100,6 +100,16 @@ def render(boards,dev):
         d['VISITS']='<article><h3>同一个人换次采集，旧校准还有用吗？</h3><p>六通道，要求连续两次不同的手部指令都判对。按发布编号只保留时间向前的相邻访次，计算重采前后差值。后两列在全体留出者中交换每个人的整组校准记录。</p>'
         d['VISITS']+=table(['来源','向前人数 / 总人数','更新次数','沿用上次','重新采集','差值','跨访本人优势 / p','当次额外优势 / p'],v,5)
         d['VISITS']+='<p class="caption">差值和优势均为百分点。p 经四次检验校正。跨访本人优势比较本人另一次静息与他人另一次静息。当次额外优势为当次本人优势减去跨访本人优势。这两列允许双向互换，只检验关联。不能归因于特定生理机制。</p>'+files((630,'primary','前后访次'),(633,'primary','发布编号'),(643,'primary','交叉对照'),(643,'forward','编号向前子集'))+'</article>'
+        diag=[]
+        for tag,label in [*list(names.items())[:3],('WBCIC_2C','WBCIC · 二分类')]:
+            values={r['metric']:r for r in rows(647,'effects',dataset=tag,reference='zero',part='opposite')}
+            c=values['both'];w=values['wrong'];p=values['pattern'];a=values['signed']
+            diag.append([label,c['n'],pp(c['mean']),pp(w['mean']),pp(p['mean'],2),
+                         pp(a['mean'])+' / '+pv(a['holm']),pp(values['timing_residual']['mean'])])
+        d['VISITS']+='<article><h3>连续两次都对，是否也更容易两次都错？</h3><p>要求左右手交替时，只有两种输出会切换手别。一种方向正确，另一种方向完全反了。把两次都对的比例减去两次都错的比例，得到下表的方向净值。每项变化都以六通道不校准为参照。</p>'
+        d['VISITS']+=table(['来源','人数','两次全对','两次全错','输出切换','方向净值 / p','偏离重排'],diag,5)
+        d['VISITS']+='<div class="note">两次全对的变化 = 输出切换变化的一半 + 方向净值变化的一半。净值按全部交替指令对计算，分母包含两次只对一次的情形。这个恒等式不假定两次错误和两次成功的实际代价相等。</div>'
+        d['VISITS']+='<p class="caption">单位为百分点，方向净值的 p 在 12 项检验内校正。偏离重排是全对率变化减去保持每段内各手正确次数、随机交换同手结果时的期望变化。WBCIC 此表使用全部访问，下一表只用时间向前且跨日期的紧邻访问。</p>'+files((647,'primary','切换和错误'),(647,'effects','交替与重复'),(647,'flows','个体内变化'))+'</article>'
         c=one(646,'clocks',panel=2,group='held')
         v=[]
         for head,label in [('masked','六通道'),('intact','七通道')]:
