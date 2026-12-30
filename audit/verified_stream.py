@@ -29,6 +29,17 @@ def drive(key):
     row,expected=source.info(key)
     path=S/'s573raw'/source.MI/row['file']
     assert not path.is_symlink()and source.sha(path)==expected
+    # This job owns the file only once its range reader has exited. Release
+    # any incomplete copy only if all bytes are an exact prefix of the archive.
+    for base in [source.TMP,extra.TEMP]:
+        partial=base/source.MI/row['file']
+        partial=partial.with_name('part-'+partial.name)
+        if partial.exists():
+            assert not partial.is_symlink()and partial.resolve().is_relative_to(base.resolve())
+            with partial.open('rb')as frag,path.open('rb')as whole:
+                while data:=frag.read(1048576):
+                    if data!=whole.read(len(data)):raise IOError('Source prefix mismatch')
+            partial.unlink()
     if not (source.L/(key+'.npz')).exists():
         # Point the temporary lookup at an already verified restored copy.
         # Use a hard link so the archive readback path remains untouched.
