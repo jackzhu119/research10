@@ -1,0 +1,13 @@
+segment,part,elapsed_minus_local_ms,n,lo,p05,p95,hi,correlation
+all,fix,98,3149,78,81,132,149,
+all,blank,4064,3149,366,4032,4098,4132,
+all,sequence,331,3150,264,297,465,919,
+all,break_ms,364,3087,262,295,512.7,654,0.994644499191
+held-primary,fix,98,900,80,81,132,149,
+held-primary,blank,4064,900,366,4031,4098,4131,
+held-primary,sequence,331,900,280,298,480.05,919,
+held-primary,break_ms,364,870,263,295.45,524.95,654,0.994001695171
+later-ordinal,fix,98,630,78,81,132,149,
+later-ordinal,blank,4049,630,366,4032,4098,4131,
+later-ordinal,sequence,331,630,280,298,465,852,
+later-ordinal,break_ms,362,567,263,282,513.7,583,0.994821816942

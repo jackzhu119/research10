@@ -1,0 +1,4 @@
+segment,records,trials,flashes,role_match,letter_known,letter_match,word_known,word_match,sequence_index_known,sequence_index_match
+all,63,3150,56682,56682,3149,3149,2519,2519,3150,3150
+held-primary,30,900,16200,16200,900,900,600,600,900,900
+later-ordinal,63,630,11340,11340,630,630,0,0,630,630
