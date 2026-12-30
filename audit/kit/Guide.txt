@@ -29,8 +29,20 @@ State.npz 为本地私有状态，已有文件不会覆盖。rest 为任务前 2
 
 Examples.py 另外演示 Trial.push、Trial.lose 的调用。从第一个无效采样点之前开始停用丢失电极，其余通道的滤波状态、均值和散布矩阵保留。它不修复共参考损坏、通道标签错误、时钟断裂或多电极同时故障。单元测试验证数值一致性，不能证明临床安全或改善真实判断。仅供离线科研。
 
+静息开始前已知缺 C3 时，用实测六路静息建立同一六路任务的个人状态。只有一项偏移量。不能在同一个人状态中更换缺失位置。
+python Tools/rest_state.py prepare Models/model6.npz Data/Rest6.npz Six.npz --missing C3
+python Tools/rest_state.py predict Models/model6.npz Six.npz Data/Fault.npz --missing C3
+
+静息时七路完整，可只保留五折平均判断所需的 29 个个人数值。与原来 61 个数的状态相比，舍去逐折输出。指令时仍有七路应省略 --missing 并传入七路数据。
+python Tools/rest_state.py prepare Models/model7.npz Data/Rest.npz Ready.npz
+python Tools/rest_state.py predict Models/model7.npz Ready.npz Data/Fault.npz --missing C3
+
+六路和七路的固定权重文件不同，必须始终使用与建状态时相同的文件。传入 NPZ 只接受 names、fs 和 rest 或 epochs，不得传入标签。虚拟缺失、参考污染和实际佩戴中接触不良的风险不同。模型未参与自动报警或真实控制器测试。已保存的个人状态仍需私密存放。
+
+S650 仅检验先后实现一致性。primary 中 held 与 pilot 分开，同一个任务的七个模拟掉线位置算七次比较。projection 是五个历史来源的协方差复核。PhysioNet 有 3 份静息 160 Hz、任务 128 Hz 的记录，按原工作流各自预处理。这里仅比较已生成的协方差所对应的下游判断。波形命令行要求采样率一致。
+
 数据及范围
-Models 为 Forenzo 与 He 公开资料导出的固定模型，原数据 DOI 10.1184/R1/23677098.v1，CC BY 4.0，详见 Sources/forenzo_usage.csv。模型包含源数据训练折的统计量。七通道与十四通道用于主算法，bipolar 和 moments 仅为比较工具。Layouts 包含 40 个 Eye-BCI 公开 CC0 刺激表及两种计算修复，原始索引用数字表示。source 是原表，edits 优先减少改变，timing 优先保留时序约束。仅用于离线设计检验。
+Models 为 Forenzo 与 He 公开资料导出的固定模型，原数据 DOI 10.1184/R1/23677098.v1，CC BY 4.0，详见 Sources/forenzo_usage.csv。模型包含源数据训练折的统计量。model6 按预先缺失位置保存七组独立训练的六路模型，model7 与 model14 分别对应七路与十四路，bipolar 和 moments 仅为比较工具。Layouts 包含 40 个 Eye-BCI 公开 CC0 刺激表及两种计算修复，原始索引用数字表示。source 是原表，edits 优先减少改变，timing 优先保留时序约束。仅用于离线设计检验。
 
 4  相邻二元动作
 python Tools/pair_utility.py Data/Pairs.npz

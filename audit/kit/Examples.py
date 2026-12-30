@@ -10,6 +10,7 @@ BASE=Path(__file__).resolve().parent
 sys.path.insert(0,str(BASE/'Tools'))
 from mi_replay import SEVEN,Replay,Head,rest,epochs
 from surviving_trial import Trial
+from rest_state import State,Model
 from display_audit import screen
 from design_pairs import report
 from pair_utility import compare
@@ -88,6 +89,9 @@ def run(folder=None):
     r=gen.normal(size=(7,21*fs))
     state=Replay.prepare(h,rest(r,SEVEN,fs),rest_ready=True)
     export('Rest',dict(names=SEVEN,fs=fs,rest=r))
+    bank=Model(BASE/'Models/model6.npz')
+    full=State.calibrate(Model(BASE/'Models/model7.npz'),r,SEVEN,fs)
+    assert full.values.size==29
     eeg=gen.normal(size=(7,3*fs))
     t=2463
     result=[]
@@ -102,7 +106,13 @@ def run(folder=None):
         a=state.activate(name).predict(c)[0]
         b=q.predict(state)
         result.append(abs(float(a)-b))
-        if name=='C3':export('Fault',dict(names=keep,fs=fs,epochs=smaller[None]))
+        assert abs(full.predict(q.covariance()[None],name)[0]-a)<1.e-10
+        quiet=np.delete(r,j,axis=0)
+        direct=State.calibrate(bank,quiet,keep,fs,name)
+        assert direct.values.size==1 and np.isfinite(direct.waveform(smaller[None],keep,fs,name)).all()
+        if name=='C3':
+            export('Rest6',dict(names=keep,fs=fs,rest=quiet))
+            export('Fault',dict(names=keep,fs=fs,epochs=smaller[None]))
     assert max(result)<1.e-10
     return dict(scope='Synthetic examples only. No participant data or clinical use.',
         layouts=len(layouts),retained_rows=len(safe),expected_before=check['existing']['forced_mean'],

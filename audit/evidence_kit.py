@@ -5,7 +5,7 @@ import numpy as np
 from first_order import ROOT,BASE
 
 KIT=ROOT/'audit/kit'
-CORE='mi_replay surviving_trial bipolar_centroid pair_discriminant feedback_audit causal_join opportunity vote_audit flash_certificate layout_expectation prefix_votes partition_repair checker_repair rank_guard spatial_speller tie_audit edf_guard bci_audit_cli display_audit fold_expectation role_link role_exposure design_pairs visit_match rank_vote pair_utility command_support counter_schedule'.split()
+CORE='rest_state mi_replay surviving_trial bipolar_centroid pair_discriminant feedback_audit causal_join opportunity vote_audit flash_certificate layout_expectation prefix_votes partition_repair checker_repair rank_guard spatial_speller tie_audit edf_guard bci_audit_cli display_audit fold_expectation role_link role_exposure design_pairs visit_match rank_vote pair_utility command_support counter_schedule'.split()
 TABLES={"570":"primary","574":"primary","575":"primary","578":"primary","585":"primary","590":"pair","606":"primary effects","607":"primary effects levels","619":"metrics primary","620":"design primary","621":"audit effects levels primary","622":"prediction","623":"eye_effects eye_invariance primary","624":"won_effects won_invariance won_observed step_effects step_invariance step_observed","625":"effects levels permutation","626":"clock split status","627":"eye_target multiplicity won_target","628":"comparisons primary restrictions","629":"effects primary","630":"effects primary","631":"effects primary","632":"design direct","633":"integrity levels effects primary replication owner","634":"primary replication owner effects levels","635":"schedule byvisit","636":"check expected","637":"comparison counts primary levels","638":"match pz timings traces","639":"primary direction","640":"portability calibration gaps","641":"estimate primary change check","642":"replay sites","643":"primary forward contrasts","644":"access levels primary","645":"primary levels changes"}
 SHA=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
 DEST=BASE/'deliver'
@@ -14,6 +14,7 @@ TABLES.update({'376':'coverage erasure','378':'commands paired','379':'reconstru
 TABLES['648']='ordering coverage concentration estimates online position raw'
 TABLES['649']='absolute items characters small allocation'
 TABLES['647']='primary effects flows'
+TABLES['650']='bank primary projection seal'
 TABLES['633']+=' population'
 TABLES['646']='primary calibration carry clocks matching schedule'
 
@@ -40,9 +41,9 @@ def collect(top,dev):
     for name in sorted(modules):
         p=ROOT/('tests/test_'+name+'.py')
         if p.is_file()and imports(p)<=modules:copyfile(p,top/'Checks'/p.name)
-    assert len(modules)==36
+    assert len(modules)==37
     print('core',len(modules),'tests',len(list((top/'Checks').glob('*.py'))))
-    for item in ('s592model/model7.npz','s592model/model14.npz','s611model/bipolar.npz','s628model/moments.npz'):
+    for item in ('s650model/model6.npz','s592model/model7.npz','s592model/model14.npz','s611model/bipolar.npz','s628model/moments.npz'):
         p=BASE/item
         assert p.exists()
         with np.load(p,allow_pickle=False)as q:
@@ -107,6 +108,17 @@ def smoketest(top):
         a=isolated(top,'Tools/mi_replay.py','prepare','Models/model7.npz','Data/Rest.npz',model,'--rest-ready')
         b=isolated(top,'Tools/mi_replay.py','predict',model,'Data/Fault.npz','--missing','C3')
         assert json.loads(a[0])['ready_for_loss']and len(json.loads(b[0])['hand'])==1
+        for n,quiet,extra,count in [(6,'Rest6',['--missing','C3'],1),(7,'Rest',[],29)]:
+            state=str(Path(d)/f'pool{n}.npz')
+            model=f'Models/model{n}.npz'
+            info=json.loads(isolated(top,'Tools/rest_state.py','prepare',model,'Data/'+quiet+'.npz',state,*extra)[0])
+            assert info['sites']==n and info['values']==count
+            with np.load(state,allow_pickle=False)as obj:assert obj['values'].size==count
+            result=json.loads(isolated(top,'Tools/rest_state.py','predict',model,state,'Data/Fault.npz','--missing','C3')[0])
+            assert len(result['hand'])==1 and np.isfinite(result['margin']).all()
+            if n==7:
+                np.testing.assert_allclose(result['margin'],json.loads(b[0])['margin'],atol=1.e-11,rtol=0)
+                assert result['hand']==json.loads(b[0])['hand']
         o=json.loads(isolated(top,'Tools/pair_utility.py','Data/Pairs.npz')[0])['parts']['opposite']['change']
         assert o['both']==o['wrong']==.5 and o['signed']==0.
         swap=json.loads(isolated(top,'Tools/command_support.py','Data/Choice.npz')[0])

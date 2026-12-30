@@ -158,15 +158,18 @@ def render(boards,dev):
         d['VISITS']='<article><h3>同一个人换次采集，旧校准还有用吗？</h3><p>六通道，要求连续两次不同的手部指令都判对。按发布编号只保留时间向前的相邻访次，计算重采前后差值。后两列在全体留出者中交换每个人的整组校准记录。</p>'
         d['VISITS']+=table(['来源','向前人数 / 总人数','更新次数','沿用上次','重新采集','差值','跨访本人优势 / p','当次额外优势 / p'],v,5)
         d['VISITS']+='<p class="caption">差值和优势均为百分点。p 经四次检验校正。跨访本人优势比较本人另一次静息与他人另一次静息。当次额外优势为当次本人优势减去跨访本人优势。这两列允许双向互换，只检验关联。不能归因于特定生理机制。</p>'+files((630,'primary','前后访次'),(633,'primary','发布编号'),(643,'primary','交叉对照'),(643,'forward','编号向前子集'))+'</article>'
-        diag=[]
+        diag=[];shares=[]
         for tag,label in [*list(names.items())[:3],('WBCIC_2C','WBCIC · 二分类')]:
             values={r['metric']:r for r in rows(647,'effects',dataset=tag,reference='zero',part='opposite')}
             c=values['both'];w=values['wrong'];p=values['pattern'];a=values['signed']
+            assert abs(2*float(c['mean'])-float(p['mean'])-float(a['mean']))<1.e-10
+            shares.append(50*float(p['mean'])/float(c['mean']))
             diag.append([label,c['n'],pp(c['mean']),pp(w['mean']),pp(p['mean'],2),
                          pp(a['mean'])+' / '+pv(a['holm']),pp(values['timing_residual']['mean'])])
         d['VISITS']+='<article><h3>连续两次都对，是否也更容易两次都错？</h3><p>要求左右手交替时，只有两种输出会切换手别。一种方向正确，另一种方向完全反了。把两次都对的比例减去两次都错的比例，得到下表的方向净值。每项变化都以六通道不校准为参照。</p>'
         d['VISITS']+=table(['来源','人数','两次全对','两次全错','输出切换','方向净值 / p','偏离重排'],diag,5)
         d['VISITS']+='<div class="note">两次全对的变化 = 输出切换变化的一半 + 方向净值变化的一半。净值按全部交替指令对计算，分母包含两次只对一次的情形。这个恒等式不假定两次错误和两次成功的实际代价相等。</div>'
+        d['VISITS']+=f'<p>四个来源中，输出切换变化的一半占全对率增量的 {min(shares):.1f}% 至 {max(shares):.1f}%。同时也更常出现两次全错。这里按恒等式拆分观察值，无法从中推出生理因果。</p>'
         d['VISITS']+='<p class="caption">单位为百分点，方向净值的 p 在 12 项检验内校正。偏离重排是全对率变化减去保持每段内各手正确次数、随机交换同手结果时的期望变化。WBCIC 此表使用全部访问，下一表只用时间向前且跨日期的紧邻访问。</p>'+files((647,'primary','切换和错误'),(647,'effects','交替与重复'),(647,'flows','个体内变化'))+'</article>'
         c=one(646,'clocks',panel=2,group='held')
         v=[]
@@ -188,14 +191,41 @@ def render(boards,dev):
         d['STREAM']=f"""<article><h3>单次指令进行中丢失电极</h3><p>WBCIC 二分类主分析。保留剩余通道的滤波状态和累积统计量，与从一开始就只接收这六路任务信号的离线实现逐项核对。</p>
 <div class="details"><div><strong>{int(m['tests']):,}</strong><span>试次与缺失位置组合</span></div><div><strong>{int(m['distinct']):,}</strong><span>覆盖的输入故障时刻</span></div><div><strong>{int(m['changed']):,}</strong><span>改变的输出动作</span></div></div>
 <p>{m['people']} 人，共 {int(m['trials']):,} 条指令。其中 {int(q['tests']):,} 次模拟故障在最后 1 秒特征窗内发生。最大分数差 {float(m['max_error']):.2e}。另一个三分类面板只回放其中左右手任务，{int(w['tests']):,} 次检验有 {int(w['changed']):,} 次不一致，未与主分析合并。</p>
-<p class="caption">个人静息状态需 61 个浮点数。六通道处理时的可变数值数组共 1,104 字节，不含分类模型、固定系数、输入块和临时内存。已知丢失位置，要求剩余通道与参考正常。</p>"""
+<p class="caption">逐折输出使用 61 个个人浮点数。六通道处理时的可变数值数组共 1,104 字节，不含分类模型、固定系数、输入块和临时内存。已知丢失位置，要求剩余通道与参考正常。</p>"""
         tests=[]
         for r in rows(634,'primary'):
             tag='一致率'if r['metric']in ('agreement','agree')else'平衡准确率'
             method={'spline':'球面插值','masked':'六通道重训','off_diagonal':'他人空间参数','shape':'他人空间参数','peer':'他人空间参数'}.get(r['method'],r['method'])
             tests.append([tag,method,rate(r['own']),rate(r['control']),ci(r),pv(r['holm'])])
         d['STREAM']+=table(['WBCIC · 二分类','参照','个人补偿','参照表现','差值 [95% 区间]','校正 p'],tests)
+        r=one(634,'primary',method='masked',metric='ba')
+        assert float(r['lo'])<0<float(r['hi'])and int(r['better'])+int(r['worse'])==50
+        d['STREAM']+=f'''<p>相对六通道重训，平衡准确率在 {r['better']} 人身上较高，{r['worse']} 人较低。方向的双侧符号检验校正后 p 为 {pv(r['holm'])}。按人重采样的平均差区间为 [{pp(r['lo'],3)}, {pp(r['hi'],3)}] 个百分点，包含零。存在方向上的不利信号，平均损失的幅度仍有不确定性。</p><p class="caption">本表比较一致率时，球面插值使用相同的静息平均输出约束。他人空间参数一项使用置换检验，另外两项使用符号检验。三项一起做 Holm 校正。</p>'''
         d['STREAM']+=files((634,'primary','外部补偿对照'),(642,'replay','分时回放'),(642,'sites','逐电极核对'))+'</article>'
+        data=rows(650,'primary')
+        previous=rows(650,'projection')
+        assert all(int(r['changed'])==0 for r in data+previous)
+        traces=[]
+        for which,code,label in [(data,'six_S633','静息起即六路 · 直接解码'),
+             (data,'lost_S634','静息七路 · 任务时剩六路'),
+             (data,'pooled_S634','仅压缩个人参数 · 固定输入'),
+             (data,'stream_all_S642','中途失效 · 与六路任务波形比较'),
+             (previous,'six_S628','历史协方差 · 六路直接解码'),
+             (previous,'lost_S606','历史协方差 · 静息完整后失效')]:
+            group=[r for r in which if r['comparison']==code]
+            num=sum(int(r['decisions'])for r in group)
+            delta=sum(int(r['changed'])for r in group)
+            records=sum(int(r['records'])for r in group)
+            assert len(group)==(4 if which is data else 7)and num==7*(37190 if which is data else 48798)
+            traces.append([label,records,f'{num:,}',delta,f"{max(float(r['max_error'])for r in group):.2e}"])
+        d['STREAM']+='''<article><h3>开始采静息时，实际有几路？</h3>
+<p>若预先缺一路，只把实测六路交给对应模型。若七路均在，先用完整静息估计空间关系，任务中失去一路时再补偿。两条路径按已知的采集条件事先选择。每条路径与自己的原实现核对。</p>
+<div class="details"><div><strong>1 个数</strong><span>静息六路 · 固定缺失位置</span></div><div><strong>29 个数</strong><span>静息七路 · 允许随后失去一路</span></div><div><strong>0 次</strong><span>对照原实现的判决变化</span></div></div>
+<p>只保留五折平均分所需的个人系数。七路时包括一个对称矩阵的 21 项和八个偏移量，共 232 字节。六路时只保存一个偏移量，另需选择相应的固定模型。系数数量不含模型、标识信息、滤波状态与临时内存。</p>'''
+        d['STREAM']+=table(['复核方法','记录数','比较次数','变化次数','分数最大绝对差'],traces,3)
+        d['STREAM']+='''<p class="caption">前四行沿用 WBCIC 两个面板的所有手部试次，含试运行样本。对六路波形先剔除缺失通道的数字采样，再转为物理量并滤波。后两行覆盖 PhysioNet、OpenBMI、Cho、Dreyer 与 Graz 的历史协方差。各行共享数据。只有工程一致性核对，不能将样本数当作人数或新增的临床证据。</p>
+<div class="note">离线复核工具为 <code>Tools/rest_state.py</code>。两种采集情形的命令及输入说明见 <a href="Guide.txt">Guide.txt</a>。</div>'''
+        d['STREAM']+=files((650,'primary','逐面板核对'),(650,'projection','五个历史来源'),(650,'bank','固定模型与个人系数'))+'</article>'
     refs={'门锁':'10.82901/nemar.nm000208','电灯':'10.82901/nemar.nm000223','电视':'10.82901/nemar.nm000213','蓝牙音箱':'10.82901/nemar.nm000204','Eye-BCI':'10.1038/s41597-025-04861-9','Won':'10.1038/s41597-022-01509-w','OpenBMI':'10.1093/gigascience/giz002','ds005028':'10.1371/journal.pone.0303390','WBCIC':'10.1038/s41597-025-04826-y','WBCIC · 原始数据':'10.25452/figshare.plus.22671172.v5','Dreyer':'10.1038/s41597-023-02445-z','PhysioNet':'10.13026/C28G6P','Forenzo &amp; He':'10.1184/R1/23677098.v1','重叠加权':'10.1093/aje/kwy201'}
     d['SOURCES']=' '.join(f'<a href="https://doi.org/{doi}">{title}</a>'for title,doi in refs.items())
     for k,t in d.items():
