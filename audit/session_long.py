@@ -103,7 +103,7 @@ def info(key):
     return row,expected
 
 
-def lee(key):
+def lee(key,also=None):
     row,expected=info(key)
     f=TMP/MI/row['file']
     m=retrieve((TMP,row))
@@ -128,6 +128,7 @@ def lee(key):
     trials=x[:,ids[:,None]+np.arange(-2000,2500)].transpose(1,0,2)
     del z,x
     a=package(key,pre,1000,[segment(trials,1000)],labels,expected,row['bytes'])
+    if also is not None:also(key,trials)
     if not f.is_symlink()and f.resolve().is_relative_to(TMP.resolve())and sha(f)==expected:
         f.unlink()
     else:raise ValueError('Cache changed')
