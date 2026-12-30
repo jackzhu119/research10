@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S727",
+  "date_utc": "2026-12-30",
+  "question": "Fixed external assessment of whether an extra third site chosen to hedge loss helps. BI2015a S724, 42 nonpilot users, file 1 preselects the pair and the third site, file 2 recalibrates only that layout and fallback heads, test solely on file 3.",
+  "design": "Use exactly S724 segmentation and prospective file indices. S725 protected, normal intact, uniform, mean-optimized spare. Evaluate worst fixed one-site loss and intact 3-site signal. Two remaining-site utility determined from direct physical differences as in S724. No membership reconstruction or new split. Freeze all selections before S724 test outcome scoring. Use all eligible people even if S725 fails and show all comparators.",
+  "analysis": "S724 within-12 AUROC and exact top-two joint role recovery. Two-sided paired signs comparing protected vs intact-focused choice, two endpoints x intact or worst, Holm four and 20000 participant bootstrap draws seed 727. Include comparable S724 full and source-pair-current-fit figures. No inference to literal spelling or field faults."
+}

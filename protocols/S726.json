@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S726",
+  "date_utc": "2026-12-30",
+  "question": "Does the extra site's role survive a transfer before weights are reacquired? S719 paired panels, OpenBMI 52 day one to two and GIPSA 20 averaged over two directions, 2112 independent commands. Both settings kept, even if S725 is negative.",
+  "design": "Freeze S725 prescription from source calibration (core pair, plus one spare selected from all sites). Use only three already chosen sites from destination calibration, then all or the two surviving sites throughout destination test. Refitting the same three or two under a known loss is permitted; reselecting the layout is not. Precompute only union of physical candidate subsets for audit, never select by destination. Compare protected and ordinary intact three-site choice and uniform, mean-optimized spare. Same implementation and endpoints as S725, verify S719 two-site baseline.",
+  "analysis": "Paired sign tests for protected minus normal on worst one-loss and intact command score in both panels, Holm four. Bootstrap by participant seed 726, 20000 draws. Trials reused from S725 and S719, cross-display order unspecified. No claims of independent sample expansion."
+}
