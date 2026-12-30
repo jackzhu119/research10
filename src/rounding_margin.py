@@ -66,12 +66,14 @@ def certify(kind,packed,x,sites):
     mat,w,b=unpack(kind,d,packed)
     r,rw,rb=unpack(kind,d,radius(packed))
     if kind=='tangent':v=load_cov(v)
-    eig=np.linalg.eigvalsh(v)
+    # Antisymmetric components cancel in both exact score functions.
+    sym=.5*(v+v.swapaxes(-1,-2))
+    eig=np.linalg.eigvalsh(sym)
     scale=np.sqrt(eig[:,-1])
     if kind=='tangent':
         feat=tangent(v,mat)
         error=np.linalg.norm(r)*scale
-        a=mat@v@mat.T
+        a=mat@sym@mat.T
         z=np.linalg.eigvalsh(.5*(a+a.transpose(0,2,1)))
         low=np.sqrt(np.maximum(0.,z[:,0]))
         top=np.sqrt(z[:,-1])+error

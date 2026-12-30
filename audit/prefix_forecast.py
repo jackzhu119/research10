@@ -60,7 +60,7 @@ def average(view,g,summary):
     a=view.groupby('person').mean(numeric_only=True)
     assert len(a)==29 and len(view)==2*len(a)
     summary.append(dict(method=g,n=len(a),records=len(view),preference=float(a.use_second.mean()),
-         first_accuracy=a.first.mean(),ba=a.ba.mean(),minimum=a.lower.mean()))
+         first_accuracy=a['first'].mean(),ba=a.ba.mean(),minimum=a.lower.mean()))
 
 
 def evaluate():
