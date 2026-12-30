@@ -95,7 +95,7 @@ def reliable_part(source,start,stop):
     if not 0<=start<stop<=source['size']:raise ValueError('range bounds')
     for count in range(32):
         url=source['download_url']
-        if count%2:url=url.replace('ndownloader.figshare.com','figshare.com/ndownloader')
+        # Retry only the public file URL from the pinned version metadata.
         delay=min(12*(2**count),110)
         try:
             headers={'Range':f'bytes={start}-{stop-1}','Accept-Encoding':'identity'}
