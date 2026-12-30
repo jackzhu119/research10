@@ -1,0 +1,54 @@
+topic	position	doi_or_id	year	title
+balancing	0	10.1080/01621459.2016.1260466	2017	Balancing Covariates via Propensity Score Weighting
+variance	0	10.1080/00031305.1983.10483115	1983	Algorithms for Computing the Sample Variance: Analysis and Recommendations
+moments	0	10.2172/1028931	2008	Formulas for robust, one-pass parallel computation of covariances and arbitrary-order statistical moments.
+ds005028	0	10.1371/journal.pone.0303390	2025	Comparing P300 flashing paradigms in online typing with language models
+riemann	0	10.1109/tbme.2017.2742541	2018	Transfer Learning: A Riemannian Geometry Framework With Applications to Brain–Computer Interfaces
+Euclid	0	10.1109/tbme.2019.2913914	2020	Transfer Learning for Brain–Computer Interfaces: A Euclidean Space Data Alignment Approach
+sequence	0	10.1109/embc.2012.6346295	2012	EEG character identification using stimulus sequences designed to maximize mimimal hamming distance
+overlap	0	10.1088/1741-2560/6/2/026003	2009	Overlap and refractory effects in a brain–computer interface speller based on the visual P300 event-related potential
+EyeBCI	0	10.1038/s41597-025-04861-9	2025	Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms
+WBCIC	0	10.1038/s41597-025-04826-y	2025	A multi-day and high-quality EEG dataset for motor imagery brain-computer interface
+adjust	0	10.1016/j.acra.2013.03.004	2013	Estimating the receiver operating characteristic curve in studies that match controls to cases on covariates.
+source	0	10.1109/tnsre.2014.2324892	2014	Projected accuracy metric for the P300 Speller.
+source	1	10.3390/s130303454	2013	Enhanced perception of user intention by combining EEG and gaze-tracking for brain-computer interfaces (BCIs).
+source	2	10.1016/j.jphysparis.2011.07.013	2011	Adaptive training session for a P300 speller brain-computer interface.
+source	3	10.1109/iembs.2005.1615702	2005	Optimization of BCI Speller Based on P300 Potential.
+split	0	10.21203/rs.3.rs-12172580/v1	2026	Participant-Independent Decoding of Continuous Upper-Limb Action Kinematics from Pre-Movement Electroencephalography: A Leakage- Safe Benchmark on the IACKD Cohort
+split	1	10.3390/e28111275	2026	High Accuracy Is Not Generalization: Evaluation Design in EEG Mental Arithmetic Classification.
+split	2	10.3389/fnins.2026.1925266	2026	Subject-independent classification of ADHD from pediatric EEG: a leakage-aware deep learning framework with interpretable neurophysiological mapping.
+split	3	10.1016/j.compbiomed.2026.112156	2026	Subject-independent classification of ADHD from raw EEG: A nested cross-validation reassessment of CNN and hybrid classifiers.
+split	4	10.1088/1741-2552/aea4f7	2026	Leakage-audited benchmarking reveals limited evidence for cross-subject auditory-evoked EEG vowel perception decoding.
+split	5	10.21203/rs.3.rs-9931291/v1	2026	MontageFL: Privacy-Preserving Federated Learning across Heterogeneous EEG Montages A Leakage-Free Benchmark on Alzheimer’s Disease Classification
+split	6	10.3389/fncom.2026.1869159	2026	Interpretable machine-learning for depression classification based on a three-component EEG marker.
+split	7	10.20944/preprints202609.1327.v1	2026	When 99% Isn’t Real: Quantifying Subject-Identity Leakage in EEGMAT Stress Classification
+split	8	10.20944/preprints202607.1952.v1	2026	A Unified Deep Learning-Based Pipeline for Subject-Independent Five-Class EEG Classification Across Heterogeneous Neurological and Psychiatric Disorders: A Multi-Dataset Case Study
+split	9	10.64898/2026.10.21.26366077	2026	EEG Biomarkers for Rett Syndrome: A Comparative Analysis of Machine Learning and Deep Learning with Explainable AI
+split	10	10.20944/preprints202612.0139.v1	2026	Identity Leakage in EEG-Based Dyslexia Classification: Theorems, Certified Robustness to Electrode Gains and an Honest Subject-Wise Benchmark
+split	11	10.21203/rs.3.rs-11736319/v1	2026	Benchmarking a hybrid graph neural network and convolutional Transformer against linear models for autism biomarkers from fMRI connectivity and EEG
+split	12	10.21203/rs.3.rs-10834216/v1	2026	Information-Theoretic Geometry HCFIM features for data-limited EEG screening of Alzheimer’s disease and Frontotemporal Dementia
+split	13	10.1016/j.pscychresns.2026.112366	2026	Spider Pattern: An adaptive EEG feature extraction method for Alzheimer's disease and frontotemporal dementia classification.
+split	14	10.21203/rs.3.rs-10182263/v1	2026	EEG Signal Variance as a Biomarker for Ictal State Classification: Subject-Level Validation of a Random Forest Classifier using the University of Bonn Dataset
+split	15	10.20944/preprints202610.1078.v1	2026	Interpretable Frequency-Aware Deep Learning for Multi-Class EEG Classification of Neurological Disorders
+split	16	10.1142/s0129065727500055	2027	Deep Model Families for EEG-Based Multi-Class Dementia Classification.
+split	17	10.1186/s40708-026-00317-x	2026	Parkinson's disease classification using optimized attention-based deep learning from EEG signals with interpretable sub-band topography.
+split	18	10.3389/fnins.2024.1373515	2024	Data leakage in deep learning studies of translational EEG.
+flash	0	10.1016/j.jneumeth.2015.11.001	2016	Eliciting dual-frequency SSVEP using a hybrid SSVEP-P300 BCI.
+flash	1	10.1016/j.clinph.2012.12.050	2013	Gaze-independent BCI-spelling using rapid serial visual presentation (RSVP).
+flash	2	10.1109/tnsre.2013.2285398	2013	The component structure of event-related potentials in the p300 speller paradigm.
+fault	0	10.1109/embc60369.2026.11837437	2026	What Robustness Evaluation Is Needed Toward Practical Usage of EEG Decoding Models?
+fault	1	10.3389/fnhum.2026.1723907	2026	DSP-MCF: dual stream pre-training and multi-view consistency fine-tuning for cross-subject EEG emotion recognition.
+fault	2	10.20944/preprints202506.0967.v1	2025	Uncertainty-Aware Deep Learning for Robust and Interpretable MI EEG using Channel Dropout and LayerCAM Integration
+fault	3	10.3389/fnbot.2024.1502560	2024	A portable EEG signal acquisition system and a limited-electrode channel classification network for SSVEP.
+fault	4	10.1109/jbhi.2024.3498916	2025	REI-Net: A Reference Electrode Standardization Interpolation Technique Based 3D CNN for Motor Imagery Classification.
+quiet	0	10.1109/tbme.2026.3653024	2026	RUNet: A Zero-Calibration Framework for Cross-Domain EEG Decoding via Riemannian and Unsupervised Representation Learning.
+quiet	1	10.1186/s12984-024-01349-2	2024	Fatigue in children using motor imagery and P300 brain-computer interfaces.
+quiet	2	10.1088/1741-2552/ad1f7a	2024	Transfer learning with data alignment and optimal transport for EEG based motor imagery classification.
+quiet	3	10.21203/rs.3.rs-2828823/v1	2023	Fatigue in Children Using Motor Imagery and P300 Brain-Computer Interfaces
+quiet	4	10.3390/s23177452	2023	An Explainable EEG-Based Human Activity Recognition Model Using Machine-Learning Approach and LIME.
+quiet	5	10.1371/journal.pone.0207351	2019	A large scale screening study with a SMR-based BCI: Categorization of BCI users and differences in their SMR activity.
+quiet	6	10.1371/journal.pone.0148886	2016	Large-Scale Assessment of a Fully Automatic Co-Adaptive Motor Imagery-Based Brain Computer Interface.
+weight	0	10.1093/aje/kwae416	2025	Using overlap weights to address extreme propensity scores in estimating restricted mean counterfactual survival times.
+weight	1	10.1093/aje/kwac043	2022	Addressing Extreme Propensity Scores in Estimating Counterfactual Survival Functions via the Overlap Weights.
+weight	2	10.1093/aje/kwy201	2019	Addressing Extreme Propensity Scores via the Overlap Weights.
+weight	3	10.1093/aje/kwaa229	2021	"RE:""ADDRESSING EXTREME PROPENSITY SCORES VIA THE OVERLAP WEIGHTS""."

@@ -1,0 +1,17 @@
+topic	position	evidence	consequence
+balancing	0	Crossref DOI and original method name	Propensity weighting is established. S641 uses known directed flash discordances instead of fitting propensities.
+weight	2	Europe PMC indexed abstract	The S641 weights are scaled overlap weights for orientation. No priority claim for the weighting family.
+adjust	0	Europe PMC indexed abstract	Covariate-adjusted ROC is established. Within-size pairing is a protocol-specific application.
+ds005028	0	Published source and prior data audit	The checkerboard and combinatorial protocols are measured in the same participants. Use one cluster per participant.
+split	18	Europe PMC indexed abstract	Subject leakage in EEG is established. S637 and S639 target training-role access within a command and matched replacement on the same test pairs.
+sequence	0	PubMed abstract in layout_literature	Coding distance is established. S632 concerns repair while retaining an observed prefix and suppressing spatial conflicts.
+overlap	0	Europe PMC screen and DOI	Physiological overlap and refractory effects have precedent. The exact sample overlap and role-revelation calculation concern a different mechanism.
+source	0	Europe PMC indexed abstract	Speller-level accuracy metrics have precedent. Retain intended selections alongside any flash AUC.
+riemann	0	Crossref DOI and original method name	Riemannian transfer is established. Evaluate fixed-score offset specificity with recorded quiet segments.
+Euclid	0	Crossref DOI and original method name	Linear domain alignment is established. Do not equate matching accuracy with online feedback performance.
+quiet	0	Europe PMC indexed abstract	Prior use of resting data in MI adaptation. Do not claim resting EEG calibration as a new concept.
+fault	0	Europe PMC indexed abstract	Simulated channel loss is established. S642 requires a known channel identity and fails closed for wrong labels or invalid packet timing.
+variance	0	Crossref DOI and original method name	Stable variance updates have precedent. No priority claim for variance merging.
+moments	0	Crossref DOI and original method name	Parallel covariance updates have precedent. S642 validates preservation of an interrupted trial in the specified pipeline.
+EyeBCI	0	Scientific Data source	Separate log consistency from display-time calibration and physiological evidence.
+WBCIC	0	Scientific Data source	The two task panels must not be added as independent participants until identities can be cross-checked.
