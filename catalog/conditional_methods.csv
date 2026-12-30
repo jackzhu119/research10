@@ -1,0 +1,5 @@
+pmc,url,status,sha256,doi
+PMC6021230,https://pmc-oa-opendata.s3.amazonaws.com/PMC6021230.1/PMC6021230.1.xml,200,7ebdd7c5d31b012e80bdbaf6723ae149de92e6d49bf5072082422d70b07b020c,10.1016/j.neuroimage.2017.12.083
+PMC12662204,https://pmc-oa-opendata.s3.amazonaws.com/PMC12662204.1/PMC12662204.1.xml,200,5427ea5ac5f4fbb20e38b8ff4f7e661ebdec66fd45827667c19f5cfac53a5267,10.1126/sciadv.adx6976
+PMC11810053,https://pmc-oa-opendata.s3.amazonaws.com/PMC11810053.1/PMC11810053.1.xml,200,3084ed43a86018ac1dab13574285e60ae5fdc188523a7fa6bdafe5916961113e,10.1002/sim.10343
+PMC3652769,https://pmc-oa-opendata.s3.amazonaws.com/PMC3652769.1/PMC3652769.1.xml,200,ff2ae968a5ed8a59394f0c1671b0ce97c7126058c7644c745b9dd5ccee7556b5,10.1186/1745-6215-14-86

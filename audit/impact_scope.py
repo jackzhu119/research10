@@ -54,14 +54,21 @@ resilient 0 C 10.1016/j.jneumeth.2026.110757 abstract Dynamic channel selection 
 resilient 4 C 10.3389/fninf.2023.1272791 abstract Region-based pooling with variable sensor layouts | Test actual retained derivations with precomputed refits.
 resilient 92 C 10.1109/icra.2013.6630679 title Worst-case sensor performance under individual failure | Do not claim that the general robust design objective is novel.
 resilient 96 C 10.1109/ipsn.2008.40 title Worst-case sensor selection | Compare spare chosen by worst or mean against intact choices, including loss of intact accuracy.
-transfer 38 C 10.1109/embc46164.2021.9629679 abstract Subject-independent P300 classifier ensembles | Include simple donor comparators without marketing an ensemble as new."""
+transfer 38 C 10.1109/embc46164.2021.9629679 abstract Subject-independent P300 classifier ensembles | Include simple donor comparators without marketing an ensemble as new.
+conditional 3 B 10.1016/j.neuroimage.2017.12.083 methods Counterbalanced trial order can give below-chance decoding. Randomization and balance within validation folds are explicit remedies in the worked example | Do not claim either observation. Assess conditional guarantees and sharp costs with unequal multiclass inventories.
+conditional 6 B 10.1126/sciadv.adx6976 methods Negative held-label association with training means under leave-out validation and rebalancing training sets | Use prespecified inventories across people at each position. Quantify design-induced Brier improvements without removing observed trials.
+conditional 2 B 10.1016/j.neuroimage.2018.09.074 abstract Biases from post hoc subsampling and confound regression in decoding | Never move labels on measured EEG. Compare prospective allocations with the identical inventories.
+conditional 25 B 10.1002/sim.10343 methods Conditional probabilities and correct guessing under restricted two-arm allocation | Compare assignments in all other folds versus past treatment allocations only.
+conditional 100 B 10.1186/1745-6215-14-86 methods Predictability versus imbalance for minimisation in clinical trials | Distinguish pooling for position balance from design criteria that condition on the training folds.
+conditional 219 B 10.1037/a0029310 abstract Graph constructions for counterbalancing carryover at different lags | Claim only single-position marginal protection. Do not claim sequential or transition balance.
+conditional 559 B 10.1016/0167-7152(93)90036-i title Existing constructive work on unbiased controlled rounding | No claim of inventing randomized rounding or general combinatorial counterbalancing."""
 
 
 def main():
     frames={};rows=[];q=[]
-    sources='root targeted ledger closest direct verification titles practical transfer resilient'.split()
+    sources='root targeted ledger closest direct verification titles practical transfer resilient conditional'.split()
     for src in sources:
-        d=D if src=='root'else D/src
+        d=BASE/'s731prior'if src=='conditional'else D if src=='root'else D/src
         frames[src]=pd.read_csv(d/'documents.csv').fillna('')
         q.append(dict(search=src,records=len(frames[src]),
              distinct_dois=frames[src].doi.replace('',pd.NA).nunique(),abstracts=int((frames[src].abstract!='').sum())))
@@ -72,6 +79,10 @@ def main():
         r=frames[source].loc[int(i)]
         assert r.doi.lower()==doi,(r.doi,doi)
         if evidence.endswith('abstract'):assert len(r.abstract)>100
+        if evidence=='methods':
+            h=pd.read_csv(S/'conditional_methods.csv').set_index('pmc').loc[r.pmc]
+            x=(BASE/'s731prior'/(r.pmc+'.xml')).read_bytes()
+            assert h.doi==doi and h.sha256==hashlib.sha256(x).hexdigest()
         if evidence=='preprint_method':
             t=(D/'targeted/eusipco.txt').read_text().lower()
             assert 'riemannian' in t and '(11)' in t
