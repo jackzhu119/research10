@@ -34,7 +34,7 @@ footer{font-size:13px;color:var(--dim);margin:12px 0 35px}
 <body>
 <nav><div><b>BCI　/　研究核验台</b><small>10B　·　OFFLINE PLANNER</small><a href="Start.html#support">返回对照结果</a></div></nav>
 <main>
-<header><div class="kicker">S649　/　BEFORE RECORDING</div>
+<header><div class="kicker">S649 + S651　/　BEFORE RECORDING</div>
 <h1>减少指令位置透露的答案</h1>
 <p>保留每个人的指令和出现次数，重新安排出现顺序。只在采集前使用。所有计算都在本页完成。</p></header>
 <div class="pair">
@@ -47,20 +47,20 @@ footer{font-size:13px;color:var(--dim);margin:12px 0 35px}
 <button class="main" id="generate">生成排程</button></div>
 </article>
 <article><div class="row"><h2>候选排程</h2><button id="download">保存 Plan.txt</button></div>
-<p>每行对应原始任务中的同一人。再次生成会改变随机顺序。保存后应封存，不要把测试组分配表交给预测模型。</p>
+<p>每行对应原始任务中的同一人。再次生成可能改变随机顺序。保存后应封存，不要把测试组分配表交给预测模型。</p>
 <pre id="planned" tabindex="0"></pre>
 <div class="row"><b id="status" role="status" aria-live="polite"></b></div>
 </article></div>
 <article id="stats">
 <div class="row"><h2>位置与目标的关系</h2><small id="certificate"></small></div>
-<div class="scroll" tabindex="0"><table><thead><tr><th>按当前数据计算</th><th>原安排</th><th>新安排</th><th>配额允许的最优值</th></tr></thead><tbody id="matrix"></tbody></table></div>
-<p id="inside"></p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>按当前数据计算</th><th>原安排</th><th>新安排</th><th>均衡约束下的最优值</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<p id="inside"></p><p id="floor"></p>
 <p>互信息越小，位置与项目在这份表中越接近独立。查表命中率是假设看到了整份答案表，每个位置都选出现最多的项目。它反映脚本可预测性，不能作为脑电分类准确率。</p>
 </article>
 <div class="note"><b>训练组与测试组必须分开排程。</b> 如果知道其他人的答案、配额或前序内容，仍可能反推当前指令。刺激顺序也要独立于目标安排。评价新文本时须另用未见文本。</div>
 <details><summary>算法依据与使用限制</summary>
 <p>把每人的固定项目次数作为二分多重图的边。将每个项目按位置数分组，补足虚拟参与者后，依次求完美匹配。每个位置由一次匹配给出，最后随机打乱整列。每种项目在不同位置的出现人数最多相差一人。</p>
-<p>在固定配额下，这样同时最小化相同项目碰面的次数和位置互信息。位置查表命中率没有同样的最优保证。文本作为整体时，保证只对整段成立。段内位置仍可透露答案。</p>
+<p>在固定配额下，这样同时最小化相同项目碰面的次数和位置互信息。再通过整数流把位置分为两组，在保持这两项最优值的所有排法中，使按位置查表的命中率最低。文本作为整体时，保证只对整段成立。段内位置仍可透露答案。</p>
 <p>本页不限制相邻相同动作、视觉冲突、疲劳或安全间隔。如研究已有这些限制，应在正式使用前另行核验。不能用新表给已采集的脑电重贴标签。</p>
 </details>
 <footer>示例为合成任务。保存后文件只包含按行排列的项目，用空格分隔。内部复核使用独立的 Python 实现。</footer>
@@ -68,7 +68,7 @@ footer{font-size:13px;color:var(--dim);margin:12px 0 35px}
 <script>
 'use strict';
 const el=id=>document.getElementById(id);
-const sample=Array(8).fill('A B A C D B C D').join('\n');
+const sample=['A A','D D','A D','A D','E C','E E','E D','B A','B C'].join('\n');
 const word=Array(8).fill('ABCD EFGH IJKL MNOP').join('\n');
 function shuffled(a){
  const n=new Uint32Array(1);
@@ -123,6 +123,89 @@ function plan(a){
  }
  return z;
 }
+function group(a){
+ const n=a.length,L=a[0].length,required=a.map(frequencies);
+ const labels=shuffled(Array.from(new Set(a.flat())));
+ const k=labels.length,tot=frequencies(a.flat());
+ const c=labels.map(t=>tot.get(t)),A=Math.floor(Math.max(...c)/L);
+ function split(r,equal){
+  const lo=[],hi=[];
+  for(let value of c){
+   let q=Math.floor(value/L),b=value%L;
+   lo.push(equal?r*q+(q===A?b:Math.max(0,b+r-L)):Math.max(0,value-A*(L-r)));
+   hi.push(equal?r*q+Math.min(r,b):Math.min(value,r*(A+1)));
+  }
+  const total=d=>d.reduce((value,z)=>value+z,0);
+  if(lo.some((l,j)=>l>hi[j])||total(lo)>n*r||total(hi)<n*r)return null;
+  if(r===0)return [a.map(()=>[]),a];
+  if(r===L)return [a,a.map(()=>[])];
+  const source=n+k,extra=source+1,sink=source+2;
+  const graph=Array.from({length:sink+1},()=>[]);
+  function arc(u,v,cap){
+   const e={to:v,cap,back:graph[v].length},o={to:u,cap:0,back:graph[u].length};
+   graph[u].push(e);graph[v].push(o);return o;
+  }
+  const ids=new Map(labels.map((str,j)=>[str,j]));
+  const original=a.map(()=>[]);
+  for(let i of shuffled(a.map((_,idx)=>idx))){
+   arc(source,i,r);
+   for(let [str,quota]of shuffled(Array.from(required[i]))){
+    const j=ids.get(str);
+    original[i].push({str,quota,flow:arc(i,n+j,quota)});
+   }
+  }
+  for(let j=0;j<k;j++){
+   arc(n+j,sink,lo[j]);arc(n+j,extra,hi[j]-lo[j]);
+  }
+  arc(extra,sink,n*r-total(lo));
+  // Integral augmenting paths. A fully saturated sink enforces all lower bounds.
+  const parent=new Int32Array(sink+1),edge=new Int32Array(sink+1);
+  let value=0;
+  while(value<n*r){
+   const queue=[source];parent.fill(-1);parent[source]=source;
+   for(let idx=0;idx<queue.length&&parent[sink]===-1;idx++){
+    let u=queue[idx];
+    for(let j=0;j<graph[u].length;j++){
+     let e=graph[u][j];
+     if(e.cap>0&&parent[e.to]===-1){
+      parent[e.to]=u;edge[e.to]=j;queue.push(e.to);
+     }
+    }
+   }
+   if(parent[sink]===-1)return null;
+   let aug=n*r-value;
+   for(let v=sink;v!==source;v=parent[v])aug=Math.min(aug,graph[parent[v]][edge[v]].cap);
+   for(let v=sink;v!==source;v=parent[v]){
+    let e=graph[parent[v]][edge[v]];
+    e.cap-=aug;graph[v][e.back].cap+=aug;
+   }
+   value+=aug;
+  }
+  const top=a.map(()=>[]),bottom=a.map(()=>[]);
+  original.forEach((row,i)=>{
+   for(let {str,quota,flow}of row){
+    for(let t=0;t<quota;t++)(t<flow.cap?top:bottom)[i].push(str);
+   }
+   if(top[i].length!==r||bottom[i].length!==L-r)throw Error('配额拆分校验失败。');
+  });
+  return [top,bottom];
+ }
+ function best(equal){
+  let low=Math.max(Math.max(...c)%L,L*(1-A))-1,high=L;
+  let u=[a,a.map(()=>[])];
+  while(high>low+1){
+   let r=Math.floor((low+high)/2),b=split(r,equal);
+   if(b===null)low=r;else{high=r;u=b}
+  }
+  return {budget:A*L+high,u};
+ }
+ const fair=best(true),general=best(false);
+ const parts=fair.u.map(rows=>rows[0].length?plan(rows):rows);
+ const joined=columns(shuffled(columns(a.map((_,i)=>parts[0][i].concat(parts[1][i])))));
+ if(fair.budget<general.budget||joined.some((row,i)=>JSON.stringify(row.slice().sort())!==JSON.stringify(a[i].slice().sort())))
+  throw Error('位置匹配核验失败。');
+ return {joined,budget:fair.budget,lower:general.budget};
+}
 function scores(a){
  const n=a.length,l=a[0].length,tot=frequencies(a.flat());
  const fn=x=>x?x*Math.log2(x):0;
@@ -159,12 +242,14 @@ function execute(){
   if(a.length<2||a.some(r=>!r[0]||r.length!==a[0].length))throw Error('至少两行，每行项目数相同，不留空行。');
   const letters=el('chars').checked;
   if(letters&&a.some(r=>r.some(s=>Array.from(s).length!==Array.from(a[0][0]).length)))throw Error('整段文本模式需要每个项目字符数相同。');
-  const b=plan(a),s=scores(a),t=scores(b);
+  const allocation=group(a),b=allocation.joined,s=scores(a),t=scores(b),den=a.length*a[0].length;
+  if(Math.round(t.lookup*den)!==allocation.budget)throw Error('查表最低值未达到。');
   if(Math.abs(t.info-s.best)>1e-9||Math.abs(t.diff-s.support)>1e-9)throw Error('理论值核验未通过。');
   el('matrix').textContent='';
   row('位置互信息',bits(s.info),bits(t.info),bits(s.best));
   row('同位置不同目标的配对比例',pct(s.diff),pct(t.diff),pct(s.support));
-  row('位置查表命中率',pct(s.lookup),pct(t.lookup),'不作保证');
+  row('位置查表命中率',pct(s.lookup),pct(t.lookup),pct(allocation.budget/den));
+  el('floor').textContent='固定个人配额，保持均衡时最少可猜中 '+allocation.budget+' / '+den+' 项。如果只考虑查表率，最少可猜中 '+allocation.lower+' / '+den+' 项。'+(allocation.lower===allocation.budget?'本次两者相同。':'这需要放松均衡要求，可能增加其他位置偏差。');
   if(letters){
    const flatten=z=>z.map(r=>r.flatMap(w=>Array.from(w)));
    let f=scores(flatten(a)),g=scores(flatten(b)),base=scores(a.flat().map(s=>Array.from(s)));
@@ -174,7 +259,7 @@ function execute(){
   el('inside').textContent=letters?'前三行以整段为单位。后两行使用每个字符的绝对位置。下限来自段内位置，未必能达到。':'按原始项目统计。未使用脑电或模型分数。';
   el('planned').textContent=b.map(r=>r.join(' ')).join('\n');
   el('status').textContent=a.length+' 人 × '+a[0].length+' 项　·　配额校验通过';
-  el('certificate').textContent='两项理论值均已核对';
+  el('certificate').textContent='三项理论值均已核对';
   el('stats').hidden=false;el('download').disabled=false;
  }catch(e){el('status').className='error';el('status').textContent=e.message;}
 }

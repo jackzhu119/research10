@@ -91,14 +91,25 @@ def render(boards,dev):
                 keys=['oracle','information','support']
                 assert len({tuple(one(649,'absolute',panel=g,plan=m)[k]for k in keys)for g in ['cb','comb','rc']})==1
         views=[one(649,'absolute',panel=tag,plan=m)for m in ['observed','intact_runs','within_run']]
-        plans.append([label,*[rate(r['oracle'])for r in views],*[rate(r['support'])for r in views]])
+        m=one(651,'phases',panel=tag)
+        assert abs(float(m['within_phase'])-float(views[-1]['oracle']))<1.e-10
+        plans.append([label,*[rate(r['oracle'])for r in views],rate(m['free_balanced']),rate(m['free_unrestricted'])])
     d['SUPPORT']+='<article><div class="row"><h3>采集前可以改进多少？</h3><div class="files"><a href="Schedule.html">打开本地排程工具 ↗</a></div></div>'
-    d['SUPPORT']+='<p>以下是基于真实指令清单的排程模拟。保留每个人的项目及次数。整段移动时保持字符顺序，段内重排仅适合可自由排列的独立提示。两种方案均以包含段号在内的完整位置复核。</p>'
-    d['SUPPORT']+=table(['来源','原查表率','整段移动','段内重排','原不同率','整段移动','段内重排'],plans,3)
-    d['SUPPORT']+='<p class="caption">前三个数是假设看到整份标签表，每个位置都猜最常出现的字符。后三个数是同位置的两个人收到不同字符的比例。这是脚本的统计特性，没有移动或重贴已采脑电，也没有估计脑电准确率会改变多少。</p>'
+    d['SUPPORT']+='<p>以下是基于真实指令清单的排程模拟。保留每个人的项目及次数。整段移动保持文字顺序。段内重排只改变同一段内的提示次序。跨段重排要求所有提示相互独立，还要允许改变各段的内容。后两种都不适用于保留原文的抄写任务。</p>'
+    d['SUPPORT']+=table(['来源','原查表率','整段移动','段内均衡','跨段均衡','跨段仅限配额'],plans,4)
+    d['SUPPORT']+='<p class="caption">假设看到整份标签表，每个位置都猜最常出现的字符。位置包含段号。末列只需各人总次数相同，其他均衡要求均放宽。这是脚本的统计特性，没有移动或重贴已采脑电，也没有估计脑电准确率会改变多少。</p>'
+    cert=rows(651,'solver')
+    assert len(cert)==54 and all(u['status']=='INFEASIBLE'for u in cert)
+    stats=rows(651,'small')
+    assert all(r['inventories']==r['certified']for r in stats)
+    original=[r for r in rows(651,'direct')if r['unit']!='pool']
+    assert len(original)==22 and all(abs(float(r['balanced'])-float(r['S649']))<1e-11 for r in original)
+    assert sum(int(r['balanced_hits'])>int(r['global_hits'])for r in original)==5
+    a=one(651,'direct',panel='won',unit='pool')
+    d['SUPPORT']+=f'''<p>以 Won 的 1,512 项为例。如果仅用于独立提示，跨段均衡后按位置最多猜中 {a['balanced_hits']} 项。只追求最低查表率还可少猜中 {int(a['balanced_hits'])-int(a['global_hits'])} 项，但必须放松均衡约束。一种这样的排法让位置互信息从 {float(a['balanced_bits']):.4f} 增至 {float(a['alternate_bits']):.4f} 比特。工具默认保留均衡。</p>'''
     d['SUPPORT']+='<div class="note">采集时先隔离训练和测试人群，再分别安排任务。新文本测试需要新的文本。无论文字怎样排列，如果首个刺激始终是目标，就必须单独改动刺激安排。</div>'
-    d['SUPPORT']+='<details><summary>固定次数时如何减少位置暴露</summary><p>使用二分图边着色，将每种项目在任意两个位置的出现人数之差控制在一人以内。这样同时最小化重复碰面次数和项目与位置的经验互信息。整段移动时保证只针对整段，字符本身仍可能被预测。查表率没有同样的最优保证。</p><p>小规模穷举共覆盖 30,596 种排程与 2,446 组配额。实际清单共核验 22 份分配。和独立随机平移的比较，使用每个位置的精确期望。若有人能看到同一测试组的其他答案、配额或先前内容，仍可能倒推出目标。</p></details>'
-    d['SUPPORT']+=files((649,'absolute','绝对位置'),(649,'characters','保留整段'),(649,'allocation','逐组核验'),(649,'small','穷举校验'))+'</article></section>'
+    d['SUPPORT']+='<details><summary>固定次数时如何减少位置暴露</summary><p>使用二分图边着色，将每种项目在任意两个位置的出现人数之差控制在一人以内。这样同时最小化重复碰面次数和项目与位置的经验互信息。整段移动时保证只针对整段，字符本身仍可能被预测。在此基础上用整数流再最小化各位置最多出现的项目人数之和。另算一次仅受个人配额限制的理论最低值。二者之间有差距时，降低查表率必须放弃原来的位置均衡。</p><p>共穷举 621,086 种小规模排程，核对 20,222 组配额。原有 22 份排程恰好都达到均衡前提下的最低查表率，其中 5 份仅按配额限制时可以更低。连同 5 项跨段设计，独立整数规划复核共 54 个最低值。和独立随机平移的比较，使用每个位置的精确期望。若有人能看到同一测试组的其他答案、配额或先前内容，仍可能倒推出目标。</p></details>'
+    d['SUPPORT']+=files((649,'absolute','绝对位置'),(649,'characters','保留整段'),(649,'allocation','逐组核验'),(651,'direct','查表率下界'),(651,'phases','段间条件'),(651,'solver','独立求解'),(651,'small','小规模穷举'))+'</article></section>'
     top=[];measures=[];layout=[]
     for s,ds in [('eye','Eye-BCI'),('won','Won')]:
         r=one(637,'primary',study=s)

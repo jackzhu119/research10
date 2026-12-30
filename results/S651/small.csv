@@ -1,0 +1,7 @@
+people,slots,options,schedules,inventories,certified,common_minimum,different_minimum,balanced_nonoptimal,equitable_schedules,max_gap
+2,4,2,256,25,25,25,0,0,146,0
+3,3,3,19683,1000,1000,1000,0,0,6591,0
+4,2,3,6561,1296,1296,1296,0,0,3375,0
+3,4,2,4096,125,125,125,0,0,1646,0
+4,3,3,531441,10000,10000,10000,0,0,120339,0
+5,2,3,59049,7776,7776,7776,0,0,25863,0

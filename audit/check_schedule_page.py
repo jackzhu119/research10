@@ -4,6 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 import numpy as np
 from counter_schedule import evaluate
+from position_plan import check_plan
 
 base=Path(os.environ['SHM'])
 dest=base/'ui30';dest.mkdir(exist_ok=True)
@@ -30,8 +31,14 @@ with tempfile.TemporaryDirectory(dir=base)as temp,sync_playwright()as pw:
         return np.array([[list(v)for v in line]for line in a])
     def measure(a,b,char=False):
         stats=evaluate(bychar(a)if char else a,bychar(b)if char else b)
+        stats2=check_plan(bychar(a)if char else a,bychar(b)if char else b)
+        floor=p.locator('#floor').inner_text()
+        goal=stats2['balanced_hits'];lower=stats2['global_hits']
+        assert f"保持均衡时最少可猜中 {goal} / {a.size}"in floor
+        assert f"最少可猜中 {lower} / {a.size}"in floor
         rows=p.locator('#matrix tr').all()
         assert len(rows)==(5 if char else 3)
+        assert abs(float(rows[2].locator('td').nth(3).inner_text().rstrip('%'))/100-goal/a.size)<.000051
         for j,k in enumerate(['information','support','oracle','information','oracle'][:len(rows)]):
             before,after= ('original','balanced')if j<3 else ('character_before','character_after')
             for idx,name in enumerate((before,after),1):
@@ -77,6 +84,20 @@ with tempfile.TemporaryDirectory(dir=base)as temp,sync_playwright()as pw:
         p.locator('#generate').click()
         measure(x,grab())
         m+=1
+    # Verify each actual quota table in JS with anonymous integer IDs.
+    # No test answers or resulting tables are stored in the kit.
+    actual=0
+    for f in sorted((base/'s649schedule').glob('*.npz')):
+        with np.load(f)as z:d=z['items']
+        arrays=[d]+([d.reshape(len(d),-1)]if d.ndim==3 else [])
+        for block in arrays:
+            i=np.unique(block.reshape(len(d)*block.shape[1],-1),axis=0,return_inverse=True)[1]
+            x=np.array([['Q'+str(int(l))for l in row]for row in i.reshape(block.shape[:2])])
+            p.locator('#data').fill(emit(x))
+            p.locator('#generate').click()
+            measure(x,grab())
+            actual+=1
+    assert actual==27
     p.locator('#data').fill('右 左 👋\n☀ 右 ☀\n右 ☀ 左')
     p.locator('#generate').click()
     assert sorted(grab()[0])==sorted(['右','左','👋'])
@@ -85,5 +106,5 @@ with tempfile.TemporaryDirectory(dir=base)as temp,sync_playwright()as pw:
     assert p.locator('#planned b').count()==0 and '<b>'in p.locator('#planned').inner_text()
     assert not err,err
     assert all(k=='blob'for k in connections),connections
-    print('Verified both examples, Unicode, literal text, invalidation, %d inventory designs and downloaded Plan.txt. No network calls.'%m)
+    print('Verified both examples, Unicode, literal text, invalidation, %d synthetic and 27 masked reference designs and downloaded Plan.txt. No network calls.'%m)
     browser.close()

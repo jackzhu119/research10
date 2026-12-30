@@ -16,6 +16,7 @@ from design_pairs import report
 from pair_utility import compare
 from command_support import report as support
 from counter_schedule import plan,evaluate
+from position_plan import assign,check_plan
 from role_exposure import solve
 from partition_repair import edits
 
@@ -75,6 +76,10 @@ def run(folder=None):
     export('Cues',dict(items=items))
     planned=plan(items,649)
     assert evaluate(items,planned)['balanced']['information']==0.
+    options=np.array([[0,0],[3,3],[0,3],[0,3],[4,2],[4,4],[4,3],[1,0],[1,2]])
+    export('Options',dict(items=options))
+    verify=check_plan(options,assign(options,651))
+    assert verify['balanced_hits']==6 and verify['global_hits']==5
     ballot=np.eye(4)[items.ravel()]
     trial=dict(person=np.repeat(np.arange(8),8),phase=np.zeros(64,'i'),
                position=np.tile(np.arange(8),8),target=planned.ravel(),ballot=ballot,
