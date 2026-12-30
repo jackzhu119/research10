@@ -1,0 +1,5 @@
+panel,subset,people,people_positive,people_alerted,rest_flag,sessions,sessions_flagged,affected,trials,positive,alarms,detected,exact_set,unmatched,missed,site_trials,positive_sites,correct_sites,missed_sites,extra_sites,flagged_before_onset,detected_at_onset,exact_at_onset,after_first_alarm
+2,held,50,2,2,0,150,2,2,29991,157,156,156,156,0,1,209937,277,276,1,0,0,1,1,154
+2,pilot,1,0,0,0,3,0,0,600,0,0,0,0,0,0,4200,0,0,0,0,0,0,0,0
+3,held,10,0,0,0,30,0,0,5999,0,0,0,0,0,0,41993,0,0,0,0,0,0,0,0
+3,pilot,1,0,0,0,3,0,0,600,0,0,0,0,0,0,4200,0,0,0,0,0,0,0,0
