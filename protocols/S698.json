@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S698",
+  "date_utc": "2026-12-30",
+  "question": "Is the information about the user alone, or does matching the deployed decoder matter on exactly the same quiet signal? Within-person crossover of S682 output streams, after seeing earlier results. No transfer to an unrelated paradigm.",
+  "design": "All 53 OpenBMI and 50 WBCIC 2C participants who have two raw heads on identical 2 s windows. For each target decoder, keep its own S682 foreign coefficients, and predict errors for both cues either with the ten quiet outputs of that decoder or with those of the other decoder for the same person. Never swap the task outcomes. Also show the mean of the two streams at the fraction level as a descriptive comparator. Analyze both heads jointly with half weight per person per head and show individual head consistency. No selection between heads.",
+  "readout": "Two paired two-sided sign tests of cross-fed minus own-input Brier losses on all commands with equal person, decoder and cue weights. Holm across studies. Person bootstrap 20000 draws seed 698. Show component differences, error of the first actual prompt, total people where quiet right fractions differ or directions disagree, and relation of between-head changes in quiet right fraction to changes in measured task right fraction, without excluding concordant cases. Frozen external probabilities rechecked directly. No causal claim about brain state and no test for a particular clinical action."
+}

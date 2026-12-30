@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S696",
+  "date_utc": "2026-12-30",
+  "question": "What is the 20 s output check actually forecasting: the overall balanced error of a person, or the direction of a decoder imbalance? This is a decomposition on already seen S682/S683 forecasts. No competing model, no changed endpoint and no new independent cohort.",
+  "identity": "Use mean task error e_L and e_R for each physical cue. For equal cue weighting, set m=(e_L+e_R)/2, d=(e_L-e_R)/2. m=1-BA. d equals the right-output rate minus 1/2 after balancing the two true cues. Verify against output-only frequencies with the two class weights. No assumption that the raw schedule is balanced. For probabilities with coordinates M,D the whole-task expected individual Bernoulli Brier loss is half the sum of the two within-cue variances plus (m-M)^2+(d-D)^2. This elementary identity is not a new method.",
+  "analysis": "Compare sealed S682 curve vs side-only probabilities. Differences in squared error for each coordinate, paired by person. Two-sided sign, Holm across 7 raw systems x 2 coordinates, plus separate family 11 adjusted x 2. Bootstrap recipients 20000 seed 696. Separate numerical identity and mean gain from participant sign consistency. Also give cross-person relation of raw right-vote fraction to balanced task right rate, and absolute departure from a tie to m, descriptively. Report all comparisons, including failures. Do not apply the balanced two-cue identity to the one first actual cue."
+}
