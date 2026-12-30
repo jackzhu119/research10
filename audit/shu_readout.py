@@ -8,6 +8,7 @@ from datetime import datetime
 import sys,json
 import numpy as np,pandas as pd
 from rest_compare import assess,holm,true_metrics,auc
+from visit_match import weights,estimate
 from pair_matching import randomization,DRAWS
 from shu_predict import H,PEOPLE,TS,SWAP,BASE,ROOT,tab,key,read,seal,save
 
@@ -165,8 +166,15 @@ def donor_matrix(g):
             mean=np.mean(a,axis=0)
             diag=mean.diagonal();other=(mean.sum(1)-diag)/(n-1)
             q=randomization(mean,perm)
+            # Recipient and comparator roles share identities. Resample the
+            # two axes jointly as in S643, also retain conditional intervals.
+            a=assess(diag-other,seed)
+            draws,_=weights(n,seed,permutations=1)
+            z=estimate(mean,draws,perm)
+            np.testing.assert_allclose([a['mean'],q['permutation_p']],[z['effect'],z['p']],atol=1.e-12)
+            a.update(conditional_lo=a['lo'],conditional_hi=a['hi'],lo=z['lo'],hi=z['hi'])
             rows.append(dict(panel=g,control=label,measure=k,own=diag.mean(),other=other.mean(),
-                             **q,**assess(diag-other,seed)))
+                             **q,**a))
     return rows
 
 
