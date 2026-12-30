@@ -143,16 +143,48 @@ def run_one(r,width=4):
     hh=np.frombuffer(h[:8]+bytes(160)+h[168:],dtype='u1')
     save(rawfile,header=hh,data=rawtask,rest=rawrest,sites=SITES,scale=scale,zero=zero,
                 source_sha=full,physical=cols,relative=np.array([-2000,2500]),anchor=truth['anchors'],tick=truth['tick'])
+    return make_views(r,h,full,rawtask,rawrest,truth)
+
+
+def make_views(r,h,full,rawtask,rawrest,truth):
+    key=filekey(r);rawfile=RAW/(key+'.npz')
+    meta=TS/'meta'/(key+'.json')
+    f=TS/'signal'/(key+'.npz');ans=TS/'truth'/(key+'.npz')
+    n,cols,scale,zero=header(h)
+    assert 16640+192000*n==r['raw']
+    assert rawtask.shape==(len(truth['tick']),7,4500,3)
+    assert rawrest.shape==(2,7,21000,3)
     obs=transform(rawtask,rawrest,scale,zero)
     save(f,**obs)
     save(ans,**truth)
     log=dict(key=key,group=r['panel'],pilot=int(r['i']==1),person=r['i'],visit=r['visit'],bdf=full,
         raw_bytes=r['raw'],compressed_bytes=r['packed'],secs=n,retained=rawfile.stat().st_size,digital=sha(rawfile),
-        events=sha(EV/(key+'.bdf')),truth=sha(ans),signal=sha(f),n=len(cmd),ordered=int(truth['can'].sum()),
+        events=sha(EV/(key+'.bdf')),truth=sha(ans),signal=sha(f),n=len(truth['tick']),ordered=int(truth['can'].sum()),
         clean=truth['clean'],complete=truth['complete'],time=h[168:184].decode('latin1'),sites=cols.tolist())
     meta.parent.mkdir(exist_ok=True,parents=True)
     meta.write_text(json.dumps(log,sort_keys=True))
     return log
+
+
+def restore_digital(r):
+    """Recreate both views after restoring hash-verified source windows.
+    No full-file download or use of responses. The upstream hash is retained.
+    """
+    key=filekey(r);f=RAW/(key+'.npz')
+    pre,cmd,truth=timing(r)
+    with np.load(f,allow_pickle=False)as q:
+        h=q['header'].tobytes()
+        n,cols,scale,zero=header(h)
+        assert cmd.max()<n*1000 and h[8:168]==bytes(160)
+        assert list(q['sites'])==SITES
+        for label,value in [('physical',cols),('anchor',truth['anchors']),('tick',truth['tick']),
+                            ('relative',[-2000,2500]),('scale',scale),('zero',zero)]:
+            np.testing.assert_array_equal(q[label],value)
+        b=q['source_sha'].item()
+        assert len(b)==64 and len(bytes.fromhex(b))==32
+        a,c=q['data'],q['rest']
+        assert a.dtype==c.dtype==np.uint8
+    return make_views(r,h,b,a,c,truth)
 
 
 def replay(r):
@@ -183,7 +215,7 @@ def work(g,lo,hi,mode):
         if mode=='pilot'and r['visit']!=1:continue
         print('process',filekey(r),round(time.monotonic()-start),flush=True)
         if mode!='replay':
-            m=run_one(r)
+            m=restore_digital(r)if mode=='restore'else run_one(r)
             print('source verified',m['key'],m['raw_bytes'],m['n'],m['retained'],flush=True)
         if mode!='extract':assert replay(r)
     print('done',g,lo,hi,round(time.monotonic()-start),flush=True)
