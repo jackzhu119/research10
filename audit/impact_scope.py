@@ -50,12 +50,16 @@ practical 78 C 10.1109/tnsre.2024.3420960 abstract Multi-centre transfer and act
 transfer 7 C 10.1109/tbme.2018.2889705 abstract Riemannian Procrustes analysis of EEG covariance distributions | S721 operates on paired donor coefficient directions, not test-user covariance alignment.
 transfer 15 C 10.1109/jbhi.2023.3299837 abstract Multi-domain P300 alignment | Compare with a direct fixed-pair donor mean before attributing a transfer gain.
 transfer 18 C 10.1088/1741-2560/11/3/036005 abstract ERP latency correction across protocols | Do not attribute a device difference to latency without timing evidence.
+resilient 0 C 10.1016/j.jneumeth.2026.110757 abstract Dynamic channel selection with monitoring during an SSVEP experiment | Select a single extra measured site before simulated persistent loss in ERP.
+resilient 4 C 10.3389/fninf.2023.1272791 abstract Region-based pooling with variable sensor layouts | Test actual retained derivations with precomputed refits.
+resilient 92 C 10.1109/icra.2013.6630679 title Worst-case sensor performance under individual failure | Do not claim that the general robust design objective is novel.
+resilient 96 C 10.1109/ipsn.2008.40 title Worst-case sensor selection | Compare spare chosen by worst or mean against intact choices, including loss of intact accuracy.
 transfer 38 C 10.1109/embc46164.2021.9629679 abstract Subject-independent P300 classifier ensembles | Include simple donor comparators without marketing an ensemble as new."""
 
 
 def main():
     frames={};rows=[];q=[]
-    sources='root targeted ledger closest direct verification titles practical transfer'.split()
+    sources='root targeted ledger closest direct verification titles practical transfer resilient'.split()
     for src in sources:
         d=D if src=='root'else D/src
         frames[src]=pd.read_csv(d/'documents.csv').fillna('')
