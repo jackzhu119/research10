@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S709",
+  "date_utc": "2026-12-30",
+  "question": "Are all 149 stored binary16 sign changes in S705 reproducible using independent high precision arithmetic? Are cases close to the sign certificate boundary trustworthy? Numerical audit only, all S705 outcomes known.",
+  "sample": "Use all S705 flips and all undecided binary32 cases. In each distinct dataset x mask cardinality x head x precision additionally take the smallest absolute stored score among cases judged stable, and the smallest |score|-bound among stable cases. Sort by archived participant token, layout and trial to break ties. Use the union, counts and overlap recorded. No new calibration, signals, or selection of model.",
+  "method": "Rebuild from archived contrasts and coefficients including binary64 inputs represented as exact binary ratios. mpmath symmetric eigensolver with at least 64 decimal digits, independent matrix log, explicit off-diagonal scale, CSP log fractions, normalized trace, loaded scatter, spacing from exponent bin, and envelope. Recompute at a higher precision to verify decisions and relative or absolute agreement. Compare every decision and stable flag, any actual error vs the recomputed bound. No inference that the bound addresses floating-point solver error or physical reliability."
+}

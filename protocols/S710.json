@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S710",
+  "date_utc": "2026-12-30",
+  "question": "Can a first-order expansion with rigorous remainder certify more signs with rounded coefficients alone? S705 known. Engineering comparison only, no access to unrounded residuals at prediction.",
+  "analysis": "Retain the original binary16 and binary32 head, feature and single-rounding cells of S705. For each head bound the derivative of the scalar score with a sum of componentwise radius times absolute gradient. Combine mirrored entries before taking absolute values. Use a deterministic second-order bound for the logarithm of each perturbed power or positive definite matrix. Add the interaction of weight error and feature shift. Intersect with S705 interval. Require strict sign throughout. Never use later outcomes or empirically chosen gates. Document real-arithmetic proof in source and test adversarial rounding corners and gradients. If domain cannot be certified fallback to S705. Record overlap with S705 and all missed changes.",
+  "design": "Freeze source before applying it to the archive. Same complete unselected input set as S705, 258258 +104400 decisions, direct inputs only, separate dataset x head x number of removed sites x precision. Compare unresolved, changed, wrong stable and exceeded bounds. Independently recalculate cases near the new stable edges at high precision. No biological effect or new cohort inference."
+}
