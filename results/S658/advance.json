@@ -1,0 +1,14 @@
+{
+  "n": 13,
+  "k": 2,
+  "repeats": 15,
+  "folds": 5,
+  "positive_force": 0.08589934592,
+  "negative_force": 0.64,
+  "fraction_forced": 0.5547537455261539,
+  "cross_loss_fraction": 0.6709237645312,
+  "between_auc": 0.8849136421039688,
+  "within_auc": 0.5,
+  "command_auc": 0.8592527326303708,
+  "command_force_only_auc": 0.8130977567812266
+}
