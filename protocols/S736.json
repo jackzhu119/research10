@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S736",
+  "date_utc": "2026-12-30",
+  "question": "Independent software check of S731-S733 with prospective cue counts and existing observed positions kept as distinct interfaces. Scope is offline 10B audit and pre-collection schedule generation. No clinical or statistical hypothesis.",
+  "design": "Separate JavaScript implementation using a bipartite regular multigraph, augmenting paths and a local uniform random slot permutation for each fold. Check all S731 and S733 designs (composite runs encoded as one item) under both fold patterns. Compare forecast counts, mutual information and the Brier bound against Python. Check generated schedules preserve every user inventory and the fold-wise floor/ceiling bounds. Compare peer, reflected, training prior and true labels on existing tables using S732 and S733. Files from original records must not be convertible by the observed-order interface into new schedules. Only future counts can generate a new assignment.",
+  "checks": "Use all eligible archived test tables and deterministic artificial examples. Compare exact counts and floating-point deviations. No assessment of EEG, no post hoc movement of measured signals, no personal schedules or trial-level values in public outputs. Additional browser tests cover invalid input, offline operation, layout, file import and export. The signature of a random generator is not a statistical proof of independence."
+}
