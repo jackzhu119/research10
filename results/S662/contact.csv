@@ -1,0 +1,5 @@
+plan,people,characters,eligible,unmatched,split_character,same_char,split_cycle,same_cycle,touching,cross_pairs,forced,wrong,bad,minimum,maximum
+event,17,2691,524745,1560,2691,524745,40365,524745,524745,2894986,290359,0,0,22690,25107
+cycle,17,2691,524745,1560,2683,523185,0,0,400045,853671,0,0,0,22776,24960
+character,17,2691,524745,1560,0,0,0,0,0,0,0,0,0,22620,24960
+run,17,2691,524745,1560,0,0,0,0,0,0,0,0,0,24960,28470
