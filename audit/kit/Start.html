@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>BCI · 研究核验台</title>
+<style>
+:root{--ink:#132f33;--p:#436166;--line:#d5e0df;--green:#007260;--dark:#045447;--mint:#e3f4ed;--rust:#ac4a21;--tan:#fff0df;--navy:#132f33;--paper:#fff;--bg:#f4f7f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;color:var(--ink);font:16px/1.72 system-ui,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;background:var(--bg);font-variant-numeric:tabular-nums}
+main,.bar{width:min(1120px,calc(100% - 64px));margin-inline:auto}
+nav{position:sticky;top:0;z-index:20;background:var(--navy);color:white}
+.bar,nav div,.row,.controls,.selector,.options{display:flex;align-items:center;flex-wrap:wrap}
+.bar,.row{justify-content:space-between;gap:14px}
+.bar{min-height:61px}.bar b{font-size:15px;letter-spacing:.05em}.logo{margin-right:11px;display:inline-block;vertical-align:middle}
+nav a{color:#d6eeea;text-decoration:none;padding:14px 13px;font-size:14px}nav a:hover{background:#235358;color:white}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.4;letter-spacing:-.02em}h1{font-size:clamp(26px,3.55vw,44px);margin:7px 0 14px;font-weight:730}h2{font-size:clamp(23px,2.5vw,30px);margin:6px 0 10px}h3{font-size:20px;margin-bottom:7px}
+p{max-width:90ch;color:var(--p)}p+p{margin-top:9px}
+small,.caption,figcaption{font-size:13px;color:var(--p)}.eyebrow{font:bold 12px/1.6 ui-monospace,monospace;letter-spacing:.12em;color:var(--green)}.eyebrow span{color:#647e81}
+header{padding:43px 0 24px}header p{font-size:17px}
+section{padding:42px 0 4px;border-top:1px solid var(--line);margin-top:38px}
+article,.card{padding:24px 26px;border-radius:14px;background:white;border:1px solid var(--line)}
+article{margin-top:18px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{position:relative;overflow:hidden}
+.stat{font-size:34px;line-height:1.3;font-weight:680;letter-spacing:-.035em}.mark{color:var(--rust)}.good{color:var(--green)}
+.card .row{justify-content:space-between;margin:7px 0;align-items:baseline}.card .row strong{font-size:17px}
+.label{font-weight:650;font-size:15px}.track{background:var(--bg);height:9px;border-radius:2px;overflow:hidden;margin:5px 0 12px}
+.track i{height:100%;display:block;background:var(--green);min-width:1px}.track.rust i{background:var(--rust)}
+.note{border-left:3px solid var(--green);padding:10px 16px;background:var(--mint);color:var(--ink);margin-top:16px;font-size:15px}
+.caption{margin-top:12px}.intro{margin-bottom:16px}a{color:var(--dark);text-underline-offset:3px}
+.scroll{max-width:100%;overflow:auto;margin-top:12px;padding-bottom:3px}table{white-space:nowrap;border-collapse:collapse;width:100%;font-size:14px}
+td,th{padding:10px 13px;text-align:right;border-bottom:1px solid #e2eae8}td:first-child,th:first-child{text-align:left;padding-left:8px}th{background:#f3f7f6;color:#47666a;font-weight:590;font-size:13px}tbody tr:last-child td{border:0}tbody tr:hover{background:#f4faf8}
+tfoot{font-weight:640}td.hi{background:#e8f5ee;color:var(--dark);font-weight:630}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.details>div{padding:15px 18px;background:#f2f7f5;border-radius:10px}strong{font-weight:650}.details strong{display:block;font-size:26px}.details span{font-size:13px;color:var(--p)}
+button,select{font:inherit;font-size:14px;border:1px solid #cbd9d6;background:#fff;border-radius:7px;color:var(--ink);padding:7px 11px;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #eb9225;outline-offset:2px}
+button:hover{background:#eff8f5;border-color:#75b6ad}select:disabled{background:var(--bg);color:var(--p);cursor:default}
+button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:white}
+.options{gap:5px}.controls{gap:14px;margin:20px 0;border-top:1px solid #dbe5e2;padding-top:18px}.selector{font-size:14px;gap:7px;color:var(--p)}
+.lab{display:grid;grid-template-columns:minmax(220px,325px) 1fr;gap:30px;align-items:start}
+.keys{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:9px}
+.keys button{line-height:1;aspect-ratio:1;padding:0;font:600 15px/1 ui-monospace,monospace}
+.keys button[data-fit=true]{background:var(--mint);border-color:#c0ddd4;color:var(--dark)}
+.keys button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
+.keys button[data-alias=true]:not([aria-pressed=true]){box-shadow:inset 0 0 0 2px var(--rust);color:var(--rust)}
+.slots{display:grid;grid-template-columns:repeat(9,1fr);gap:5px;margin-top:10px}
+.slot{font-weight:680;text-align:center;padding:7px 0;border:1px solid var(--line);border-radius:6px;background:#f6f8f7;font-size:16px}
+.slot.train{color:#385459}.slot b{display:block;font:500 11px/1.5 ui-monospace,monospace;opacity:.8}
+.slot.held{background:var(--tan);color:var(--rust);border-color:#edd2b9}.slot.unsure{background:#fff;border:1px dashed #8d9e9e;color:#62777b}
+#explain{font-size:14px;min-height:3.5em}.chip{font-size:12px;background:#e8f4ef;color:var(--dark);padding:3px 9px;border-radius:6px}
+details{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:14px}
+summary{cursor:pointer;color:var(--dark);font-weight:620}details p{margin-top:9px}code{font:14px ui-monospace,Consolas,monospace;background:#e6f1ed;color:var(--dark);padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}
+footer{margin:22px 0 50px;font-size:13px;color:var(--p)}.sources a{display:inline-block;margin:2px 14px 2px 0}.files{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 2px}.files a{font-size:13px;background:#f2f6f4;padding:4px 9px}
+@media(max-width:800px){main,.bar{width:calc(100% - 32px)}.pair,.lab{grid-template-columns:1fr}.lab{gap:18px}.keys{max-width:310px}.card,article{padding:18px}.bar{gap:2px}nav a{padding:10px 6px;font-size:13px}.details>div{padding:11px}.details strong{font-size:21px}header{padding-top:29px}.eyebrow{letter-spacing:.055em;font-size:11px}}
+@media(max-width:560px){.bar{padding:9px 0 3px;display:block}nav div div{justify-content:space-between}nav a{padding:7px 0}.stat{font-size:29px}section{padding-top:26px;margin-top:28px}.details{gap:6px}.details span{font-size:12px}.details>div{padding:9px 7px}.details strong{font-size:18px}.slots{grid-template-columns:repeat(6,1fr)}.controls{gap:11px}.keys{margin-inline:auto}html{scroll-padding-top:100px}p,header p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav{position:static}.bar,main{width:100%}.scroll{overflow:visible}body{font-size:12px}.pair{grid-template-columns:1fr 1fr}table,th,td{font-size:10px}article,.card{break-inside:avoid;padding:14px}section{margin-top:15px;padding-top:16px}*{print-color-adjust:exact}}
+</style></head><body>
+<nav><div class="bar"><b><svg class="logo" width="34" height="22" viewBox="0 0 34 22" aria-hidden="true"><path d="M1 12H8L12 5 16 19 21 2 25 12H33" stroke="#8be2c6" fill="none" stroke-width="2.5" stroke-linejoin="round"/></svg>BCI 研究核验台</b><div><a href="#bias">评测偏差</a><a href="#keyboard">布局实验</a><a href="#rest">个人校准</a><a href="#loss">电极缺失</a><a href="#verify">复核</a></div></div></nav>
+<main>
+<header id="bias">
+<div class="eyebrow">10B &nbsp; / &nbsp; EVALUATION <span>　2026.12.30 · 离线分析</span></div>
+<h1>脑电解码的高分从哪里来？</h1>
+<p>先测实验规则能透露多少答案，再测普通分类器实际得分有多少变化。两种实验用同一批测试对，允许进入模型的信息不同。下列增量以 AUC 百分点计。</p>
+</header>
+<div class="pair">@@TOP@@</div>
+<div class="caption">横条使用相同的 0 至 50 个 AUC 百分点刻度。数值是相对各自对照的增量。小于一个像素的正增量用细线标示。两种实验不能相减来估算某篇论文的误差。</div>
+<article>
+<h3>把训练中的同指令片段换掉，影响有多大？</h3>
+<p>固定测试闪烁和脑电特征。用相邻指令中等量、正负标签匹配的训练片段替换同一指令的片段。前一个与后一个指令都试过，统一取平均。每次均重训同一收缩协方差线性分类器。</p>
+@@MODEL@@
+<p class="caption">差值和 95% 区间按参与者计算，单位为 AUC 百分点。两批检验分别做 Holm 校正。ds005028 的三种布局先在同一个人内等权平均。配对替换包括同指令依赖和时间漂移，不能单独归因于样本重叠。</p>
+<div class="files"><a href="Results/S639/primary.csv">S639 · 原始配对</a>@@REPLLINK@@<a href="Results/S637/primary.csv">S637 · 规则访问</a></div>
+</article>
+<article><h3>从闪烁得分到真正选字，还差一步</h3>
+<p>在 6,816 条指令上，每折只在本折内排序，对每个按键累加其点亮时的中心化名次。这样可以核对完整选键有没有变化，同时避免把不同模型的分数直接相加。</p>
+@@CHOICE@@
+<p class="caption">同指令与替换后只用于离线核验，不能当作未见指令的在线表现。若最高分有多个键，则等分一次正确得分。四组经校正后均未确认普通模型选键准确率稳定变化，也未证明两者等效。末列只用原训练数据，在完整留出的新指令上按原始规则选键，训练量和计分方式不同。</p>
+<div class="files"><a href="Results/S645/primary.csv">S645 · 完整选键</a><a href="Results/S645/changes.csv">S645 · 变化次数</a></div></article>
+<article>
+<h3>先查脚本，再查数据划分</h3>
+<p>Won 的固定抄写任务中，按参考参与者的相同指令位置猜字，命中 1,500 / 1,512。仅脑电命中 1,308，联合模型仅在脑电打平时用位置判决，仍命中 1,308。复用文本时，跨参与者验证也可能保留脚本信息。</p>
+@@SPLIT@@
+<div class="note">分组后共保留 288,360 行。训练与测试之间不再共享这些采样位置，基于同指令训练标签的确定推断也归零。若问题是识别新文本，还需单独隔离重复脚本。</div>
+<details><summary>为什么还要检查原始日志和实际选字</summary>
+<p>Eye 的 63 份日志中，56,682 个闪烁角色与发布表相符。主分析 900 个目标字母均吻合。固定的 Pz 检查 AUC 为 0.500。逐点匹配能验证切窗，不能确认显示器和脑电记录同步。这里仅将 Eye 用于协议风险和布局分析。</p>
+<p>Won 的离线整条指令重算能把平均闪烁 AUC 从 0.771 提至 0.982，所有选键保持不变。评分改善不代表用户多打对了字。此例使用整条指令，不能当作在线增益。</p></details>
+<div class="files"><a href="Results/S625/levels.csv">S625 · 顺序对照</a><a href="Results/S626/split.csv">S626 · 共享样本</a><a href="Results/S640/calibration.csv">S640 · 事前预测</a><a href="Results/S638/match.csv">S638 · 实验日志</a></div>
+</article>
+<section id="keyboard">
+<div class="eyebrow">10B &nbsp; / &nbsp; LAYOUT LAB</div>
+<h2>修复布局，能同时消除泄露吗？</h2>
+<p>从 Eye-BCI 的 40 个公开布局中选一张，点击一个模拟目标。每个键对应 18 个“亮或不亮”的标记。两个键若标记完全相同，即使知道所有闪烁的真实标签也分不清它们。</p>
+<article>
+<div class="row"><h3>36 键 · 18 次闪烁</h3><span class="chip">真实布局　模拟目标与划分</span></div>
+<div class="controls">
+<label class="selector">布局<select id="board" aria-label="选择布局"></select></label>
+<div class="options" role="group" aria-label="原布局或计算修复"><button id="src" aria-pressed="true">原布局</button><button id="fix" aria-pressed="false">修复布局</button></div>
+<div class="options" role="group" aria-label="数据划分"><button id="row" aria-pressed="true">逐闪切分</button><button id="block" aria-pressed="false">整条留出</button></div>
+<label class="selector">测试折<select id="fold" aria-label="测试折"><option value="0">1 / 5</option><option value="1">2 / 5</option><option value="2">3 / 5</option><option value="3">4 / 5</option><option value="4">5 / 5</option></select></label>
+</div>
+<div class="lab">
+<div>
+<div class="label">点击一个模拟目标键</div>
+<div id="keys" class="keys" aria-label="候选按键"></div>
+<div class="caption">深绿为目标，浅绿为尚未排除的其他键。橙框标出 18 位标记完全相同的其他键。编号只代表候选位置。</div>
+</div>
+<div>
+<div class="label">只公开训练部分的标记</div>
+<div class="slots" id="slots"></div>
+<div class="caption">灰底为训练可见，橙底为能确定的测试标记，问号表示不能确定。1 为点亮目标，0 为未点亮。</div>
+<div class="details" aria-live="polite"><div><strong id="distinct"></strong><span>不同标记串</span></div><div><strong id="candidates"></strong><span>剩余候选键</span></div><div><strong id="forced"></strong><span>可确定的测试位</span></div></div>
+<p id="explain"></p>
+</div></div>
+<p class="note">先切换到修复布局，再切换到整条留出。前者让每个按键的完整标记串互不相同，后者移除同一指令可见的训练标签。两步解决的问题不同。</p>
+<noscript>交互需要本地 JavaScript。汇总结果仍可在下方阅读。</noscript>
+</article>
+<article><h3>40 张原表中，38 张存在无法区分的键</h3>
+<p>主分析中 107 / 900 个真实目标遇到了这类歧义。保留前 12 次闪烁，只调整最后一轮，40 张表中共改变 122 个键的闪烁位置。修复后的 40 张表都具备 36 个唯一标记串。这个计算尚未在重新呈现的刺激上测量脑电和用户表现。</p>
+<div class="files"><a href="Results/S627/eye_target.csv">S627 · 真实目标</a><a href="Results/S632/design.csv">S632 · 布局修复</a><a href="Results/S636/expected.csv">S636 · 修复后风险</a></div>
+</article>
+<article><h3>点亮的候选数量也能带来分数</h3>
+<p>完整留出指令后，若每次点亮的候选数不同，单靠数量排序也能超过随机。下表用同一批 11 名参与者的 440 条真实指令，比较这个基线和冻结的脑电模型。</p>
+@@SIZE@@
+<div class="caption">AUC 以 0.500 为随机水平。保留比例按仍有正权重的正负比较对计算。两种布局共用参与者，不能按 22 人计。</div>
+<details open><summary>如何选择对照</summary><p>固定测试文本时，只比较点亮相同数量候选键的闪烁，能严格排除纯数量排序。重叠加权保留更多比较，在指定按键先验下使两种方向的期望权重相等。真实文本未必符合均匀先验，实际结果仍可能偏离 0.500。</p><p>对闪烁 i 和 j，令 a 与 b 为只点亮 i、只点亮 j 的候选数。两个方向的权重分别取 2b/(a+b) 和 2a/(a+b)。这是已有重叠加权思想在刺激表上的一个用法。无支持的比较不计入。</p></details>
+<div class="files"><a href="Results/S641/estimate.csv">S641 · 校正前后</a><a href="Results/S641/primary.csv">S641 · 参与者检验</a><a href="Results/S640/portability.csv">S640 · 全部布局</a></div>
+</article>
+</section>
+<section id="rest">
+<div class="eyebrow">10A &nbsp; / &nbsp; CALIBRATION</div>
+<h2>静息校准更适合哪些指令？</h2>
+<p>取任务前 21 秒原始静息脑电，首秒用于滤波预热。保持每条指令的原始分数和动作顺序不变，只改变校准偏移量。考察相邻两次指令均正确的比例。</p>
+<article><h3>已知缺少一枚电极时的六通道结果</h3>
+<p>从静息开始就缺一枚电极。七种单电极缺失各算一次后在参与者内取平均。表中为变化量，单位为百分点。</p>
+@@REST@@
+<p class="caption">交替指令要求左右手各一次，重复指令要求同一手连续两次。同一人的两种任务各自单独统计，不跨记录或不连续的试次拼接。实际全体相邻指令按个人真实顺序计算。</p>
+<div class="note">校准会重新分配左右手错误。若应用以同一动作连续输入为主，不能用左右切换的收益代替整体收益。固定偏移也不会提高原始分数的排序能力。</div>
+<div class="files"><a href="Results/S629/effects.csv">S629 · 动作对照</a><a href="Results/S630/primary.csv">S630 · 跨日更新</a></div>
+</article>
+@@VISITS@@
+</section>
+<section id="loss">
+<div class="eyebrow">10C &nbsp; / &nbsp; SENSOR LOSS</div>
+<h2>电极缺失后，能保住什么？</h2>
+<p>先用完整七通道静息建立个人状态，再模拟一个已知通道失效。每次只把六路有效任务数据交给缺失后的分类器。区分“保留完整系统的决定”和“正确识别目标手别”。</p>
+<article><h3>只更换空间补偿参数</h3>
+<p>保持本人的校准偏移不变，分别使用本人和他人的空间参数。下表给出本人相对他人的平均变化，单位为百分点。</p>
+@@LOSS@@
+<div class="note">与完整模型更一致也可能保留完整模型的错误。这里没有得到四组真实平衡准确率普遍提高的证据。七种缺失位置均为模拟，不包含自动检测。</div>
+<div class="files"><a href="Results/S631/primary.csv">S631 · 一致率</a><a href="Results/S631/effects.csv">S631 · 真实准确率</a><a href="Results/S606/primary.csv">S606 · 插值与重训</a></div>
+</article>
+@@STREAM@@
+</section>
+<section id="verify">
+<div class="eyebrow">REPRODUCE &nbsp; / &nbsp; 复核</div>
+<h2>复核与使用范围</h2>
+<article>
+<h3>先看分母，再看差值</h3>
+<p>闪烁 AUC 衡量同一指令内目标闪烁排在非目标闪烁之前的比例，平分计半。选键准确率按完整指令计算。平衡准确率为左右手召回率的平均值。区间按人重采样，检验使用各实验约定的校正范围。不同实验复用了部分人员和记录，不能相加当成总样本。</p>
+<p>离线核验可运行 <code>python Verify.py</code>。组件与输入格式见 <a href="Guide.txt">Guide.txt</a>。包内 Data 为合成演示，Layouts 是公开刺激表与算法修复。Results 保留汇总表，Plan 保存分析约定。个体记录、训练集及访问地址不随包分发。</p>
+<details><summary>公开资料与方法归属</summary>
+<p class="sources">@@SOURCES@@</p>
+<p>固定模型根据 Forenzo 与 He 的 CC BY 4.0 公开数据训练。键盘修复使用 Eye-BCI 公开布局。相关检索及使用范围见 <a href="Sources/comparator_use.tsv">方法对照</a>。统计量合并、重叠加权、编码距离和按组划分已有研究基础。这里检验这些方法在具体评测流程中的作用。</p>
+<p>研究流程参考 Kassis 等的 Scientific Agent Skills，2026，<a href="https://doi.org/10.48550/arXiv.2609.00065">DOI 10.48550/arXiv.2609.00065</a>。</p>
+</details>
+</article></section>
+<footer>仅供离线科研。页面在本地计算，只有点击外部来源时才会打开对应网站。</footer>
+</main>
+<script>
+'use strict';
+const boards=@@BOARDS@@;
+const fold=[0,4,1,2,2,3,2,0,4,0,3,1,4,0,1,1,2,3];
+const $=id=>document.getElementById(id);
+const two=n=>String(n).padStart(2,'0');
+const keys=Array.from({length:36},(_,i)=>i);
+let fixed=false,blocked=false,target=0;
+const buttons=[];
+function update(){
+ let b=Number($('board').value),a=boards[b][Number(fixed)],f=Number($('fold').value);
+ let sig=keys.map(j=>a.map(s=>s[j]).join(''));
+ let known=fold.map(v=>!blocked&&v!==f);
+ let compatible=keys.filter(j=>known.every((on,i)=>!on||a[i][j]===a[i][target]));
+ let alias=keys.filter(j=>sig[j]===sig[target]);
+ buttons.forEach((btn,j)=>{
+    btn.setAttribute('aria-pressed',String(target===j));
+    btn.dataset.fit=String(compatible.includes(j));
+    btn.dataset.alias=String(alias.includes(j));
+    btn.title='候选 '+two(j+1)+(compatible.includes(j)?'，与训练标记相容':'，已排除')+(alias.includes(j)&&target!==j?'，完整标记相同':'');
+ });
+ $('slots').replaceChildren();
+ let m=0,h=0;
+ for(let i=0;i<a.length;i++){
+   let el=document.createElement('div'),label=document.createElement('b');
+   label.textContent=two(i+1);el.appendChild(label);
+   let q=known[i]?a[i][target]:'?';
+   let cls='train';
+   if(!known[i]){
+     h++;
+     let bits=new Set(compatible.map(j=>a[i][j]));
+     if(bits.size===1){q=[...bits][0];m++;cls='held'}else cls='unsure';
+   }
+   el.className='slot '+cls;
+   el.setAttribute('aria-label','第'+(i+1)+'次，'+(known[i]?'训练':'测试')+'，'+(q==='?'?'未知':q));
+   el.append(document.createTextNode(q));$('slots').appendChild(el);
+ }
+ $('distinct').textContent=new Set(sig).size+' / 36';
+ $('candidates').textContent=compatible.length;
+ $('forced').textContent=m+' / '+h;
+ let edits=keys.filter(j=>boards[b][0].some((row,i)=>row[j]!==boards[b][1][i][j])).length;
+ $('explain').textContent='布局 '+two(b+1)+' 的修复改动 '+edits+' 个键。'+(alias.length>1?'键 '+alias.map(j=>two(j+1)).join('、')+' 的完整标记相同。':'键 '+two(target+1)+' 的完整标记唯一。')+(blocked?'本条没有训练标记。':'本折可见 '+(18-h)+' 个训练标记。');
+ $('fold').disabled=blocked;
+ for(let [id,value]of [['src',!fixed],['fix',fixed],['row',!blocked],['block',blocked]])$(id).setAttribute('aria-pressed',String(value));
+}
+boards.forEach((_,j)=>$('board').add(new Option(two(j+1),j)));
+for(let j of keys){
+ let x=document.createElement('button');x.textContent=two(j+1);x.onclick=()=>{target=j;update()};
+ $('keys').appendChild(x);buttons.push(x);
+}
+target=keys.find(j=>keys.some(k=>k!==j&&boards[0][0].every(s=>s[j]===s[k])))??0;
+$('board').onchange=$('fold').onchange=update;
+$('src').onclick=()=>{fixed=false;update()};$('fix').onclick=()=>{fixed=true;update()};
+$('row').onclick=()=>{blocked=false;update()};$('block').onclick=()=>{blocked=true;update()};
+update();
+</script></body></html>
