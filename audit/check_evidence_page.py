@@ -42,6 +42,11 @@ with tempfile.TemporaryDirectory(dir=BASE)as tmp,sync_playwright()as worker:
     page.evaluate("()=>document.getElementById('keyboard').scrollIntoView({behavior:'instant'})")
     page.screenshot(path=folder/'lab.png')
     if sys.argv[1]!='Preview':
+        assert page.locator('#rest a[href="Recall.html"]').count()==1
+        assert page.locator('#rest table').count()>=7
+        for j,f in [(0,'forecast'),(1,'quota')]:
+            page.evaluate('''(n)=>document.querySelectorAll('#rest article')[n].scrollIntoView({behavior:'instant'})''',j)
+            page.screenshot(path=folder/(f+'.png'))
         for sector in ['rest','loss']:
             page.evaluate("""(id)=>document.querySelector('#'+id+' article:last-of-type').scrollIntoView({behavior:'instant'})""",sector)
             page.screenshot(path=folder/(sector+'.png'))

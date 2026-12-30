@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>BCI · 左右手召回率核验</title>
+<style>
+:root{--ink:#132f33;--p:#436166;--line:#d5e0df;--green:#007260;--dark:#045447;--mint:#e3f4ed;--rust:#9a3c14;--bg:#f4f7f5}
+*{box-sizing:border-box}body{margin:0;font:16px/1.67 system-ui,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+main,nav div{width:min(1100px,calc(100% - 44px));margin:auto}
+nav{background:#fff;border-bottom:1px solid var(--line)}nav div,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}nav div{min-height:60px;padding:12px 0}a{color:var(--green);text-underline-offset:4px}
+header{padding:32px 0 22px}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,40px);line-height:1.36;margin:5px 0 10px;letter-spacing:-.04em}h2{font-size:20px;line-height:1.4}
+.kicker{color:var(--green);font:700 12px/1.5 ui-monospace,monospace;letter-spacing:.09em}p,small{color:var(--p)}header p{max-width:80ch}
+.pair{display:grid;grid-template-columns:0.9fr 1.1fr;gap:18px;align-items:stretch}
+article{border:1px solid var(--line);border-radius:14px;background:white;min-width:0;padding:22px}
+article p{font-size:14px;margin:10px 0}button,input{font:inherit;color:inherit;padding:7px 11px;border:1px solid #aac6bf;border-radius:7px;background:white}
+button{cursor:pointer;color:var(--green);font-size:14px}button:hover{background:var(--mint)}
+button:focus-visible,input:focus-visible{outline:3px solid #f09c45;outline-offset:2px}
+label{display:block;font-size:14px;color:var(--p)}input{display:block;min-width:0;width:100%;background:#f7faf9;color:var(--ink);font-size:18px;text-align:right}
+.quota{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:14px}
+th{font-weight:600;color:var(--p)}th,td{padding:6px 5px;text-align:center}th:first-child{text-align:left;width:27%;padding-left:0}
+#msg{font-size:14px;color:var(--dark);padding-top:10px}#msg.bad{color:var(--rust)}
+.box{padding:14px 16px;background:var(--mint);color:var(--dark);margin:16px 0;border-radius:10px}
+#headline{font-size:23px;font-weight:700;display:block}#context{font-size:14px}.box.warn{background:#fff0df;color:var(--rust)}
+.scale{height:8px;position:relative;background:#e6edec;margin:10px 0 5px;border-radius:5px}
+.scale::after{content:"";position:absolute;left:50%;background:#3f6260;top:-3px;bottom:-3px;width:1px}
+.fill{position:absolute;height:100%;background:var(--green);border-radius:4px;min-width:3px;max-width:100%}
+.pin{border-radius:6px;width:12px;height:12px;top:-2px;transform:translateX(-50%);outline:2px solid white}
+.metric{padding:11px 4px 13px;border-bottom:1px solid var(--line)}
+.metric .row{font-size:14px}.metric strong{color:var(--dark);font-size:16px}.metric:last-child{border:0}
+#results[hidden]{display:none}.label{font-size:12px;color:var(--p);display:flex;justify-content:space-between}
+.note{margin:18px 0;padding:14px 17px;background:#fff1e4;border-left:4px solid var(--rust);color:#753716;font-size:14px}
+details{font-size:14px;color:var(--p);margin:16px 0 35px}details p{margin:10px 0}summary{cursor:pointer;font-weight:650;color:var(--dark)}code{background:#eaf1ed;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:840px){.pair{grid-template-columns:1fr}article{padding:16px}main,nav div{width:calc(100% - 26px)}header{padding-top:22px}nav div{font-size:14px}input{font-size:16px}button{padding:6px 8px}#headline{font-size:20px}}
+</style></head><body>
+<nav><div><b>BCI　/　研究核验台</b><a href="Start.html#rest">返回静息校准结果</a></div></nav>
+<main><header><div class="kicker">10A　/　S653　·　OFFLINE CHECK</div>
+<h1>两只手的漏判差距缩小了吗？</h1>
+<p>只输入同一份记录的六个总数。无需提供每条指令的答案。工具会遍历这些总数允许的结果范围，检查结论是否随未知的答案顺序改变。</p></header>
+<div class="pair"><article>
+<div class="row"><h2>计数输入</h2><div><button id="even">等量示例</button> <button id="uneven">不等量示例</button></div></div>
+<p>两组示例均为模拟数据。请填入同一人、同一套电极实际保留的左右手指令数。缺记录时勿直接照搬实验计划。</p>
+<div class="quota"><label>要求左手的次数<input id="l" inputmode="numeric" autocomplete="off"></label><label>要求右手的次数<input id="r" inputmode="numeric" autocomplete="off"></label></div>
+<b>同一条指令的两次模型判断</b>
+<p>按行看校准前，按列看校准后。每条指令只落在一格。</p>
+<table><thead><tr><th>前 ↓ 后 →</th><th>后判左</th><th>后判右</th></tr></thead>
+<tbody><tr><th>前判左</th><td><input id="a" aria-label="前左后左" inputmode="numeric" autocomplete="off"></td><td><input id="b" aria-label="前左后右" inputmode="numeric" autocomplete="off"></td></tr>
+<tr><th>前判右</th><td><input id="c" aria-label="前右后左" inputmode="numeric" autocomplete="off"></td><td><input id="d" aria-label="前右后右" inputmode="numeric" autocomplete="off"></td></tr></tbody></table>
+<div id="msg" role="status"></div>
+</article>
+<article><h2>计数能确定的范围</h2>
+<div id="results" aria-live="polite">
+<div class="box" id="box"><span id="headline"></span><span id="context"></span></div>
+<div id="metrics"></div>
+<p>各行使用相同刻度，单位为百分点。点表示唯一值，线段表示可行范围。端点都能实现，内部取值可能离散。区间反映未知配对所允许的范围，不代表统计置信度。</p>
+</div>
+<p id="missing" hidden>填好六个总数且两边合计一致后，结果自动更新。</p></article></div>
+<div class="note"><b>差距缩小仍可能同时判错更多。</b> 平衡准确率是左右手召回率的平均值。只要存在多种兼容配对，判断实际准确率变化通常还要逐条核对真实目标。</div>
+<details><summary>核验依据与条件</summary>
+<p>同一批试次必须都有有效的前后判断。右手召回率减去左手召回率，正值表示更常漏掉左手，负值表示更常漏掉右手。绝对差距减少量等于校准前差距的绝对值减去校准后差距的绝对值。</p>
+<p>当左右手指令等量时，差值恰好等于两倍的判右比例减一。数量不等时，用实际左右手总数约束所有可能的配对。两种判断共享同一批目标。若将固定数量的左右手答案随机分给这些试次，任一固定模型的平均平衡准确率都等于 50%。所以单靠这些总数不能保证其提高或降低。</p>
+<p>本页仅做本机计算，不保存或上传输入。Python 独立实现为 <code>Tools/quota_check.py</code>，详见 <a href="Guide.txt">使用说明</a>。仅用于离线科研。</p></details></main>
+<script>
+'use strict';
+const el=s=>document.getElementById(s),fields=['l','r','a','b','c','d'];
+const abs=x=>x<0n?-x:x,min=(x,y)=>x<y?x:y,max=(x,y)=>x>y?x:y;
+function range(v){
+ const [L,R,a,b,c,d]=v.map(BigInt);
+ if(L<=0n||R<=0n||v.some(x=>BigInt(x)<0n))throw Error('每只手至少一条有效指令，四格不得为负。');
+ if(a+b+c+d!==L+R)throw Error('合计不一致。指令共 '+(L+R)+' 条，四格合计 '+(a+b+c+d)+' 条。');
+ const before=c+d,after=b+d,scale=L*R,k=L-R;
+ const gap=(x,q)=>k*x-R*(L-q),ba=(x,q)=>(L+R)*x+R*(L-q);
+ const start=max(0n,R-a-b),end=min(R,before);
+ const xs=new Set([start,end,c,R-a,d,R-b]);
+ const root=k?R*(L-after)/k:0n;
+ // Piecewise affine envelopes change only where these integer lines meet
+ // or where an absolute value changes slope. Check both neighbours of roots.
+ for(let h of [-1n,0n,1n]){
+  const z=root+h;
+  if(k)xs.add(R*(L-before)/k+h);
+  for(let x of [z+c,R-a-z,z-b,d+R-z])xs.add(x);
+ }
+ const out=Array.from({length:4},(_,i)=>[3n*scale,-3n*scale,i===3?2n*scale:scale]);
+ for(let x of xs){
+  if(x<start||x>end)continue;
+  const lo=max(0n,x-c)+max(0n,R-x-a),hi=min(x,d)+min(R-x,b);
+  for(let y of [lo,hi,root-1n,root,root+1n]){
+   if(y<lo||y>hi)continue;
+   const f=gap(x,before),g=gap(y,after);
+   [f,g,abs(f)-abs(g),ba(y,after)-ba(x,before)].forEach((v,i)=>{
+    out[i][0]=min(out[i][0],v);out[i][1]=max(out[i][1],v);
+   });
+  }
+ }
+ if(out[3][0]>0n||out[3][1]<0n)throw Error('区间校验未通过。');
+ return out;
+}
+function percent(a,n){
+ if(a===0n)return '0.00';
+ const p=(20000n*abs(a)+n)/(2n*n);
+ return (a<0n?'−':'+')+(p?(p/100n)+'.'+String(p%100n).padStart(2,'0'):'<0.01');
+}
+function line(name,q){
+ const [lo,hi,d]=q,precise=lo===hi;
+ const m=document.createElement('div');m.className='metric';
+ const title=document.createElement('div');title.className='row';
+ const label=document.createElement('span');label.textContent=name;title.appendChild(label);
+ const value=document.createElement('strong');
+ value.textContent=precise?percent(lo,d):percent(lo,d)+' 至 '+percent(hi,d);title.appendChild(value);
+ m.appendChild(title);
+ const scale=document.createElement('div');scale.className='scale';
+ const bar=document.createElement('div');bar.className='fill'+(precise?' pin':'');
+ bar.style.left=Number((lo+d)*500000n/d)/10000+'%';
+ bar.style.width=(precise?'12px':Number((hi-lo)*500000n/d)/10000+'%');
+ scale.appendChild(bar);m.appendChild(scale);el('metrics').appendChild(m);
+}
+function refresh(){
+ el('results').hidden=true;el('missing').hidden=false;el('metrics').textContent='';
+ el('headline').textContent='';el('context').textContent='';
+ try{
+  const s=fields.map(k=>el(k).value.trim());
+  if(s.some(x=>!/^\d+$/.test(x)))throw Error('请完整填写六个非负整数。');
+  const v=s.map(BigInt),stats=range(v);
+  const [lo,hi]=stats[2];
+  const ok=lo>0n,bad=hi<0n,tie=lo===0n&&hi===0n;
+  el('headline').textContent=ok?'能确认差距缩小':bad?'能确认差距扩大':tie?'能确认差距不变':'差距变化无法确定';
+  el('box').className='box'+(ok?'':' warn');
+  const [x,y]=stats[0];
+  el('context').textContent=x>0n?'校准前更常漏掉左手指令。':y<0n?'校准前更常漏掉右手指令。':x===0n&&y===0n?'校准前两手召回率相同。':'校准前的漏判方向也未必能确定。';
+  ['校准前 · 右减左召回率','校准后 · 右减左召回率','绝对差距减少量','平衡准确率变化'].forEach((t,i)=>line(t,stats[i]));
+  const lab=document.createElement('div');lab.className='label';
+  ['−100','0','+100'].forEach(t=>{const z=document.createElement('span');z.textContent=t;lab.appendChild(z)});el('metrics').appendChild(lab);
+  el('msg').textContent='总数相符　·　共 '+(v[0]+v[1])+' 条，其中 '+(v[3]+v[4])+' 条判断改变。';
+  el('msg').className='';el('results').hidden=false;el('missing').hidden=true;
+ }catch(e){el('msg').className='bad';el('msg').textContent=e.message;}
+}
+function fill(x){fields.forEach((s,i)=>el(s).value=x[i]);refresh()}
+for(let s of fields)el(s).addEventListener('input',refresh);
+el('even').onclick=()=>fill([50,50,33,0,11,56]);
+el('uneven').onclick=()=>fill([18,27,22,0,3,20]);
+el('even').click();
+</script></body></html>

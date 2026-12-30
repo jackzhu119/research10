@@ -40,7 +40,7 @@ def files(*items):
 
 def render(boards,dev):
     u=(ROOT/'audit/kit/Start.html').read_text()
-    d=dict(BOARDS=json.dumps(boards,separators=(',',':')),VISITS='',STREAM='',REPLLINK='')
+    d=dict(BOARDS=json.dumps(boards,separators=(',',':')),FORECAST='',VISITS='',STREAM='',REPLLINK='')
     labels={k:one(376,'coverage',g=k,phase='Q')for k in ['DL','EL','TV']}
     total=sum(int(r['blocks'])for r in labels.values())
     assert total==1796 and sum(int(r['first_correct'])for r in labels.values())==total
@@ -160,6 +160,49 @@ def render(boards,dev):
         loss.append([label,pair[0]['n'],ci(pair[0]),ci(pair[1])])
     d['REST']=table(['记录','人数','交替 · 对比他人','交替 · 对比零校准','重复 · 对比零校准','全部 · 对比零校准'],e,3)
     d['LOSS']=table(['记录','人数','一致率变化 [95% 区间]','平衡准确率变化 [95% 区间]'],loss)
+    forecast=[];drift=[]
+    for tag,title in [('OpenBMI','OpenBMI'),('WBCIC_2C','WBCIC · 二分类')]:
+        r=one(652,'levels',panel=tag,window='all',task='current')
+        p=one(652,'primary',panel=tag,task='current',comparison='previous_rest')
+        gap=one(652,'primary',panel=tag,task='drift')
+        a=one(652,'levels',panel=tag,window='all',task='drift')
+        t=one(652,'levels',panel=tag,window='early',task='current')
+        forecast.append([title,r['people'],r['updates'],rate(r['hit']),rate(r['historical_rest']),
+              pp(p['difference'])+' ['+pp(p['low'])+', '+pp(p['high'])+']',rate(r['cross'])])
+        drift.append([title,rate(r['best_constant']),rate(r['historical_labels']),rate(r['balanced']),
+              rate(t['hit']),rate(a['hit']),rate(gap['comparison_rate'])])
+    assert max(float(u['holm'])for u in rows(652,'primary'))<=.000101
+    d['FORECAST']="""<article><h3>只读静息脑电，预判未校准模型的偏差</h3>
+<p>假设采集前已知哪一路缺失。用其余六路估计一个偏移量，正值预判左手召回率更低，负值预判右手召回率更低。把预判和还没有用该偏移校准的模型比较。分数是偏差方向的命中率，不是解码单条指令的正确率。</p>"""
+    d['FORECAST']+=table(['来源','人数','跨次更新','本次静息','上次静息','差值 · 百分点 [95% 区间]','他人静息'],forecast,3)
+    d['FORECAST']+='<p>用同一个人末次与首次静息的差值，还可预测右手召回率减左手召回率的变化方向。两次采集之间差距可能改变，但不一定交换较弱的手别。</p>'
+    d['FORECAST']+=table(['来源','总猜同一侧','上次真实错误','两方向等权','前20条','预测首末变化','他人首末变化'],drift,5)
+    d['FORECAST']+='<p class="caption">总猜同一侧取事后最佳方向。上次真实错误需要曾有逐条标签。前 20 条只作描述。个人内七个模拟位置等权，更新先在本人内平均，再在人群间平均，方向相同计 1、相反计 0、持平计 0.5。与上次静息的差值用双侧符号检验，对他人静息及首末差异按完整个人轨迹置换。两来源共六项检验，Holm 校正后 p 均不超过 0.0001。</p>'
+    d['FORECAST']+='<div class="note">现有数据的进一步复核。模型更常漏掉某一侧不能用来判断人的运动功能。单人的预判仍会出错，不用于自动控制。</div>'
+    d['FORECAST']+=files((652,'primary','方向检验'),(652,'levels','完整对照'),(652,'sides','分左右手'),(652,'early','前 20 条'))+'</article>'
+    sources={'PhysioNet1_MI':'PhysioNet','Lee1_test':'OpenBMI · 第一次','Lee2_test':'OpenBMI · 第二次',
+         'Cho1_MI':'Cho','Dreyer1_MI':'Dreyer','Graz1_MI':'Graz · 第一次','Graz2_MI':'Graz · 第二次','WBCIC_2C':'WBCIC · 二分类'}
+    tab=[];total=determined=correct=zero_ba=0
+    for ds,label in sources.items():
+        b=one(653,'classification',panel=ds,metric='absolute_gap_reduction')
+        t=one(653,'linked',panel=ds,measure='absolute_gap_reduction')
+        acc=one(653,'linked',panel=ds,measure='ba_change')
+        r=one(653,'recipients',panel=ds)
+        c=one(653,'recall',panel=ds)
+        determined+=int(b['sign_known']);total+=int(b['tests'])
+        correct+=int(t['decisive'])-int(t['errors'])
+        zero_ba+=int(acc['decisive'])
+        tab.append([label,r['records'],r['balanced'],b['sign_known']+' / '+b['tests'],
+                    r['positive']+' / '+r['tests'],pp(c['mean']),pp(acc['observed'])])
+    assert total==3633 and determined==correct==3610 and zero_ba==266
+    d['FORECAST']+=f"""<article><div class="row"><h3>校准后，漏判差距真的缩小了吗？</h3><div class="files"><a href="Recall.html">打开本地计数核验工具 ↗</a></div></div>
+<p>当左右指令数相等，右手召回率减左手召回率恰好等于两倍的判右比例减一。数量不等时，保留两类实际指令总数和前后判断的四格表，计算未知答案配对允许的范围。</p>
+<div class="details"><div><strong>{total:,}</strong><span>记录与缺失位置组合</span></div><div><strong>{determined:,}</strong><span>可判缩小、扩大或不变</span></div><div><strong>{total-determined}</strong><span>仅计数无法确定</span></div></div>
+<p>接回逐条目标后，所有明确判断均吻合。“左右等量”表示实际保留的两类指令数相同的记录数。“可判”按缺失位置逐次检查。“确定缩小”按每人各位置及访问的平均结果核对。最后两列接回逐条标签后计算，单位为百分点。</p>"""
+    d['FORECAST']+=table(['来源','记录','左右等量','可判 / 总比较','确定缩小 / 人数','绝对差距减少','平衡准确率变化'],tab,5)
+    d['FORECAST']+='<p class="caption">真实指令总数来自回顾性清点，不能假设丢失指令后仍旧平衡。每个缺失位置的范围可单独达到，不同位置合并后的范围可能偏宽。相同数据还可复原上表的本人方向预测与首末变化成绩。多次记录不能重复计作不同人。</p>'
+    d['FORECAST']+='<div class="note">计数不能证明平衡准确率提高。3,633 组中只有 266 组能从计数确定平衡准确率的变化，全部为不变。其余需要真实指令与模型输出的逐条对应。</div>'
+    d['FORECAST']+=files((653,'classification','计数范围'),(653,'recipients','按人汇总'),(653,'linked','逐条复核'),(653,'recall','真实差距'),(653,'limits','预判复核'),(653,'small','穷举核验'))+'</article>'
     if not dev:
         v=[]
         for tag,label in [('lee','OpenBMI'),('shu','WBCIC · 二分类')]:
@@ -237,7 +280,7 @@ def render(boards,dev):
         d['STREAM']+='''<p class="caption">前四行沿用 WBCIC 两个面板的所有手部试次，含试运行样本。对六路波形先剔除缺失通道的数字采样，再转为物理量并滤波。后两行覆盖 PhysioNet、OpenBMI、Cho、Dreyer 与 Graz 的历史协方差。各行共享数据。只有工程一致性核对，不能将样本数当作人数或新增的临床证据。</p>
 <div class="note">离线复核工具为 <code>Tools/rest_state.py</code>。两种采集情形的命令及输入说明见 <a href="Guide.txt">Guide.txt</a>。</div>'''
         d['STREAM']+=files((650,'primary','逐面板核对'),(650,'projection','五个历史来源'),(650,'bank','固定模型与个人系数'))+'</article>'
-    refs={'门锁':'10.82901/nemar.nm000208','电灯':'10.82901/nemar.nm000223','电视':'10.82901/nemar.nm000213','蓝牙音箱':'10.82901/nemar.nm000204','Eye-BCI':'10.1038/s41597-025-04861-9','Won':'10.1038/s41597-022-01509-w','OpenBMI':'10.1093/gigascience/giz002','ds005028':'10.1371/journal.pone.0303390','WBCIC':'10.1038/s41597-025-04826-y','WBCIC · 原始数据':'10.25452/figshare.plus.22671172.v5','Dreyer':'10.1038/s41597-023-02445-z','PhysioNet':'10.13026/C28G6P','Forenzo &amp; He':'10.1184/R1/23677098.v1','重叠加权':'10.1093/aje/kwy201'}
+    refs={'门锁':'10.82901/nemar.nm000208','电灯':'10.82901/nemar.nm000223','电视':'10.82901/nemar.nm000213','蓝牙音箱':'10.82901/nemar.nm000204','Eye-BCI':'10.1038/s41597-025-04861-9','Won':'10.1038/s41597-022-01509-w','OpenBMI':'10.1093/gigascience/giz002','ds005028':'10.1371/journal.pone.0303390','WBCIC':'10.1038/s41597-025-04826-y','WBCIC · 原始数据':'10.25452/figshare.plus.22671172.v5','Cho':'10.1093/gigascience/gix034','Graz · BNCI 001-2014':'10.3389/fnins.2012.00055','Dreyer':'10.1038/s41597-023-02445-z','PhysioNet':'10.13026/C28G6P','Forenzo &amp; He':'10.1184/R1/23677098.v1','重叠加权':'10.1093/aje/kwy201'}
     d['SOURCES']=' '.join(f'<a href="https://doi.org/{doi}">{title}</a>'for title,doi in refs.items())
     for k,t in d.items():
         assert u.count('@@'+k+'@@')==1,k

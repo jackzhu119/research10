@@ -1,5 +1,5 @@
 """Local examples using only synthetic observations and public display geometry.
-Run python Examples.py to exercise the six documented decision paths.
+Run python Examples.py to exercise all documented research checks.
 Use --export NEW_DIRECTORY to write small inputs for the command line tools.
 """
 from pathlib import Path
@@ -11,6 +11,8 @@ sys.path.insert(0,str(BASE/'Tools'))
 from mi_replay import SEVEN,Replay,Head,rest,epochs
 from surviving_trial import Trial
 from rest_state import State,Model
+from quiet_forecast import forecast
+from quota_check import bounds
 from display_audit import screen
 from design_pairs import report
 from pair_utility import compare
@@ -88,6 +90,11 @@ def run(folder=None):
     check_keys=support(**trial)['position']['means']
     assert check_keys['ballot_excess']==0. and check_keys['support']>0.
 
+    counts=dict(left=50,right=50,counts=[[33,0],[11,56]])
+    ranges=bounds(**counts)
+    assert ranges['absolute_gap_reduction']['low']==.22 and ranges['ba_change']['sign']=='undetermined'
+    if folder is not None:(folder/'Totals.json').write_text(json.dumps(counts),encoding='utf-8')
+
     # Unlabeled 21 seconds and independent trials. No session labels are used.
     h=Head.load(BASE/'Models/model7.npz')
     fs=1000
@@ -115,6 +122,7 @@ def run(folder=None):
         quiet=np.delete(r,j,axis=0)
         direct=State.calibrate(bank,quiet,keep,fs,name)
         assert direct.values.size==1 and np.isfinite(direct.waveform(smaller[None],keep,fs,name)).all()
+        assert forecast(direct)['site']==name
         if name=='C3':
             export('Rest6',dict(names=keep,fs=fs,rest=quiet))
             export('Fault',dict(names=keep,fs=fs,epochs=smaller[None]))
