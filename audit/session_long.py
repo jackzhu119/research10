@@ -70,7 +70,12 @@ def package(key,pre,hz,pieces,labels,fingerprint,source_bytes):
         np.testing.assert_allclose(a,b,rtol=0,atol=2.e-10)
         errors.append(np.max(np.abs(a-b)))
     assert len(labels)==len(x)and x.shape[1:]==(6,6)and direct.shape==(7,len(x),5,5)
-    assert np.all(np.linalg.eigvalsh(x)>0)and np.all(np.linalg.eigvalsh(rest)>0)
+    # Per-trial sample scatter may be rank deficient (e.g. exact flat
+    # traces). It is never inverted. Validate PSD as in personal_quiet,
+    # while requiring the actual quiet reference and mean scatter to be PD.
+    for a in (x,rest):
+        assert np.min(np.linalg.eigvalsh(a))>=-1.e-8
+        assert np.min(np.linalg.eigvalsh(a.mean(0)))>0
     save(L/(key+'.npz'),quiet=rest,x=x,direct=direct,errors=errors,source=fingerprint,
          source_bytes=source_bytes,timing=[500,2500],sites=MOTOR)
     return key,len(x),max(errors)
@@ -81,7 +86,8 @@ def check_receipt(code,path,size,digest):
     p=Path(os.environ['R10_RECEIPTS'])/code
     r=json.loads(p.with_suffix('.json').read_text())
     receipt=json.loads(p.with_suffix('.reassembled').read_text())
-    assert receipt['mode']=='verifyall' and receipt['bytes']==r['bytes']
+    assert receipt['mode']in {'verifyall','full'} and receipt['bytes']==r['bytes']
+    assert receipt['verified_volumes']==len(r['groups']) and receipt['originals']==r['files']
     v=[t for g in r['groups']for t in g if t['source']==path]
     assert len(v)>0 and sum(t['length']for t in v)==size
     assert all(t['sha256']==digest and t['bytes']==size for t in v)
