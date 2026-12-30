@@ -1,0 +1,7 @@
+dataset,model,commands,ties,both,only_event,only_command,neither,different
+008-2014,RG+LDA,280,0,244,0,2,34,6
+008-2014,Xdw+LDA,280,0,258,5,1,16,10
+009-2014,RG+LDA,180,0,172,2,1,5,3
+009-2014,Xdw+LDA,180,0,170,1,1,8,7
+003-2015,RG+LDA,100,0,94,1,1,4,3
+003-2015,Xdw+LDA,100,0,92,2,1,5,3
