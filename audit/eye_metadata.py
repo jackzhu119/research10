@@ -44,22 +44,40 @@ def release():
     return items
 
 
+class Tail(io.RawIOBase):
+    """Offer absolute offsets so ZIP64 locators are checked against true size."""
+    def __init__(self,released,data):
+        self.n=released;self.b=data;self.pos=0
+    def seekable(self):return True
+    def tell(self):return self.pos
+    def seek(self,offset,whence=0):
+        self.pos=(0,self.pos,self.n)[whence]+offset
+        if self.pos<0:raise OSError('invalid offset')
+        return self.pos
+    def read(self,size=-1):
+        start=self.pos-self.n+len(self.b)
+        if start<0:raise OSError('outside ZIP directory')
+        data=self.b[start:]if size<0 else self.b[start:start+size]
+        self.pos+=len(data)
+        return data
+
+
 def one(i):
     f=release()[i]
     size=f['size']
     b=read_at(f,size-4096,4096)
-    e=zipfile._EndRecData(io.BytesIO(b))
+    e=zipfile._EndRecData(Tail(size,b))
     if e[1:3]!=[0,0]or e[3]!=e[4]or e[5]>10**6 or e[7]:raise ValueError('directory format')
-    if e[5]+22>len(b):b=read_at(f,e[6],e[5]+22)
-    with zipfile.ZipFile(io.BytesIO(b))as z:
+    if e[6]<size-len(b):b=read_at(f,e[6],size-e[6])
+    with zipfile.ZipFile(Tail(size,b))as z:
         members=[m for m in z.infolist()if m.filename.lower().endswith('_eprime.txt')]
     assert 1<=len(members)<=3
     out=[]
     for m in members:
         name=Path(m.filename).name
-        r=re.fullmatch(r'P3005L(\d{2})(\d)_eprime.txt',name,re.I)
+        r=re.fullmatch(r'P3005L(\d{2})(\d)(?:bis)?_eprime\.txt',name,re.I)
         assert r and int(r[1])==i and m.file_size<3*10**6
-        orig=m.header_offset+size-len(b)
+        orig=m.header_offset
         path=LOGS/name
         if path.is_file():t=path.read_bytes()
         else:
