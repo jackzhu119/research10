@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S683",
+  "date_utc": "2026-12-30",
+  "question": "Does S682 supply incremental task-error information once the deployed decoder itself was already adjusted by the same rest? This addresses whether the check just captures raw failure of a poorly centered decoder.",
+  "scope": "Same people and reciprocal external predictions as S682. Use S665 translated and aligned personal heads exactly as stored, each applied consistently to ten new 2 s quiet windows and to actual tasks. Alignment and translation use the original twenty 1 s covariances. Use S650 calibrated seven-electrode MDM with original shift sum of raw twenty 1 s quiet scores divided by 52. Replay all signals against sealed scores. No optimizing offset, model or threshold.",
+  "analysis": "Use the full S682 procedure on each adjusted system. Retrain the risk model only on equivalently adjusted external cohorts. Do not change decoder parameters or compare to the raw system on a different outcome as if measuring incremental advantage. Report steps even if negative and include check of full discrimination vs first prompt. New family of 22 two-sided paired person signs on the pre-specified Brier differences vs side-only with Holm. Paired bootstrap 20000 draws seed 683. Data reuse, no independent newly collected cohort or post-deployment evidence. Also track actual accuracy for the different underlying systems separately, never attribute it to the risk forecast."
+}
