@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S735",
+  "date_utc": "2026-12-30",
+  "question": "Apply frozen S725 and S726 spare-site policies to the S734 repeated external dataset. Can a spare chosen to maximize the poorest remaining calibration AUC improve the actual eight-choice task in known simulated persistent single-site loss?",
+  "design": "Same physical core pair, measured bins, whole-command calibration and OAS coefficients as S734. On each of 98 records, select the third site for intact three-site validation AUC, minimum or mean of surviving pair AUCs, or uniformly from the six options. Share exact ties. Evaluate (i) local prescription in each of visits 2 to 7, (ii) fixed visit-one prescription with only the same three-site and retained-pair calibration in each of visits 2 to 7. Identical assessments in the two policies, 14 people and 4200 commands. No new calibration readout or data-tuned criterion. All prescriptions frozen before evaluation.",
+  "analysis": "Compute the minimum over three mean surviving scores for the entire visit before averaging ties, then average over visits and people. Compare protected vs intact choice for worst-case loss and intact command credit under both local and fixed prescriptions. Holm four two-sided discordant-person sign tests, paired 20000 person bootstrap seed 735. Show mean-site and mean-objective controls explicitly with no claim of superiority if indistinguishable. Loss is simulated and known. No new threshold, no claims about failure detection, clinical effect, hardware or safety."
+}
