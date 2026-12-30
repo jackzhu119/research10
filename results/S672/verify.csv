@@ -1,0 +1,5 @@
+panel,mode,fits,events,max_iter,convergence,alerts,max_replay,flips
+eye,event,150,16200,25,0,0,7.77156117238e-15,0
+eye,group,150,16200,25,0,0,1.12132525487e-14,0
+won,event,270,272160,39,0,0,2.39808173319e-14,0
+won,group,270,272160,34,0,0,2.04281036531e-14,0
