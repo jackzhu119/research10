@@ -1,0 +1,9 @@
+dataset,scope,n,people,sessions,events,rounds,no_exposure_feasible,unavoidable_rounds,unavoidable_rows,mean_exposure,minmax_additional_gap,smallest_size_gap,safe_gap,largest_first_gap,improved_lpt,prior_gap,balanced_contact,safe_contact,lpt_contact,previous_contact,actual_lookup,stable_sessions
+003-2015,primary,12,8,8,14400,1200,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0.5,8
+003-2015,primary,36,2,2,10800,300,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0.5,2
+008-2014,primary,12,8,8,33600,2800,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0.5,8
+009-2014,primary,12,10,30,17280,1440,0,240,2880,0.166666666667,30,0.6,6.4,6.4,0,6.4,720,0,0,0,0.649975308642,30
+dry,extra,12,2,2,2724,227,2,0,0,0,0,0.7,0.7,0.9,1,7.73125,0,0,0,0,0.5,1
+dry,primary,12,61,61,57072,4756,59,24,288,0.00744136952865,2,0.622950819672,0.662295081967,0.695081967213,4,5.67325819672,0,0,0,0,0.502095479722,60
+pc,primary,12,20,20,14400,1200,0,200,2400,0.166666666667,20,0,3,3,0,3,0,0,0,0,0.652777777778,20
+vr,primary,12,20,20,14400,1200,0,200,2400,0.166666666667,20,0,3,3,0,3,0,0,0,0,0.652777777778,20
