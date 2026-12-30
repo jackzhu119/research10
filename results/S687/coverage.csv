@@ -1,0 +1,7 @@
+dataset,arm,sessions,fits,warnings
+008-2014,event,8,80,2
+009-2014,event,30,300,2
+003-2015,event,10,100,2
+008-2014,command,8,80,2
+009-2014,command,30,300,2
+003-2015,command,10,100,2
