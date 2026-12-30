@@ -1,0 +1,5 @@
+panel,task,people,updates,comparisons,determined,determined_people,hit_low,hit_high,previous_low,previous_high
+OpenBMI,current,53,53,371,371,53,0.78167115903,0.78167115903,0.584905660377,0.584905660377
+OpenBMI,drift,53,53,371,371,53,0.753369272237,0.753369272237,,
+WBCIC_2C,current,50,91,637,637,50,0.815714285714,0.815714285714,0.63,0.63
+WBCIC_2C,drift,50,50,350,350,50,0.78,0.78,,
