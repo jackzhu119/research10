@@ -1,0 +1,3 @@
+study,method,group,phase,people,records,commands,ordered_boards,exposed,doubles,triples,max_group,uniform_ceiling,expected_binary_credit,actual_ideal_credit,ties,target_winning_ties,lost_tie_credit,includes,correct,aliased_included,alias_credit_loss
+won,step,held,first,54,216,1512,,0,0,0,1,1,1,1512,0,0,0,1386,1386,0,0
+won,step,pilot,first,1,4,28,,0,0,0,1,1,1,28,0,0,0,25,25,0,0

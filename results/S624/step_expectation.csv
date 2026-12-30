@@ -1,0 +1,2 @@
+study,method,group,phase,people,records,commands,raw,peer_raw,actual,estimated,estimated_group,bias,mae,mae_group,mae_no_gain,mae_unit
+won,step,held,first,54,216,1512,0.809803791887,0.809803791887,0.18100308642,0.18997616682,0.189855363117,0.00897308040048,0.0417571693806,0.0417251103399,0.18100308642,0.062532520156

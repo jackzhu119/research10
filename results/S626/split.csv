@@ -1,0 +1,9 @@
+study,group,fold,files,commands,n_folds,rows,physical_pairs,crossing,leaked,fully_shared,shared_samples,sample_positions,detected_crossing
+eye,held,component,30,900,150,16200,29580,0,0,0,0,9720000,0
+eye,held,rows,30,900,150,16200,29580,23662,16099,9088,8344760,9720000,23685
+eye,pilot,component,1,30,5,540,990,0,0,0,0,324000,0
+eye,pilot,rows,1,30,5,540,990,793,536,318,283334,324000,793
+won,held,component,216,1512,1080,272160,807408,0,0,0,0,83825280,0
+won,held,rows,216,1512,1080,272160,807408,645948,272099,240975,80806168,83825280,645948
+won,pilot,component,4,28,20,5040,14952,0,0,0,0,1552320,0
+won,pilot,rows,4,28,20,5040,14952,12013,5036,4491,1495732,1552320,12013

@@ -1,0 +1,6 @@
+study,method,group,phase,people,records,commands,ordered_boards,exposed,doubles,triples,max_group,uniform_ceiling,expected_binary_credit,actual_ideal_credit,ties,target_winning_ties,lost_tie_credit,includes,correct,aliased_included,alias_credit_loss
+eye,eye,held,first,30,30,900,40,107,103,4,3,0.936388888889,0.939814814815,845.833333333,69,4,2,24,22,4,2
+eye,eye,held,through40,30,30,600,40,67,64,3,3,0.936666666667,0.943333333333,566,44,4,2,14,12,4,2
+eye,eye,held,later,17,32,1600,40,173,168,5,3,0.936290849673,0.943333333333,1512.66666667,127,4,2,52,50,4,2
+eye,eye,pilot,first,1,1,30,26,4,4,0,2,0.930555555556,0.933333333333,28,1,0,0,3,3,0,0
+eye,eye,pilot,through40,1,1,20,20,3,3,0,2,0.923611111111,0.925,18.5,1,0,0,1,1,0,0

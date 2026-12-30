@@ -1,0 +1,5 @@
+study,group,n,commands,folds,no_pairs,empty_folds,observed_balanced,expected_iid,bias,mae,blocked_forced,blocked_auc
+eye,held,30,900,5,0,2396,0.941851851852,0.944294390074,-0.00244253822189,0.0131258106719,0,0.5
+eye,pilot,1,30,5,0,75,0.948148148148,0.945123203191,0.00302494495747,0.00302494495747,0,0.5
+won,held,54,1512,5,0,8,1,1,0,0,0,0.5
+won,pilot,1,28,5,0,0,1,1,0,0,0,0.5

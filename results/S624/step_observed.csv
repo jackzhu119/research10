@@ -1,0 +1,3 @@
+study,method,group,phase,people,records,commands,observed_mean,observed_hits,replay,replay_total,matches,repaired,damaged,n,mean,lo,hi,better,worse,tied,p_sign
+won,step,held,first,54,216,1512,0.919973544974,1391,0.916666666667,1386,1342,69,74,54,-0.00330687830688,-0.0350529100529,0.026455026455,15,16,23,1
+won,step,pilot,first,1,4,28,0.928571428571,26,0.892857142857,25,25,1,2,1,-0.0357142857143,-0.0357142857143,-0.0357142857143,0,1,0,1
