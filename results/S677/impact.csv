@@ -1,0 +1,9 @@
+head,method,active,flags,changes,net,total_held,delta_all
+csp,as_is,157,156,0,0,23991,0
+csp,conditional,157,156,15,-1,23991,-4.16822975282e-05
+csp,refit,157,156,49,-1,23991,-4.16822975282e-05
+csp,spline,157,156,9,1,23991,4.16822975282e-05
+tangent,as_is,157,156,0,0,23991,0
+tangent,conditional,157,156,30,-4,23991,-0.000166729190113
+tangent,refit,157,156,40,-4,23991,-0.000166729190113
+tangent,spline,157,156,9,-1,23991,-4.16822975282e-05
