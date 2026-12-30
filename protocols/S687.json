@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S687",
+  "date_utc": "2026-12-30",
+  "question": "How much do the two published example pipelines change on real native scores? Replicate the full tagged example via WithinSessionEvaluation.process() and compare to command grouping. This follows the same S686 frozen policy. No model selection.",
+  "pipelines": "MOABB 1.7.2. P300(resample=128), RG+LDA and Xdw+LDA with exact nfilter=2, estimators, vectorizer or tangent space and lsqr/auto LDA from the tagged example. Keep the official label encoder and ROC-AUC. Five shuffled stratified folds vs shuffled GroupKFold by complete request. Only fixed seed 670, requested dataset and subject coverage and private cache path extended from original. CV includes native sessions even where these differ from a calibration/online application. Check reported package scores against an independent fold-by-fold refit with stored decision scores and tie-aware rank counts. Record warning and support failures without adapting parameters.",
+  "inference": "Within each dataset, equal session means per person. Absolute AUC (not accuracy) difference event minus grouped. Six two-sided paired person sign tests (3 datasets x 2 heads) with Holm, 20000 paired participant bootstrap seed 687. Include all eligible native sessions, separately describe BNCI2015_003 36-choice flashes. No equivalence or diagnosis of spontaneous leakage on a null. Differences can include training size, fold composition, within-session context and signal processing."
+}
