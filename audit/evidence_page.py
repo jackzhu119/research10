@@ -41,6 +41,32 @@ def files(*items):
 def render(boards,dev):
     u=(ROOT/'audit/kit/Start.html').read_text()
     d=dict(BOARDS=json.dumps(boards,separators=(',',':')),VISITS='',STREAM='',REPLLINK='')
+    labels={k:one(376,'coverage',g=k,phase='Q')for k in ['DL','EL','TV']}
+    total=sum(int(r['blocks'])for r in labels.values())
+    assert total==1796 and sum(int(r['first_correct'])for r in labels.values())==total
+    assert all(one(376,'erasure',g=k,phase='Q',prefix_hidden=1)['accuracy_ties']=='1'for k in labels)
+    past=one(379,'reconstruction',g='LCD',method='Cz_exact')
+    audio=one(379,'reconstruction',g='BS',method='Cz_exact')
+    assert int(past['command_hits'])==int(past['paths'])==total
+    assert int(audio['paths'])==int(audio['n'])==420 and int(audio['command_hits'])==65
+    compare=[]
+    for budget,title in [('all','全 10 轮'),('early8','前 8 轮'),('tail8','后 8 轮')]:
+        k=[one(394,'accuracy',g='LCD',model=m,budget=budget)for m in ['order','eeg','joint']]
+        r=one(394,'paired',g='LCD',budget=budget,model='joint',reference_budget=budget,reference='eeg')
+        assert all(int(m['blocks'])==total and int(m['people'])==60 for m in k)
+        if budget=='all':
+            for model,x in zip(['order','eeg','joint'],k):
+                assert abs(float(one(378,'commands',g='LCD',passes=10,model=model)['estimate'])-float(x['estimate']))<1.e-10
+        compare.append([title,*[rate(m['estimate'])for m in k],pp(r['estimate'])+' ['+pp(r['ci025'])+', '+pp(r['ci975'])+']'])
+    r=one(394,'paired',g='LCD',budget='tail8',model='eeg',reference_budget='early8',reference='eeg')
+    s=one(378,'commands',g='LCD',passes=10,model='sym_joint')
+    d['APPLIANCE']=f"""<article><h3>只看第一个刺激，能不能知道目标？</h3>
+<p>门锁、电灯、电视三组四选一任务共 60 份参与者记录。完整测试块中，刺激日志的首个编号有 <strong>{total:,} / {total:,}</strong> 次等于指示目标。删掉第一项，第一轮其余三项仍能反推出缺的编号。</p>"""
+    d['APPLIANCE']+=table(['训练与测试','仅顺序','脑电汇总','联合输入','联合减脑电 · 百分点 [95% 区间]'],compare,4)
+    d['APPLIANCE']+=f"""<p>每行均在相同的 1,796 个指令上评测，按人平均。脑电分类器看不到顺序，输出按候选编号汇总。联合模型额外使用位置。在完整十轮中，将联合模型的位置贡献平均化，准确率为 {rate(s['estimate'])}。后八轮与前八轮的脑电汇总差为 {pp(r['estimate'])} 个百分点，区间 [{pp(r['ci025'])}, {pp(r['ci975'])}]。</p>
+<details><summary>为什么打乱片段仍不够</summary><p>单通道 Cz 的相邻窗口共享原始样本。打乱后仍能复原这 1,796 个测试块的顺序。蓝牙音箱六选一的 420 个块也全部复原，但首项只命中 65 个目标。要从时间顺序推断目标，还要看实验脚本如何安排目标。</p>
+<p>这里测到的是同一批记录中提供顺序信息前后的差值。要估计重新随机化实验的实际效果，还须独立安排刺激次序与目标，重新采集脑电。编码和采集条件不同，不能套用同一扣分值。</p></details>"""
+    d['APPLIANCE']+=files((376,'coverage','完整测试块'),(376,'erasure','移除首项'),(378,'commands','三种输入'),(379,'reconstruction','重建顺序'),(394,'paired','等轮数对照'),(394,'identification','重新采集的估计范围'))+'</article>'
     top=[];measures=[];layout=[]
     for s,ds in [('eye','Eye-BCI'),('won','Won')]:
         r=one(637,'primary',study=s)
@@ -138,7 +164,7 @@ def render(boards,dev):
             tests.append([tag,method,rate(r['own']),rate(r['control']),ci(r),pv(r['holm'])])
         d['STREAM']+=table(['WBCIC · 二分类','参照','个人补偿','参照表现','差值 [95% 区间]','校正 p'],tests)
         d['STREAM']+=files((634,'primary','外部补偿对照'),(642,'replay','分时回放'),(642,'sites','逐电极核对'))+'</article>'
-    refs={'Eye-BCI':'10.1038/s41597-025-04861-9','Won':'10.1038/s41597-022-01509-w','OpenBMI':'10.1093/gigascience/giz002','ds005028':'10.1371/journal.pone.0303390','WBCIC':'10.1038/s41597-025-04826-y','WBCIC · 原始数据':'10.25452/figshare.plus.22671172.v5','Dreyer':'10.1038/s41597-023-02445-z','PhysioNet':'10.13026/C28G6P','Forenzo &amp; He':'10.1184/R1/23677098.v1','重叠加权':'10.1093/aje/kwy201'}
+    refs={'门锁':'10.82901/nemar.nm000208','电灯':'10.82901/nemar.nm000223','电视':'10.82901/nemar.nm000213','蓝牙音箱':'10.82901/nemar.nm000204','Eye-BCI':'10.1038/s41597-025-04861-9','Won':'10.1038/s41597-022-01509-w','OpenBMI':'10.1093/gigascience/giz002','ds005028':'10.1371/journal.pone.0303390','WBCIC':'10.1038/s41597-025-04826-y','WBCIC · 原始数据':'10.25452/figshare.plus.22671172.v5','Dreyer':'10.1038/s41597-023-02445-z','PhysioNet':'10.13026/C28G6P','Forenzo &amp; He':'10.1184/R1/23677098.v1','重叠加权':'10.1093/aje/kwy201'}
     d['SOURCES']=' '.join(f'<a href="https://doi.org/{doi}">{title}</a>'for title,doi in refs.items())
     for k,t in d.items():
         assert u.count('@@'+k+'@@')==1,k

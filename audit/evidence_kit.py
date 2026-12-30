@@ -10,6 +10,7 @@ TABLES={"570":"primary","574":"primary","575":"primary","578":"primary","585":"p
 SHA=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
 DEST=BASE/'deliver'
 DEFER=('633','634','635','642','643','646','647')
+TABLES.update({'376':'coverage erasure','378':'commands paired','379':'reconstruction','394':'accuracy paired identification'})
 TABLES['647']='primary effects flows'
 TABLES['633']+=' population'
 TABLES['646']='primary calibration carry clocks matching schedule'
