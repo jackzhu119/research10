@@ -1,0 +1,8 @@
+panel,head,people,windows,disagreements,sources,donor_people
+OpenBMI,tangent,53,530,0,WBCIC_2C,50
+OpenBMI,csp,53,530,0,WBCIC_2C,50
+WBCIC_2C,tangent,50,500,0,OpenBMI,53
+WBCIC_2C,csp,50,500,0,OpenBMI,53
+PhysioNet1_MI,mdm,109,2180,0,Cho1_MI+Dreyer1_MI,137
+Cho1_MI,mdm,51,1020,0,PhysioNet1_MI+Dreyer1_MI,195
+Dreyer1_MI,mdm,86,1720,0,PhysioNet1_MI+Cho1_MI,160
