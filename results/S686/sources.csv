@@ -1,0 +1,9 @@
+package,version,url,blob,sha256
+MOABB example,v1.7.2,https://github.com/NeuroTechX/moabb/blob/v1.7.2/examples/paradigm_examples/plot_within_session_p300.py,b69847552c4c68a90e5fe601ae9ce6abde764a5f,8cb94b083a1e2b1c59795a8351ec6b65cb53f576f810135c84a52e859fe420f6
+moabb,1.7.2,,,
+mne,1.11.0,,,
+pyriemann,0.12,,,
+numpy,2.3.5,,,
+scikit-learn,1.8.0,,,
+scipy,1.17.0,,,
+pandas,2.2.3,,,
