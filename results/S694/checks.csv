@@ -1,0 +1,5 @@
+dataset,scope,people,fold_aucs,tied_pairs,checked
+dry,primary,61,58560,0,58560
+dry,all,63,60480,0,60480
+pc,primary,20,19200,0,19200
+vr,primary,20,19200,0,19200

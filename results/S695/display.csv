@@ -1,0 +1,3 @@
+model,people,mean_prefix_gap,final_gap,median_prefix,positive_people,negative_people
+RG+LDA,20,-0.00317708333333,-0.0165364583333,-0.000520833333333,9,10
+Xdw+LDA,20,0.008046875,0.00703125,-0.0015625,10,10

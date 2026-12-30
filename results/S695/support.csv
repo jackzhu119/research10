@@ -1,0 +1,5 @@
+dataset,scope,people,possible_pairs,same_fold,same_size,min_support,min_size_matched,size_supported_plans,plans,size_supported_people
+dry,primary,61,3043840,645043,56051,127,0,1949,1952,61
+dry,all,63,3189120,675954,58442,127,0,2013,2016,63
+pc,primary,20,768000,159727,39865,208,26,640,640,20
+vr,primary,20,768000,159892,40207,209,18,640,640,20
