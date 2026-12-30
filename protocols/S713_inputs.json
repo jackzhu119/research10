@@ -1,0 +1,6 @@
+{
+  "experiment_id": "R10-S713-inputs",
+  "date_utc": "2026-12-30",
+  "stage": "Before fitting or scoring S713/S714. Keep the frozen S713 record unchanged.",
+  "correction": "Inspection of the downloaded S565 wave and the S605 first() reconstruction shows a four-site archive for Lee, not eight. It holds Cz, P3, Pz, P4 x 12 successive bins, loaded from independent sums[:,4:16,:]. Follow S605 centering, without its permutation to source-export order. Use chronological S565 onsets and roles, not file-order labels. The eight-site input specification remains correct for S623 Eye and S624 Won. Preserve all models, split counts, metrics, panels and contrasts."
+}
