@@ -1,0 +1,4 @@
+dataset,people,event_vs_group_auc,event_vs_group_prefix,group_auc_vs_group_prefix,auc,first,prefix,final
+008-2014,8,0,0,0,0,0,0,0
+009-2014,10,0,9,9,-0.00992951388889,-0.0114814814815,-0.00583333333333,-0.00185185185185
+003-2015,10,0,0,0,0,0,0,0
