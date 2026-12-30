@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S684",
+  "date_utc": "2026-12-30",
+  "question": "S682/S683 first-cue AUC is already observed. Quantify uncertainty in that descriptive ranking without fitting, and Brier uncertainty including original training studies. This is post hoc, no extra replication. Preserve both successful and failed systems.",
+  "method": "Within the actual first requested side, a positive external slope makes the rank of predicted error exactly the rank of the number of disagreeing quiet outputs. Use integer cases and controls per first side to derive the conditional null distribution of held U by convolution of grouped doubled mid-ranks with fixed error totals. Test two-sided |U-E| including equality, one Holm family of 18 for all previous raw and adjusted systems. Assume exchangeability within first requested side, not trial independence. Check brute force on finite examples. Do not infer calibration, cause or a new guarantee.",
+  "uncertainty": "Recipient-person bootstrap for rank with first side and error counts held fixed. Also paired unconditional-within-study bootstrap for the pre-specified Brier differences against side only, rerunning the grouped logistic fit in resampled donor people, retaining source study size, and resampling recipients. Seed 684, 10000 draws per contrast. Full and first actual error. Report mean-effect percentile intervals separately from the original conditional sign tests. Never resample trials as independent."
+}
