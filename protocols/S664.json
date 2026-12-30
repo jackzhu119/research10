@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S664",
+  "date_utc": "2026-12-30",
+  "question": "Does the pre-task warning or fault-tolerance finding survive longer, task-centered imagery windows for personally trained heads? Data preparation only. No elapsed-time or band optimization.",
+  "scope": "Re-read original OpenBMI MI evaluation blocks (NEMAR nm000338 v1.0.5, already retained with SHA256 in Drive), WBCIC SHU 2C original digital extracts and BNCI Graz 2a. Earlier analysis cohorts. OpenBMI subjects 2..54, SHU 2..51, Graz 2a 1..9 except 4 as in S655. Verify excluded pilots when available. For each held participant use strictly earliest and latest visit, one paired assessment per person. SHU chronology fixed by two device clocks in S646. No pooling. All retained task trials, including marked artifacts. Original labels for source consistency only. Freeze before modeling. No claim of new independent studies.",
+  "features": "Fixed 0.5 to 2.5 seconds relative to cue on every cohort. Same seven motor electrodes and inherited causal 1 to 40 Hz then 8 to 30 Hz with downsampling and 2 s warmup on OpenBMI and SHU. Continuous run for Graz2a. Cross-check original 0 to 1 s covariances, previous labels, fresh first 20 one-second quiet covariances following 1 s warmup. Keep all task observations and all seven six-electrode views after physical removal as direct filtering audit. No rest renormalization by target task, no behavior-based exclusion. Primary use after source and feature checks. Digital source stored privately, aggregates only."
+}
