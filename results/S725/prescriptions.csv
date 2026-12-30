@@ -1,0 +1,9 @@
+dataset,records,extensions,validation_fits,protected_vs_intact,protected_vs_average
+ALS,8,48,1920,5,2
+Eye,30,180,7200,19,5
+Guger,10,60,2400,7,3
+Lee,104,208,8320,48,16
+Matrix,10,140,5600,8,1
+Won,54,324,12960,33,13
+pc,20,280,11200,10,6
+vr,20,280,11200,10,6
