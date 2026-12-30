@@ -1,0 +1,3 @@
+mode,fits,events,max_iter,convergence,alerts,max_replay,flips
+event,85,524745,86,0,0,6.75015598972e-14,0
+group,85,524745,76,0,0,9.21485110439e-14,0
