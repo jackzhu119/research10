@@ -1,0 +1,6 @@
+{
+  "experiment_id": "R10-S713-coverage",
+  "date_utc": "2026-12-30",
+  "stage": "Initial verification found a discrepancy before fitting or scoring S713/S714.",
+  "exception": "One S623 first-visit Eye event record begins at trial 2. This was explicitly verified against raw triggers (keyboard_windows.eye). Use the original training indicator (trial <=20), 19 available calibration commands and all 30 complete later commands. No substitution, removal or change to folds or comparisons. Other records use the specified numbers."
+}
