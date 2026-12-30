@@ -1,0 +1,5 @@
+panel,group,persons,valid,order_agreement,overlap_signal,overlap_event,max_abs_seconds,same_order,reversed,numbered_forward,numbered_people,dates3,adjacent,different_dates,date_people
+2,held,50,50,50,0,0,2,26,11,65,39,41,100,91,50
+2,pilot,1,1,1,0,0,1,0,0,1,1,1,2,2,1
+3,held,10,10,10,0,0,1,10,0,20,10,9,20,19,10
+3,pilot,1,1,1,0,0,1,1,0,2,1,1,2,2,1

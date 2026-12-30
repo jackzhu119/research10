@@ -1,0 +1,3 @@
+panel,files,subjects,source_bytes,signal_bytes,packed,same_day,min_days,max_days,conflicts,clean,complete,hands,eligible_pairs
+2,153,51,68034673920,1570046942,43980899417,9,-25,45,36,145,148,30591,29821
+3,33,11,20322597120,337239197,12926226547,1,0,58,0,32,32,6599,4299
