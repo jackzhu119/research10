@@ -1,23 +1,25 @@
-"""Before-task check from ten binary decisions, without access to EEG or scores.
+"""Before-task check from 20 s of binary decisions, without access to EEG or scores.
 
-Input is an already fitted model replayed on ten consecutive 2 s quiet
-windows. True choices are used only for evaluating this check. The result
+Input is an already fitted model replayed on consecutive non-overlapping
+1 s or 2 s quiet windows over the full 20 s. True choices are used only for evaluating this check. The result
 refers to an underrepresented output of the decoder, not a person's ability.
 """
 import numpy as np
 
 
-def nomination(predicted):
+def nomination(predicted,seconds_per_window=2):
     """Return 0/1 for the output class to check first. None indicates a tie."""
     p=np.asarray(predicted)
-    if p.shape!=(10,)or p.dtype.kind not in 'biu'or not np.isin(p,[0,1]).all():
-        raise ValueError('Need ten binary quiet outputs, in time order')
+    if type(seconds_per_window)!=int or seconds_per_window not in (1,2):
+        raise ValueError('Use 1 s or 2 s predictions over twenty seconds')
+    if p.shape!=(20//seconds_per_window,)or p.dtype.kind not in 'biu'or not np.isin(p,[0,1]).all():
+        raise ValueError('Need binary outputs over the full 20 s in time order')
     count=int(p.sum())
-    return None if count==5 else int(count<5)
+    return None if 2*count==len(p) else int(2*count<len(p))
 
 
-def direction(predicted):
-    b=nomination(predicted)
+def direction(predicted,seconds_per_window=2):
+    b=nomination(predicted,seconds_per_window)
     return 0 if b is None else 1-2*b
 
 
