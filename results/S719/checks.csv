@@ -1,0 +1,4 @@
+source,destination,people,commands,decisions,flashes,layouts,max_score,max_wave,ranking_disagreements,ties
+Lee,Lee,52,1872,22464,112320,312,9.90318937966e-14,7.60280727263e-13,0,7961
+pc,vr,20,120,28800,7200,2400,3.24185123191e-14,8.52651282912e-14,0,0
+vr,pc,20,120,28800,7200,2400,3.33066907388e-14,1.13686837722e-13,0,0
