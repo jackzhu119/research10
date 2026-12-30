@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S659a",
+  "date_utc": "2026-12-30",
+  "purpose": "Secondary matched exposure decomposition only. S658 known, S659 not yet executed. Preserve the exact S659 primary endpoint and prespecified broader role illustration.",
+  "design": "Compare three additional screens on precisely the S659 matched rows, pairs and training data. Negative or positive is forced iff known labels already exhaust that role in the inferred 13-flash cycle. All excluded training rows count as unknown. Keep unassembled characters on neutral controls. Evaluate the identical EXPOSED OAS head with and without this deterministic addition. Also compare protected OAS plus these same exposed labels. All role decoding is diagnostic. Report role coverage, wrong and switch rates. Test blinding by checking the index identities and verifying invariance to arbitrary changes of held roles in a test fixture.",
+  "inference": "No new co-primary significance tests. Paired people intervals only. All orientations, folds, label subsets, features, adjacent donor pairing and seed exactly as specified in S659. The supplemental comparison isolates what the additional diagnostic reads out on the same matched training access, given test-test waveform grouping."
+}
