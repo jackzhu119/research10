@@ -7,7 +7,6 @@ from bipolar_fit import names,MOTOR,ROOT,BASE,tab,digest
 from bipolar_centroid import covariances,restrict
 from bipolar_seal import MASKS,sealed,TARGET,VIEWS,CHECK,FULL,DEST,subset,measured,hashlist
 from rotation_decomposition import save
-from multiday_blind import prepared,verified,sealed as extra_sealed
 from typing_packets import digest as aggregate
 
 OUT=BASE/'s628blind'
@@ -65,6 +64,7 @@ def base_item(k):
 
 
 def tess(d):
+    from multiday_blind import prepared,verified,sealed as extra_sealed
     records=prepared(d)
     assert records.code.is_unique
     lookup={r.code:r for r in records.itertuples()}
@@ -110,6 +110,8 @@ def locked():
         sources=[OUT/'base'/(k+'.npz')for k in ks]
         assert aggregate(sources)==g.loc[ds,['files','size','sha256']].to_dict()
         yield ds,ks
+    # Reading a different cohort must not depend on a TESS metadata file.
+    from multiday_blind import sealed as extra_sealed
     for d in [1,2,3,4]:
         ds=f'TESS{d}'
         rows=[r for r,_ in extra_sealed(d)]
