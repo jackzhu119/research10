@@ -1,0 +1,2 @@
+people,assignments,distinct_pairs,observed,total_commands,expected,at_least,equal,exact_p,permuted_trials,random_hits,plus_one_p
+14,87178291200,8,2591,4200,2162.14285714,1440480,81120,1.65233796186e-05,99999,1,2e-05
