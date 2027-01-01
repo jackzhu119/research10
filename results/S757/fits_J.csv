@@ -1,0 +1,5 @@
+panel,condition,phase,files,commands,retained,shortest,longest,delta,disagreements,choices,head_count
+J,PB,Test,151,906,32611,11,69,0,0,36,3
+J,PB,Train,100,600,40800,68,68,0,0,36,3
+J,RC,Test,151,906,43972,6,69,0,0,36,3
+J,RC,Train,100,600,40800,68,68,0,0,36,3
