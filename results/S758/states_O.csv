@@ -1,0 +1,5 @@
+panel,phase,condition,rows,cols,files,starts_disagree,missing,actions,ordinary,quotient,off_grid,last_option,unusual,samples,ordinary_all,quotient_all,invalid_all
+O,Test,CBP,9,8,85,0,0,612,0,612,1,1,0,429760,0,429760,592
+O,Test,SUP,9,8,82,0,0,590,0,590,0,0,0,414304,0,414304,0
+O,Train,CBP,9,8,90,0,0,648,0,648,4,4,0,455040,0,455040,2496
+O,Train,SUP,9,8,90,0,0,648,0,648,2,2,0,455040,0,455040,1312

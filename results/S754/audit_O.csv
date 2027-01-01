@@ -1,0 +1,5 @@
+panel,condition,phase,people,files,duplicate,choices,bytes,stubs,trials,flashes,supported,min_length,max_length,valid_action,any_output,conflicts,no_override,override,unknown_override,min_delay,max_delay,display,late,coordinate_known,coordinate_mismatch,soa_min,soa_max,inside,preoutput,min_inside,gap_min
+O,CBP,Test,17,85,0,72,508983342,0,612,46824,46824,36,120,612,612,0,612,0,0,208,208,612,612,612,612,32,32,43152,46824,30,928
+O,SUP,Test,17,82,0,72,435268428,0,590,37536,37536,36,120,590,590,0,590,0,0,208,208,575,575,590,590,32,32,33996,37536,30,928
+O,CBP,Train,18,90,0,72,744579324,0,648,77760,77760,120,120,648,648,0,648,0,0,208,208,0,0,648,648,32,32,73872,77760,114,928
+O,SUP,Train,18,90,0,72,744579324,0,648,77760,77760,120,120,648,648,0,648,0,0,208,208,0,0,648,648,32,32,73872,77760,114,928
