@@ -1,0 +1,4 @@
+panel,full_n,half_n,records,source_choices,full_flashes,half_flashes,full_fit_crosscheck
+BCIAUT,20,10,84,2352,134400,67200,0
+GIPSA,6,3,40,4800,14400,7200,1.7763568394e-15
+Lee,33,16,52,312,102960,49920,5.89084336866e-13
