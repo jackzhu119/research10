@@ -1,0 +1,2 @@
+n,files,accepted,correct,wrong,withheld,all_correct_people,users_with_any_accepted,users_with_error,user_error_upper95,tree,size,extra,lo,hi,better,equal,worse,paired_p
+52,208,91,90,1,117,13,35,1,0.0880089307572,0.432692307692,0.0961538461538,0.336538461538,0.254807692308,0.423076923077,34,18,0,1.16415321827e-10
