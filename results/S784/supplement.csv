@@ -1,0 +1,5 @@
+model,stream,unique,additional,released,events,per_query_values
+ngram5,self,1392,752,951,3337,36
+ngram5,numeric,1350,648,951,3337,36
+ngram5_kn,self,1439,811,951,3337,36
+ngram5_kn,numeric,1350,648,951,3337,36

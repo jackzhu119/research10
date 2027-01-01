@@ -1,0 +1,3 @@
+model,contexts,values,max_error,trained_characters,sha256
+ngram5,951,34236,0,5798560,9b275f9b3b95d7bd66ccfb7cd259f445a13bbe5d1f4107aba09fd3e8364bafa6
+ngram5_kn,951,34236,2.22044604925e-16,5798560,9b275f9b3b95d7bd66ccfb7cd259f445a13bbe5d1f4107aba09fd3e8364bafa6
