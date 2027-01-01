@@ -1,102 +1,91 @@
-"""Exact design audit for repeated symbols, NumPy only.
+"""Exact assignment upper tail for a modest number of repeated prescriptions.
 
-count[b,j] counts visible presentations of symbol j in block b. The design
-must instruct each symbol at most once across the included blocks. The
-quota is the known number of presentations of an instructed symbol.
-Never derive an allowed mask from the answer. An assignment is a distinct
-target per block. Resampling is over visits, not over these assignments.
+Integer credits only, under uniform permutation of the columns. Duplicated
+recommendations are counted with their multiplicities. Row order affects cost
+but not the result. Intended for small alphabets, not dense unique columns.
 """
+from collections import Counter
 from functools import lru_cache
-from itertools import permutations
+from math import factorial,prod,gcd
 import numpy as np
 
 
-@lru_cache(None)
-def options(n,k):
-    if not 1<=n<=k<=7:
-        raise ValueError('expected 1 to 7 symbols with at least as many symbols as blocks')
-    words=np.array(list(permutations(range(k),n)),dtype=int)
-    v=np.eye(k)[words]
-    words.setflags(write=False)
-    v.setflags(write=False)
-    return words,v
+def compact(a):
+    """Remove row constants, then put unusual denominators first."""
+    w=np.asarray(a)
+    if w.dtype.kind not in 'iu' or w.ndim!=2 or w.shape[0]!=w.shape[1] or not len(w):
+        raise ValueError('Need nonempty square integer scores')
+    c=Counter(map(tuple,w.T.tolist()))
+    counts=tuple(c.values())
+    rows=[]
+    for z in zip(*c):
+        rows.append(tuple(t-min(z)for t in z))
+    return counts,rows,sum(int(w[i,i])-min(r)for i,r in enumerate(w.tolist()))
 
 
-def constraints(count,quota):
-    x=np.asarray(count)
-    if x.ndim!=2 or x.dtype.kind not in 'iu' or (x<0).any():
-        raise ValueError('nonnegative integer counts required')
-    if not isinstance(quota,(int,np.integer)) or quota<=0:
-        raise ValueError('invalid quota')
-    n,k=x.shape
-    words,_=options(n,k)
-    ok=np.all(x[np.arange(n),words]==quota,axis=1)
-    if not ok.any():raise ValueError('no joint assignment allowed by the stated protocol')
-    return ok
+def arrange(rows,first):
+    """Break ties between easy-to-factor suffixes by score spread."""
+    # Grow the final suffix from rows sharing large common factors.
+    g=0;out=[];remaining=list(rows)
+    while remaining:
+        r=max(remaining,key=lambda z:(gcd(g,*z),-max(z)if first else max(z),z))
+        remaining.remove(r);out.append(r);g=gcd(g,*r)
+    return out[::-1]
 
 
-def fraction(s):
-    if s.ndim!=2 or not len(s):raise ValueError('invalid assignment score matrix')
-    candidate=s>=s.max(1,keepdims=True)-1.e-10
-    w=candidate.sum(1,keepdims=True)
-    if (w<1).any():raise ValueError('empty winner set')
-    return candidate/w
-
-
-def votes(evidence,allowed,placebo=False):
-    """Return assignment probabilities. With placebo replay every common relabeling."""
-    x=np.asarray(evidence,dtype=float)
-    if x.ndim!=2 or not np.isfinite(x).all():raise ValueError('finite block-by-symbol matrix')
-    n,k=x.shape
-    words,_=options(n,k)
-    mask=np.asarray(allowed)
-    if mask.shape!=(len(words),) or mask.dtype.kind!='b' or not mask.any():
-        raise ValueError('expected a nonempty Boolean constraint')
-    z=x[np.arange(n),words].sum(1)
-    free=fraction(z[None,:])[0]
-    joint=fraction(np.where(mask,z,-np.inf)[None,:])[0]
-    out=dict(count=mask/mask.sum(),neural=free,joint=joint)
-    if placebo:
-        if k>6:raise ValueError('use a smaller roster for exhaustive placebo')
-        p,_=options(k,k)
-        # Index each row by the fixed physical symbol after a single common
-        # permutation of the evidence columns. The physical mask stays fixed.
-        t=x[np.arange(n),p[:,words]].sum(2)
-        if not np.array_equal(t[0],z):raise ValueError('identity replay')
-        out['placebo_neural']=fraction(t).mean(0)
-        out['placebo_joint']=fraction(np.where(mask,t,-np.inf)).mean(0)
-    return out
-
-
-def certify(count,quota):
-    """A worst-case lower bound over every truth consistent with the design.
-
-    Forced blocks do not require a distributional model. For the uniform
-    feasible-assignment reader the worst possible credit is the smallest
-    inner product of its blockwise votes with a feasible assignment.
+def assignment_tail(matrix,alternative=False):
+    """Exact inclusive tail, number of equal assignments and exact denominator.
+    The alternate pass counts the opposite tail with negated row contrasts
+    and a different ordering. All tabulated counts are arbitrary integers.
     """
-    n,k=np.asarray(count).shape
-    allowed=constraints(count,quota)
-    words,basis=options(n,k)
-    h=basis[allowed]
-    support=(h.sum(0)>0).sum(1)
-    marginal=h.mean(0)
-    uniform=(h*marginal).sum((1,2))/n
-    return dict(blocks=n,choices=k,paths=int(allowed.sum()),
-                forced=int((support==1).sum()),uniform_worst=float(uniform.min()),
-                uniform_best=float(uniform.max()),truth_averaged=float(uniform.mean()),
-                min_any_feasible=float((h.reshape(len(h),-1) @ h.reshape(len(h),-1).T).min()/n))
+    counts,rows,target=compact(matrix)
+    n=len(rows)
+    repeat=prod(factorial(t)for t in counts)
+    total=factorial(n)//repeat
+    if alternative:
+        target=sum(map(max,rows))-target
+        rows=[tuple(max(z)-v for v in z)for z in rows]
+    rows=arrange(rows,not alternative)
+    step=[0]*(n+1)
+    for k in range(n-1,-1,-1):
+        step[k]=gcd(step[k+1],*rows[k])
 
+    @lru_cache(None)
+    def state(left):
+        """Child transitions and tight interval of possible integer totals."""
+        if not any(left):return (),0,0,1
+        r=rows[n-sum(left)]
+        moves=[];num=0
+        for i,v in enumerate(left):
+            if not v:continue
+            c=left[:i]+(v-1,)+left[i+1:]
+            _,low,high,pop=state(c)
+            num+=pop
+            moves.append((r[i],c,r[i]+low,r[i]+high,pop))
+        return tuple(moves),min(t[2]for t in moves),max(t[3]for t in moves),num
 
-def credit(prob,truth,k):
-    y=np.asarray(truth)
-    if y.ndim!=1 or y.dtype.kind not in 'iu':raise ValueError('integer truth key')
-    n=len(y)
-    words,A=options(n,k)
-    p=np.asarray(prob,dtype=float)
-    if (p.shape!=(len(A),) or not np.isfinite(p).all() or (p<0).any()
-            or not np.isclose(p.sum(),1.,rtol=0,atol=1.e-10)):
-        raise ValueError('invalid assignment weights')
-    match=(words==y[None,:])
-    if match.all(1).sum()!=1:raise ValueError('truth violates protocol')
-    return float(p@match.mean(1)),float(p[match.all(1)].sum())
+    def count(left,need):
+        children,lo,hi,num=state(left)
+        if need<=lo:return num
+        if need>hi:return 0
+        d=step[n-sum(left)]
+        return memo(left,((need+d-1)//d)*d)
+
+    @lru_cache(None)
+    def memo(left,need):
+        ans=0
+        for x,c,lo,hi,pop in state(left)[0]:
+            if need<=lo:ans+=pop
+            elif need<=hi:ans+=count(c,need-x)
+        return ans
+
+    if state(counts)[3]!=total:raise ArithmeticError('Assignment mass mismatch')
+    inclusive=count(counts,target)
+    strict=count(counts,target+1)
+    equal=inclusive-strict
+    at_least=total-strict if alternative else inclusive
+    if not 0<equal<=at_least<=total:raise ArithmeticError('Invalid observed mass')
+    size=memo.cache_info().currsize
+    memo.cache_clear();state.cache_clear()
+    return dict(users=n,classes=len(counts),allocations=total,at_least=at_least,equal=equal,
+                p=at_least/total,states=size)
