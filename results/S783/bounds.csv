@@ -1,0 +1,9 @@
+panel,feedback,models,definitely_above,definitely_below,teacher_above,neutral_above
+B,logged,24,0,0,21,20
+B,self,24,0,0,21,19
+F,logged,24,0,0,23,23
+F,self,24,0,0,23,21
+L,logged,24,0,0,18,17
+L,self,24,0,0,18,16
+N,logged,24,0,0,24,23
+N,self,24,0,0,24,23

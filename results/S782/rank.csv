@@ -1,0 +1,5 @@
+panel,people,best_symbol,best_file,pairs,both_strict,reverse
+B,18,ngram5,mistralai/Mistral-7B-v0.3,300,297,72
+F,10,ngram5,ngram5,300,273,46
+L,11,ngram5,ngram5,300,280,25
+N,8,ngram5_kn,ngram5_kn,300,253,38

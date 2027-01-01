@@ -116,7 +116,7 @@ def files():
         h=d.iloc[0]
         item=dict(panel=h.panel,person=h.person,file=key,n=n,phrase=h.phrase,
             session=h.session_id,condition=h.condition,canonical=int(d.canonical.all()),
-            fallback=int(d.calibration_fallback.any()),consistent=int(d.coherent.all()),
+            other_calibration=int(d.calibration_fallback.any()),consistent=int(d.coherent.all()),
             numeric=int(d.phrase_is_numeric.any()),auc=h.train_auc)
         # Numeric recorded code only, coordinates assessed independently in S781.
         actual=starts(o==y)
