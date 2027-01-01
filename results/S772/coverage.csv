@@ -1,0 +1,5 @@
+condition,blocks,calibration,held,training_epochs,held_epochs,min_epochs,max_epochs,sample_values,positive_sign,counter_disorder,equal_train,short_train,short_test,short_block,q1,q2,q3,missing
+dynamic,12,768,1312,2303,5060,1,31,69580350,1,0,12,1,0,2,1312,1009,667,224
+singleepoch,12,768,1505,768,1505,1,1,21479850,1,0,12,0,0,1,1505,0,0,31
+threeepochs,12,768,1472,2304,4416,3,3,63504000,0,0,12,0,0,1,1472,1472,1472,64
+twoepochs,12,768,1536,1534,3071,1,2,43517250,2,0,12,2,1,0,1536,1535,0,0

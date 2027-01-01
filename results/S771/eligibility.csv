@@ -1,0 +1,4 @@
+condition,files,people,phases,valid,eligible_people,min_delay,max_delay,empty,short,inputs,missing,ambiguous,out_of_range,word,ordinary,quotient,outside,consistent
+cb,11,10,465,459,10,176,176,2,2,0,6,0,0,459,459,0,0,459
+comb,18,11,750,735,11,176,176,4,8,0,15,0,0,735,735,0,0,735
+rc,10,10,469,462,10,176,176,3,5,0,7,0,0,462,462,0,0,462
