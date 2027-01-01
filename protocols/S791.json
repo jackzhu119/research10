@@ -1,0 +1,6 @@
+{
+  "experiment_id": "R10-S791",
+  "date_utc": "2027-01-01",
+  "question": "Does S790 measure access to actual future values separately from an unequal sequence length or a change in window padding? Exclude a simple end-boundary explanation and test the audit directly on equal-length inputs. Same native commands, horizons, training and classifiers. No new performance tests.",
+  "intervention": "For every comparison keep the same recording length, past waveform and stimulus and readout index intact, and replace just the later EEG suffix by its repeated reflection about the final acquired sample (odd reflection in the MNE convention at the join). No EEG values after the cutoff enter this continuation. The result is a synthetic numerical diagnostic, not a new physiological sample. Independently rebuild the full-data zero-phase output with SciPy using the MNE filter definition and padding. Compare full-vs-alternate and full-vs-truncated decision changes, signed accuracy changes and prefix margin differences. Re-evaluate the controls under the same input change. Replay known choices on the native early prefixes. No inference of actual information gain from a prediction flip."
+}
