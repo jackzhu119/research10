@@ -1,0 +1,4 @@
+panel,condition,encoding,sensitivity_only,n,commands,correct,person_mean,mean_cycle,mean_correct_per_minute,pause_min,pause_max
+L,CB,quotient,1,11,330,283,0.857575757576,35,1.47012987013,3.5,3.5
+L,CBCol,quotient,1,11,330,293,0.887878787879,35,1.52207792208,3.5,3.5
+L,RC,quotient,1,11,330,255,0.772727272727,24.5,1.89239332096,3.5,3.5

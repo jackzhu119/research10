@@ -1,0 +1,7 @@
+panel,phase,condition,rows,cols,files,starts_disagree,missing,actions,ordinary,quotient,off_grid,last_option,unusual,samples,ordinary_all,quotient_all,invalid_all
+L,Test,CB,6,6,55,0,0,330,0,330,3,3,0,241120,0,241120,2128
+L,Test,CBCol,6,6,55,0,0,330,0,330,7,7,0,241120,0,241120,5264
+L,Test,RC,6,6,55,0,0,330,0,330,8,8,0,241120,0,241120,5760
+L,Train,CB,6,6,55,0,0,330,0,330,11,11,0,241120,0,241120,8272
+L,Train,CBCol,6,6,55,0,0,330,0,330,9,9,0,241120,0,241120,6512
+L,Train,RC,6,6,55,0,0,330,0,330,7,7,0,241120,0,241120,5264
