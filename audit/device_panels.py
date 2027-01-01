@@ -177,6 +177,9 @@ def prepare(a):
     f=name(a,TIMES).with_suffix('.csv')
     f.parent.mkdir(exist_ok=True,parents=True)
     table.to_csv(f,index=False)
+    if g in EXIST:
+        from grid_states import measure
+        measure(a,b,table)
     return dict(**a,bytes=len(b),stubs=len(initial),trials=n,flashes=len(t),supported=x['supported'].sum(),
             n_options=size,min_length=table.exposures.min(),max_length=table.exposures.max(),
             valid_action=table.valid.sum(),any_output=table.output_unique.gt(0).sum(),
