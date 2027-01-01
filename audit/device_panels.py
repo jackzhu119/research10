@@ -31,6 +31,7 @@ def rows(g):
     if g in EXIST:
         by_hash={}
         for q in sorted(VIEW.glob(g+'-*/receipt.csv')):
+            if q.parent.name.endswith("-00"):continue  # repeated schema pilots
             for row in pd.read_csv(q).itertuples():
                 assert row.sha256 not in by_hash
                 by_hash[row.sha256]=(q.parent.name,row.index,row.source)
