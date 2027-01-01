@@ -52,12 +52,12 @@ def table(source,group):
     return count
 
 
-def evaluate(j,entry):
+def evaluate(j,entry,read=original,shuffle=permutation,location=path,output=OUT):
     g,file,i,s=entry
-    r,t,width,y=original(g,file)
+    r,t,width,y=read(g,file)
     n=len(y);k=len(np.unique(y))
-    idx=permutation(j,n)
-    with np.load(path(j))as f:q=dict(f)
+    idx=shuffle(j,n)
+    with np.load(location(j))as f:q=dict(f)
     assert q['count']==k
     out=[];details={}
     for h in ARMS:
@@ -99,17 +99,17 @@ def evaluate(j,entry):
                  cut_units=int(exposed.sum()),cut_epochs=F[exposed].sum(),raw_pairs=links,
                  overlap_epochs=int((contact_count>0).sum()),clean=int(not links and not exposed.any()),
                  min_rows=np.bincount(fold).min(),max_rows=np.bincount(fold).max(),gap=gap))
-    save(OUT/f'mapping_{j:03}.npz',truth=y,shuffle=idx,**details)
+    save(output/f'mapping_{j:03}.npz',truth=y,shuffle=idx,**details)
     return out
 
 
-def evidence(a,g):
+def evidence(a,g,seed=742):
     v=a[a.panel==g]
     b=v.groupby(['person','method']).exact.mean().unstack()
     d=(b.lag-b.sync).to_numpy();n=len(d)
     w=int((d>0).sum());l=int((d<0).sum())
     p=binomtest(w,w+l).pvalue if w+l else 1.
-    lo,hi=np.quantile(np.random.default_rng(742).choice(d,(20000,n)).mean(1),[.025,.975])
+    lo,hi=np.quantile(np.random.default_rng(seed).choice(d,(20000,n)).mean(1),[.025,.975])
     return dict(panel=g,n=n,records=len(v)//len(ARMS),proposed=b.lag.mean(),control=b.sync.mean(),
                 mean=d.mean(),lo=lo,hi=hi,positive=w,negative=l,ties=n-w-l,p=p)
 
