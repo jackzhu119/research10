@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S786",
+  "date_utc": "2027-01-01",
+  "question": "Can S785 transfer unchanged to dry and wet ALS recordings in Study N? Evaluate every underlying command, including positions missing from the external attribution dataset. No new parameter or analysis of the outcomes before freezing.",
+  "source": "Use all 80 Test and 80 Train EDF files of Study N (8 people, same archive but different study). Keep Wet and Dry separate per participant/visit and condition for calibration, use S785 model and public end-mask coefficient exactly as fixed. Confirm state coding and achieved time support. Include all 480 Test actions when present. Use observed vs complete definitions separately; no connecting gaps in abbreviated secondary files.",
+  "primary": "In each arm: output membership over matched same-command random mask; early gain and final gain on target from exposed model over EEG alone. Six two-sided person sign tests, Holm family of six, 20000 bootstrap seed 786. Full results include coverage, effect on selection agreement and actual correctness under the assigned device. Do not call a different study an independent center or assume EEG-decoding gain under intervention."
+}

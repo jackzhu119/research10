@@ -1,0 +1,9 @@
+panel,model,files,commands,people,ahead_before,ahead_after,before_only,after_only
+B,ngram5,237,836,18,10,8,1,0
+B,ngram5_kn,237,836,18,7,6,0,0
+F,ngram5,178,1067,10,10,9,0,0
+F,ngram5_kn,178,1067,10,10,10,0,0
+L,ngram5,165,990,11,11,9,0,0
+L,ngram5_kn,165,990,11,11,8,3,0
+N,ngram5,74,444,8,8,8,0,0
+N,ngram5_kn,74,444,8,8,8,0,0

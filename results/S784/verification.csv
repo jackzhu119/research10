@@ -1,0 +1,5 @@
+model,feed,choices,extra_access,files_with_additional_access,mismatches,bounds_violations
+ngram5,self,3337,798,261,0,0
+ngram5,numeric,3337,661,229,0,0
+ngram5_kn,self,3337,842,278,0,0
+ngram5_kn,numeric,3337,661,229,0,0
