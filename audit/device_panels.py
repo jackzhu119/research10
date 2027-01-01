@@ -98,7 +98,15 @@ def eye(a,q,tick,table):
 def prepare(a):
     g=a['panel']
     if g in NEW and not path(a).is_file():raise FileNotFoundError(a['group'])
-    b=request(a,retain=g in NEW)
+    if g in EXIST:
+        original=BASE/'s380raw'/a['source']/a['path']
+        if original.exists():
+            b=original.read_bytes()
+            assert sha(b)==a['sha256']
+        else:
+            b=request(a,retain=False)
+    else:
+        b=request(a,retain=True)
     state=[]
     signal,obs,y=parse_edf(b,state)
     # Some EDF files open with an 8-sample Phase 2 stub without a
@@ -200,7 +208,15 @@ def build(g,workers=3):
     tasks=rows(g)
     with ProcessPoolExecutor(workers)as pool:
         data=pd.DataFrame(list(pool.map(prepare,tasks)))
+    report(g,data)
+
+
+def report(g,data):
     assert not data.path.duplicated().any()
+    original=rows(g)
+    data=data.sort_values('index').reset_index(drop=True)
+    assert list(data.sha256)==[t['sha256']for t in original]
+    assert list(data.path)==[t['path']for t in original]
     data.to_csv(TIMES/(g+'.csv'),index=False)
     groups=[]
     for (phase,c),d in data.groupby(['phase','condition']):
@@ -219,4 +235,23 @@ def build(g,workers=3):
     print(pd.DataFrame(groups).to_string(index=False),flush=True)
 
 
-if __name__=='__main__':build(sys.argv[1],int(sys.argv[2]))
+BATCH=BASE/'s754batches'
+
+
+def batch(g,j):
+    assert g in EXIST
+    sub=f'{g}-{j:02d}'
+    jobs=[u for u in rows(g)if u['source']==sub]
+    assert jobs and all((BASE/'s380raw'/sub/u['path']).exists()for u in jobs)
+    with ProcessPoolExecutor(2)as pool:
+        df=pd.DataFrame(list(pool.map(prepare,jobs)))
+    BATCH.mkdir(exist_ok=True)
+    df.to_csv(BATCH/(sub+'.csv'),index=False)
+    print(sub,len(df),df.trials.sum(),flush=True)
+
+
+if __name__=='__main__':
+    g,k=sys.argv[1:3]
+    if k=='batch':batch(g,int(sys.argv[3]))
+    elif k=='combine':report(g,pd.concat([pd.read_csv(p)for p in BATCH.glob(g+'-*.csv')]))
+    else:build(g,int(k))
