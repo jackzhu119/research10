@@ -1,0 +1,6 @@
+phase,condition,files,commands,rotations,checked,tie_changes,ties,max_difference
+Test,CBGaze01,81,486,13182,1944,0,122,0
+Test,CBGaze10,78,468,20927,1872,0,8,0
+Test,CBGazeNo,82,492,30362,1968,0,9,0
+Test,CBGazeReal,80,480,4057,1920,0,444,0
+Train,CB,51,306,50184,0,0,5,0
