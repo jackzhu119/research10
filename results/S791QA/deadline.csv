@@ -1,0 +1,7 @@
+comparison,method,tested,copy,changed,role_residual,hidden,changed_credit
+cut,none,3972,660,0,0,0,0
+cut,offline,3972,660,98,0,98,13
+cut,forward,3972,660,0,0,0,0
+suffix,none,3972,660,0,0,0,0
+suffix,offline,3972,660,98,0,98,13
+suffix,forward,3972,660,0,0,0,0
