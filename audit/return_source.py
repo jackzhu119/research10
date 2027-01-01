@@ -36,7 +36,7 @@ def name(k):
     return INPUT/(k+'.npz')
 
 
-def pack(k,pre,trials,labels,fingerprint,size):
+def pack(k,pre,trials,labels,fingerprint,size,destination=None):
     q,t=signal(k)
     np.testing.assert_array_equal(target(k),labels)
     assert pre.ndim==2 and pre.shape[0]==7 and pre.shape[1]>=21000
@@ -59,7 +59,10 @@ def pack(k,pre,trials,labels,fingerprint,size):
         np.testing.assert_allclose(a,b,rtol=0,atol=2e-10)
         errors.append(np.max(abs(a-b)))
     assert np.min(np.linalg.eigvalsh(np.concatenate([quiet,task])))>=-1e-8
-    save(name(k),quiet=quiet,task=task,ref=errors,source=fingerprint,size=size,sites=MOTOR)
+    if destination is None:
+        save(name(k),quiet=quiet,task=task,ref=errors,source=fingerprint,size=size,sites=MOTOR)
+    else:
+        save(destination,quiet=quiet,one=rest,task=task,ref=errors,source=fingerprint,size=size,sites=MOTOR)
     return k,len(task),max(errors)
 
 
@@ -78,16 +81,9 @@ def shu(k):
         return pack(k,pre,trials,y['hand'],h,f.stat().st_size)
 
 
-def lee(k):
-    row,h=info(k)
-    assert k.endswith('-2-train')and row['dataset']==MI
-    original=BASE/'s573raw'/MI/row['file']
-    path=original if original.exists()else RAW/MI/row['file']
-    if path!=original:
-        if not RAW.resolve().is_relative_to(BASE.resolve()):raise ValueError('Unsafe scratch')
-        assert retrieve((RAW,row))['sha256']==h
-    assert h==sha(path) and path.stat().st_size==row['bytes']
-    z=loadmat(path,variable_names=['EEG_MI_train'],simplify_cells=True)['EEG_MI_train']
+def phase(k,path,h,row,destination=None):
+    var='EEG_MI_'+k.split('-')[-1]
+    z=loadmat(path,variable_names=[var],simplify_cells=True)[var]
     assert z['fs']==1000 and z['class'].tolist()==[['1','right'],['2','left']]
     keep=[[s.upper()for s in z['chan']].index(i)for i in MOTOR]
     ids=z['t'].astype(int)
@@ -106,7 +102,19 @@ def lee(k):
         np.testing.assert_array_equal(x[j,ids[:,None]+np.arange(4000)],z['smt'][:,:,c].T)
     trials=x[:,ids[:,None]+np.arange(-2000,2500)].transpose(1,0,2)
     del z,x
-    out=pack(k,pre,trials,labels,h,row['bytes'])
+    return pack(k,pre,trials,labels,h,row['bytes'],destination)
+
+
+def lee(k):
+    row,h=info(k)
+    assert k.endswith('-2-train')and row['dataset']==MI
+    original=BASE/'s573raw'/MI/row['file']
+    path=original if original.exists()else RAW/MI/row['file']
+    if path!=original:
+        if not RAW.resolve().is_relative_to(BASE.resolve()):raise ValueError('Unsafe scratch')
+        assert retrieve((RAW,row))['sha256']==h
+    assert h==sha(path) and path.stat().st_size==row['bytes']
+    out=phase(k,path,h,row)
     if path!=original:
         assert not path.is_symlink() and path.resolve().is_relative_to(RAW.resolve())and h==sha(path)
         path.unlink()
