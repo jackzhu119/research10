@@ -162,7 +162,7 @@ def score():
     assert len(z)==528 and z.commands.sum()==3*(2112+4200)
     tests=[];desc=[]
     for g,row in z.groupby('panel'):
-        y=row.groupby(['person','budget']).mean().reset_index()
+        y=row.groupby(['person','budget']).mean(numeric_only=True).reset_index()
         cur=y.pivot(index='person',columns='budget',values='core')
         for left,right in [('half','reuse'),('full','half')]:
             u,v=cur[[left,right]].to_numpy().T
