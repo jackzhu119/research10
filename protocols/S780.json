@@ -1,0 +1,7 @@
+{
+  "experiment_id": "R10-S780",
+  "date_utc": "2027-01-01",
+  "question": "Does rank change in S779 partly reflect transporting a history-dependent model to a new input distribution? Can an investigator explicitly remove learned context without discarding previous data? Preset before S779 scores. Keep the observed vocabulary and all queries. No sweeping.",
+  "solution": "Refit J using the exact mean of every recorded command packet in every role that it may receive under S779's independent order. For each donor query, each past position has the same conditional expected rank (sum of the other packets divided by run length minus one). Each donor query retains weight one irrespective of run length. Average over the same set of donor queries for each class. This is the centroid minimizing permutation-averaged within-class squared distance. The current coefficient bank is exactly C. Check by exhaustive small examples. Freeze before held scoring. A finite inventory retains a dependency even under fresh order; compare with C rather than assuming equality.",
+  "inference": "On the same held uniform-order population compare refit J vs original J, and refit J vs C, in three focal cohorts. Six two-sided participant sign tests with Holm, paired bootstrap seed 780 as S779. Descriptive comparison on original schedules. No claim of prospective changes to the evoked response, novelty of a generic augmentation rule, or accuracy gain if no such evidence."
+}
