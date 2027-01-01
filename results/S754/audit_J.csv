@@ -1,0 +1,5 @@
+panel,condition,phase,people,files,duplicate,choices,bytes,stubs,trials,flashes,supported,min_length,max_length,valid_action,any_output,conflicts,no_override,override,unknown_override,min_delay,max_delay,display,late,coordinate_known,coordinate_mismatch,soa_min,soa_max,inside,preoutput,min_inside,gap_min
+J,PB,Test,20,151,0,36,285264762,0,906,36235,36235,15,73,906,906,0,906,0,0,208,208,906,906,906,0,32,32,30799,36235,9,928
+J,RC,Test,20,151,0,36,330345210,0,906,47596,47596,10,73,906,906,0,906,0,0,208,208,906,906,906,0,32,32,42160,47596,4,928
+J,PB,Train,20,100,0,36,265115800,0,600,43200,43200,72,72,600,600,0,600,0,0,208,208,0,0,600,0,32,32,39600,43200,66,928
+J,RC,Train,20,100,0,36,265115800,0,600,43200,43200,72,72,600,600,0,600,0,0,208,208,0,0,600,0,32,32,39600,43200,66,928
