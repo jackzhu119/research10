@@ -1,0 +1,6 @@
+{
+  "experiment_id": "R10-S749_time",
+  "date_utc": "2027-01-01",
+  "status": "Recorded before computing any S749 alarms. EDF DisplayResults state can start before the SelectedTarget code. It need not mean that a specific result was visible. Protect against use of post-stimulation waveforms in Train and Test.",
+  "diagnostics": "Using only flashes whose entire measured raw support [-200,600) ms lies in phase 2 of that command, and entirely before the first DisplayResults or SelectedTarget state if present, refit the same OAS rule at equal site and bin count. Require at least one flash per command, verify raw separation of command components, and also train/assessment file disjointness. Read the same issued action afterward, same review per file. Use full observed duration as the comparator. This is a support-limited sensitivity check, not alternative model selection. Present this separately even if it underperforms. Absolute time at device output is not required in other datasets."
+}
