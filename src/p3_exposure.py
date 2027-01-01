@@ -9,7 +9,7 @@ from sklearn.covariance import oas
 from first_order import BASE,ROOT,tab
 from single_response import data,signal,CORE,VIS
 from single_test import ground,target
-from assignment_audit import constraints,options,votes,certify,credit
+from p3_assignment import constraints,options,votes,certify,credit
 from appliance_eeg import idx,interval
 from composition_scores import sign_test
 from script_transfer import adjust

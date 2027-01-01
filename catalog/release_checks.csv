@@ -1,0 +1,4 @@
+artifact,private_copy,bytes,sha256,download_hash,extent,checks
+Impact.zip,direct,2058406,5be975d54ee1752ef9f9a4744d024e81cf2e051338172c3c0ffe5632510ca6b1,matched,1071 manifest entries + manifest,"168 portable unit tests, synthetic cases and offline tools on 2 screen widths"
+Report.html,within Impact.zip,364935,f995210a105510265761c7fa7e5412ca34540594c15f297e8affcf838a591852,matched,74 embedded aggregate tables,"all tables compared with archived CSV, offline navigation and sample downloads on 3 viewport widths"
+Report.pdf,direct,1807908,2a25e8d21b9d4a79f05d1fb904273a344885c3f78afddcb6b463ce632dc07518,matched,11 pages,"all pages rendered, 34 bookmarks, 20 internal references and 20 DOI link targets checked"

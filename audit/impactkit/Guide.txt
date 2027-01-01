@@ -1,0 +1,140 @@
+EEG Research 10  /  Impact
+解压整个压缩包，双击 Start.html。无需登录、服务器或联网。
+如包含 Report.html，双击即可阅读结项评估，并从每页底部查看和导出所引汇总表。
+固定版 Report.pdf 单独提供，表号与 Results 下的汇总表一致。
+若设备禁止本地网页，请用表格软件打开 Results 下的汇总表，或使用下方 Python 接口。
+手机的压缩包内预览可能不会执行 JavaScript，请先解压，用正常浏览器打开。
+工具仅用于科研。请勿输入姓名或身份信息。刷新页面清除当前输入。示例为合成记录。
+
+
+本轮收尾与核对入口
+  10B 优先核对已知任务信息。Sources/Datasets.csv 记录来源，Sources/final_prior.tsv 和
+  impact_scope.tsv 记录近邻方法、检索深度与判断边界。标题记录不可替代全文。
+  10B 排列与历史     S376/coverage、S378/paired、S475/primary、S728/primary
+                     S774/levels、S775/primary、S779/primary、S779/rank、S780/primary
+  10B 信号和时间     S530/auc、S552/tests、S687/primary、S752/isolation、S752/choice
+                     S752/comparison、S764/rank、S785–S788/primary、S789/total
+                     S790/primary、S791/same_length、S791QA/deadline
+  10B 实际设备表现   S746/online、S753/primary、S755/primary、S757/primary、
+                     S759/primary、S769/primary、S781/resolution、S784/primary
+  10A 静息方向复核   S675/primary、S720/primary、S739/primary、S743/primary、S792/primary
+  10C 选点与校准量   S719/transfer、S730/primary、S734/controls、S740/primary、
+                     S793/budget、S793/loss、S793/primary
+  10C 保留电极判决   S676、S704、S710、S712/total、S712/datasets
+  上述路径从 Results 开始，表格文件扩展名为 .csv。测试族重算见 Sources/primary_checks.csv。
+  S779/780 是固定响应包的反事实重放。S785 故意让早期模型看到真实结束信息。
+  两者都没有证明任何已发表系统用了相应信息。S790 的自由拼写只能报告输出一致度。
+  S792 稳定性看每个研究内的逐人符号检验。S793 以标注指令数计成本，故障均为模拟。
+  S712 对比传输字节，帧数与字节数的结论会不同。没有测量设备端能耗。
+
+新增时间核对
+  python Run.py replay Examples/Replay.csv
+  同一模型两次运行，保持截止前的波形、刺激、先验、时钟、状态与随机种子完全相同。
+  只在第二次更换截止后的数据或截断文件。需从输入端重算滤波与全部预处理。
+  软件读取六列表格，无法自动验证两次原始前缀是否相同。没有重放时务必填 -。
+  case 为唯一正整数。display 为截止前所有已显示刺激，每次用二进制掩码，以 / 分开。
+  original 和 alternative 是同一顺序的候选概率，竖线分隔。比较最高分请先将并列
+  最高分均分，其余设为 0。intent 和 issued 各自使用从 1 起的候选编号或 -。
+  witness 表示任一候选概率差超过 1e-12。未能重放的记录无此值。
+  role_tv 表示原分配与按显示编码组内均分后的总变差，change_tv 表示两次重放间
+  的总变差。组内区分可能来自合法眼动或先验。仅凭组内均匀也不能通过时间核验。
+  intent_gain 为原目标得分减去替换后目标得分，等于 within_gain 加 between_gain。
+  issued_gain 衡量设备输出一致程度的变化。按行平均，同一人的指令不独立。
+  S791QA 比对两种实现中的 23832 次配对输入。不同时间点、处理选项和替代方案复用
+  同一批命令。不可将此数字当作受试者数或独立指令数。
+
+先找这些表
+  来源  Sources/Datasets.csv          主要数据集的版本或 DOI 与实际测试单位
+  10B   Results/S731/forecasts.csv    未来任务均衡的理论极限，留一人与固定五折
+        Results/S732/actual.csv       既有提示表中的两种顺序对照
+        Results/S733/directions.csv   BCIAUT 已采集顺序与新计划模拟的区别
+        Results/S733/primary.csv      八选一，按人留出后的无脑电对照和脑电解码器
+        Results/S728/levels.csv       留出其他人后，首个显示集合与历史位置对照
+        Results/S728/primary.csv      主检验逐人平均。mean 等于脑电减去规则对照
+        Results/S713/primary.csv      普通模型未来 AUC 预测误差对照
+        Results/S715/choices.csv      one 表示仅一方显式使用计数，neither 表示双方都不使用
+        Results/S716/performance.csv  已有折外分数的同计数配对检查
+  10A   Results/S682/primary.csv      第一条提示与静息读数
+        Results/S720/primary.csv      相同解码时长的任务试用与静息信号
+  10C   Results/S719/transfer.csv     迁移位置与迁移权重
+        Results/S723/return.csv       与记录中所有可用位置比较
+        Results/S724/controls.csv     32 个位置，三份独立记录，评价双目标闪烁
+        Results/S725/primary.csv      原两点加一个备选点，主检验
+        Results/S727/primary.csv      备选点在 BI2015a 的外部测试
+        Results/S734/controls.csv     BCIAUT 两点策略的六次后续评估
+        Results/S735/primary.csv      BCIAUT 本次及跨次备选位置对照
+        Results/S730/primary.csv      事后比较所有公共位置组合
+        Results/S712/total.csv        已知缺失的模型精度与传输量
+
+分母和解释
+  每份编号对应一次分析。不同分析经常复用同一批参与者或命令，人数不能相加。
+  Lee 为 OpenBMI，pc 和 vr 为同批 Cattan 参与者。cb、comb、rc 也共享人员。
+  S728 的历史位置规则使用参考人群的目标，部署时不一定可用。
+  S728 无脑电成绩的 BS 仅参与结构审计。不要根据接近 1 的对照分数指控实际模型。
+  10B 的 AUC 评价闪烁排序。36 选 1 的指令得分按并列均分。BI2015a 没有可验证的
+  36 选项映射，both_targets 表示每 12 次同时找对两个目标，不能算拼写正确率。
+  S720 的 mean 是带标签试用 Brier 损失减去候选方案损失。越大越好。
+  S730 公共位置和个人位置均在目标环境重新校准，差别在于是否因人选点。
+  p_max 是对所有公共对照的最大单侧符号检验 p 值，检验非平局中个人方案获胜的频率。
+  95% 重采样区间描述均值，检验与区间的含义可能不同。holm 在各自预设检验族内校正。
+  Protocols 为实验约定，包含回顾性、探索性和技术测试。冻结分析不等于外部预注册。
+  Sources/impact_scope.tsv 记录相关文献、查阅层次和具体比较，不是系统综述或首创证明。
+  部分结果表为核验用哈希、设计参数或辅助分析。原始脑电、个体表、受试者模型未打包。
+  Verify.py 可验证压缩包内容和算法，无法从汇总表重建全部人的原始实验。
+
+可选 Python 工具
+  推荐 Python 3.11 或以上版本。在解压后的目录执行。Windows 可将 python 替换为 py。
+  浏览器功能没有 Python 依赖。下面第一步需已安装依赖或能访问包源。
+  python -m pip install -r requirements.txt
+  python Verify.py
+  python Run.py forecast 12 5 12 2 5
+  python Run.py command Examples/Commands.csv 4
+  python Run.py audit Examples/ModelA.csv 12 2 100 --compare Examples/ModelB.csv --save Grouped.csv
+  python Run.py layout Examples/Quota.csv --save Assigned.csv
+  python Run.py layout Examples/Records.csv
+  python Run.py quiet 1110111011
+  python Run.py bipolar Examples/Sites.npz
+  python Run.py compile Examples/History.npz Bank.npz
+  python Run.py score Examples/Retained.npz Bank.npz
+  输出只创建新文件。如果同名文件存在，请另选文件名。
+  程序不把数据发往外部。只使用可信来源的本地数组。示例运行不需要网络。
+  Verify 的 Node.js 交叉检查为可选。浏览器和 Python 版分组优化器不同。
+  浏览器优先分配长指令。Python 在限定搜索预算内求解最优分配，超出预算将报错。
+  若测试折仍有窗口接触，需另外隔离，整指令拆分并不自动消除所有时间依赖。
+
+提示排表与记录审计
+  采集前先固定人员分组。匿名编号各占一行，同一人的数据不能跨折。
+  Quota.csv 填每种目标的计划次数，q0、q1 等，所有行必须有相同的正总数。
+  只有这种输入能生成新排表。使用时锁定一次随机结果，在交叉验证前保密。
+  Records.csv 每列为一个已经观测的位置，t0、t1 等。数字是从 0 起的目标编号。
+  此格式只读，保留原有次序。如果多次测试可能缺项，需先逐阶段核对位置是否对应。
+  同位置频率和反向规则都仅用训练折，参照值为训练折总体频率。Brier 损失越小越好。
+  新实验按测试折独立分配相同长度的单项提示，或以完整词组为不可拆分单位。
+  词组内的字序不受保护，刺激呈现也要独立于目标。不要用新排表覆盖旧脑电标签。
+  计数的平方偏差和按位置取平均。global_v 为全组联合均衡的最小值。
+  protected_v 是在其他折答案可见、各人单位置目标概率保持其固有比例时的最小期望。
+  global_brier_bound 是全组联合均衡且配额预先公开时，反向预测相对固定分布
+  可获得的 Brier 改善下界。下界为零不说明没有风险。已有记录另行实测。
+  各折内部使用独立随机列置换且其他参与者在本折的答案保密时，其他折信息不能提高
+  该人单一位置的最佳期望预测。若使用者能看到序列历史或将测试数据再次混折，则
+  不能套用这一结论。参见 Tools/fold_counterbalance.py 的条件、推导和可运行接口。
+  Python 和浏览器可生成不同的合规排表。两种实现都检查分组和个人次数。
+
+数据规范
+  Commands.csv 与 ModelA.csv 的列定义见 Start.html。用半角逗号，不添加行号。
+  成组后必须在新折内重拟合。匹配比较不修复组内排序改变、身份线索或共享采样。
+  Sites.csv 是历史电极对校准 AUC。不要把未来表现作为选点分数。
+  Sites.npz 的 x 为闪烁数 × 测量点数 × 12，依次是 0 到 600 ms 每 50 ms 的均值。
+  sites 是按 x 第二维排列的字符串向量，command 为完整指令整数编号，y 为 0/1 角色。
+  同一指令内闪烁必须齐全。至少五条校准指令，可另给 run。切勿使用评估标签。
+  Tools/bipolar_choice.py 的 means 用原始采样时钟生成分箱，refit 输入所选两点。
+  Tools/reserve_site.py 的 select 推荐三个测量位置，fit 训练三点头。
+  真实部署还要拟合对应三个两点头，保持极性和量纲，失效组合需由系统另行确定。
+  History.npz 和 Retained.npz 是另一项二类运动想象任务，不能用于上述闪烁分类。
+  x 为试次数 × 电极 × 时间点，预先滤波且窗口等长，sites 按电极顺序列出。
+  History 有二元 y 和二维 masks，行是可用配置，1 表示保留，至少保留五处。
+  Retained 仅提供实际保留的信号和同序名称。每个输出的 bits 表示本次判定使用的
+  数值精度。示例同时保留原始双精度模型核对每个判定，不代表实际设备内存或功耗。
+  0 表示左，1 表示右适用于静息检查。输出越来越偏向右，则应优先复核左侧提示。
+  Tools/quiet_risk.py 的 ErrorCurve.fit 需要独立人群的静息读数和每侧错误率。
+  对照自己设备时请重新拟合。静息信号不能充当意图标签或安全放行判断。

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>EEG · 解码证据与评估工具</title>
+<style>@@CSS@@</style></head><body>
+<header><div class="limit">
+  <div class="top"><div class="brand"><svg aria-hidden="true" class="logo" viewBox="0 0 46 32" fill="none"><path d="M1 17H10L14 8L19 28L26 3L31 22L35 14L38 17H45" stroke="#a2e8c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>EEG 研究工具</div>
+  <div class="local">离线运行 · 本地计算</div></div>
+  <nav aria-label="功能">
+   <a href="#home">证据总览</a><a href="#deadline">时间重放</a><a href="#prompt">指令对照</a><a href="#layout">提示排表</a><a href="#design">分折预估</a><a href="#fold">拆分审计</a><a href="#quiet">静息检查</a><a href="#sites">电极选择</a>
+  </nav></div></header>
+<main>
+<noscript><p class="callout caution">请在浏览器中启用 JavaScript 后打开本地文件。汇总表也可直接用电子表格软件阅读。</p></noscript>
+<section class="page" id="home">
+<div class="hero"><div class="eyebrow">RESEARCH 10　/　S376–S793</div>
+<h1>脑电解码究竟增加了多少信息？</h1>
+<p>先看仅靠任务安排能答对多少指令，再查训练和测试是否共享了线索。减少电极时，分别衡量完好和故障状态的代价。</p></div>
+<div class="card">
+<div class="split"><h2>有些指令的答案已包含在任务安排中</h2><span class="tag real">真实记录 · S728</span></div>
+<div class="metrics">
+<div><span>可比较条件</span><b>14 组</b><small>部分条件共享参与者</small></div>
+<div><span>非脑电对照全部答对</span><b>9 组</b><small>3 组靠首次显示，6 组靠历史位置</small></div>
+<div><span>上述 9 组的主检验指令</span><b>3,148</b><small>主检验共 4,499 条指令</small></div>
+</div>
+<div class="split"><label for="evidence">查看条件</label><select id="evidence"></select></div>
+<div id="evidence-chart" class="result" aria-live="polite"></div>
+<p class="callout">这些是允许访问指定信息时的基准对照。历史位置规则需要其他参与者的目标记录，并假设阶段和顺序可以对齐。即使对照全对，也不能证明已发表的模型读过这些信息。</p>
+<details><summary>分组与统计口径</summary>
+<p>按编号排序后，第 1、3、5 等位人员组成参考组，其余人员参加主检验。参考组内逐人留出，在均匀猜测、首个显示集合、阶段众数和同位置众数之间选择。每个人的多次记录一起分组。成绩先按人求均值，并列按候选数平分。14 个配对符号检验使用 Holm 校正。另一个六选项条件 BS 无同口径脑电评分，仅作结构审计。</p>
+<p>每组屏幕、设备、选项数和脑电方法不同，不应横跨数据集给解码器排名。数据来自 Results/S728。反向分组见 levels.csv 中 reverse 等于 1 的行。</p></details>
+<div class="actions"><a class="button" href="#prompt">用自己的指令表计算</a><a class="button soft" href="#deadline">重放截止时刻</a><a class="button soft" href="#layout">检查提示顺序</a><a class="button soft" href="#design">预估拆分风险</a></div></div>
+<div class="grid"><div class="card"><div class="eyebrow">10B　评估偏差</div><h2>分折会影响模型选择吗？</h2>
+<p>在一方明确利用剩余目标数的受控比较里，按完整指令分组后的模型选择，让后续 36 选 1 指令得分在 OpenBMI 和 Won 分别提高 <strong>8.77 和 10.05 个百分点</strong>。</p>
+<p>两个模型都没有这一额外信息时，这两个条件下的选型收益均为零。六个条件中均未确认分组能降低普通模型对后续 AUC 的绝对预测误差。</p>
+<p class="note">S713–716　·　6,426 条后续指令</p>
+<a href="#fold">检查折间共享和模型排名 →</a></div>
+<div class="card"><div class="eyebrow">10C　少通道与已知故障</div><h2>位置和分类权重应分开处理</h2>
+<p>OpenBMI 第二次记录中，沿用两处位置和旧权重得分 58.87%，只重新校准这两个位置达到 70.46%，重新选点并校准为 72.81%。使用全部 4 个可用位置达到 85.84%。</p>
+<p>与所有固定位置方案相比，只有 OpenBMI 的个人方案更常获胜。尚无实际设备脱落试验。</p><p>固定选点，全量校准比前半量在 OpenBMI、Cattan、BCIAUT 上分别高 2.46、7.50、2.86 个百分点。见 S793。</p>
+<p class="note">S719、S723、S730　·　52 人，1,872 条指令</p><a href="#sites">比较备选电极 →</a></div></div>
+<div class="card"><div class="eyebrow">10A　静息输出</div><h2>更适合检查容易出错的一侧</h2><p>在已有上一天错误率及静息记录的情况下，再加 20 秒静息输出，WBCIC 的 41 人中有 37 人预测改善。OpenBMI 53 人中 31 人改善，未通过逐人检验。见 S792。</p>
+<p>349 人、5 组数据中，已有相同时长的带标签任务后，再加入静息信息，仅 WBCIC 双类的误差预测通过预设多重校正。这里衡量误差预测，不代表解码准确率提高。</p>
+<a href="#quiet">查看固定解码器的静息偏向 →</a></div>
+<div class="card"><h2>核验与复用</h2><p>页面包含真实汇总结果和独立的演示表。标为“合成示例”的输入只用于演示计算。上传或粘贴的内容仅在浏览器内存中处理，刷新后清除。导出到本机的副本由使用者管理。</p>
+<p>解压后可查看 <code>Results</code> 的汇总表、<code>Protocols</code> 的分析约定与 <code>Sources</code> 的出处。<code>Guide.txt</code> 说明 Python 接口和适用条件。<code>Verify.py</code> 检查文件一致性、示例及算法测试。完整的受试者级复算另需原始数据。</p></div>
+</section>
+
+<section class="page" id="deadline" hidden>
+<div class="hero"><div class="eyebrow">10B　/　S787–791</div><h1>改变未来信息，早期判决会变吗？</h1>
+<p>固定模型、随机种子、决策时刻和当时允许看到的全部输入。仅改变截止后的数据，或将数据截到截止时刻，再跑同一份程序。</p></div>
+<div class="card"><div class="split"><h2>核对两次输出</h2><span class="tag demo" id="time-tag"></span></div>
+<p>每条指令一行。先对齐候选顺序。截止时间按采集时钟定义，不按分类器声称的窗口定义。两次运行的滤波、标准化、缓存和初始化都要从同一开始状态重新计算。</p>
+<label for="time-data">粘贴六列 CSV，或在本机选择文件</label>
+<textarea id="time-data" rows="7" spellcheck="false"></textarea>
+<div class="actions"><button id="time-go">核对重放</button><label class="button soft file">读取 CSV<input id="time-upload" type="file" accept=".csv,text/csv"></label><button class="soft" id="time-demo">恢复合成示例</button><button class="soft" id="time-template">下载示例</button></div>
+<details><summary>六列怎么填</summary>
+<p><code>case</code> 是不重复的正整数流水号，最多 9 位。请勿填写身份信息。<code>display</code> 按时间记录截止前已显示的刺激。一位对应一个候选，亮起为 1。用斜线分开各次显示，例如 <code>1100/0011</code>，还未显示过填短横线。</p>
+<p><code>original</code> 与 <code>alternative</code> 依次给出原始和替换未来信息后的决策分配。用竖线隔开，每行 2–256 项，每组之和为 1。首选并列时可在最高分处平分，例如 <code>0.5|0.5|0|0</code>。无法重放时，第二组填短横线，只检查第一组。</p>
+<p><code>intent</code> 为真实目标序号，<code>issued</code> 为设备发出的选项序号，均从 1 开始。各自未知时填短横线。自由拼写时请勿将设备输出当作真实目标。</p>
+<p>每行只代表一次配对。若输入完整后验概率，分数表示分配给指定候选的概率，不等于取最高分的正确率。为测试不同替换方式或时间点，请分表运行。软件无法自动证明输入前缀相同。</p></details></div>
+<div id="time-out" aria-live="polite"></div>
+<div class="card"><h2>真实记录里这两项检查如何互补</h2>
+<p>ds005028 的 3,972 次离线判决中，保持总长度、只改未来波形，有 98 次最高分分配改变。它们在相同显示历史的按键之间都分配均匀。前向滤波和不滤波各 3,972 次均未出现变化。</p>
+<p>另一方面，允许使用的注视信息可以区分显示历史相同的按键。仅凭这一现象不能判定读到了未来。必须核实信号采集时间和评价问题。</p>
+<p class="note">S789、S790、S791 和 S791QA。两个时点复用了同一指令。无变化仅表示当前替换未发现差异。1e−12 是逐项计算的数值容差。</p></div></section>
+<section class="page" id="prompt" hidden>
+<div class="hero"><div class="eyebrow">10B　/　S728 · S729</div><h1>留出参与者，检验指令对照</h1>
+<p>一行一条完整指令。用参考组选择一种非脑电规则，再与其他参与者的已存脑电得分比较。每个人权重相同。</p></div>
+<div class="card">
+<div class="split"><h2>指令表</h2><span class="tag demo" id="cmd-tag"></span></div>
+<div class="fields"><div class="field"><label for="K">每条指令的候选总数</label><input id="K" type="number" min="2" max="256" value="4"></div>
+<div class="field"><label for="reverse">参考组按人员编号排序取人</label><select id="reverse"><option value="0">第 1、3、5 等位</option><option value="1">第 2、4、6 等位</option></select></div></div>
+<label for="cmd-data">粘贴 CSV 或从本机载入</label>
+<textarea id="cmd-data" rows="6" spellcheck="false"></textarea>
+<div class="actions"><button id="cmd-go">计算指令对照</button><label class="button soft file">读取 CSV<input type="file" accept=".csv,text/csv" id="cmd-upload"></label><button class="soft" id="cmd-demo">恢复合成示例</button><button class="soft" id="cmd-template">下载示例</button></div>
+<details><summary>六列分别填写什么？</summary><p><code>person,phase,position,target,first,eeg</code> 分别是匿名人员号、阶段、原始指令顺序、真实目标、最早一次显示涉及的候选编号、独立脑电决策得分。得分正常填 0 或 1，并列且含正确选项时填相应比例，也可整列留空。</p>
+<p>编号均为非负整数。候选从 0 开始，多选项用空格分隔，如 <code>0 3 7</code>。缺失指令保留空缺序号。人员、阶段、顺序组合不能重复。一个文件只含同一候选体系，至少 3 人，参考组至少 2 人，不得把同一个人的多个记录算成不同参与者。</p></details></div>
+<div id="cmd-out" aria-live="polite"></div>
+</section>
+<section class="page" id="layout" hidden>
+<div class="hero"><div class="eyebrow">10B　/　S731–733 · S736</div>
+<h1>先定测试分组，再安排每人的提示</h1>
+<p>用旧记录查位置线索，或为新实验排表。适用于每人次数相同、可自由排序的独立提示。连续文本的字序和相邻刺激效应需另外处理。</p></div>
+<div class="grid"><div class="card">
+<div class="split"><h2>每人一行</h2><span class="tag demo" id="cue-tag"></span></div>
+<label for="cue-data">输入计划次数或原始顺序</label>
+<textarea id="cue-data" rows="10" spellcheck="false"></textarea>
+<div class="actions"><button id="cue-go">计算</button><label class="button soft file">读取 CSV<input type="file" id="cue-upload" accept=".csv,text/csv"></label></div>
+<div class="actions"><button class="soft" id="cue-demo">未来配额示例</button><button class="soft" id="cue-record">已有记录示例</button></div>
+<details><summary>字段与限制</summary>
+<p>前两列是 <code>person,fold</code>，填匿名人员编号和预先固定的测试折。每人只占一行，同一人的所有数据都留在同一折。其余列采用以下两种格式之一，数字均为非负整数。</p>
+<p><code>q0,q1,…</code> 为每种目标所需的次数。各行总数相同，适合采集前制定随机计划。</p>
+<p><code>t0,t1,…</code> 为已经观测到的每个位置的目标编号。此格式只能检查历史数据，不能重排。编号从 0 开始。使用一次记录或一个阶段，保留实际顺序。</p>
+<p>浏览器版至多 128 人、128 类、每人 512 个位置，人数加类别数不超过 192。更大任务可用 Python。</p>
+<div class="actions"><button id="cue-template" class="soft">下载配额示例</button><button id="record-template" class="soft">下载记录示例</button></div></details></div>
+<div class="card"><h2>全组均衡也能暴露答案</h2>
+<p>8 个人都要各看一次 4 类提示。若全组每个位置每类恰好两次，留出一人后，在其余 7 人对应位置只出现一次的目标就是答案。切换到“已有记录示例”可直接验证。</p>
+<p>一种办法是先固定测试折，各折内部再平衡提示次数，最后各自独立、随机打乱整列位置。每次测试时只能使用其他折的标签。保管好未公开排表，后续不能另改分折规则。</p>
+<p class="note">按 Graz 2a 的实际任务量模拟全组均衡，逐人留出时，反向规则可达 75%。在原始记录中，它仅为 2.92%，而同位置众数达到 91.24%。这两种线索要分别查。</p>
+<p class="note">2018 年 Görgen 等已指出整体均衡与交叉验证的冲突。本工具进一步计算给定每人次数与分组时可达到的均衡程度。</p></div></div>
+<div id="cue-out" aria-live="polite"></div></section>
+<section class="page" id="design" hidden>
+<div class="hero"><div class="eyebrow">10B　/　S699 · S706–708</div><h1>实验开始前，预估可被推断的标签</h1>
+<p>仅适用于每条指令包含相同轮数、每轮各位置恰好出现一次、每轮目标数固定，且同一指令内各位置角色不变的设计。</p></div>
+<div class="card">
+<div class="fields">
+<div class="field"><label for="B">完整指令数</label><input type="number" id="B" value="12" min="2"></div>
+<div class="field"><label for="R">每条指令轮数</label><input type="number" id="R" value="5" min="1"></div>
+<div class="field"><label for="N">每轮位置数</label><input type="number" id="N" value="12" min="2"></div>
+<div class="field"><label for="k">每轮目标数</label><input type="number" id="k" value="2" min="1"></div>
+<div class="field"><label for="F">交叉验证折数</label><input type="number" id="F" value="5" min="2"></div>
+</div><div class="actions"><button id="plan-go">重新计算</button><button class="soft" id="plan-reset">恢复 12 条示例</button></div></div>
+<div id="plan-out" aria-live="polite"></div>
+<div class="card"><h2>怎样在采集前处理？</h2>
+<ol><li>在参与者之间独立安排任务文本。保留刺激显示日志，检查首个显示集合是否由目标决定。</li><li>先划分独立指令、记录或人员，再生成训练样本。同一指令多轮刺激不应跨折。确需跨人泛化时，应整个人留出。</li><li>核对窗口、滤波依赖和邻近事件的时间范围。即使指令未拆开，相邻指令仍可能共享原始采样点。</li><li>所有模型应在同一训练信息条件下重拟合，再用独立后续任务验证选型结果。</li></ol>
+<a href="#fold">用实际记录检查 →</a></div>
+</section>
+<section class="page" id="fold" hidden>
+<div class="hero"><div class="eyebrow">10B　/　S706 · S708 · S716</div><h1>拆分审计与两模型复核</h1>
+<p>一次只检查一人、一次记录和一套互补验证折。检查原始时间重叠、每轮剩余目标数、同指令重复位置三项风险。可比较两组已有折外分数。</p></div>
+<div class="card">
+<div class="split"><h2>事件表</h2><span class="tag demo" id="fold-tag"></span></div>
+<div class="fields">
+<div class="field"><label for="fn">每轮位置数</label><input id="fn" type="number" min="2" value="12"></div>
+<div class="field"><label for="fk">每轮目标数</label><input id="fk" type="number" min="1" value="2"></div>
+<div class="field"><label for="width">窗口长度（采样点）</label><input id="width" type="number" min="1" value="100"></div>
+</div>
+<div class="grid">
+<div><label for="event-a">模型 A 或仅拆分</label><textarea spellcheck="false" id="event-a" rows="6"></textarea>
+<div class="actions"><label class="button soft file">读取 A<input type="file" id="event-upload" accept=".csv,text/csv"></label><button class="soft" id="event-template">下载示例 A</button></div></div>
+<div><label for="event-b">模型 B，可留空</label><textarea spellcheck="false" id="event-b" rows="6"></textarea>
+<div class="actions"><label class="button soft file">读取 B<input type="file" id="other-upload" accept=".csv,text/csv"></label><button class="soft" id="other-template">下载示例 B</button><button class="soft" id="remove-b">移除 B</button></div></div></div>
+<div class="actions"><button id="fold-go">审计这次拆分</button><button class="soft" id="fold-demo">恢复合成示例</button></div>
+<details><summary>八列格式与使用限制</summary>
+<p><code>truth,score,fold,cycle,command,slot,run,start</code> 分别是验证用角色 0/1、折外分数、测试折号、轮号、指令号、物理刺激位置号、独立记录段号、窗口起始采样点。分数越大越像目标，可整列留空。第二份表除分数外须逐行一致。</p>
+<p>使用原始时间索引，窗口左闭右开。不跨段比较时间。每轮需要独立编号且各位置 0 至 n−1 只出现一次，目标数固定。<strong>slot 不可包含目标标记或答案。</strong>同一指令内若刺激位置代表的成员发生变化，不宜按稳定位置解读。</p>
+<p>每折须有正负两类，其他所有折组成训练集。需要历史标签来审计。训练有额外排除区、滚动训练或窗口长度不一时不能直接使用。上限 25 万行，24 MB。</p></details></div>
+<div id="fold-out" aria-live="polite"></div>
+</section>
+<section class="page" id="quiet" hidden>
+<div class="hero"><div class="eyebrow">10A　/　S675 · S682 · S703 · S720</div><h1>固定模型在静息时偏向哪一侧？</h1>
+<p>输入安静期的二元输出，0 表示左，1 表示右。这里只列出应优先复核的方向。它不能推断静息者的意图，也不能证明模型整体准确。</p></div>
+<div class="card"><div class="split"><h2>20 秒不重叠的已解码信号</h2><span class="tag demo" id="quiet-tag"></span></div>
+<label for="bits">10 个两秒输出，或 20 个一秒输出</label><input id="bits" type="text" spellcheck="false" maxlength="80" value="1110 1110 11">
+<label for="curve">研究中拟合的曲线</label><select id="curve"><option value="none">仅看票数与方向，默认</option><option value="tangent">个人切空间线性分类器，10 个输出</option><option value="csp">个人 CSP 线性分类器，10 个输出</option><option value="mdm">Forenzo 七电极群体 MDM，20 个输出</option></select>
+<div class="actions"><button id="quiet-go">计算偏向</button><button class="soft" id="quiet-demo">恢复合成示例</button></div>
+<p class="note">原实验还需要 1 秒滤波预热。示例曲线只适用于对应的未校正模型、通道顺序与预处理。新设备或新模型需要独立校准，不能直接套用。这里不执行自动放行或拒绝。</p></div>
+<div id="quiet-out" aria-live="polite"></div>
+<div class="card"><h2>与同样长的已标注任务相比</h2><p>仅用其他研究拟合误差概率，排除试用任务后评价后续错误。以下是带标签任务的 Brier 损失减去联合方案的损失，正值代表加入静息信息后误差预测更好。</p>
+<div id="pilot-table"></div><p class="note">S720　·　双侧符号检验，10 项 Holm 校正。区间为同时重抽校准者与受测者的 95% 百分位区间，和符号检验回答不同的问题。相同解码秒数不含提示与间隔，不能换算成节省的操作时间。</p></div></section>
+<section class="page" id="sites" hidden>
+<div class="hero"><div class="eyebrow">10C　/　S725–727 · S730</div><h1>给两电极方案增加一个可用位置</h1>
+<p>用历史校准里所有电极对的得分，保留原来最好的两个位置，找出第三个位置。一个电极已知失效时，改用剩余的两个测量点和它们自己的分类器。</p></div>
+<div class="grid"><div class="card"><div class="split"><h2>历史电极对</h2><span class="tag demo" id="site-tag"></span></div>
+<label for="site-data">粘贴全部不重复的电极对与校准 AUC</label><textarea id="site-data" rows="9" spellcheck="false"></textarea>
+<div class="actions"><button id="site-go">比较备选点</button><label class="button soft file">读取 CSV<input type="file" id="site-upload" accept=".csv,text/csv"></label><button class="soft" id="site-demo">恢复合成示例</button><button class="soft" id="site-template">下载示例</button></div>
+<p class="note">使用同一校准记录、相同的整指令分折与判别器。不能输入后续测试成绩。三至 64 个同名体系内的位置，所有无序对各一行。</p></div>
+<div class="card"><h2>收益要和什么比较？</h2><p>个人两电极在 OpenBMI 换天后得分 70.46%，经同样重校准的公共位置为 62.45%。其余环境没有确认超过所有固定选择。BI2015a 双目标同时选对的增益从相对随机交换的 10.31 个百分点，降为相对公共选择的 1.27 个百分点，后者区间跨零。</p>
+<p>已知失去一个位置时，按最差表现挑第三点的策略，在 OpenBMI 将最差指令得分从 37.31% 提高到 43.08%，但完好时从 82.43% 降到 80.72%。七组中，仅该组最差表现的差异通过多重校正。</p>
+<p class="note">S725 与 S730　·　离线模拟。不能据此判断真实脱落频率，也不能把最差表现当作日常准确率。</p></div></div>
+<div id="site-out" aria-live="polite"></div>
+<div class="card"><h2>另一种已知故障任务</h2><p>运动想象任务中，可预先为已知的保留电极组合拟合分类器。原试验的 362,658 次判定与按剩余电极重新拟合一致。这检验了计算等价性，不能证明自动识别故障或实际症状改善。相关接口见 <code>Guide.txt</code>。</p></div></section>
+</main>
+<footer><div class="limit">Research 10　·　方法核查与复现实验　·　仅供科研。页面无网络请求，示例不含真实参与者数据。</div></footer>
+<script>@@SPLIT@@</script><script>@@COMMAND@@</script><script>@@CUE@@</script><script>@@DEADLINE@@</script><script>@@REVIEW@@</script><script>const Bundle=@@DATA@@;</script><script>@@PORTAL@@</script></body></html>

@@ -9,6 +9,9 @@ from functools import lru_cache
 from math import factorial,prod,gcd
 import numpy as np
 
+# Previous public interface for the independent S478 repeated-symbol audit.
+from p3_assignment import constraints,options,votes,certify,credit,fraction
+
 
 def compact(a):
     """Remove row constants, then put unusual denominators first."""
