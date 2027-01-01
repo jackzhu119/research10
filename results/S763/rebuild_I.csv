@@ -1,0 +1,5 @@
+panel,condition,phase,actions,votes,display_ticks,replayed
+I,CB,Test,474,39862,41758,38914
+I,CB,Train,318,36888,38160,36252
+I,PB,Test,474,31194,33090,30246
+I,PB,Train,323,37468,38760,36822

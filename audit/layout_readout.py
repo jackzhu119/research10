@@ -36,8 +36,8 @@ def recall(y,x):
     return (np.sum(y[high])+np.sum(y[tie])*(n-high.sum())/tie.sum())/n
 
 
-def read(g,out=OUT,phase=None):
-    bank=defaultdict(dict);jobs=sequence(g,phase)
+def read(g,out=OUT,phase=None,exclude=()):
+    bank=defaultdict(dict);jobs=[a for a in sequence(g,phase)if a["index"]not in exclude]
     for a in jobs:
         y,_=truth(a)
         for j,t in enumerate(y):
