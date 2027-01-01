@@ -1,0 +1,3 @@
+panel,condition,people,files,commands,flashes,supports,shortest,longest,earliest,latest,min_step,max_step,min_slack,max_slack,min_depth,max_depth,unseen,max_gap,beta
+N,Dry,8,40,240,28832,28352,17,181,282,282,64,64,64,64,4,4,240,0,2.02424701677
+N,Wet,8,40,240,10223,9743,14,181,282,282,64,64,64,64,4,4,240,0,2.02424701677

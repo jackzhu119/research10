@@ -1,0 +1,4 @@
+panel,condition,people,files,commands,flashes,supports,shortest,longest,earliest,latest,min_step,max_step,min_slack,max_slack,min_depth,max_depth,unseen,max_gap,beta
+F,Dyn,10,60,359,20109,19391,14,127,282,282,64,64,64,64,4,4,359,0,2.02424701677
+F,DynBigram,10,60,360,19837,19117,14,127,282,282,64,64,64,64,4,4,360,0,2.02424701677
+F,Static,10,60,360,45252,44532,36,126,282,282,64,64,64,64,4,4,360,0,2.02424701677
