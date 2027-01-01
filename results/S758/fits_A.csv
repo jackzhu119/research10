@@ -1,0 +1,4 @@
+panel,condition,phase,files,commands,retained,shortest,longest,delta,disagreements,choices,head_count
+A,CB,Test,65,468,54288,116,116,0,0,72,4
+A,RC,Test,65,468,53820,115,115,0,0,72,4
+A,RD,Test,65,468,54288,116,116,0,0,72,4
