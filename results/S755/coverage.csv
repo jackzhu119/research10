@@ -1,0 +1,5 @@
+condition,n,files,missing,no_peer,commands,issued_right,flashes
+CBGaze01,16,81,3,6,486,442,15126
+CBGaze10,16,78,3,0,468,422,22799
+CBGazeNo,16,82,3,1,492,417,32330
+CBGazeReal,16,80,5,0,480,413,5977
