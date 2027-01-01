@@ -1,0 +1,2 @@
+people,commands,present,absent,coverage,present_coverage,prior,registered,shortest_gap_ticks,offset_min,offset_median,offset_max,median_train,median_held,median_percentile,held_positive,min_dur_gap,max_dur_gap
+20,1000,891,109,986,878,997,988,1560,0.466666666667,0.55,0.616666666667,0.611367436468,0.610557422098,0.999167013744,20,0.788913266632,16.9729183667
