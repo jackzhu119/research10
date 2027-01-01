@@ -1,0 +1,5 @@
+panel,condition,phase,files,commands,retained,shortest,longest,delta,disagreements,choices,head_count
+I,CB,Test,79,474,39862,16,117,0,0,72,3
+I,CB,Train,53,318,36888,116,116,0,0,72,3
+I,PB,Test,79,474,31194,10,117,0,0,72,3
+I,PB,Train,53,318,36888,116,116,0,0,72,3

@@ -9,11 +9,11 @@ from evidence_rotation import split_max
 SAVE=BASE/'s761read'
 
 
-def read():
+def read(panels=clk.PANELS,ref="S761/seal"):
     raw=defaultdict(list)
     all_cases=[]
-    sealed=pd.read_csv(ROOT/'results/S761/seal.csv').set_index('panel')
-    for g in clk.PANELS:
+    sealed=pd.read_csv(ROOT/f'results/{ref}.csv').set_index('panel')
+    for g in panels:
         assert seal(g)==sealed.loc[g].to_dict()
         for a in included(g):
             with np.load(clk.name(a,OUT))as z:
@@ -56,11 +56,11 @@ def read():
     return d,pd.DataFrame(auc)
 
 
-def main():
-    d,e=read()
-    SAVE.mkdir(exist_ok=True)
-    d.to_csv(SAVE/'commands.csv',index=False);e.to_csv(SAVE/'auc.csv',index=False)
-    assert d.shape[0]==2*(5478+1506)
+def main(panels=clk.PANELS,ref="S761/seal",save=SAVE,num=761,focus=FOCUS):
+    d,e=read(panels,ref)
+    save.mkdir(exist_ok=True)
+    d.to_csv(save/'commands.csv',index=False);e.to_csv(save/'auc.csv',index=False)
+    assert d.shape[0]==2*((5478+1506)if num==761 else (948+641))
     primary=[];ablation=[];diagnostic=[]
     for (g,ph,c,t),r in d.groupby(['panel','phase','condition','budget']):
         b=r.groupby('person').mean(numeric_only=True)
@@ -82,12 +82,12 @@ def main():
                     control=control,commands=len(r),exposed=b[u].mean(),baseline=b[v].mean(),
                     improved_credit=diff.clip(lower=0).sum(),spoiled_credit=-diff.clip(upper=0).sum(),
                     **paired(vals,761))
-                if (g,c)in FOCUS and ph=='Test'and not end and control=='eeg':primary.append(s.copy())
+                if (g,c)in focus and ph=='Test'and not end and control=='eeg':primary.append(s.copy())
                 s.pop('p');ablation.append(s)
-    assert len(primary)==8 and sum(r['commands']for r in primary)==2*2934
+    assert len(primary)==2*len(focus) and sum(r['commands']for r in primary)==2*(2934 if num==761 else 948)
     correct(primary)
     for k,r in [('primary',primary),('comparison',ablation),('levels',diagnostic),
-                ('readout',[digest(list(SAVE.glob('*.csv')))])]:tab(761,k,r)
+                ('readout',[digest(list(save.glob('*.csv')))])]:tab(num,('eeg_'if num==762 else '')+k,r)
     print(pd.DataFrame(primary)[['panel','condition','budget','exposed','baseline','change','lo','hi','wins','losses',
           'ties','holm']].round(6).to_string(index=False))
     print(pd.DataFrame(diagnostic).query("phase=='Train' or condition in ['PB','RC','CBGazeNo','CB']")[

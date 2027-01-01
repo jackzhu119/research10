@@ -46,14 +46,14 @@ def groups(request=clk.PANELS):
     sets=defaultdict(lambda:defaultdict(list))
     for g in request:
         for a in clk.jobs(g):
-            v=a['session']if g not in 'JH'else 1
-            c='all'if g in 'JH'else a['condition']
+            v=a['session']if g not in 'JHI'else 1
+            c='all'if g in 'JHI'else a['condition']
             sets[g,a['person'],v,c][a['phase']].append(a)
     return [(key,dict(group))for key,group in sets.items()]
 
 
 def obtain(a,fit):
-    if a['panel']in 'JH':return signal(a,fit)
+    if a['panel']in 'JHI':return signal(a,fit)
     assert not fit or a['phase']=='Train'
     folder,j,h=a['record']
     with np.load(clk.kb.VIEW/folder/('%03d-x.npz'%j))as z:
@@ -135,14 +135,14 @@ def one(job):
     templates=[obtain(a,True)for a in pack['Train']]if g!='J'else []
     m=train(templates)if templates else None
     r=[prepare(a,m,x)for a in pack['Test']]
-    if g in 'JH':
+    if g in 'JHI':
         for j,a in enumerate(pack['Train']):
-            t=train(templates[:j]+templates[j+1:])if g=='H'else None
+            t=train(templates[:j]+templates[j+1:])if g in 'HI'else None
             r.append(prepare(a,t,x))
     return r
 
 
-def included(g):return [a for a in clk.jobs(g)if a['phase']=='Test'or g in 'JH']
+def included(g):return [a for a in clk.jobs(g)if a['phase']=='Test'or g in 'JHI']
 
 
 def seal(g):

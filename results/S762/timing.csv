@@ -1,0 +1,5 @@
+panel,phase,condition,actions,flashes,short,min_step,max_step,min_slack,max_slack,min_depth,max_depth,hardware_difference
+I,Test,CB,474,41758,0,32,32,32,32,7,7,0
+I,Test,PB,474,33090,0,32,32,32,32,7,7,0
+I,Train,CB,318,38160,0,32,32,32,32,7,7,0
+I,Train,PB,323,38760,0,32,32,32,32,7,7,0

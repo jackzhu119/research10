@@ -1,0 +1,3 @@
+panel,condition,files,commands,held,clock,max_diff,max_steps,training_min,training_max,positive_min,positive_max
+I,CB,79,474,39862,38914,0,67,5568,6960,0.165409482759,0.174040338321
+I,PB,79,474,31194,30246,8.881784197e-16,67,5568,6960,0.165409482759,0.174040338321

@@ -12,11 +12,11 @@ from stop_clock import clocks,VIEWS
 
 OUT=BASE/'s760plans'
 PANELS='JHMK'
-CAP={'J':73,'H':169}
+CAP={'J':73,'H':169,'I':121}
 
 
 def jobs(g):
-    if g in 'JH':return panel.rows(g)
+    if g in 'JHI':return panel.rows(g)
     sets=[]
     for (k,i,v,c),d in kb.tasks():
         if g!=k:continue
@@ -28,7 +28,7 @@ def jobs(g):
 
 def source(r):
     g=r['panel']
-    if g in 'JH':
+    if g in 'JHI':
         m=panel.inputs(r)
         clock=panel.frame(r)[['first','last','end']]
     else:
@@ -74,7 +74,7 @@ def snapshot(g):
 
 def check(groups=PANELS):
     for g in groups:
-        if g in 'JH':panel.verify(g)
+        if g in 'JHI':panel.verify(g)
         else:
             item=kb.input_hash(g)
             assert item==pd.read_csv(ROOT/'results/S749/inputs.csv').set_index('panel').loc[[g]].reset_index().iloc[0].to_dict()

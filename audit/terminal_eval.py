@@ -10,7 +10,7 @@ FOCUS=[('J','PB'),('J','RC'),('H','CBGazeNo'),('M','CB')]
 
 
 def answers(r):
-    if r['panel']in 'JH':
+    if r['panel']in 'JHI':
         t=panel.frame(r);y,b=panel.truth(r)
         if r['phase']=='Test':
             assert t.valid.all()and not t.coordinate_mismatch.any()and t.coordinate_known.all()
@@ -99,7 +99,7 @@ def aggregate(groups,num=760,focus=FOCUS,out=MEASURED):
     correct(tests)
     for k,a in [('primary',tests),('controls',diagnostics),('errors',mistakes),('cap',capped),
                 ('readout',[digest([f])])]:
-        if a:tab(num,k,a)
+        if a:tab(num,('clock_'if num==762 else '')+k,a)
     print(pd.DataFrame(tests)[['panel','condition','outcome','metric','available','same_run','last',
             'first','n','change','lo','hi','wins','losses','ties','holm']].round(6).to_string(index=False))
     print(pd.DataFrame(mistakes)[['panel','condition','errors','issued_only','target_only','output',

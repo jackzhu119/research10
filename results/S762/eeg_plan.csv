@@ -1,0 +1,5 @@
+panel,phase,condition,window_samples,files,actions,past_verified,early_flash,final_flash,end_in_future,unseen_mask
+I,Test,CB,218,79,474,0,1422,39862,474,474
+I,Test,PB,218,79,474,0,1422,31194,474,474
+I,Train,CB,218,53,318,0,954,36888,318,318
+I,Train,PB,218,54,323,0,969,37468,323,323
