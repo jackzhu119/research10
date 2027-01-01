@@ -1,0 +1,5 @@
+panel,files,stubs,native,buttons,max_buttons,nonstandard_files,enlarged_actions,aux_flashes,aux_targets,aux_outputs,in_release_files,released,omitted,intent_match,output_match,flash_count_match,verified_instruction,usable_output,coordinate_available,conflict,fallback,complete_files,complete_commands,numeric_eligible,coordinate_eligible
+B,242,0,858,36,42,10,39,2740,0,0,239,846,12,846,846,846,844,846,846,846,74,237,836,836,0
+F,180,0,1079,36,36,0,0,0,0,0,178,1067,12,1067,1067,1067,1067,1067,1067,0,0,178,1067,1067,1067
+L,165,0,990,36,36,0,0,0,0,0,165,990,0,990,990,990,990,990,990,990,0,165,990,990,0
+N,80,0,480,36,36,0,0,0,0,0,80,470,10,470,470,470,470,470,470,0,0,74,444,444,444
