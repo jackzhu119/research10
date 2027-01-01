@@ -1,0 +1,5 @@
+condition,blocks,epoch_entries,values,binary_identical,headers,trial_flag_label_match
+dynamic,12,7363,69580350,12,12,7363
+singleepoch,12,2273,21479850,12,12,2273
+threeepochs,12,6720,63504000,12,12,6720
+twoepochs,12,4605,43517250,12,12,4605

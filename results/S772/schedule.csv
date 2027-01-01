@@ -1,0 +1,5 @@
+condition,people,actual,epochs,observed_three,calibration_agreement,cycle,forecast,hidden,previous,training_support,min_index
+dynamic,12,1312,5060,667,384,1312,1312,0.03125,0,32,65
+singleepoch,12,1505,1505,0,384,1505,1505,0.03125,0,32,65
+threeepochs,12,1472,4416,1472,384,1472,1472,0.03125,0,32,65
+twoepochs,12,1536,3071,0,384,1536,1536,0.03125,0,32,65
