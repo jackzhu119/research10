@@ -1,0 +1,2 @@
+n,distance_checks,peak_min,peak_median,peak_max,drift_median,drift_max,min_lead_at_peak,positive_lead_count,median_correlation,median_at_training_lag,files,size,sha256
+20,28000,0.45,0.55,0.6,0.0166666666667,0.1,0.15,20,0.621661422177,0.610557422098,1,1668,7399bbb1a9a195a8006a5758f29be51fc86e3c1c8124805614013899e80858ac
